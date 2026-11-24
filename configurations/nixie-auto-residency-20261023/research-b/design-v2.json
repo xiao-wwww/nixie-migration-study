@@ -1,0 +1,88 @@
+{
+  "status": "PREDECLARED_PILOT",
+  "cohort": "v2-cleanup-guard",
+  "policies": [
+    "original",
+    "fifo",
+    "bytes",
+    "allocation",
+    "allocation-no-aging"
+  ],
+  "repeats": 3,
+  "quantum_ms": 250,
+  "aging_max_wait_ms": 1500,
+  "aging_slope_ms_per_second": 20,
+  "cap_mib": 224,
+  "logical_wss_mib_each": 96,
+  "tasks": 3,
+  "iterations_each": 400,
+  "poll_ms": 5,
+  "input_rotation": "many-small task = repeat (1,2,3); other tasks few-large",
+  "seed": 29813,
+  "model_frozen_from": "13 earlier diagnostic runs; no runtime refit",
+  "model_target": "incoming H2D sum of service times, proxy excludes outgoing eviction and extra tier hops",
+  "controls": "All experimental policies share a 250ms cooldown, resource budget and fixed inputs; original policy keeps its original cooldown.",
+  "limits": "Scheduling bound requires responsive CUDA/RPC; measured waits are reported without treating configured bound as guaranteed.",
+  "execution_order": [
+    {
+      "repeat": 1,
+      "policy": "fifo"
+    },
+    {
+      "repeat": 1,
+      "policy": "allocation"
+    },
+    {
+      "repeat": 1,
+      "policy": "allocation-no-aging"
+    },
+    {
+      "repeat": 1,
+      "policy": "bytes"
+    },
+    {
+      "repeat": 1,
+      "policy": "original"
+    },
+    {
+      "repeat": 2,
+      "policy": "bytes"
+    },
+    {
+      "repeat": 2,
+      "policy": "original"
+    },
+    {
+      "repeat": 2,
+      "policy": "allocation"
+    },
+    {
+      "repeat": 2,
+      "policy": "allocation-no-aging"
+    },
+    {
+      "repeat": 2,
+      "policy": "fifo"
+    },
+    {
+      "repeat": 3,
+      "policy": "allocation"
+    },
+    {
+      "repeat": 3,
+      "policy": "bytes"
+    },
+    {
+      "repeat": 3,
+      "policy": "original"
+    },
+    {
+      "repeat": 3,
+      "policy": "allocation-no-aging"
+    },
+    {
+      "repeat": 3,
+      "policy": "fifo"
+    }
+  ]
+}

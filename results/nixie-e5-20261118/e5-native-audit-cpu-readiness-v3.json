@@ -1,0 +1,12 @@
+{
+  "schema": "e5-native-audit-cpu-readiness-v3",
+  "status": "PASS",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+  "worker_sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+  "controller_sha256": "a617dbcdd8d562d2391155a373cfbb2a2cf9edf3fc1a4f7325138cf0a340e377",
+  "scope": "Only width1024 admission, explicit v3 snapshot/launch filenames and report version changed; raw numerical/exit/resource/externalSHA rules unchanged.",
+  "GPU_or_WSL_executed": false
+}

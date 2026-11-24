@@ -1,0 +1,32 @@
+{
+  "schema": "e4-summary-plot-contract-review-v1",
+  "status": "CPU_PREPARED_NOT_RENDERED",
+  "files": {
+    "summarize_e4.py": "c90633a48519e1ddbd73aee188a8352002c31718cdd3b86a3d0319f7c698077f",
+    "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+    "plot_e4.py": "c3648d953977399ce116518894ca82cb2b292cc8ac1f6ea31096cee3bc771f84"
+  },
+  "summary_compatible": true,
+  "review": [
+    "Summary requires three PASS case statuses and independent paired-triplet PASS; v2 timing gate therefore remains mandatory.",
+    "Sum of nine qualified counts is checked against independent qualified_complete_triplets.",
+    "Directional copy-phase dictionaries come from daemon copy_begin-to-copy_end envelopes; no fixed hold or whole roundtrip substitution.",
+    "Plot independently checks the nested strict timing eligibility, all nine groups and all five repeat IDs; no selection by performance sign."
+  ],
+  "cpu_checks": [
+    "AST parse PASS",
+    "Synthetic nine-group fixture retains four timing-rejected pairs per group while plotting only one eligible pair",
+    "Missing directional copy evidence rejected"
+  ],
+  "outputs_planned": [
+    "e4_latency_pair_deltas.png",
+    "e4_latency_pair_deltas.pdf",
+    "e4_copy_phase_costs.png",
+    "e4_copy_phase_costs.pdf",
+    "plot-data.json",
+    "plot-manifest.json"
+  ],
+  "rendered": false,
+  "gpu_used": false,
+  "runtime_limitation": "Current bundled Windows Python has no matplotlib. Install/use a CPU plotting environment before requested rendering; experiment environments were not changed."
+}

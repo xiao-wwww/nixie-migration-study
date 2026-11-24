@@ -1,0 +1,318 @@
+{
+  "schema": "e5-final-six-batch-outcome-v2",
+  "batch_id": "batch02",
+  "status": "FAILED_PREFORMAL_RESOURCE_GATE",
+  "created_utc": "2026-11-19T06:57:42.544219+00:00",
+  "original_plan_sha256": "229ed60f953196751b32ee9ac964a9142c2dd10557993b7a7b87c3205ae50a15",
+  "planned": 6,
+  "attempted": 4,
+  "counts": {
+    "PASS": 3,
+    "FAIL": 1,
+    "NOT_COVERED": 0,
+    "INCOMPLETE_EVIDENCE": 0,
+    "UNEXECUTED_DEPENDENT_BATCH_STOP": 2
+  },
+  "cases": [
+    {
+      "case_id": "e5-pilot-r1-steady-wait",
+      "execution_case_id": "e5-pilot-batch02-r1-steady-wait",
+      "root": "e5-cohort-pilot-r1-steady-wait-02",
+      "status": "PASS",
+      "completion_sha256": "4532c4a35b089bab8663c7edd0efa29fd9756fdd54df66cbe07291efeaf0ebf1",
+      "audit_sha256": "d194a2df51bb858da28afcac699611833c1a69b795bfba2736c79b46da549a4f",
+      "completion": {
+        "schema": "e5-cohort-completion-v1",
+        "status": "PASS_EXECUTION_PENDING_INDEPENDENT_COHORT_AUDIT",
+        "phase": "pilot",
+        "strategy": "wait",
+        "formal_cases": 0,
+        "resource_status": "PASS",
+        "workload_status": "PASS",
+        "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+        "cleanup": {
+          "status": "PASS",
+          "owned_worker_identities": {
+            "A": {
+              "pid": 526,
+              "starttime_ticks": 1513,
+              "pgid": 526
+            },
+            "B": {
+              "pid": 2738,
+              "starttime_ticks": 2072,
+              "pgid": 2738
+            },
+            "C": {
+              "pid": 3234,
+              "starttime_ticks": 2214,
+              "pgid": 3234
+            }
+          },
+          "owned_daemon_identities": {
+            "384": {
+              "pid": 384,
+              "starttime_ticks": 1454,
+              "pgid": 384
+            }
+          },
+          "probe_expected_termination": false,
+          "restore_spawn_barrier_ns": 93395232491,
+          "restore_spawn_barrier_before_worker_signals": true,
+          "client_drain": {
+            "status": "PASS",
+            "timeout_seconds": 3.0,
+            "polls": 1,
+            "last_observation": {
+              "poll": 1,
+              "monotonic_ns": 93406243182,
+              "elapsed_seconds": 0.009665229999995972,
+              "exit_code": 0,
+              "output": "[]\n",
+              "clients": []
+            },
+            "elapsed_seconds": 0.009745316000007165
+          },
+          "exit_codes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "registered_clients_empty": true,
+          "shm_name_exists": false
+        },
+        "epoch_ns": 29732381622,
+        "C_scheduled_ns": 29782381622,
+        "B_payload_bytes": 79691776,
+        "exit_codes": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "numerical_status": {
+          "A": "PASS",
+          "B": "PASS",
+          "C": "PASS"
+        },
+        "design_sha256": "f76c9b7b8766e033c56639f028a153761d78da5c8f4af0a8af3b6eb9fa219b7a",
+        "completed_monotonic_ns": 93509762748
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-steady-global",
+      "execution_case_id": "e5-pilot-batch02-r1-steady-global",
+      "root": "e5-cohort-pilot-r1-steady-global-02",
+      "status": "PASS",
+      "completion_sha256": "c7bbdeec062663dbe6c1975db825357da863bbc9853855cb8cb228fa7b90ee6c",
+      "audit_sha256": "40e5e0123d003e88cf6815240b53f365479bc01941c56a94efa3f5e321cd4ae4",
+      "completion": {
+        "schema": "e5-cohort-completion-v1",
+        "status": "PASS_EXECUTION_PENDING_INDEPENDENT_COHORT_AUDIT",
+        "phase": "pilot",
+        "strategy": "global",
+        "formal_cases": 0,
+        "resource_status": "PASS",
+        "workload_status": "PASS",
+        "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+        "cleanup": {
+          "status": "PASS",
+          "owned_worker_identities": {
+            "A": {
+              "pid": 504,
+              "starttime_ticks": 18107,
+              "pgid": 504
+            },
+            "B": {
+              "pid": 2617,
+              "starttime_ticks": 18647,
+              "pgid": 2617
+            },
+            "C": {
+              "pid": 3212,
+              "starttime_ticks": 18796,
+              "pgid": 3212
+            }
+          },
+          "owned_daemon_identities": {
+            "362": {
+              "pid": 362,
+              "starttime_ticks": 18055,
+              "pgid": 362
+            }
+          },
+          "probe_expected_termination": false,
+          "restore_spawn_barrier_ns": 258971778447,
+          "restore_spawn_barrier_before_worker_signals": true,
+          "client_drain": {
+            "status": "PASS",
+            "timeout_seconds": 3.0,
+            "polls": 1,
+            "last_observation": {
+              "poll": 1,
+              "monotonic_ns": 258983302614,
+              "elapsed_seconds": 0.010146356000007017,
+              "exit_code": 0,
+              "output": "[]\n",
+              "clients": []
+            },
+            "elapsed_seconds": 0.010236959999986084
+          },
+          "exit_codes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "registered_clients_empty": true,
+          "shm_name_exists": false
+        },
+        "epoch_ns": 195363521645,
+        "C_scheduled_ns": 195413521645,
+        "B_payload_bytes": 79691776,
+        "exit_codes": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "numerical_status": {
+          "A": "PASS",
+          "B": "PASS",
+          "C": "PASS"
+        },
+        "design_sha256": "1b0cf011c0513d92e30367a05a2f852baf10fc01db31f5753459d2b357c9f9e5",
+        "completed_monotonic_ns": 259086579711
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-steady-local",
+      "execution_case_id": "e5-pilot-batch02-r1-steady-local",
+      "root": "e5-cohort-pilot-r1-steady-local-02",
+      "status": "PASS",
+      "completion_sha256": "d95fa1fd2ee52eb0f12cf70e902d465c3ac8315581e8f2b7cb9a72c4b77a691f",
+      "audit_sha256": "8faa0a5001ab11aa12b94654022e0c36c0c0bcaf7c517b4e4cdd97c6878d0b47",
+      "completion": {
+        "schema": "e5-cohort-completion-v1",
+        "status": "PASS_EXECUTION_PENDING_INDEPENDENT_COHORT_AUDIT",
+        "phase": "pilot",
+        "strategy": "local",
+        "formal_cases": 0,
+        "resource_status": "PASS",
+        "workload_status": "PASS",
+        "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+        "cleanup": {
+          "status": "PASS",
+          "owned_worker_identities": {
+            "A": {
+              "pid": 522,
+              "starttime_ticks": 32964,
+              "pgid": 522
+            },
+            "B": {
+              "pid": 2734,
+              "starttime_ticks": 33534,
+              "pgid": 2734
+            },
+            "C": {
+              "pid": 3230,
+              "starttime_ticks": 33676,
+              "pgid": 3230
+            }
+          },
+          "owned_daemon_identities": {
+            "380": {
+              "pid": 380,
+              "starttime_ticks": 32913,
+              "pgid": 380
+            }
+          },
+          "probe_expected_termination": false,
+          "restore_spawn_barrier_ns": 407690300988,
+          "restore_spawn_barrier_before_worker_signals": true,
+          "client_drain": {
+            "status": "PASS",
+            "timeout_seconds": 3.0,
+            "polls": 1,
+            "last_observation": {
+              "poll": 1,
+              "monotonic_ns": 407701924058,
+              "elapsed_seconds": 0.010490163999975266,
+              "exit_code": 0,
+              "output": "[]\n",
+              "clients": []
+            },
+            "elapsed_seconds": 0.010574044000009053
+          },
+          "exit_codes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "registered_clients_empty": true,
+          "shm_name_exists": false
+        },
+        "epoch_ns": 344190964990,
+        "C_scheduled_ns": 344240964990,
+        "B_payload_bytes": 79691776,
+        "exit_codes": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "numerical_status": {
+          "A": "PASS",
+          "B": "PASS",
+          "C": "PASS"
+        },
+        "design_sha256": "4cefe927871f3602f3c5d419120200a4369b43311000c6addb4cf72571cd2fc2",
+        "completed_monotonic_ns": 407805571969
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-local",
+      "execution_case_id": "e5-pilot-batch02-r1-burst-local",
+      "root": "e5-cohort-pilot-r1-burst-local-02",
+      "status": "FAIL",
+      "completion_sha256": "ef9d9216d8d595b04295224c5aa63409c5f0ba9a32218dfc0a1518faeb33d3e3",
+      "audit_sha256": "4bad5d27b89f1976c6ca5863b7266dc59f2de9be23562acb3b26428a38d9289d",
+      "completion": {
+        "schema": "e5-cohort-completion-v1",
+        "status": "FAIL",
+        "phase": "pilot",
+        "strategy": "local",
+        "formal_cases": 0,
+        "resource_status": "FAIL",
+        "workload_status": "NOT_COMPLETED",
+        "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+        "cleanup": {
+          "status": "PASS",
+          "owned_worker_identities": {},
+          "owned_daemon_identities": {},
+          "probe_expected_termination": false,
+          "restore_spawn_barrier_ns": 476801123993,
+          "restore_spawn_barrier_before_worker_signals": true,
+          "exit_codes": {},
+          "registered_clients_empty": true,
+          "shm_name_exists": false
+        },
+        "error": "HostResourceError(\"HOST_RESOURCE_GUARD: ValueError('Windows host-memory floor reached')\")",
+        "exit_codes": {},
+        "design_sha256": "74b5e3ff3e8438f318915ed6623daf616529353fd5053fb62545ebc46ce90dfa",
+        "completed_monotonic_ns": 476802084130
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-global",
+      "execution_case_id": "e5-pilot-batch02-r1-burst-global",
+      "root": "e5-cohort-pilot-r1-burst-global-02",
+      "status": "UNEXECUTED_DEPENDENT_BATCH_STOP"
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-wait",
+      "execution_case_id": "e5-pilot-batch02-r1-burst-wait",
+      "root": "e5-cohort-pilot-r1-burst-wait-02",
+      "status": "UNEXECUTED_DEPENDENT_BATCH_STOP"
+    }
+  ],
+  "formal_attempted": 0,
+  "formal_planned": 18,
+  "no_formal_launch_authorized": true
+}

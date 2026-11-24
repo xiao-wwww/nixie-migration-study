@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 20,
+    "train_full_model_optimizer_state_identical": true,
+    "llm_all_generated_tokens_identical": true,
+    "checkpoint_restored": true,
+    "run_ids": {
+      "pair": "20261024-013919-880465-pair-seed20",
+      "train-resume": "20261024-013934-072428-train-resume-seed20",
+      "llm-solo": "20261024-013946-177976-llm-solo-seed20",
+      "train-solo": "20261024-013956-683947-train-solo-seed20"
+    }
+  },
+  {
+    "seed": 21,
+    "train_full_model_optimizer_state_identical": true,
+    "llm_all_generated_tokens_identical": true,
+    "checkpoint_restored": true,
+    "run_ids": {
+      "pair": "20261024-014012-310775-pair-seed21",
+      "train-solo": "20261024-014031-754083-train-solo-seed21",
+      "train-resume": "20261024-014043-374954-train-resume-seed21",
+      "llm-solo": "20261024-014054-656039-llm-solo-seed21"
+    }
+  },
+  {
+    "seed": 22,
+    "train_full_model_optimizer_state_identical": true,
+    "llm_all_generated_tokens_identical": true,
+    "checkpoint_restored": true,
+    "run_ids": {
+      "llm-solo": "20261024-014103-919440-llm-solo-seed22",
+      "train-resume": "20261024-014112-661414-train-resume-seed22",
+      "pair": "20261024-014123-699659-pair-seed22",
+      "train-solo": "20261024-014137-400545-train-solo-seed22"
+    }
+  }
+]

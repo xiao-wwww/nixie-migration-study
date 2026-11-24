@@ -1,0 +1,52 @@
+{
+  "schema": "e5-core-implementation-readiness-v1",
+  "status": "CPU_READY_RUNTIME_GATES_PENDING",
+  "source_root": "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01",
+  "build_manifest": "build-e5-01/build-manifest.json",
+  "immutable_source_snapshot": "build-e5-01/source/",
+  "immutable_binary_snapshot": "build-e5-01/binaries/",
+  "cpu_result": "cpu-tests-03/result.json",
+  "post_source_snapshot_build_recheck": "compile-03/result.json",
+  "source_policy": "No further edits or rebuilds of this version after runtime invocation. A runtime fix requires a new isolated source version or preservation of the full used source and binaries before rebuilding.",
+  "implemented": [
+    "Default-off separate experiment-cohort and experiment-cohort-inventory CLI/RPC; immutable three-role PID/starttime/config identity; finite wait/global/local state machine.",
+    "C handshake admission only after real B release or complete positive-byte B GPU-to-SHM migration. B is quarantined until C exits and exact whole-B SHM-to-GPU restore completes.",
+    "All B managed allocation generations, including allocator cache, are sealed. A may allocate dynamically within its independently calibrated role ceiling without synchronously waiting for the daemon's migration command.",
+    "E5 malloc routes all application sizes through rounded managed VMM, with actual shared-table generation registration, storage tracker and transaction-linked credit receipts. Driver or metadata failures roll back only successfully created resources; uncertain cleanup keeps pending quota and permanently closes the gate.",
+    "Primary-context synchronization follows submission-gate closure and zero host leases. Global and local reuse the same copy path; only transfer stop sets differ.",
+    "Ordinary scheduling, automatic migration and unexpected clients cannot release a held role or admit C early. Exit retirement and explicit successful release receipts are separate.",
+    "E5 libc open no longer eagerly connects the sidecar. Explicit sidecar initialization events permit the separate real CPU-preload regression to detect premature entry.",
+    "Copy receipts contain actual core SHM and restore-physical-memory guard observations. Positive copy cycle and exact generation events remain separately auditable."
+  ],
+  "passed_cpu_tests": {
+    "common_cohort_state_credit_and_serialization": 5,
+    "physical_and_real_metadata_allocation_transactions": 3,
+    "scheduler_including_two_exit_order_tests": 40,
+    "submission_gate": 6,
+    "checked_migration": 2,
+    "shm_buffer": 4,
+    "total": 60
+  },
+  "actual_metadata_fixture": {
+    "test": "real_metadata_and_credit_rejection_branches_rollback_driver_table_tracker_and_ledger",
+    "shared_production_function": "sidecar::intercept::cohort_alloc::install_metadata",
+    "branches": [
+      "Real fixed handle table exhaustion on the second chunk, after the first handle was inserted",
+      "Real allocation-entry table full while physical chunks and handle metadata exist",
+      "Real storage tracker duplicate pointer after handle and allocation-entry insertion",
+      "Real credit ledger rejection after table and tracker insertion because pending bytes are insufficient"
+    ],
+    "asserted_cleanup": "Driver mappings/handles/VA empty; inserted handles invalid and cleared; entry count and preexisting tracker state preserved; pending and committed credit zero. Fake driver avoids any CUDA operation.",
+    "failed_attempt_preserved": "cpu-tests-01 initially assumed raw handle lookup returns None after free; it actually returns an invalid cleared slot. The corrected test verifies the real validity/extent contract. Production behavior was unchanged by that fixture correction."
+  },
+  "runtime_gates_not_certified_by_cpu_tests": [
+    "Real same-worker CPU preload with new LD_PRELOAD before manifest/Open: zero sidecar initialization/registration/managed allocation and no owned GPU compute PID",
+    "Actual PyTorch and cuBLAS/ATen API, single-submitter and primary-context coverage; no claim of arbitrary library thread, driver API or cross-process dependency safety",
+    "Successful wait/global/local real-application calibration with complete state/output equality and real exit/cleanup",
+    "Same-accounting actual VMM AB/AC residency and counterfactual ABC pressure; role quota sums alone are not pressure evidence",
+    "Independent raw protocol, resource nonce, ownership and provenance audit",
+    "Formal arrival/restore A-pending coverage rule and all 18 original cells retained in the denominator"
+  ],
+  "unchanged_scope": "All 70 inherited E3/E4 git-listed tracked/nonignored source files and two binaries verified unchanged. Original repository tracked unstaged git diff and two binaries verified unchanged; original untracked files are outside that comparison.",
+  "claim_limit": "CPU-ready implementation, not completed E5. Copy timing is a host RPC envelope; device DMA overlap remains UNKNOWN. B is a controlled complete step-1 checkpoint, not arbitrary in-flight PyTorch training."
+}

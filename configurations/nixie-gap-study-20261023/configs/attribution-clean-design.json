@@ -1,0 +1,226 @@
+{
+  "cohort": "gap-g1-clean-confirmation-v1",
+  "status": "PREREGISTERED_BEFORE_RUN",
+  "order": [
+    {
+      "policy": "temporal",
+      "sleep_ms": 0,
+      "cap_mib": 512,
+      "permit_limit": 1,
+      "repeat": 1
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 0,
+      "cap_mib": 512,
+      "permit_limit": 2,
+      "repeat": 1
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 5,
+      "cap_mib": 288,
+      "permit_limit": 1,
+      "repeat": 1
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 5,
+      "cap_mib": 288,
+      "permit_limit": 2,
+      "repeat": 1
+    },
+    {
+      "policy": "native",
+      "sleep_ms": 0,
+      "cap_mib": null,
+      "permit_limit": null,
+      "repeat": 1
+    },
+    {
+      "policy": "native",
+      "sleep_ms": 5,
+      "cap_mib": null,
+      "permit_limit": null,
+      "repeat": 1
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 5,
+      "cap_mib": 512,
+      "permit_limit": 1,
+      "repeat": 1
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 0,
+      "cap_mib": 288,
+      "permit_limit": 1,
+      "repeat": 1
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 0,
+      "cap_mib": 288,
+      "permit_limit": 2,
+      "repeat": 1
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 5,
+      "cap_mib": 512,
+      "permit_limit": 2,
+      "repeat": 1
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 0,
+      "cap_mib": 512,
+      "permit_limit": 1,
+      "repeat": 2
+    },
+    {
+      "policy": "native",
+      "sleep_ms": 0,
+      "cap_mib": null,
+      "permit_limit": null,
+      "repeat": 2
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 5,
+      "cap_mib": 512,
+      "permit_limit": 2,
+      "repeat": 2
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 0,
+      "cap_mib": 288,
+      "permit_limit": 2,
+      "repeat": 2
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 5,
+      "cap_mib": 288,
+      "permit_limit": 1,
+      "repeat": 2
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 5,
+      "cap_mib": 288,
+      "permit_limit": 2,
+      "repeat": 2
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 0,
+      "cap_mib": 512,
+      "permit_limit": 2,
+      "repeat": 2
+    },
+    {
+      "policy": "native",
+      "sleep_ms": 5,
+      "cap_mib": null,
+      "permit_limit": null,
+      "repeat": 2
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 0,
+      "cap_mib": 288,
+      "permit_limit": 1,
+      "repeat": 2
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 5,
+      "cap_mib": 512,
+      "permit_limit": 1,
+      "repeat": 2
+    },
+    {
+      "policy": "native",
+      "sleep_ms": 0,
+      "cap_mib": null,
+      "permit_limit": null,
+      "repeat": 3
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 5,
+      "cap_mib": 512,
+      "permit_limit": 1,
+      "repeat": 3
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 0,
+      "cap_mib": 288,
+      "permit_limit": 1,
+      "repeat": 3
+    },
+    {
+      "policy": "native",
+      "sleep_ms": 5,
+      "cap_mib": null,
+      "permit_limit": null,
+      "repeat": 3
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 5,
+      "cap_mib": 512,
+      "permit_limit": 2,
+      "repeat": 3
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 0,
+      "cap_mib": 512,
+      "permit_limit": 2,
+      "repeat": 3
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 0,
+      "cap_mib": 512,
+      "permit_limit": 1,
+      "repeat": 3
+    },
+    {
+      "policy": "temporal",
+      "sleep_ms": 5,
+      "cap_mib": 288,
+      "permit_limit": 1,
+      "repeat": 3
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 5,
+      "cap_mib": 288,
+      "permit_limit": 2,
+      "repeat": 3
+    },
+    {
+      "policy": "hybrid",
+      "sleep_ms": 0,
+      "cap_mib": 288,
+      "permit_limit": 2,
+      "repeat": 3
+    }
+  ],
+  "randomization_seed": 20261024,
+  "source": "Unmodified v3",
+  "quantum_ms": 250,
+  "reason": "Screening overlapped isolated CPU dependency setup; retain screening and confirm separately",
+  "fixed_work_iterations_each": 500,
+  "tasks": 3,
+  "wss_mib_each": 96,
+  "block_mib": 16,
+  "physical_pressure": false,
+  "device_kernel_overlap": "UNMEASURED"
+}

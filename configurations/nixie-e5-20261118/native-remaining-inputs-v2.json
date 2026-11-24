@@ -1,0 +1,48 @@
+{
+  "schema": "e5-native-remaining-external-freeze-v2",
+  "created_at": "2026-11-18T13:48:49.3808865+08:00",
+  "candidate_width": 4096,
+  "not_formal": true,
+  "files": {
+    "e5_app_worker.py": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "e5_native_case.py": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0",
+    "e5_native_audit.py": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+    "run_remaining_native_v2.ps1": "6afbe8f6db4e39c959d4c03c2d932d4f38406e2db649fe50cbf1018a460cc03d",
+    "watch_memory_bounded.ps1": "8924be9a27e039ff920a43fcca49be333dcba48d36cfe3114e2110481917d0ff",
+    "native-remaining-inputs-v1.json": "dc02a0ea4a93882f8da1a9c937e18e698f20360226aa1726a666a6924eecb5e7",
+    "native-remaining-progress-v1.json": "41ba65fea1e4098f6d1e119406f8bc8d30c63dceb22a434e341812780c3a5169"
+  },
+  "cases": [
+    {
+      "role": "C",
+      "repeat": 3,
+      "arrival": "steady",
+      "root": "e5-native-c-w4096-r3-01"
+    },
+    {
+      "role": "A",
+      "repeat": 2,
+      "arrival": "steady",
+      "root": "e5-native-a-w4096-r2-steady-01"
+    },
+    {
+      "role": "A",
+      "repeat": 2,
+      "arrival": "burst",
+      "root": "e5-native-a-w4096-r2-burst-01"
+    },
+    {
+      "role": "A",
+      "repeat": 3,
+      "arrival": "steady",
+      "root": "e5-native-a-w4096-r3-steady-01"
+    },
+    {
+      "role": "A",
+      "repeat": 3,
+      "arrival": "burst",
+      "root": "e5-native-a-w4096-r3-burst-01"
+    }
+  ],
+  "notes": "Continuation of exactly five originally planned, unattempted references after prelaunch Windows resource gate. Original cases, order, worker/controller/checker and all completed evidence unchanged."
+}

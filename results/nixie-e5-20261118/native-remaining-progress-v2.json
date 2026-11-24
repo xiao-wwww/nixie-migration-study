@@ -1,0 +1,74 @@
+{
+  "schema": "e5-remaining-native-batch-v2",
+  "status": "PASS_ALL_FIVE_REMAINING_INDEPENDENT_REFERENCES",
+  "manifest_sha256": "a689973c2deea02b382073a57d221220d70504c4050cc68b15097691486dd00a",
+  "planned": 5,
+  "records": [
+    {
+      "root": "e5-native-c-w4096-r3-01",
+      "role": "C",
+      "repeat": 3,
+      "arrival": "steady",
+      "started_at": "2026-11-18T14:05:56.7167917+08:00",
+      "finished_at": "2026-11-18T14:06:08.9091870+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "76efe132ff2333585c8495b0e6ea75261eff90cbf8db6439c7f99820e4d36ba2"
+    },
+    {
+      "root": "e5-native-a-w4096-r2-steady-01",
+      "role": "A",
+      "repeat": 2,
+      "arrival": "steady",
+      "started_at": "2026-11-18T14:06:09.0781245+08:00",
+      "finished_at": "2026-11-18T14:07:10.0939966+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "5ed7d695ec07ff3f715d881a753aee6c38de0999473c113acdd806fc558ad49e"
+    },
+    {
+      "root": "e5-native-a-w4096-r2-burst-01",
+      "role": "A",
+      "repeat": 2,
+      "arrival": "burst",
+      "started_at": "2026-11-18T14:07:10.2538927+08:00",
+      "finished_at": "2026-11-18T14:08:08.2191456+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "0def9a4908cf0354e3412c79e0f8484fb7f87a01846d01dc250a94b4b3a0ab49"
+    },
+    {
+      "root": "e5-native-a-w4096-r3-steady-01",
+      "role": "A",
+      "repeat": 3,
+      "arrival": "steady",
+      "started_at": "2026-11-18T14:08:08.3731410+08:00",
+      "finished_at": "2026-11-18T14:09:08.8030816+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "fae63bf7008a898a469bc80ef39083ae9ed557a391131a38bc08a1d2a52213d5"
+    },
+    {
+      "root": "e5-native-a-w4096-r3-burst-01",
+      "role": "A",
+      "repeat": 3,
+      "arrival": "burst",
+      "started_at": "2026-11-18T14:09:08.9659808+08:00",
+      "finished_at": "2026-11-18T14:10:07.0399935+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "c52f6600e07502a3acf2df6e69fa34554bac1d95a131e6fa79f774f8fb4e3d80"
+    }
+  ],
+  "updated_at": "2026-11-18T14:10:07.0496039+08:00"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "width": 12288,
+    "seed": 41,
+    "limit": 2,
+    "policy": "direct-monitor-gate",
+    "backend": "nixie",
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-043343-818696-direct-monitor-gate-w12288-s41-n2",
+    "status": "FAIL",
+    "validation_status": "FAIL",
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "a618bd4012910c70af3816f16c6820f2156adcff3499a8be2c3450747ec52f50",
+    "monitor_identity": {
+      "cohort": "DIRECT_NVML_V1",
+      "provider": "ctypes_nvml_isolated",
+      "helper_sha256": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+      "timeout_seconds": 3.0,
+      "gpu_floor_bytes": 1073741824,
+      "ram_floor_bytes": 1610612736,
+      "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+      "original_launcher_sha256": "47a4ebf58450b7491059cec847924873549cb0edb3954f632f74d7b225f7702b",
+      "integration_sha256": "1386077ce0fe7b27886fccfb07b0a21a95d10ea65c55cdf133958fa4a5595fb6",
+      "observation_sampler": "Unchanged nvidia-smi/status sampler, descriptive only; control admission uses isolated direct NVML.",
+      "interpretation": "New monitoring cohort; old timing never pooled. Unknown/failure/timeout abort; no cached observation authorizes work."
+    },
+    "numerical_reference_candidates": [
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031756-169630-solo-w12288-s41-n1",
+        "demand": 4105175040
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031812-018884-solo-w12288-s42-n1",
+        "demand": 4102029312
+      }
+    ],
+    "makespan_s": null,
+    "errors": [
+      "source run did not PASS; validation cannot retire a failed run",
+      "missing or extra completed worker/exit-code entries"
+    ],
+    "missing_evidence": [
+      "all original completions needed for protocol/storage validation"
+    ],
+    "backend_order_status": "FAIL",
+    "backend_order_gate_pass": false
+  }
+]

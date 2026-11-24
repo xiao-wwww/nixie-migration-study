@@ -1,0 +1,9 @@
+{
+  "available_bytes": 8579907584,
+  "required_outer_bytes": 7516192768,
+  "original_outer_floor_bytes": 4831838208,
+  "inner_daemon_start_floor_bytes": 4294967296,
+  "observed_at": "2026-11-18T14:39:48.8640331+08:00",
+  "reason": "Stronger launch headroom after observed three-role CPU preload delta; all existing inner guards unchanged",
+  "case": "e5-cohort-cal-wait-steady-r1-03"
+}

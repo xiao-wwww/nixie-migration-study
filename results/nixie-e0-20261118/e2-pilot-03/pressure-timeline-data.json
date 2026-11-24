@@ -1,0 +1,31 @@
+{
+  "origin_ns": 65724711892,
+  "blocked_ms": 483.908778,
+  "copy_rpc_envelopes": [
+    {
+      "source": "gpu",
+      "destination": "shm",
+      "allocation_id": "1<1>",
+      "duration_ms": 11.064676
+    },
+    {
+      "source": "shm",
+      "destination": "hostmem",
+      "allocation_id": "1<1>",
+      "duration_ms": 153.395593
+    },
+    {
+      "source": "gpu",
+      "destination": "shm",
+      "allocation_id": "2<1>",
+      "duration_ms": 11.200042
+    }
+  ],
+  "c_enable_to_a_selection_ms": 303.50579700000003,
+  "inputs": {
+    "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-e2pilot-pressure-03/daemon.trace.log": "dd31116443d419499996c8c0f0e81dad124dbf78337a3de40a497aec012ce36c",
+    "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-e2pilot-pressure-03/A.log": "70c3298f5b9247ced5c51881eb94701a4ad6d3c243a95224ece68440cba1c13a",
+    "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-e2pilot-pressure-03/ready-identities.json": "2c3d6028c5e85f9cc65b7a1dc39af1e59abd79649dc454acb7d04c27cc68c242",
+    "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-e2pilot-pressure-03/trigger.json": "e9090b746b17c0502778c27072a4ad1c8bfa6415d85a03aa80b47bee6b9862a0"
+  }
+}

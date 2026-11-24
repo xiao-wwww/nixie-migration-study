@@ -1,0 +1,27 @@
+{
+  "schema": "mixed-capacity-freeze-v1",
+  "observed_utc": "2026-10-23T19:18:15.3217818Z",
+  "cpu_tests": {
+    "count": 8,
+    "status": "PASS",
+    "gpu_execution": false
+  },
+  "files": [
+    {
+      "name": "run_mixed_capacity.py",
+      "sha256": "d321f68d9b553d6273ffbd128ee1cb4e9006a3eb3583960d894a7eca61c14e92",
+      "bytes": 15994
+    },
+    {
+      "name": "validate_mixed_capacity.py",
+      "sha256": "63ad6e9fcc3076e6f70562f4cca9c11b306d54ff8cc9b52c11972a54cdea9f27",
+      "bytes": 15950
+    },
+    {
+      "name": "test_mixed_capacity.py",
+      "sha256": "dffa9a5d6c42e6e6fe66b7074e9acb3a42d7628f1911c2bed79df6da31ff8e1c",
+      "bytes": 3781
+    }
+  ],
+  "constraints": "No daemon start/restart. Root controls runtime/build/burst and GPU execution. Native FIFO one-training admission explicitly labeled conservative. Foreground remains loaded only until fixed final request completes."
+}

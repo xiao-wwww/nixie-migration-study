@@ -1,0 +1,42 @@
+{
+  "schema": "e5-managed-full-resident-method-v3",
+  "status": "PROSPECTIVE_METHOD_PEER_REVIEWED",
+  "formal_eligible": false,
+  "cap_selected": false,
+  "frozen_parent_analyzer_sha256": "b53eb7e83e2e7a186f8a79aa7b3495797c99533aed557640432481f7231b3f0a",
+  "protocol_checker_v3_sha256": "548b69e4015a3d624eb5490a4bb31cdf5c92345c54537fe1b181c567dc5db1fa",
+  "scope": "Offline evidence extraction only. Existing raw credit, explicit free_ns, ownership retirement, named-state lower bound, pending/committed distinction and pair conservative upper bounds remain separately visible.",
+  "eligibility": {
+    "strategies": ["global", "local"],
+    "prerequisites": "Hash-bound frozen protocol-v3 PASS with raw inputs rehashed; all three exact Native numerical comparisons; successful complete execution, real exits and owned cleanup; no rollback, failed credit, unknown generation or additional memory tier.",
+    "B": "Exact complete sealed generation set and payload, successful whole GPU-to-SHM copies plus publication/space-token evidence, matching complete off-GPU GateAck, zero pending, unchanged sealed logical allocation set during the candidate window, and complete eventual reverse copies. Wait supplies pair upper bounds only.",
+    "interval_start": "max(C first-step-ready.monotonic_ns, A warm-ready storage timestamp, arrival terminal timestamp). C must have completed step 1 with full Adam/gradient state.",
+    "interval_end": "min(A gpu-release-candidate.release_begin_ns, C gpu-release-candidate.release_begin_ns, restore_b command.start_ns). No widening or adaptive timing.",
+    "enumeration": "Include base endpoints and every A/C mutation-credit and allocation_map timestamp strictly inside. Group equal timestamps; use the last complete per-role credit snapshot at the left boundary. Enumerate every positive half-open adjacent interval in order. Keep all eligible and rejected intervals with boundary raw file/line/event pointers and explicit reasons.",
+    "A_C_set": "Take the entire exact generation set in each current committed allocation snapshot, never a selected favorable subset. Both pending counters must be zero. Every generation must have an exact commit and map no later than interval start, complete matching size/pointer coverage, and no explicit free until its own role release_begin. Unfreed terminal handles may end only at the separately verified protocol-v3 daemon ownership retirement after release_begin; no synthetic free or physical-release time is created.",
+    "residency_witness": "For each A/C current complete set require an exact complete on-GPU GateAck with zero pending/off-GPU handles, bound to an identical raw sidecar ACK in the base window. The witness need not occur in the same adjacent interval, but every selected generation must span both witness and interval through release_begin. No A/C migration is allowed anywhere in the case. Thus serialized probes are residency witnesses; their values are never summed as an atomic observation.",
+    "B_stability": "At every candidate interval, last B credit must match the entire sealed set/payload with pending zero; no B mutation inside the base window, no B restore/copy overlap, and a matching raw sidecar off-GPU ACK after whole eviction and before interval end. Exact whole-B off proof comes from protocol/copy/publication records, not quota or a framework storage list.",
+    "named_state_consistency": "Keep named-state proof beside this full-managed proof. Its exact A/C generation set must be contained in the full set; an inconsistency invalidates the candidate rather than choosing whichever lower bound is favorable.",
+    "no_interval": "MISSING_NO_QUALIFIED_COMMON_INTERVAL, with all reasons retained; do not create a pressure proof from independent role peaks, serialized snapshots, quota sum or Native reserved memory."
+  },
+  "aggregation": {
+    "per_interval": "sum(full current A committed on-GPU generations, full current C committed on-GPU generations, exact sealed B off-GPU payload kept resident counterfactually)",
+    "per_run": "Fixed maximum over every qualified interval, retaining all intervals and every maximum tie. This is a demonstrated lower bound on the peak of the counterfactual full-managed resident set, not an actual triple execution.",
+    "final_six_pilots": "Same frozen profile in wait/global/local x steady/burst. Pair upper is the maximum compatible pair conservative upper over all six. The full-resident counterfactual lower is the minimum of the per-run maxima of the four migration pilots. Each migration pilot independently requires positive cap deficit no greater than its exact complete B payload and both migration directions.",
+    "budget_rule_predeclared_by_root": {
+      "pair_margin_bytes": 25165824,
+      "role_quota_margin_bytes": 12582912,
+      "role_quota_alignment_bytes": 2097152,
+      "cap_alignment_bytes": 8388608,
+      "role_quota_rule": "ceil_2MiB(max observed new-core committed+pending for role + 12MiB)",
+      "cap_rule": "ceil_8MiB(max(max compatible pair upper + 24MiB, Qa + max(Qb,Qc)))",
+      "selection": "Root selects candidate only after actual global/local calibration. Final six pilots must revalidate the selected unchanged profile; margins cannot be lowered to fit. Analyzer exposes evidence and the rule, never selects cap or authorizes execution."
+    }
+  },
+  "claim_limits": [
+    "Full managed VMM includes frozen Torch allocator retention, cache, workspaces and rounding; it is not irreducible named tensor demand or demand after an optimal empty_cache policy.",
+    "B remains at its sealed cooperative checkpoint. The counterfactual does not claim B naturally continued its remaining 63 steps concurrently.",
+    "Managed cap pressure is distinct from physical GPU exhaustion, physical 8GiB OOM, process RSS, SHM registration or host memory floors.",
+    "Performance, resource, provenance, scene, startup and formal authorization remain separate gates; formal_eligible and cap_selected stay false."
+  ]
+}

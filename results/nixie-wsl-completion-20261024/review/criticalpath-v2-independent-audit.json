@@ -1,0 +1,139 @@
+{
+  "status": "PASS_ARITHMETIC_AND_SOURCE",
+  "runs": [
+    {
+      "run_id": "20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2",
+      "audit_status": "PASS_ARITHMETIC_AND_SOURCE",
+      "source_status": "FAIL",
+      "analysis_status": "DESCRIPTIVE_ONLY",
+      "errors": [],
+      "cycle_count": 37,
+      "summary": {
+        "all_stop_cycles": 37,
+        "primary_steady_training_cycles": 1,
+        "phases": {
+          "initialization_or_first_step_or_hold": 36,
+          "steady_training": 1
+        },
+        "outcomes": {
+          "progress_observed": 36,
+          "observed_runtime_failure": 1
+        },
+        "primary_control_union_ns": 970550265,
+        "primary_stop_to_progress_observed_union_ns": 88707907450,
+        "copy_attempts": 73,
+        "incomplete_copy_attempts": 6,
+        "unsubmitted_transfer_cancellations": 0,
+        "copied_bytes": 8589934592,
+        "process_exit_capacity_token_bytes": 0,
+        "explicit_lease_drain_attempts": 128,
+        "legacy_unmeasured_lease_drain_attempts": 0,
+        "completed_requests": 0,
+        "censored_requests": 0,
+        "declared_requests": null
+      },
+      "raw_successful_migration_bytes": 8589934592,
+      "report_sha256": "a0e031b2fa55dcb364738b2c86f5354a31b40979276b82558cd2e1be5d600a91"
+    },
+    {
+      "run_id": "20261024-033458-453701-native-admission-w10240-s20-n2",
+      "audit_status": "PASS_ARITHMETIC_AND_SOURCE",
+      "source_status": "PASS",
+      "analysis_status": "DESCRIPTIVE_ONLY",
+      "errors": [],
+      "cycle_count": 0,
+      "summary": {
+        "all_stop_cycles": 0,
+        "primary_steady_training_cycles": 0,
+        "phases": {},
+        "outcomes": {},
+        "primary_control_union_ns": 0,
+        "primary_stop_to_progress_observed_union_ns": 0,
+        "copy_attempts": 0,
+        "incomplete_copy_attempts": 0,
+        "unsubmitted_transfer_cancellations": 0,
+        "copied_bytes": 0,
+        "process_exit_capacity_token_bytes": 0,
+        "explicit_lease_drain_attempts": 0,
+        "legacy_unmeasured_lease_drain_attempts": 0,
+        "completed_requests": 24,
+        "censored_requests": 0,
+        "declared_requests": 24
+      },
+      "raw_successful_migration_bytes": 0,
+      "report_sha256": "1778bed77eb25d74451b0746439cc0ee1e9678ad68a1fe0d631529fa3f5af5a0"
+    },
+    {
+      "run_id": "20261024-034034-776773-hybrid-backend-ready-gate-w10240-s20-n2",
+      "audit_status": "PASS_ARITHMETIC_AND_SOURCE",
+      "source_status": "FAIL",
+      "analysis_status": "DESCRIPTIVE_ONLY",
+      "errors": [],
+      "cycle_count": 51,
+      "summary": {
+        "all_stop_cycles": 51,
+        "primary_steady_training_cycles": 13,
+        "phases": {
+          "initialization_or_first_step_or_hold": 34,
+          "steady_training": 13,
+          "post_training_evaluation_or_exit": 4
+        },
+        "outcomes": {
+          "progress_observed": 43,
+          "enabled_without_progress_right_censored": 7,
+          "observed_runtime_failure": 1
+        },
+        "primary_control_union_ns": 7972185018,
+        "primary_stop_to_progress_observed_union_ns": 10527430339,
+        "copy_attempts": 344,
+        "incomplete_copy_attempts": 1,
+        "unsubmitted_transfer_cancellations": 0,
+        "copied_bytes": 46036680704,
+        "process_exit_capacity_token_bytes": 0,
+        "explicit_lease_drain_attempts": 169,
+        "legacy_unmeasured_lease_drain_attempts": 0,
+        "completed_requests": 0,
+        "censored_requests": 0,
+        "declared_requests": null
+      },
+      "raw_successful_migration_bytes": 46036680704,
+      "report_sha256": "d5d9fd61fb3574f609fab7037bb9b0fe85d3c0bd7c17723e8d5b0527c5ffd34c"
+    },
+    {
+      "run_id": "20261024-035700-991927-hybrid-terminal-runtime-pilot-w10240-s20-n2",
+      "audit_status": "PASS_ARITHMETIC_AND_SOURCE",
+      "source_status": "PASS",
+      "analysis_status": "DESCRIPTIVE_ONLY",
+      "errors": [],
+      "cycle_count": 52,
+      "summary": {
+        "all_stop_cycles": 52,
+        "primary_steady_training_cycles": 10,
+        "phases": {
+          "initialization_or_first_step_or_hold": 34,
+          "steady_training": 10,
+          "post_training_evaluation_or_exit": 8
+        },
+        "outcomes": {
+          "progress_observed": 44,
+          "enabled_without_progress_right_censored": 8
+        },
+        "primary_control_union_ns": 2370609883,
+        "primary_stop_to_progress_observed_union_ns": 2424894264,
+        "copy_attempts": 370,
+        "incomplete_copy_attempts": 0,
+        "unsubmitted_transfer_cancellations": 0,
+        "copied_bytes": 49660559360,
+        "process_exit_capacity_token_bytes": 0,
+        "explicit_lease_drain_attempts": 173,
+        "legacy_unmeasured_lease_drain_attempts": 0,
+        "completed_requests": 0,
+        "censored_requests": 0,
+        "declared_requests": null
+      },
+      "raw_successful_migration_bytes": 49660559360,
+      "report_sha256": "2f19c304a09ce1653cebf3cdc5c86d8406dabcc315d5cf09855beae7e1201c1b"
+    }
+  ],
+  "scope": "Checks source hashes/status, positive bytes and additive exclusive host-time partitions. Does not make host envelopes into causal device critical paths or retire failed runs."
+}

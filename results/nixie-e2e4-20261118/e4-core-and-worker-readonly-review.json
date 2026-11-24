@@ -1,0 +1,72 @@
+{
+  "status": "STATIC_COMPATIBLE_PENDING_GUARDED_CALIBRATION",
+  "no_core_change": true,
+  "no_GPU_or_compilation": true,
+  "reviewed_candidate_hashes": {
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_case.py": "49cde039d2fbf04cab903711859ed9d50ed44401548cd0d5bca910e475e66e45"
+  },
+  "global_protocol": {
+    "stop_targets_each_phase": "exact set {A,B}; ordered by PID, not role",
+    "sequence": "close/drain/sync both -> exact inventory -> transfer only B -> post-copy exact inventory -> observer_resume(A); on restore then victim_resume(B)",
+    "observer_resume_active_set": "{A} in BOTH evict and restore",
+    "victim_resume_active_set": "{A,B}, restore only",
+    "enable_ack": "protocol_version1, correct session/op/epoch/PID/device, action Enable, was_running false, sequence null, sync_success false, default_stream_pending null; active_leases may already be nonzero",
+    "measurement": "Use A own quiesce events for forced pause. stop_begin may precede A gate closure while earlier PID drains."
+  },
+  "local_and_control": "Only B receives stop. A permit must remain throughout entire held session. Control skips copy but retains matching hold/resume timing. Hybrid disables heuristic idle monitor, so intermittent host waits alone do not revoke A permit.",
+  "allocations": {
+    "A": "Two actual cudaMalloc32MiB = exactly64MiB; allowed inclusive upper bound, both 2MiB-aligned. No further managed device allocations fit this bounded scope.",
+    "B1024": "Two logical512MiB -> eight internal128MiB handles; every generation/byte must appear in both exact inventories.",
+    "handle_limit": 64,
+    "SHM1536": "1536 > 1024+256 MiB strictly; after complete eviction free512MiB, guard slack256MiB. Minimum theoretical 128MiB-multiple pool is1408MiB, but plan uses1536 and requires separate resource calibration.",
+    "restore_GPU_free": "Strictly greater than payload+1024MiB, thus >2048MiB for B1024. Managed4096MiB budget also must pass pending-reservation accounting.",
+    "hostmem": "No SHM-to-HostMem/storage spill permitted. Pool full registration materializes/pins host backing; payload geometry alone does not guarantee Windows/WSL floors."
+  },
+  "worker_math": {
+    "LCG_independent_literal_checks": 45,
+    "strided_memory_reference_checks": 40,
+    "status": "PASS",
+    "conditions": "Allowed thread totals8192/16384 are multiples of256 and divide state32MiB, making each thread input byte constant along its stride. LCG affine checksum checked against literal recurrence.",
+    "slot_cases": [
+      {
+        "grid": 64,
+        "threads": 128,
+        "bytes_200_slots": 13414400,
+        "MiB": 12.79296875,
+        "fits_32MiB": true
+      },
+      {
+        "grid": 64,
+        "threads": 256,
+        "bytes_200_slots": 26521600,
+        "MiB": 25.29296875,
+        "fits_32MiB": true
+      },
+      {
+        "grid": 128,
+        "threads": 128,
+        "bytes_200_slots": 26828800,
+        "MiB": 25.5859375,
+        "fits_32MiB": true
+      },
+      {
+        "grid": 128,
+        "threads": 256,
+        "bytes_200_slots": 53043200,
+        "MiB": 50.5859375,
+        "fits_32MiB": false
+      }
+    ],
+    "default_slot_bytes": 134144,
+    "default_200_slot_bytes": 26828800,
+    "default_output_MiB": 25.5859375
+  },
+  "resolved_candidate_findings": [
+    "Controller metadata now records actual64MiB managed total/state32/results32.",
+    "Default block size now128 and preflight rejects any grid/thread pair overflowing200slots.",
+    "A verification_end_ns and B verification_start/end_ns now match checker fields.",
+    "command_operation now samples dynamic phase 'before_'+action, persists action.preflight.json, and rejects restore if physical free <= payload+1GiB; phase resolves to before_restore as checker requires."
+  ],
+  "scope": "Wide-grid synthetic workloads only. RPC envelopes and application completion timing do not establish device DMA overlap or production representativeness."
+}

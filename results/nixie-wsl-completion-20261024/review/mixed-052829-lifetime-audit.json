@@ -1,0 +1,64 @@
+{
+  "run_id": "20261024-052829-705276-hybrid-w10240-s20-n2",
+  "source_status": "PASS",
+  "independent_status": "INCONCLUSIVE",
+  "missing_evidence": [
+    "no observed foreground plus two complete training states lifetime overlap"
+  ],
+  "errors": [],
+  "epoch_ns": 294834481543125,
+  "foreground_ready_ns": 294834462933012,
+  "foreground_complete_ns": 294855103251160,
+  "foreground_resident_observed_s": 20.640318148,
+  "arrival_pattern": "burst",
+  "interval_ms": 4000,
+  "requests": 24,
+  "planned_last_arrival_offset_s": 20.0,
+  "workers": [
+    {
+      "job": "train0",
+      "pid": 1229423,
+      "initialize_ns": 294835701293172,
+      "full_state_observed_ns": 294856165378061,
+      "first_step_release_ns": 294860463353802,
+      "training_end_ns": 294865723316049,
+      "complete_ns": 294870082869509,
+      "phase_seconds": {
+        "initialization_first_step_hold": 24.76206063,
+        "steady_training": 5.259962247,
+        "evaluation_hash_output_tail": 4.35955346
+      },
+      "full_state_relative_to_arrival_s": 21.683834936,
+      "full_state_after_llm_complete_s": 1.062126901
+    },
+    {
+      "job": "train1",
+      "pid": 1234473,
+      "initialize_ns": 294857243558848,
+      "full_state_observed_ns": 294860442955074,
+      "first_step_release_ns": 294860454423973,
+      "training_end_ns": 294865168600254,
+      "complete_ns": 294869526477979,
+      "phase_seconds": {
+        "initialization_first_step_hold": 3.210865125,
+        "steady_training": 4.714176281,
+        "evaluation_hash_output_tail": 4.357877725
+      },
+      "full_state_relative_to_arrival_s": 25.961411949,
+      "full_state_after_llm_complete_s": 5.339703914
+    }
+  ],
+  "two_complete_training_states_overlap_ns": 9083522905,
+  "all_three_lifetimes_overlap_ns": 0,
+  "requests_intersecting_two_complete_training_states": 0,
+  "scope": "Logical observed full-state lifetime, not physical simultaneous GPU residency or executing-kernel overlap. Evaluation/full-state hash/output tail stays unsplit. Old source/validator status is preserved.",
+  "input_hashes": {
+    "metadata.json": "606897767055824d2f46a3a234bc9b3d611ea5f48fe66d31899168c516547e0a",
+    "results.json": "77d4cbe03b9194a54437011d4f5942be92543e0736d992bed4466d37fe8ebc5c",
+    "independent-mixed-validation.json": "ebc524a2a77dca6a5de4c083d91b2b03a53ca0194cca3c6d076097d1529e1297",
+    "arrival-design.json": "31a3fc90a55bed08ec1a8a740e95bd426ae143af7a9e39301411ba12fc835c4c",
+    "llm.log": "3afbead492ba23ee422de94fd4cc8e8818d91aa20be6ceab04b0161e22d50e00",
+    "train0.log": "bba5c93e480f3422d4450c7a25eb93e954aab3b3d4bc39fadf99da63f8b4167b",
+    "train1.log": "3da8277e2691742f3923ff8ba277331dd78eef04e745bcec998609dbecc3fd62"
+  }
+}

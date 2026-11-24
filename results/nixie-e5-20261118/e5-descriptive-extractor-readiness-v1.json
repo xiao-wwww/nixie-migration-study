@@ -1,0 +1,28 @@
+{
+  "schema": "e5-descriptive-extractor-check-v1",
+  "status": "CHECKED_DESCRIPTIVE_ONLY",
+  "adds_experiment_gate": false,
+  "authorizes_formal": false,
+  "fixtures": 4,
+  "fixtures_passed": 4,
+  "actual_extraction_count": 1,
+  "actual_case_state_counts": {
+    "PASS": 3,
+    "FAIL": 1,
+    "UNEXECUTED": 2
+  },
+  "actual_A_request_pairs_checked": 144,
+  "worker_response_and_TTFT_match": true,
+  "method_source": "METHOD dictionary in extractor and method object in output",
+  "file_sha256": {
+    "e5_result_summary_v1.py": "5dbea197d13add00695bdbc3ebaee8e592bdbec74a89431043d672af2620d979",
+    "test_e5_result_summary_v1.py": "b22cde5e584869ab6d44b2321f1f8b7d1f617848d071b2f89dae9d9794f007ef",
+    "e5-batch02-descriptive-results-v1.json": "b82ffcc89ffe116310615c26baa5ab570e3c0eb3354338b2c37ced01f8a1d745",
+    "e5-final6-pilot-batch02-plan-v1.json": "229ed60f953196751b32ee9ac964a9142c2dd10557993b7a7b87c3205ae50a15"
+  },
+  "limits": [
+    "Timing extraction uses small raw JSON and existing whole audit; does not re-audit logits or large traces.",
+    "No stable quantile or significance claim; one complete steady pilot triplet only.",
+    "Failure and unexecuted cells remain in denominator; missing measurements are not zero."
+  ]
+}

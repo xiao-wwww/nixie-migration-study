@@ -1,0 +1,332 @@
+{
+  "schema": "nixie-e4-first-triplet-independent-readback-v1",
+  "status": "PASS",
+  "cases": [
+    {
+      "case_id": "resume-e4-calibration-01-b16-compute-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "protocols": [
+        {
+          "action": "evict",
+          "status": "PASS",
+          "stop_pids": [
+            "592"
+          ],
+          "copies": 0,
+          "host_RPC_A_progress": []
+        },
+        {
+          "action": "restore",
+          "status": "PASS",
+          "stop_pids": [
+            "592"
+          ],
+          "copies": 0,
+          "host_RPC_A_progress": []
+        }
+      ],
+      "sampled_raw_outputs": [
+        {
+          "request_id": 0,
+          "gid": 0,
+          "actual": 988852032126538721,
+          "expected": 988852032126538721,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 8192,
+          "actual": 16765596424440345569,
+          "expected": 16765596424440345569,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 16383,
+          "actual": 7757106195216110560,
+          "expected": 7757106195216110560,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 0,
+          "actual": 7284493253346071521,
+          "expected": 7284493253346071521,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 8192,
+          "actual": 4614493571950326753,
+          "expected": 4614493571950326753,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 16383,
+          "actual": 14052747416435643360,
+          "expected": 14052747416435643360,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 0,
+          "actual": 8240135111774114785,
+          "expected": 8240135111774114785,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 8192,
+          "actual": 5570135430378370017,
+          "expected": 5570135430378370017,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 16383,
+          "actual": 15008389274863686624,
+          "expected": 15008389274863686624,
+          "pass_": true
+        }
+      ],
+      "requests": 200,
+      "completed_in_window": 200,
+      "A_verification_start_offset_ms": 2301.154032,
+      "B_restored_verification_start_offset_ms": 2500.421454,
+      "operation_request_lateness_ms": {
+        "evict": 131.655969,
+        "restore": 119.210794
+      },
+      "source_manifest_sha256": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+      "build_manifest_sha256": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+      "checker_sha256": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+      "validation_sha256": "aa617d3250aad089967667b151a7248176a53b9dc132ace867692f258e7b7f1c",
+      "completion_sha256": "d1b1bf6a932d306ed93412a95d16d5d36ad90a7dcced3af1058ca8941cdb08e6"
+    },
+    {
+      "case_id": "resume-e4-calibration-01-b16-compute-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "protocols": [
+        {
+          "action": "evict",
+          "status": "PASS",
+          "stop_pids": [
+            "3913",
+            "4949"
+          ],
+          "copies": 2,
+          "host_RPC_A_progress": [
+            0,
+            0
+          ]
+        },
+        {
+          "action": "restore",
+          "status": "PASS",
+          "stop_pids": [
+            "3913",
+            "4949"
+          ],
+          "copies": 2,
+          "host_RPC_A_progress": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sampled_raw_outputs": [
+        {
+          "request_id": 0,
+          "gid": 0,
+          "actual": 988852032126538721,
+          "expected": 988852032126538721,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 8192,
+          "actual": 16765596424440345569,
+          "expected": 16765596424440345569,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 16383,
+          "actual": 7757106195216110560,
+          "expected": 7757106195216110560,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 0,
+          "actual": 7284493253346071521,
+          "expected": 7284493253346071521,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 8192,
+          "actual": 4614493571950326753,
+          "expected": 4614493571950326753,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 16383,
+          "actual": 14052747416435643360,
+          "expected": 14052747416435643360,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 0,
+          "actual": 8240135111774114785,
+          "expected": 8240135111774114785,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 8192,
+          "actual": 5570135430378370017,
+          "expected": 5570135430378370017,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 16383,
+          "actual": 15008389274863686624,
+          "expected": 15008389274863686624,
+          "pass_": true
+        }
+      ],
+      "requests": 200,
+      "completed_in_window": 200,
+      "A_verification_start_offset_ms": 2300.661285,
+      "B_restored_verification_start_offset_ms": 2500.961893,
+      "operation_request_lateness_ms": {
+        "evict": 59.608133,
+        "restore": 119.09723
+      },
+      "source_manifest_sha256": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+      "build_manifest_sha256": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+      "checker_sha256": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+      "validation_sha256": "b4b2945bdb13941e68b27c754d87a6785d7c682eb926c612b169342fb75ddac9",
+      "completion_sha256": "b6b63be7e176c2d205fd41885da3e5b40f0d8b2ae270dd8c58983a807239ab63"
+    },
+    {
+      "case_id": "resume-e4-calibration-01-b16-compute-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "protocols": [
+        {
+          "action": "evict",
+          "status": "PASS",
+          "stop_pids": [
+            "7233"
+          ],
+          "copies": 2,
+          "host_RPC_A_progress": [
+            0,
+            0
+          ]
+        },
+        {
+          "action": "restore",
+          "status": "PASS",
+          "stop_pids": [
+            "7233"
+          ],
+          "copies": 2,
+          "host_RPC_A_progress": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sampled_raw_outputs": [
+        {
+          "request_id": 0,
+          "gid": 0,
+          "actual": 988852032126538721,
+          "expected": 988852032126538721,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 8192,
+          "actual": 16765596424440345569,
+          "expected": 16765596424440345569,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 16383,
+          "actual": 7757106195216110560,
+          "expected": 7757106195216110560,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 0,
+          "actual": 7284493253346071521,
+          "expected": 7284493253346071521,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 8192,
+          "actual": 4614493571950326753,
+          "expected": 4614493571950326753,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 16383,
+          "actual": 14052747416435643360,
+          "expected": 14052747416435643360,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 0,
+          "actual": 8240135111774114785,
+          "expected": 8240135111774114785,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 8192,
+          "actual": 5570135430378370017,
+          "expected": 5570135430378370017,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 16383,
+          "actual": 15008389274863686624,
+          "expected": 15008389274863686624,
+          "pass_": true
+        }
+      ],
+      "requests": 200,
+      "completed_in_window": 200,
+      "A_verification_start_offset_ms": 2300.439942,
+      "B_restored_verification_start_offset_ms": 2501.200759,
+      "operation_request_lateness_ms": {
+        "evict": 122.138783,
+        "restore": 145.783888
+      },
+      "source_manifest_sha256": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+      "build_manifest_sha256": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+      "checker_sha256": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+      "validation_sha256": "174510e947edd26643f6e094dfc30727d150d44c86202613c9c1857b305734a0",
+      "completion_sha256": "c8dcd2cee6a49cd4c4004fa92a57011f483f24b7a0af00ed2c05d789d1e9f919"
+    }
+  ],
+  "scope": "Read finalized Windows mirrors only. Rebound all six raw bounded operations, exact build/bindings, window ordering and cleanup; sampled nine raw uint64 outputs per case. Did not rerun GPU or recompute every full output array during ongoing calibration.",
+  "full_array_validation": "Original frozen785 in-process checker PASS in each case; this follow-up independently samples actual raw bytes only.",
+  "limitation": "Fixed external trigger publication does not imply exact command execution time. Resource preflight caused observed request lateness; preserved as measured."
+}

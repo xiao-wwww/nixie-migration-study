@@ -1,0 +1,41 @@
+{
+  "schema": "e5-cohort-controller-contract-v1",
+  "controller": "e5_cohort_case.py",
+  "controller_sha256": "b1f6f84bd37d15f12532c5d39326622242568adb1f5f96d351b445d05bf3b2c5",
+  "phases": [
+    "cpu_preload",
+    "calibration",
+    "pilot"
+  ],
+  "formal_supported": false,
+  "CLI": "e5_cohort_case.py --root NEW --repo ISOLATED --build-manifest JSON --source-manifest JSON --host-guard-dir LIVE --profile JSON --input-freeze JSON --phase cpu_preload|calibration|pilot --strategy wait|global|local --arrival steady|burst --repeat 1 [--preload-gate PASS_JSON]",
+  "external_freeze": {
+    "schema": "e5-cohort-input-freeze-v1",
+    "profile_sha256": "<raw profile SHA>",
+    "build_manifest_sha256": "<raw build SHA>",
+    "source_manifest_sha256": "<raw source SHA>",
+    "script_sha256": {
+      "worker": "<raw SHA>",
+      "controller": "<raw SHA>",
+      "role_checker": "<raw SHA>",
+      "native_checker": "<raw SHA>"
+    },
+    "helper_sha256": {
+      "<all old scripts/*.py plus bounded_e1_v3.py and e2_pressure_pilot_v3.py>": "<raw SHA>"
+    },
+    "preload_gate_sha256": "<required GPU phase: exact successful same-controller/build/source/profile CPU-probe gate SHA>"
+  },
+  "artifacts": {
+    "operations": "operations/NNN-action.request.json plus operations/NNN-action/{command,preflight,response}.json and stdout.log/stderr.log",
+    "inventories": "inventories/NNN-label/{command,response}.json + stdout/stderr. Aggregate per-sample inventory stays in resource-samples.jsonl.",
+    "exits": "exits/ROLE.json and ROLE-registry-drain.json; actual direct child PID equals worker PID; release includes independent exit0/drain before core acknowledgment.",
+    "numeric": "numerical-audits/ROLE.json and ROLE.timing.json; C audit PASS strictly before c_released and restore_b.",
+    "cpu_preload": "cpu-ready-identities.json, ROLE/cpu-preload.maps.txt, ROLE/preload-sidecar-identity.json, CPU GPU PID query raw stdout/stderr/receipt, cpu-preload-gate.json after successful owned TERM cleanup"
+  },
+  "runtime": "4GiB Windows start and before daemon, 1GiB runtime Windows/GPU, 1.5GiB WSL, unchanged3s fresh monitor. Restoring B requires GPU free >whole payload+1GiB. Whole-B payload+256MiB must be strictly less than fixed SHM pool.",
+  "status": "FROZEN_CPU_REVIEWED_RUNTIME_PRELOAD_AND_CALIBRATION_GATES_REQUIRED",
+  "native_reference_paths": "Explicit Windows-mounted mirrors containing independent-native-audit-v1.json and all approved raw bytes; no implicit Linux approval copy or historical search.",
+  "managed_inventory": "Read-only new-core inventory Probe: exact registered observation list, complete on/off generation handles, cap/pending/committed. B tensor storages must each be wholly contained in exactly one credit allocation; seal uses every live B managed handle including allocator cache.",
+  "CPU_probe_scope": "Fixed worker CPU path, explicit cuda_initialized=false, no covered sidecar initialization/COMM/allocation events, exact sidecar mapped path/hash, no daemon/config. Numeric PID absence is only a reported compute-list observation; namespace/visibility needs a separate positive control.",
+  "frozen_rule": "After first execution preserve controller unchanged. Necessary runtime fixes require a new version and new root; old attempts remain."
+}

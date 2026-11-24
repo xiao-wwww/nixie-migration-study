@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "/home/biubiu/.cargo/bin/cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-j",
+    "2"
+  ],
+  "source_diff_sha256": "0c6536338061950552bab9e16bbf0ca39503f0f5d34efaacc50d66fc891244d3",
+  "untracked_source_sha256": {
+    "src/daemon/src/runtime/schedule/research.rs": "55ec01d06fbe76d503c8fa9d50a00824b13d9029f6a9dfef69877b8570035bb4"
+  },
+  "env": {
+    "CUDARC_CUDA_VERSION": "12080",
+    "RUSTFLAGS": "-L native=/usr/lib/wsl/lib",
+    "LD_LIBRARY_PATH": "/usr/lib/wsl/lib"
+  },
+  "binary_sha256": {
+    "nixie": "fce2b2dca747eebb2e6282710223684d7b6942b5fb47bf9b9f00b8a57f485359",
+    "libnixiesidecar.so": "30bbc66ddda404f23c9b13737027c3dc0263cf83cd61ad0dbf244c6bae2658d9"
+  }
+}

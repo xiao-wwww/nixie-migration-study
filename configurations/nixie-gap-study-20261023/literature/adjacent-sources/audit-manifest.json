@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-10-23",
+  "timezone": "Asia/Shanghai",
+  "created_utc": "2026-10-23T14:10:23.999552+00:00",
+  "evidence_level": {
+    "BLESS": "FULLTEXT_SECTIONS_READ",
+    "LithOS": "FULLTEXT_SECTIONS_READ",
+    "Prism": "FULLTEXT_SECTIONS_READ_v3_2026-06-10",
+    "TGS": "FULLTEXT_SECTIONS_READ",
+    "Quilt": "PARTIAL_PRIMARY_TEXT_FULL_PAPER_HTTP403"
+  },
+  "tgs_retry": {
+    "method": "Windows Invoke-WebRequest",
+    "source": "https://www.usenix.org/system/files/nsdi23-wu.pdf",
+    "sha256": "0c760db00316c3f992f3559dfa636f4a345acf6081ff3fbf7a8843d040ae8d17",
+    "extractor": "WSL pdftotext -layout",
+    "rc": 0
+  },
+  "files": [
+    {
+      "file": "bless.pdf",
+      "bytes": 2327832,
+      "sha256": "37c0b73e8bdeaa584302da20a880e34e7f6055e3c696cd579e41dd96c4edd81d"
+    },
+    {
+      "file": "bless.txt",
+      "bytes": 150405,
+      "sha256": "badae9cf03bf2cc3bd803e2357c64dd9c00ee85d2deec9ed25004eeb0235bb74"
+    },
+    {
+      "file": "capture.py",
+      "bytes": 1401,
+      "sha256": "955f74a41ed5f245422ce2e18dc044ec496d3d5a801351c799f95a7e916496c4"
+    },
+    {
+      "file": "download-index.json",
+      "bytes": 977,
+      "sha256": "6d031eb944fb00d1e930bc4b3960a2f919d20e7366b045dd158115a895a3a6ce"
+    },
+    {
+      "file": "download.py",
+      "bytes": 1101,
+      "sha256": "b7c44064a172846ab9311d13a1763e3ba0a3fe70321d07866c8f9854aeaf0dff"
+    },
+    {
+      "file": "kvcached-head.raw",
+      "bytes": 10644,
+      "sha256": "2e4a5753af0c793b7591b0b9e3b68852d0a58f716e6c04708c58240e6f30d459"
+    },
+    {
+      "file": "kvcached-readme.raw",
+      "bytes": 16813,
+      "sha256": "c545fefe16b561d0dc03d4e57b89d1ecc75e4e82abfc92cd6dbacbf90d719d2e"
+    },
+    {
+      "file": "lithos-author-blog.raw",
+      "bytes": 27376,
+      "sha256": "a59e9f52720672c781ed885f4cb15bd864b6198a3a905fd3f679738107297689"
+    },
+    {
+      "file": "lithos.pdf",
+      "bytes": 1693307,
+      "sha256": "92cc03bf90bcacf38862d1df5d3630545b1502b71abe4aae15d219f06445f873"
+    },
+    {
+      "file": "lithos.txt",
+      "bytes": 149196,
+      "sha256": "507de345caa7a0f756ffc0039e69ac6643ae4059a178161573bbbcaa365f5d16"
+    },
+    {
+      "file": "manifest.py",
+      "bytes": 1441,
+      "sha256": "eff74a3511b559c8bf46419a837421dda9e525ac14300e58b11db2f46e20cc13"
+    },
+    {
+      "file": "prism-v3.pdf",
+      "bytes": 1672696,
+      "sha256": "c49dbf2101f5f6bef7e0cc0d98e02cd1ef508f009d9593881c7befea5c281fca"
+    },
+    {
+      "file": "prism-v3.txt",
+      "bytes": 132937,
+      "sha256": "ecdccb70500f2b374e4e4243ce797c803efd999e16f36633817a9f1cedb5bf44"
+    },
+    {
+      "file": "quilt-institution.raw",
+      "bytes": 56132,
+      "sha256": "647fc8c0bdcfaf0eceb3b8016d0eeb213a38283ddf5920db695983ca247f560f"
+    },
+    {
+      "file": "tgs-head.raw",
+      "bytes": 911949,
+      "sha256": "1993d2407369e8b115a6a623c6afe6d7f50bce2828cadefd77cb3e2d7a7dd008"
+    },
+    {
+      "file": "tgs-readme.raw",
+      "bytes": 1370,
+      "sha256": "703f9f12bcc46dea10997590e12eca27e1ec927a55ba481ead9be33a2cdb1fe0"
+    },
+    {
+      "file": "tgs.pdf",
+      "bytes": 1498652,
+      "sha256": "0c760db00316c3f992f3559dfa636f4a345acf6081ff3fbf7a8843d040ae8d17"
+    },
+    {
+      "file": "tgs.txt",
+      "bytes": 115249,
+      "sha256": "5e3272e9de9ac7fd6f340204441e74a98da653c09ba94ee75c7d51b278e860b7"
+    },
+    {
+      "file": "web-capture-index.json",
+      "bytes": 1950,
+      "sha256": "b72e93b19bbb410eb79615e75f7e3ae6f6bae0e4d0763766569cff1046d19512"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "e5-managed-budget-authority-review-v1",
+  "status": "SOURCE_AND_RAW_CONFIG_CONFIRMED",
+  "case": "artifacts\\nixie-e5-20261118\\e5-cohort-cal-w1024-global-steady-r1-01",
+  "actual_daemon": {
+    "config_id": "20261118-162905-850543-baseline",
+    "daemon_pid": 385,
+    "argv": [
+      "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01/target/release/nixie",
+      "daemon",
+      "--shmem",
+      "384m",
+      "--hostmem",
+      "256m",
+      "--device-limit",
+      "g:0.5",
+      "--auto-prefetch",
+      "false"
+    ],
+    "shmem": "384m",
+    "hostmem": "256m",
+    "budget": "g:0.5",
+    "diagnostic_eviction": false,
+    "event_trace": true,
+    "stdout_path": "/home/biubiu/nixie-experiments/e5-cohort-cal-w1024-global-steady-r1-01/daemons/20261118-162905-850543-baseline/daemon.stdout.log",
+    "trace_path": "/tmp/tmp-nixie-daemon-20261118-162905.log",
+    "timestamp_ns": 1794990546158825856,
+    "monotonic_ns": 14741243860,
+    "residency_budget_mib": 384,
+    "global_residency_budget_bytes": 402653184,
+    "hybrid_max_active": 2,
+    "research_scheduler": "fifo",
+    "quantum_ms": 250,
+    "hostmem_base_bytes": 268435456,
+    "hostmem_burst_bytes": 0,
+    "hostmem_effective_bytes": 268435456,
+    "hostmem_burst_override": "0"
+  },
+  "actual_cohort_config": {
+    "schema": 1,
+    "session_id": "565730c667de4b7a97d98b19d7a7c0dc",
+    "strategy": "global",
+    "device": 0,
+    "sealed_scope": "torch-primary-single-submit-cooperative-v1",
+    "managed_budget_bytes": 402653184,
+    "profile_sha256": "aa2608571fd636090a28023bf796eaf47f27e531de9872b23404e8f471492bbc",
+    "roles": {
+      "A": {
+        "pid": 527,
+        "starttime_ticks": 1494,
+        "quota_bytes": 201326592
+      },
+      "B": {
+        "pid": 2772,
+        "starttime_ticks": 2031,
+        "quota_bytes": 201326592
+      },
+      "C": {
+        "pid": 3334,
+        "starttime_ticks": 2171,
+        "quota_bytes": 201326592
+      }
+    }
+  },
+  "source_sha256": {
+    "src/common/src/cohort.rs": "0791c0341ea4d9c90aaa1fe528160e130d29c61412b3e01c9b16560b0b36361c",
+    "src/common/src/constant.rs": "8bab69828173a6991281e519e3ca1be83e02cf22cd6ed06a5e62ed401a4cfaad",
+    "src/daemon/src/runtime/schedule/scheduler.rs": "c22962a05521e0cc62e889bf08e9520f3db39aa867d5db345b6db623908e3cb0",
+    "src/daemon/src/runtime/schedule/scheduler/cohort.rs": "1f0742a5fe4e655c5462780b2b1505fb0804e5d5d4eb736ef7c9607b8d300c1c",
+    "src/daemon/src/runtime/schedule/cohort_registry.rs": "f4bb5778ae8ff3f18c4e8a6cb81eb939cd7d4fa5b9d68f5df5abcb4fafb0cd03",
+    "src/daemon/src/control/parse.rs": "e6b0484c890fc5a193dcefecaa302410f757b1f5cef6ef45cfcf6a6d72fc52fe",
+    "src/sidecar/src/intercept.rs": "9d22ca5083d5dd65202f69476abde1b2a9274a41f068bde93ac11c377e8b33b3",
+    "src/sidecar/src/intercept/cohort_alloc.rs": "a17b310bce5de7da69ac2c9ad31bf7c4c8d806b713151edb11739b7e91b87928",
+    "src/sidecar/src/schedule/cohort.rs": "1d2418bfcaba4c33745cc7a124d1af3c7776f1cecbcd6ab87ff33b3a242ce262"
+  },
+  "authority_chain": [
+    "NIXIE_RESIDENCY_BUDGET_MIB initializes Hybrid ActiveGroup; current raw receipt384MiB=402653184B.",
+    "Every cohort action requires exact Hybrid=2 budget equal manifest managed_budget_bytes. Sidecar also checks env budget equals manifest.",
+    "Config requires Qa+Qb<=cap and Qa+Qc<=cap. Each rounded cudaMalloc reserves logical committed+pending under the immutable role quota before VMM allocation; commit/free/rollback preserves accounting.",
+    "Only AB or AC admitted; B exact sealed whole inventory must be offGPU before C enters, and C actually exited/registry and residual empty before B restore. Held B ordinary enable/free fails closed. These state invariants compose role bounds into a total resident managed bound."
+  ],
+  "legacy_device_limit": {
+    "actual_argv": "--device-limit g:0.5",
+    "meaning": "Ratio0.5 of device total memory, not512MiB and not a future192MiB value.",
+    "source": "daemon/control/parse.rs parse_limit_value plain float=>DeviceLimitEntry::Ratio; daemon/runtime/mod.rs applies get_bytes to device total.",
+    "E5_branch": "cudaMalloc dispatches to cohort_alloc before ordinary CURRENT_ALLOCATION_SIZE/get_max_allocation_size check. Legacy allowance is retained ordinary-path configuration, not the enforcing E5 managed cap and not a separately demonstrated E5 hard backing limit."
+  },
+  "scope_and_fail_closed": [
+    "Unknown/fourth Nixie client, wrong PID generation, premature/repeated C handshake and ordinary scheduling/allocation/idle/yield during E5 are rejected.",
+    "Covered submit/allocation paths require device0, single host submission owner, correct primary context and held-role lease/gate. Hybrid cudaMallocAsync/cudaFreeAsync reject.",
+    "Uninstrumented external CUDA clients and direct unhooked Driver API allocations are not system-wide prevented by this software cap. Context/driver/library nonmanaged memory is outside the cap; actual physical NVML and host guards remain separate.",
+    "Frozen worker/API library provenance and complete named-storage-to-managed-generation coverage bound this experiment. Any newly uncovered application allocation/dependency cannot silently enter eligibility."
+  ],
+  "future_budget": "A future192MiB candidate would require a new frozen profile/env/manifest, legal role quotas, input/preload/calibration gates and actual run evidence. The current run executed384MiB only.",
+  "method_contract_review": {
+    "file": "e5-calibration-analysis-v3-method-contract.json",
+    "sha256": "ca8b7761a156bbe5decea7bcd49fb2ec8de64856838754dfd5442bdcfe1789e8",
+    "status": "PASS_PROSPECTIVE_METHOD_REVIEW",
+    "witness_rule": "Sequential onGPU witnesses in different base subintervals suffice only when identical whole generation sets span witness and candidate, commit/map precede candidate and no selected handle is freed before own release_begin; no A/C migration anywhere. This does not assert atomic snapshots."
+  },
+  "limitations": "No GPU/WSL/core changes or heavy analysis executed. Independent whole-case/protocol/analysis checker retains eligibility authority."
+}

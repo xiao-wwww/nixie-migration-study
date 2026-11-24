@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "CPU-only isolated audit-function synthetic fixtures; no imports of controller helpers, no GPU/daemon execution",
+  "cases": [
+    {
+      "case": "default-off expected rejection",
+      "status": "PASS"
+    },
+    {
+      "case": "default-off rejects late migration",
+      "status": "PASS"
+    },
+    {
+      "case": "default-off rejects killed worker",
+      "status": "PASS"
+    },
+    {
+      "case": "wrong-generation expected rejection",
+      "status": "PASS"
+    },
+    {
+      "case": "wrong-generation rejects late migration",
+      "status": "PASS"
+    },
+    {
+      "case": "wrong-generation rejects killed worker",
+      "status": "PASS"
+    },
+    {
+      "case": "held-replay expected rejection",
+      "status": "PASS"
+    },
+    {
+      "case": "held-replay rejects late migration",
+      "status": "PASS"
+    },
+    {
+      "case": "held replay rejects normal release",
+      "status": "PASS"
+    }
+  ]
+}

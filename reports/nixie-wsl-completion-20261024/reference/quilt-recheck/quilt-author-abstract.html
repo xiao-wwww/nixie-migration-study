@@ -1,0 +1,81 @@
+
+
+<html><head>
+ <meta http-equiv="Content-type" content="text/html; charset=UTF-8"> 
+ <title>CoreLab Publications</title>
+
+  <style type="text/css">
+    div.menu-group { margin-top: 1em; }
+    .menu-group-header { color: white; padding: 0; 
+    width: 100%; background: #000000; font-size: large;}
+    .menu-group-items { font-size: small; }
+  </style>
+
+  <style type="text/css">
+    a:link { color: #202060; }        /* unvisited link */
+    a:visited { color: #6060A0 }   /* visited link */
+    a:active { color: #808080; }      /* active link */
+    table.foo td { padding: 5px; margin: 0; border: 0; }
+  </style>
+</head>
+
+<body style="background: #FFFFFF">
+<div align="center">
+<table style="position:relative; width:1024px;" class="foo">
+  <tr>
+   <td>
+    <span lang=EN-US style='font-size:13.0pt'>
+     <a href="/index.php">Home</a> &nbsp;
+     <a href="/People">People</a> &nbsp;
+<!--     <a href="Projects">Projects</a> &nbsp; -->
+     <a href="/Pubs">Publications</a> &nbsp;
+    </span>
+    <div style='border:none;border-bottom:solid windowtext 4.0pt;padding:0cm 0cm 0.0pt 0cm'>
+    <span lang=EN-US style='font-size:10.0pt'>&nbsp;</span>
+    </div>
+   </td>
+  </tr>
+  <tr>
+   <td style="background: #FFFFFF; vertical-align: top; padding-left: 2em;
+              height: 100%; text-align: center;">
+    <img src="/corelab_trans_logo.png" height="200">
+   </td>
+  </tr>
+  <tr>
+   <td style="vertical-align: top; padding-left: 2em; background: #FFFFFF">
+    
+<script> 
+  function addMenuItem(menuid, menutext){
+  var ul = document.getElementById("pubmenu");
+  var li = document.createElement("li");
+  var a = document.createElement("a");
+  a.setAttribute("href", menuid);
+  a.appendChild(document.createTextNode(menutext));
+  li.appendChild(a);
+  ul.appendChild(li);
+}
+</script>
+ 
+<nav><ul id="pubmenu"></ul></nav><H2 id="journal">Refereed International Journal Publications</H2><script> addMenuItem("#journal","Refereed International Journal Publications"); </script><p><b>Peak-Memory-aware Partitioning and Scheduling for Multi-tenant DNN Model Inference</b> [<a href="index.php?abs=1&amp;setselect=jsa26_quilt">abstract</a>] (<a href="http://doi.org/10.1016/j.sysarc.2026.103696">ScienceDirect</a>)<br>Jaeho Lee, Ju Min Lee, Haeeun Jeong, Hyunho Kwon, Youngsok Kim, Yongjun Park, and Hanjun Kim<br><i>Journal of Systems Architecture</i>, Volume 173, Number 103696, April 2026.
+  
+  <br><b><span style="color: #FF0033">IF=4.1, Q1 (JCR 2025)</span></b><br></p><p><abstract><p>
+As Deep Neural Networks (DNNs) are widely used in various applications, multiple DNN inference models start to run on a single GPU. 
+The simultaneous execution of multiple DNN models can overwhelm the GPU memory with increasing model size, leading to unexpected out-of-memory (OOM) errors. 
+To avoid OOM errors, existing systems schedule models at either the model-level or layer-level granularity. 
+However, the model-level scheduling schemes inefficiently utilize memory spaces because they preallocate memory based on the model's peak memory demand, and the layer-level scheduling schemes suffer from high scheduling overhead due to fine-grained scheduling units. 
+This work proposes a new peak-memory-aware DNN model partitioning compiler and scheduler, Quilt. 
+The Quilt compiler partitions a DNN model into multiple tasks based on their peak memory usage, and the Quilt scheduler orchestrates the tasks of multiple models without the OOM errors.
+Additionally, the compiler generates a memory pool for tensors shared between partitioned tasks, reducing CPU-GPU communication overhead during consecutive task execution.
+Compared to the model-level and layer-level scheduling schemes, Quilt reduces overall latency by 25.4% and 37.7%, respectively, while preventing the OOM errors. 
+Moreover, Quilt achieves up to 10.8% faster inference latency than the state-of-the-art Triton inference server for 6 DNN models.
+</p></abstract></p>
+
+
+
+
+   </td>
+  </tr>
+ </table>
+</body>
+</html>
+

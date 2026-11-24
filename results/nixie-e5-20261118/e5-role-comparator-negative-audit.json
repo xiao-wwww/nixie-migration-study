@@ -1,0 +1,84 @@
+{
+  "schema": "e5-role-comparator-negative-audit-v1",
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "A exact Native self-compatibility",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test": "wrong Native approval hash",
+      "status": "PASS",
+      "expected_rejection": "REFERENCE_APPROVAL_HASH_CHANGED",
+      "errors": [
+        "REFERENCE_APPROVAL_HASH_CHANGED"
+      ]
+    },
+    {
+      "test": "tampered full state checkpoint",
+      "status": "PASS",
+      "expected_rejection": "STATE_CHECKPOINT_DIFFERS_FROM_NATIVE: final",
+      "errors": [
+        "STATE_CHECKPOINT_DIFFERS_FROM_NATIVE: final"
+      ]
+    },
+    {
+      "test": "coherently changed training loss",
+      "status": "PASS",
+      "expected_rejection": "TRAINING_ALL_64_STEPS_DIFFER_FROM_NATIVE",
+      "errors": [
+        "TRAINING_ALL_64_STEPS_DIFFER_FROM_NATIVE",
+        "TRAINING_RESULT_DIFFERS_FROM_NATIVE: loss_sha256"
+      ]
+    },
+    {
+      "test": "tampered raw evaluation target",
+      "status": "PASS",
+      "expected_rejection": "RAW_ROLE_ARTIFACT_DIFFERS_FROM_NATIVE: eval-targets.bin",
+      "errors": [
+        "EVAL_RAW_ACCURACY_OR_DIGEST",
+        "EVAL_RAW_PROFILE_BINDING",
+        "RAW_ROLE_ARTIFACT_DIFFERS_FROM_NATIVE: eval-targets.bin"
+      ]
+    },
+    {
+      "test": "missing training step record",
+      "status": "PASS",
+      "expected_rejection": "TRAINING_64_TOTAL_STEP_DENOMINATOR",
+      "errors": [
+        "TRAINING_64_TOTAL_STEP_DENOMINATOR",
+        "TRAINING_ALL_64_STEPS_DIFFER_FROM_NATIVE"
+      ]
+    },
+    {
+      "test": "coherently changed logit and greedy token",
+      "status": "PASS",
+      "expected_rejection": "A_ALL_TOKENS_AND_FULL_LOGITS_DIFFER_FROM_NATIVE",
+      "errors": [
+        "A_ALL_TOKENS_AND_FULL_LOGITS_DIFFER_FROM_NATIVE"
+      ]
+    }
+  ],
+  "original_reference_integrity": [
+    {
+      "role": "A",
+      "status": "PASS",
+      "changed": []
+    },
+    {
+      "role": "B",
+      "status": "PASS",
+      "changed": []
+    },
+    {
+      "role": "C",
+      "status": "PASS",
+      "changed": []
+    }
+  ],
+  "role_checker_sha256": "87f844b1e95a2dbd7be347d526f03f31838963b074240e7cef9b4d60076ee9de",
+  "frozen_native_checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+  "GPU_or_WSL_executed": false,
+  "fixture_method": "Read-only hardlinks, unlink-before-replace for altered candidate artifacts, bounded temporary directories cleaned"
+}

@@ -1,0 +1,1032 @@
+{
+  "schema": "e5-formal-batch-v1",
+  "phase": "formal",
+  "status": "DRAFT_UNSET_SCIENCE",
+  "formal_launch_authorized": false,
+  "formal_eligible": false,
+  "planned_cases": 18,
+  "formal_cases_completed": 0,
+  "builder": {
+    "file": "e5_formal_manifest_builder.py",
+    "sha256": "0c5b6a622726cd57e0d2f3076c2444ac2cd97c2854cfaceeb128086587e01e87"
+  },
+  "order_policy": {
+    "name": "deterministic_balanced_triplets_v1",
+    "randomized": false,
+    "triplet_order": [
+      "r1-steady",
+      "r2-burst",
+      "r3-steady",
+      "r1-burst",
+      "r2-steady",
+      "r3-burst"
+    ],
+    "strategy_position_count_each": 2,
+    "limitations": "Deterministic order balances strategy positions, not all temporal or carryover effects."
+  },
+  "fixed_workload": {
+    "A_requests": 48,
+    "A_tokens_per_request": 16,
+    "B_total_steps": 64,
+    "C_total_steps": 64,
+    "A_B_seeds": [
+      20,
+      21,
+      22
+    ],
+    "C_seeds": [
+      120,
+      121,
+      122
+    ]
+  },
+  "scientific_parameters_unset": {
+    "training_width": null,
+    "batch_size": null,
+    "B_pre_epoch_steps": null,
+    "B_post_release_steps": null,
+    "evaluation_samples": null,
+    "managed_budget_bytes": null,
+    "role_quota_bytes": null,
+    "shmem_bytes": null,
+    "capacity_margin_bytes": null,
+    "steady_arrival_interval_ns": null,
+    "burst_requests": null,
+    "burst_interval_ns": null,
+    "c_arrival_offset_ns": null,
+    "restore_release_policy": null,
+    "formal_pending_scene_policy": null
+  },
+  "measurement_policy": {
+    "cohort": "correctness_instrumented_v1",
+    "service_completion_includes_full_output_collection": true,
+    "A_raw_logits_and_output_verification_spans_retained": true,
+    "B_checkpoint_and_C_validation_timing_retained": true,
+    "C_release_requires_exit0_registry_drain_and_numerical_PASS": true,
+    "C_arrival_fixed_before_batch_no_adaptive_shift": true,
+    "migration_B_restore_gate": "Global/local both require C validation, actual exit0 and registry drain before restoring B. Wait runs B to completion before admitting C and has no B migration/restore.",
+    "extra_restore_delay_selected": false,
+    "pending_absence_is_scene_missing_not_zero_delay_or_protocol_success": true,
+    "pure_uninstrumented_service_performance_claim": false,
+    "lifecycle_constraint": "Current frozen worker B=1 pre-epoch +63 post-release, C=64 after arrival. Final profile must explicitly agree; this draft selects no replacement worker/lifecycle."
+  },
+  "external_bindings": {
+    "components": {
+      "formal_controller": {
+        "path": null,
+        "sha256": null
+      },
+      "worker": {
+        "path": null,
+        "sha256": null
+      },
+      "native_checker": {
+        "path": null,
+        "sha256": null
+      },
+      "role_checker": {
+        "path": null,
+        "sha256": null
+      },
+      "whole_case_checker": {
+        "path": null,
+        "sha256": null
+      },
+      "protocol_checker": {
+        "path": null,
+        "sha256": null
+      },
+      "startup_checker": {
+        "path": null,
+        "sha256": null
+      },
+      "budget_analyzer": {
+        "path": null,
+        "sha256": null
+      },
+      "formal_budget_adapter": {
+        "path": null,
+        "sha256": null
+      },
+      "formal_scene_adapter": {
+        "path": null,
+        "sha256": null
+      },
+      "core_source_manifest": {
+        "path": null,
+        "sha256": null
+      },
+      "core_build_manifest": {
+        "path": null,
+        "sha256": null
+      },
+      "nixie_binary": {
+        "path": null,
+        "sha256": null
+      },
+      "sidecar_library": {
+        "path": null,
+        "sha256": null
+      },
+      "cuda_forward_library_manifest": {
+        "path": null,
+        "sha256": null
+      }
+    },
+    "profiles": {
+      "steady": {
+        "path": null,
+        "sha256": null
+      },
+      "burst": {
+        "path": null,
+        "sha256": null
+      }
+    },
+    "gates": {
+      "cpu_preload": {
+        "path": null,
+        "sha256": null,
+        "status_required": "PASS",
+        "approval_scope": null
+      },
+      "correctness_pilot": {
+        "path": null,
+        "sha256": null,
+        "status_required": "PASS",
+        "approval_scope": null
+      },
+      "protocol_pilot": {
+        "path": null,
+        "sha256": null,
+        "status_required": "PASS",
+        "approval_scope": null
+      },
+      "managed_budget": {
+        "path": null,
+        "sha256": null,
+        "status_required": "PASS",
+        "approval_scope": null
+      },
+      "startup_order": {
+        "path": null,
+        "sha256": null,
+        "status_required": "PASS",
+        "approval_scope": null
+      },
+      "resource_feasibility": {
+        "path": null,
+        "sha256": null,
+        "status_required": "PASS",
+        "approval_scope": null
+      }
+    },
+    "native_references": {
+      "A-r1-steady": {
+        "role": "A",
+        "repeat": 1,
+        "arrival": "steady",
+        "seed": 20,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "A-r1-burst": {
+        "role": "A",
+        "repeat": 1,
+        "arrival": "burst",
+        "seed": 20,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "B-r1": {
+        "role": "B",
+        "repeat": 1,
+        "arrival": null,
+        "seed": 20,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "C-r1": {
+        "role": "C",
+        "repeat": 1,
+        "arrival": null,
+        "seed": 120,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "A-r2-steady": {
+        "role": "A",
+        "repeat": 2,
+        "arrival": "steady",
+        "seed": 21,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "A-r2-burst": {
+        "role": "A",
+        "repeat": 2,
+        "arrival": "burst",
+        "seed": 21,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "B-r2": {
+        "role": "B",
+        "repeat": 2,
+        "arrival": null,
+        "seed": 21,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "C-r2": {
+        "role": "C",
+        "repeat": 2,
+        "arrival": null,
+        "seed": 121,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "A-r3-steady": {
+        "role": "A",
+        "repeat": 3,
+        "arrival": "steady",
+        "seed": 22,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "A-r3-burst": {
+        "role": "A",
+        "repeat": 3,
+        "arrival": "burst",
+        "seed": 22,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "B-r3": {
+        "role": "B",
+        "repeat": 3,
+        "arrival": null,
+        "seed": 22,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      },
+      "C-r3": {
+        "role": "C",
+        "repeat": 3,
+        "arrival": null,
+        "seed": 122,
+        "root": null,
+        "approval": {
+          "path": null,
+          "sha256": null
+        },
+        "raw_inputs_approval_required": true
+      }
+    },
+    "selection_rules": [
+      "Every binding must have an explicit path and raw-byte SHA256 before a later final freeze.",
+      "No directory search, newest-file selection, inherited approval or implicit candidate-profile reuse.",
+      "Native approval must bind matching role/seed and A arrival, and all approved raw inputs must rehash.",
+      "All gates must bind final controller/worker/profile/source/build identities or declare an independently reviewed equivalent scope.",
+      "Calibration safety PASS does not establish pressure, budget feasibility or formal eligibility."
+    ]
+  },
+  "provenance_dag": {
+    "planned_manifest": "Fixed18 identities/order/roots/profiles/prerequisites; does not hash future case freezes.",
+    "case_input_freeze": "Created after final planned manifest; contains formal_manifest_sha256 and exact case inputs.",
+    "execution_ledger": "Append-only external receipt binds manifest SHA, case freeze SHA, unique attempt/root and result or unexecuted reason.",
+    "input_freeze_sha256_in_planned_case": "null by design; recorded only in external execution receipt to prevent a hash cycle."
+  },
+  "outcome_policy": {
+    "denominator": 18,
+    "replacements_allowed": false,
+    "automatic_retries_allowed": false,
+    "adaptive_parameters_allowed": false,
+    "attempted_results_immutable": true,
+    "join_rule": "Left-join execution ledger to every original planned case; missing receipts remain UNEXECUTED.",
+    "unique_attempt_per_case": true,
+    "hard_failure_action": "Stop on execution, numerical, protocol, resource, ownership, cleanup failure, or unknown classification.",
+    "scene_missing_action": "Retain NOT_COVERED; no replacement or arrival adjustment. Continue only under a pre-frozen scene classification rule.",
+    "successful_subset": "Report exact eligible paired triplets plus all18 outcomes; never select by measured benefit or excuse a hard failure."
+  },
+  "unresolved_gates": [
+    "FINAL_SCIENTIFIC_PROFILE_AND_ACTUAL_MANAGED_BUDGET_NOT_SELECTED",
+    "FORMAL_CONTROLLER_WITH_EXACT_PATTERN_REFERENCE_MAPPING_NOT_FROZEN",
+    "FORMAL_RAW_BUDGET_ADAPTER_NOT_YET_FROZEN",
+    "FORMAL_SCENE_POLICY_NOT_FROZEN",
+    "FINAL_CPU_PRELOAD_PILOT_STARTUP_RESOURCE_AND_NATIVE_HASH_BINDINGS_REQUIRED",
+    "FORMAL_18_CASE_ROOTS_AND_EXTERNAL_LAUNCH_FREEZE_NOT_ASSIGNED"
+  ],
+  "cases": [
+    {
+      "case_id": "e5-formal-r1-steady-wait",
+      "ordinal": 1,
+      "triplet_id": "r1-steady",
+      "triplet_ordinal": 1,
+      "strategy_position": 1,
+      "repeat": 1,
+      "arrival": "steady",
+      "strategy": "wait",
+      "root": null,
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r1-steady-global",
+      "ordinal": 2,
+      "triplet_id": "r1-steady",
+      "triplet_ordinal": 1,
+      "strategy_position": 2,
+      "repeat": 1,
+      "arrival": "steady",
+      "strategy": "global",
+      "root": null,
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r1-steady-local",
+      "ordinal": 3,
+      "triplet_id": "r1-steady",
+      "triplet_ordinal": 1,
+      "strategy_position": 3,
+      "repeat": 1,
+      "arrival": "steady",
+      "strategy": "local",
+      "root": null,
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r2-burst-global",
+      "ordinal": 4,
+      "triplet_id": "r2-burst",
+      "triplet_ordinal": 2,
+      "strategy_position": 1,
+      "repeat": 2,
+      "arrival": "burst",
+      "strategy": "global",
+      "root": null,
+      "seeds": {
+        "A": 21,
+        "B": 21,
+        "C": 121
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r2-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r2",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r2",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r2-burst-wait",
+      "ordinal": 5,
+      "triplet_id": "r2-burst",
+      "triplet_ordinal": 2,
+      "strategy_position": 2,
+      "repeat": 2,
+      "arrival": "burst",
+      "strategy": "wait",
+      "root": null,
+      "seeds": {
+        "A": 21,
+        "B": 21,
+        "C": 121
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r2-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r2",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r2",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r2-burst-local",
+      "ordinal": 6,
+      "triplet_id": "r2-burst",
+      "triplet_ordinal": 2,
+      "strategy_position": 3,
+      "repeat": 2,
+      "arrival": "burst",
+      "strategy": "local",
+      "root": null,
+      "seeds": {
+        "A": 21,
+        "B": 21,
+        "C": 121
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r2-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r2",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r2",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r3-steady-local",
+      "ordinal": 7,
+      "triplet_id": "r3-steady",
+      "triplet_ordinal": 3,
+      "strategy_position": 1,
+      "repeat": 3,
+      "arrival": "steady",
+      "strategy": "local",
+      "root": null,
+      "seeds": {
+        "A": 22,
+        "B": 22,
+        "C": 122
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r3-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r3",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r3",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r3-steady-wait",
+      "ordinal": 8,
+      "triplet_id": "r3-steady",
+      "triplet_ordinal": 3,
+      "strategy_position": 2,
+      "repeat": 3,
+      "arrival": "steady",
+      "strategy": "wait",
+      "root": null,
+      "seeds": {
+        "A": 22,
+        "B": 22,
+        "C": 122
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r3-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r3",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r3",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r3-steady-global",
+      "ordinal": 9,
+      "triplet_id": "r3-steady",
+      "triplet_ordinal": 3,
+      "strategy_position": 3,
+      "repeat": 3,
+      "arrival": "steady",
+      "strategy": "global",
+      "root": null,
+      "seeds": {
+        "A": 22,
+        "B": 22,
+        "C": 122
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r3-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r3",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r3",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r1-burst-local",
+      "ordinal": 10,
+      "triplet_id": "r1-burst",
+      "triplet_ordinal": 4,
+      "strategy_position": 1,
+      "repeat": 1,
+      "arrival": "burst",
+      "strategy": "local",
+      "root": null,
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r1-burst-global",
+      "ordinal": 11,
+      "triplet_id": "r1-burst",
+      "triplet_ordinal": 4,
+      "strategy_position": 2,
+      "repeat": 1,
+      "arrival": "burst",
+      "strategy": "global",
+      "root": null,
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r1-burst-wait",
+      "ordinal": 12,
+      "triplet_id": "r1-burst",
+      "triplet_ordinal": 4,
+      "strategy_position": 3,
+      "repeat": 1,
+      "arrival": "burst",
+      "strategy": "wait",
+      "root": null,
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r2-steady-global",
+      "ordinal": 13,
+      "triplet_id": "r2-steady",
+      "triplet_ordinal": 5,
+      "strategy_position": 1,
+      "repeat": 2,
+      "arrival": "steady",
+      "strategy": "global",
+      "root": null,
+      "seeds": {
+        "A": 21,
+        "B": 21,
+        "C": 121
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r2-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r2",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r2",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r2-steady-local",
+      "ordinal": 14,
+      "triplet_id": "r2-steady",
+      "triplet_ordinal": 5,
+      "strategy_position": 2,
+      "repeat": 2,
+      "arrival": "steady",
+      "strategy": "local",
+      "root": null,
+      "seeds": {
+        "A": 21,
+        "B": 21,
+        "C": 121
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r2-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r2",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r2",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r2-steady-wait",
+      "ordinal": 15,
+      "triplet_id": "r2-steady",
+      "triplet_ordinal": 5,
+      "strategy_position": 3,
+      "repeat": 2,
+      "arrival": "steady",
+      "strategy": "wait",
+      "root": null,
+      "seeds": {
+        "A": 21,
+        "B": 21,
+        "C": 121
+      },
+      "profile_id": "steady",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r2-steady",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r2",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r2",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r3-burst-wait",
+      "ordinal": 16,
+      "triplet_id": "r3-burst",
+      "triplet_ordinal": 6,
+      "strategy_position": 1,
+      "repeat": 3,
+      "arrival": "burst",
+      "strategy": "wait",
+      "root": null,
+      "seeds": {
+        "A": 22,
+        "B": 22,
+        "C": 122
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r3-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r3",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r3",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r3-burst-local",
+      "ordinal": 17,
+      "triplet_id": "r3-burst",
+      "triplet_ordinal": 6,
+      "strategy_position": 2,
+      "repeat": 3,
+      "arrival": "burst",
+      "strategy": "local",
+      "root": null,
+      "seeds": {
+        "A": 22,
+        "B": 22,
+        "C": 122
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r3-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r3",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r3",
+          "root": null,
+          "sha256": null
+        }
+      }
+    },
+    {
+      "case_id": "e5-formal-r3-burst-global",
+      "ordinal": 18,
+      "triplet_id": "r3-burst",
+      "triplet_ordinal": 6,
+      "strategy_position": 3,
+      "repeat": 3,
+      "arrival": "burst",
+      "strategy": "global",
+      "root": null,
+      "seeds": {
+        "A": 22,
+        "B": 22,
+        "C": 122
+      },
+      "profile_id": "burst",
+      "profile_sha256": null,
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r3-burst",
+          "root": null,
+          "sha256": null
+        },
+        "B": {
+          "reference_id": "B-r3",
+          "root": null,
+          "sha256": null
+        },
+        "C": {
+          "reference_id": "C-r3",
+          "root": null,
+          "sha256": null
+        }
+      }
+    }
+  ]
+}

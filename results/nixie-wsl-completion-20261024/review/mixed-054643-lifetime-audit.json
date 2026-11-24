@@ -1,0 +1,62 @@
+{
+  "run_id": "20261024-054643-288046-hybrid-w10240-s20-n2",
+  "source_status": "PASS",
+  "independent_status": "PASS",
+  "missing_evidence": [],
+  "errors": [],
+  "epoch_ns": 295931140125010,
+  "foreground_ready_ns": 295931126137828,
+  "foreground_complete_ns": 295975769232838,
+  "foreground_resident_observed_s": 44.64309501,
+  "arrival_pattern": "burst",
+  "interval_ms": 4000,
+  "requests": 48,
+  "planned_last_arrival_offset_s": 44.0,
+  "workers": [
+    {
+      "job": "train0",
+      "pid": 1269909,
+      "initialize_ns": 295932385045828,
+      "full_state_observed_ns": 295936029766997,
+      "first_step_release_ns": 295940830703244,
+      "training_end_ns": 295946988070710,
+      "complete_ns": 295951974512666,
+      "phase_seconds": {
+        "initialization_first_step_hold": 8.445657416,
+        "steady_training": 6.157367466,
+        "evaluation_hash_output_tail": 4.986441956
+      },
+      "full_state_relative_to_arrival_s": 4.889641987,
+      "full_state_after_llm_complete_s": -39.739465841
+    },
+    {
+      "job": "train1",
+      "pid": 1271089,
+      "initialize_ns": 295937299910312,
+      "full_state_observed_ns": 295940813620086,
+      "first_step_release_ns": 295940825204704,
+      "training_end_ns": 295946453173767,
+      "complete_ns": 295951431492972,
+      "phase_seconds": {
+        "initialization_first_step_hold": 3.525294392,
+        "steady_training": 5.627969063,
+        "evaluation_hash_output_tail": 4.978319205
+      },
+      "full_state_relative_to_arrival_s": 9.673495076,
+      "full_state_after_llm_complete_s": -34.955612752
+    }
+  ],
+  "two_complete_training_states_overlap_ns": 10617872886,
+  "all_three_lifetimes_overlap_ns": 10617872886,
+  "requests_intersecting_two_complete_training_states": 12,
+  "scope": "Logical observed full-state lifetime, not physical simultaneous GPU residency or executing-kernel overlap. Evaluation/full-state hash/output tail stays unsplit. Old source/validator status is preserved.",
+  "input_hashes": {
+    "metadata.json": "8b7be9ce69951406e82e095267cfbff1e66c6a1cdc4cc6e68ddc3bc57aff9b52",
+    "results.json": "b289bb16c02f41e31b493dbca16c75fa77bd9d7b7ca6224fc625e975ef2dd0b4",
+    "independent-mixed-validation.json": "875c0253e970a0d5b90bb5366e9756c3cb2eb1428e0e824936c493a0cafad02e",
+    "arrival-design.json": "dae7abdda827a5f08c858e5f0ce75565cfd9c893bb0bb669adcfbeef7bfd2fb7",
+    "llm.log": "18d776044ee3a21d34a7c7eb235e87c3f1d1ef4414e036a055432eaea1d83e63",
+    "train0.log": "ec60372533ab0c0632078600d542fa24d20041fc48eb7de71bb194b0a89c8c22",
+    "train1.log": "e71c566a65954d65a62c9ef09641f37cb7ecd74037685efbf5e115faf51c6d34"
+  }
+}

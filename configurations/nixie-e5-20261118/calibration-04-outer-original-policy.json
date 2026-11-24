@@ -1,0 +1,10 @@
+{
+  "case": "e5-cohort-cal-wait-steady-r1-04",
+  "available_bytes": 7174737920,
+  "required_outer_bytes": 4831838208,
+  "daemon_start_required_bytes": 4294967296,
+  "runtime_required_bytes": 1073741824,
+  "observed_at": "2026-11-18T15:02:37.7246345+08:00",
+  "supplemental_7GiB_wait": "Ended without launching a case; original log preserved",
+  "rationale": "The extra cold-start headroom heuristic did not repair the old startup order. The reviewed v3 order directly checks the unchanged 4GiB floor at actual daemon startup; this launch uses the original 4.5GiB outer policy. No existing safety floor or scientific parameter is changed."
+}

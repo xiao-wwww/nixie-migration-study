@@ -1,0 +1,20 @@
+{
+  "timestamp_ns": 1792784303669718518,
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts",
+    "-p",
+    "test_validate_backend_order.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "gpu_actions": false,
+  "files": {
+    "validate_backend_order.py": "7caa8bc1446badc424e1688a37194fd03564f67fb35dea66cd08afcb55fc6b7b",
+    "test_validate_backend_order.py": "0bb9b97d7a71a875c06c35dd6368041ee507098fb8c80e2088987606194d24a2"
+  }
+}

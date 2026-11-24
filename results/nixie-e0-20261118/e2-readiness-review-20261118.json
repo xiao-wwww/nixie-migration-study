@@ -1,0 +1,293 @@
+{
+  "schema": "nixie-e2-readiness-review-v1",
+  "date": "2026-11-18",
+  "status": "FORMAL_E2_GATED_PREPARATION_DESIGN_ONLY",
+  "scope": "Read-only source and existing harness audit; no GPU work, no core source or binary changes.",
+  "question": "Does existing full-group quiescence for eviction of B force A to pause, and what host-observed phases bound the interruption?",
+  "requested_design": {
+    "A": "Short requests with stable completion IDs and fixed external arrivals",
+    "B": "256 MiB persistent state with full pre/post integrity checks",
+    "conditions": [
+      "A alone",
+      "A+B without migration",
+      "A+B existing full-group pause while evicting B"
+    ],
+    "paired_repetitions": 5,
+    "fixed_across_conditions": [
+      "A inputs/work",
+      "arrival trace",
+      "trigger time and identifier"
+    ],
+    "not_claimed": [
+      "GPU concurrent execution",
+      "device DMA duration from CPU timestamps",
+      "selective-victim pause implementation or benefit"
+    ]
+  },
+  "verdict": {
+    "existing_core_events": "Sufficient for a host-observed protocol ordering and completion-gap calibration if all required events are present.",
+    "existing_harness": "Not sufficient unchanged: workload.py is completion-paced, has no fixed external arrival stream or controlled group-eviction trigger, and the critical-path analyzer does not ingest its request_complete/iteration_complete records or launch_block/resume by default.",
+    "strict_two_process_external_B_eviction": "No supported entry in the current active-group prototype. Do not label the old diagnostic-prefetch test as this condition.",
+    "next_step": "Prepare a separate minimal calibration harness and CPU-only event analysis. Do not count calibration as one of the five paired formal E2 repeats."
+  },
+  "reusable_assets": [
+    {
+      "path": "artifacts/nixie-wsl-completion-20261024/scripts/workload.py",
+      "capability": "mixed emits synchronized request_complete IDs; allocation supports fixed buffers, full min/max and float64 checksums, and HOLD/release",
+      "limits": "Closed-loop submissions with poll sleep; periodic integrity CUDA work contaminates short latency unless placed outside the measurement window."
+    },
+    {
+      "path": "artifacts/nixie-wsl-completion-20261024/scripts/overlap_probe.py",
+      "capability": "Explicit interposed runtime bindings, small native-sm_120 kernel, checksum-validated device globaltimer samples",
+      "limits": "GPU diagnostics only in a separately instrumented cohort; kernel envelopes include preemption."
+    },
+    {
+      "path": "artifacts/nixie-wsl-completion-20261024/scripts/analyze_switch_critical_path.py",
+      "capability": "Host-domain quiescence, lease drain, synchronization, migration and resume envelopes",
+      "limits": "Needs a microbenchmark input adapter and explicit launch_block/resume handling; not a causal critical-path DAG or GPU timeline."
+    },
+    {
+      "path": "artifacts/nixie-wsl-completion-20261024/scripts/validate_backend_order.py",
+      "capability": "Independent SHM reserve/publish/acquire ordering",
+      "limits": "No-migration exemption is not migration coverage."
+    }
+  ],
+  "event_coverage": [
+    {
+      "required": "permission granted",
+      "existing": [
+        "hybrid_admission before_enable",
+        "hybrid_active_set reason=enable"
+      ],
+      "meaning": "Daemon records intent and successful Enable acknowledgement; precise sidecar gate-open instant is bounded, not directly timestamped."
+    },
+    {
+      "required": "stop new submissions",
+      "existing": [
+        "hybrid_stop_start target_pids",
+        "quiesce_begin sequence"
+      ],
+      "meaning": "quiesce_begin occurs after program_state becomes Quiescing; new outer leases are no longer admitted."
+    },
+    {
+      "required": "drain host submission leases",
+      "existing": [
+        "quiesce_leases_drained active_leases=0"
+      ],
+      "meaning": "Host API submission lease drain, not completion of previously enqueued GPU work."
+    },
+    {
+      "required": "drain in-flight CUDA work",
+      "existing": [
+        "quiesce_cuda_stage synchronization result",
+        "quiesce_end sync_success=true in_flight=0",
+        "hybrid_active_set all_live_stopped"
+      ],
+      "meaning": "Successful context synchronization acknowledgement; keep separate from lease drain."
+    },
+    {
+      "required": "copy start/end",
+      "existing": [
+        "migration_start",
+        "migration_end success=true positive bytes"
+      ],
+      "meaning": "Host RPC envelope. Start is before migrate RPC; end is after validated response. Not actual DMA engine timestamps."
+    },
+    {
+      "required": "GPU space reusable",
+      "existing": [
+        "gpu_space_token reason=Copied copy_success=true"
+      ],
+      "meaning": "Source code emits this after successful copy event synchronization and unmap/release response. A conservative observed publication boundary; exclude AlreadyFreed/ProcessExited."
+    },
+    {
+      "required": "SHM ready/read",
+      "existing": [
+        "shm_reserve",
+        "shm_ready_publish",
+        "shm_ready_acquire"
+      ],
+      "meaning": "Join by PID/device/allocation generation/reservation ID/cycle; publication is not the same as first GPU-space reuse."
+    },
+    {
+      "required": "resume",
+      "existing": [
+        "hybrid_active_set reason=enable",
+        "launch_resume"
+      ],
+      "meaning": "Successful permission acknowledgement and actual blocked host call return respectively; neither proves first device kernel."
+    },
+    {
+      "required": "A forced pause versus no progress",
+      "existing": [
+        "quiesce_begin/end for A",
+        "hybrid_stop_start target_pids including A",
+        "launch_block/launch_resume for A",
+        "A request IDs and sync-completion timestamps"
+      ],
+      "meaning": "Report protocol-enforced closed gate separately from observed blocked work and from a mere request-completion gap. If no request is pending, no delay inference."
+    }
+  ],
+  "trigger_constraints": [
+    {
+      "source": "src/daemon/src/runtime/schedule/scheduler.rs:678-684",
+      "finding": "handle_prefetch_request rejects manual/automatic prefetch whenever hybrid.is_some()."
+    },
+    {
+      "source": "src/daemon/src/runtime/schedule/scheduler.rs:593-655",
+      "finding": "Legacy diagnostic transfer caps selected payload at 256 MiB and requires SHM free bytes strictly greater than payload plus 256 MiB. A full 256 MiB eviction cannot pass this guard with a 512 MiB SHM segment."
+    },
+    {
+      "source": "src/daemon/src/runtime/schedule/scheduler.rs:1047-1087",
+      "finding": "An actual memory request enters hybrid_stop_all, then existing migration and checked Enable."
+    },
+    {
+      "source": "src/sidecar/src/schedule/mod.rs:337-357",
+      "finding": "A self-issued allocation request first pauses A. Using it as trigger confounds collateral full-group pause with A's own allocation wait."
+    },
+    {
+      "source": "src/daemon/src/runtime/migration/migration_plan.rs:127-128,282-291",
+      "finding": "Donor selection walks the supplied process order, then descending allocation size. No public caller-selected victim API is exposed."
+    }
+  ],
+  "trigger_options": [
+    {
+      "name": "A self-allocation calibration",
+      "core_changes": false,
+      "formal_E2_equivalent": false,
+      "use": "Small one-cycle test of event collection, B transfer and restoration; identical A pressure allocation in all controls.",
+      "limitation": "Cannot establish collateral pause of A caused solely by B eviction."
+    },
+    {
+      "name": "Fixed pressure helper calibration",
+      "core_changes": false,
+      "formal_E2_equivalent": false,
+      "use": "Separate declared three-process cohort. B registers before A; helper issues identical fixed allocation at the same external trigger in every condition. Calibrate managed inventory and cap so B is the intended donor, then verify actual target trace.",
+      "limitation": "Helper changes the two-process experiment. Registration order is only a preparation choice, never accepted instead of raw per-allocation victim evidence; A may also be chosen and such a run must fail the condition."
+    },
+    {
+      "name": "Strict external B eviction in A+B cohort",
+      "core_changes": true,
+      "formal_E2_equivalent": "potentially, only after review and validation",
+      "use": "A default-off diagnostic RPC that enters existing full-group stop, verifies all live acknowledgements, targets bounded B handles and reuses existing checked migration machinery.",
+      "limitation": "Not currently implemented. Requires frozen new build and regression gates; no core edit was made in this review."
+    }
+  ],
+  "minimal_non_core_preparation": [
+    "New worker/controller snapshots rather than modifying synced sources: open-loop external A arrival trace, stable request IDs, scheduled/visible/service-start/launch-return/sync-complete timestamps.",
+    "B keeps exactly 256 MiB of named persistent payload; record pointer-to-allocation-generation inventory. Perform full integrity checks outside the A timing window, then verified restoration and final integrity.",
+    "Record trigger_id, planned trigger timestamp, actual dispatch time and exact trigger action in every condition; freeze seeds and a five-triplet order only after calibration.",
+    "Single CUDA submission host thread per client as required by the active-group prototype; use the controller or non-CUDA thread for arrival publication.",
+    "Adapt CPU analysis to request_complete and launch_block/resume; require unique ordered joins and expose missing/ambiguous linkage instead of guessing.",
+    "Predeclare sustained A pending-work windows around the trigger; absent overlap is NOT_COVERED, never a zero-delay result.",
+    "Reuse Windows/WSL/GPU guards and fresh persistent monitor identity; keep SHM=512 MiB, HostMem=256 MiB burst=0 unless a distinct condition explicitly declares a change.",
+    "If exact DMA device timing or device parallelism is required, run a separate CUPTI/Nsight-capability calibration with device records and context/request mapping; current CPU events cannot supply it."
+  ],
+  "acceptance_for_preparation_calibration": [
+    "All A expected request IDs complete with correct output, full B integrity passes, no resource guard trip, cleanup PASS.",
+    "Positive successful B D2H and subsequent H2D matched by allocation generation; all claimed B payload accounted for, A migration absent if the condition requires A resident.",
+    "Both A and B appear in the triggered stop target set; successful lease drain and CUDA synchronization precede all GPU-source copies.",
+    "Copied GPU-space tokens and SHM publication follow successful migration responses; no cancellation substituted for completed copy.",
+    "A forced-pause interval, actual blocked-call interval, and observed completion gap are reported separately."
+  ],
+  "source_locations": {
+    "scheduler": "/home/biubiu/Nixie/src/daemon/src/runtime/schedule/scheduler.rs",
+    "sidecar_gate": "/home/biubiu/Nixie/src/sidecar/src/schedule/mod.rs",
+    "copy_completion": "/home/biubiu/Nixie/src/sidecar/src/memory/streaming.rs:300-413",
+    "migration_events": "/home/biubiu/Nixie/src/daemon/src/runtime/migration/execution.rs:214-226,925-1005",
+    "shm_events": "/home/biubiu/Nixie/src/daemon/src/runtime/migration/shm_buffer.rs:35-45,100,156,313"
+  },
+  "preparation_pilot": {
+    "status": "NOT_EXECUTED_SEPARATE_CALIBRATION",
+    "formal_E2_equivalent": false,
+    "E3_evidence": false,
+    "core_changes": false,
+    "worker_API": "Reuse overlap_probe ctypes runtime binding verification and native-sm_120 compilation. All CUDA calls on one owning host thread per process.",
+    "registration_order": [
+      "B if present, then wait READY",
+      "A, then wait READY",
+      "C, then wait READY"
+    ],
+    "A": {
+      "managed_payload_mib": 8,
+      "requests": 100,
+      "arrival_interval_ms": 10,
+      "candidate_kernel_ms": 1,
+      "external_arrival_trace": true,
+      "complete_after_device_synchronize": true
+    },
+    "B": {
+      "managed_payload_mib": 256,
+      "allocation_mib": [
+        128,
+        128
+      ],
+      "measurement_window": "Host wait with no CUDA calls",
+      "integrity": "Full contents before measurement and after restore; no sample-only check"
+    },
+    "C": {
+      "initial_managed_payload_mib": 0,
+      "trigger_relative_ms": 500,
+      "trigger_allocation_mib": 256,
+      "action": "One cudaMalloc from C, identical in each condition. Hold until A finishes; free C before allowing B restore/check."
+    },
+    "conditions": [
+      {
+        "name": "a-c",
+        "managed_budget_mib": 288,
+        "B_present": false,
+        "expected_positive_migrations": 0,
+        "label": "A workload with matched helper, not strict A alone"
+      },
+      {
+        "name": "roomy",
+        "managed_budget_mib": 544,
+        "B_present": true,
+        "expected_positive_migrations": 0
+      },
+      {
+        "name": "pressure",
+        "managed_budget_mib": 288,
+        "B_present": true,
+        "expected_B_D2H_mib": 256,
+        "expected_A_migrations": 0
+      }
+    ],
+    "fixed_daemon": {
+      "shmem_mib": 512,
+      "hostmem_mib": 256,
+      "hostmem_burst_mib": 0,
+      "hybrid_max_active": 2,
+      "research_scheduler": "fifo",
+      "automatic_prefetch": false,
+      "event_trace": true,
+      "priority": "interactive for all owned workers"
+    },
+    "slot_count_constraint": "NIXIE_HYBRID_MAX_ACTIVE accepts only 1 or 2. 3 registered processes do not imply 3 simultaneously permitted processes; value 3 panics in the existing daemon.",
+    "managed_math_mib": {
+      "pretrigger_A_B": 264,
+      "aftertrigger_A_B_C_without_eviction": 520,
+      "pressure_headroom_before_trigger": 24,
+      "required_eviction_candidate": 232,
+      "expected_whole_handle_B_eviction": 256,
+      "after_B_eviction_A_C": 264
+    },
+    "math_scope": "Candidate managed bytes only. Must verify actual inventory and per-allocation mapping; excludes CUDA context, module and library physical overhead. Not a fit guarantee.",
+    "victim_selection": "B first registration is a preparation choice because donor order is retained; authoritative evidence must show every B payload handle D2H and zero A migration. Wrong/partial victim is failed condition, not silently accepted.",
+    "initial_repeats": 1,
+    "formal_pair_count": 0,
+    "coverage_gates": [
+      "A has pending work across the triggered stop; otherwise INCONCLUSIVE for interruption",
+      "Stop target set covers all live registered clients including A and B",
+      "All positive copies follow successful quiescence",
+      "A zero migration; B whole payload D2H then verified H2D and full final integrity",
+      "Control conditions have no positive migrations",
+      "Fresh host/WSL/GPU guards, same run-owned PID cleanup discipline"
+    ],
+    "formal_blockers": [
+      "No supported external target-B eviction API in current hybrid",
+      "Existing CPU events do not provide exact device DMA begin/end or first-kernel timestamps",
+      "Pressure helper adds a third process and changes the formal two-process question"
+    ]
+  }
+}

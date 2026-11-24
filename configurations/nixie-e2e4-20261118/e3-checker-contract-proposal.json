@@ -1,0 +1,73 @@
+{
+  "schema": "nixie-e3-checker-contract-proposal-v1",
+  "status": "PRE_IMPLEMENTATION_CONTRACT_FOR_COORDINATION",
+  "batch": {
+    "expected_migration_runs": 6,
+    "expected_reference_runs": 6,
+    "expected_round_trips": 330,
+    "sizes_mib": {
+      "16": {
+        "seeds": 3,
+        "round_trips": 100
+      },
+      "256": {
+        "seeds": 3,
+        "round_trips": 10
+      }
+    },
+    "frozen_event_list": "For every seed/size/round_id, declare idle or inflight before launch. Count both planned and observed categories, missing and mismatched separately."
+  },
+  "minimal_run_identity": [
+    "run_id",
+    "mode local or control",
+    "seed",
+    "payload_bytes",
+    "core and script hashes",
+    "A and B PID plus Linux starttime",
+    "complete B allocation idx/generation/size list",
+    "unsupported dependency scope explicitly excluded",
+    "real exits and cleanup/resource reports"
+  ],
+  "operation_identity": [
+    "round_id",
+    "session_id shared by evict and restore",
+    "operation_id unique per action",
+    "action evict or restore",
+    "mode local/global/control",
+    "victim and observer PID/starttime",
+    "expected complete allocation generations and bytes"
+  ],
+  "safety_gates": [
+    "Target identity and complete generation inventory must be validated again after B submission gate closes and drains, before movement; validation before stop alone is insufficient.",
+    "Quiesce begin precedes leases_drained(active_leases=0), default-stream query, successful primary-context synchronization and quiesce_end(sync_success=true,in_flight=0), which precede the first B migration RPC.",
+    "Default-stream query CUDA_SUCCESS proves idle at its query point; CUDA_ERROR_NOT_READY proves work was pending at that point. It is taken after gate closure and lease drain, before synchronization. Host submission lease count is not device in-flight evidence.",
+    "Worker supports only the explicitly sealed default-stream, single-host-submitter, primary-context, independent-process and independent-allocation scope. Unsupported sharing/dependencies refuse or follow separately validated full-group fallback.",
+    "B remains quarantined and cannot be re-enabled by ordinary scheduler paths between evict and successful matching restore.",
+    "Local session from initial stop through restore complete must contain no A quiesce/disable or global stop and no A migration; actual A blocked launch in that window is not accepted as continuing progress.",
+    "Every move pairs start/end by PID, device, allocation generation, cycle and direction; exact positive bytes and success. Copied release token and ready publication follow successful D2H, acquire follows published state before H2D; cancellations are never data.",
+    "B is not enabled until all expected H2D restores complete and identities remain valid. On any error B remains gated, actual error propagates, and the case fails.",
+    "Full B state/output after resumed compute equals its same-seed, same-size, same-round, same-compute-index no-migration reference; numerical mismatch blocks E4."
+  ],
+  "progress_gate": {
+    "accepted": "At least one independently checksum-validated A request with launch_start_ns <= launch_return_ns <= sync_end_ns wholly inside a positive-byte successful B migration_start/end RPC envelope.",
+    "per_event": "Evaluate each round and each direction; report zero/missing coverage without substituting another event. Frozen B idle/in-flight intent is checked on evict, not on restore while B was held.",
+    "hardware_overlap": "UNKNOWN unless separate calibrated device activities establish it; not an extra E3 prerequisite and not implied by host-window progress.",
+    "failure_distinction": "Missing A-window progress or planned timing coverage is NOT_COVERED; unsafe ordering/numerical/ownership errors are FAIL. Both prevent claiming full E3 pass."
+  },
+  "reference_rule": "Each of six local migration cases has one control no-copy reference with identical B compute sequence/checkpoints/seed and pause intent. Control still pauses B, retains residency, and follows matched controller hold/restore semantics.",
+  "checker_implementation": "New independent raw-event checker, not deletion of old all-group assertions. Reuse only separately audited backend ordering primitives, with their exact input/version hashes.",
+  "outputs": [
+    "all 12 planned case outcomes",
+    "all 330 planned round trips with both directions",
+    "planned/observed idle and inflight counts",
+    "numerical/protocol/resource/exit/cleanup outcomes",
+    "per-handle migration/token/publication joins",
+    "per-window A request proof",
+    "missing/ambiguous evidence",
+    "exact eligible subset if partial, while retaining whole original denominator"
+  ],
+  "pending_schema": [
+    "Exact diag event names/fields from core agent",
+    "B checkpoint/result format and frozen event list from worker agent"
+  ]
+}

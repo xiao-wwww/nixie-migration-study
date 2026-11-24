@@ -1,0 +1,30 @@
+{
+  "schema": "e5-full-resident-budget-method-review-v1",
+  "status": "ACCEPTABLE_WITH_EXPLICIT_SCOPE_AND_PROSPECTIVE_FREEZE",
+  "scope": "Scientific-method review only; no new calibration data processed, no GPU or heavy CPU work. Not a frozen acceptance policy until root/checker adopts exact rules.",
+  "claim": "Under the frozen worker, Torch allocator/cache/workspace behavior and cooperative B checkpoint-retention protocol, a positive common interval requires more complete managed VMM residency for A+C+retained sealedB than the selected cap, while each actual AB/AC pair fits with margin.",
+  "not_claimed": [
+    "All time points exceed the cap",
+    "Physical8GB GPU exhaustion",
+    "Minimal tensor-only or optimal empty_cache working set",
+    "Arbitrary natural concurrent A/B/C scheduling, since B is deliberately held at its complete checkpoint",
+    "Actual simultaneous triple residency was executed"
+  ],
+  "required_evidence": [
+    "Exact session/role/PID/starttime and generation/bytes identities; complete actual A/C onGPU inventories; no cross-process GPU sharing/aliasing in the bounded scope.",
+    "A and C share a positive-length lifetime interval with successful committed accounting and pending0; full raw trace proves counted handles remain resident and no free/migration/failed transaction invalidates the lower bound.",
+    "B exact whole sealed inventory, including caching/workspace allocations, equals the offGPU retained set throughout the common interval; no restore/free/exit occurs before interval end.",
+    "Actual global/local retainedB intervals are the final evidence. Wait already-exitedB reconstruction is candidate corroboration only.",
+    "Preserve named-storage bound alongside fullresident bound and report their gap; never relabel cached capacity as uniquely necessary tensors.",
+    "Predeclare window selection. One valid option is exhaustive eligible intervals, maximum proven demand per run (peak lower bound), then minimum across all required calibration runs. No eligible interval yields MISSING, not zero or an omitted case.",
+    "Pair upper bounds include actual recorded residency and outstanding reservations under the separately declared conservative accounting; quota ceilings and requested allocation capacity are not physical measurements.",
+    "Freeze calibration denominator, rules, units, alignment and strict margins before choosing cap/quotas; all required cells must qualify. No posthoc trial replacement or favorable-case exclusion.",
+    "Independent checker derives bound from raw inventories, credit transaction lifetimes and migration publication/retention records, not solely the analysis summary."
+  ],
+  "budget_relation": "max(required pair upper bounds plus frozen margin, legal pair quota ceiling) <= cap < conservative complete-resident ABC peak lower bound minus any frozen pressure margin. Strict or nonstrict endpoints must be explicitly fixed.",
+  "measurement_limits": [
+    "Snapshots across roles are sequential; overlapping unchanged generation lifetimes are needed to establish common occupancy.",
+    "pending+committed describes reserved accounting, not exact physical occupancy.",
+    "If the full-resident bound produces no valid interval after all margins, preserve NO_FEASIBLE_INTERVAL. A new workload/profile would require independent redeclaration/calibration."
+  ]
+}

@@ -1,0 +1,1022 @@
+{
+  "schema": "e4-formal-continuation-v1",
+  "created_at": "2026-11-18T12:29:51.9935758+08:00",
+  "batch": "e4-formal-01",
+  "continuation": "continuation-01",
+  "continuation_script_sha256": "4e4d13eda96b4eb57b2f9a42618927ae62dec5e3c8cd7a15fa3dd829ec08b409",
+  "original_design_sha256": "19bde4febbde457e3718b042f8f24076a4561c8ad4f57be54be01c500634b031",
+  "original_progress_sha256": "dd4d102a5dfb5048282d591a4b7b57263874970ee30d3f88799e5046721d8941",
+  "original_frozen_files": {
+    "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+    "e4-timing-policy-v2.json": "7c96ebf3e4e5d2858b99796bfd43e927602a8edcf29316dd8a3cce71f48ab9b0",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "build-bounded-01/build-manifest.json": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+    "core-bounded-source-review/source-manifest.json": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+    "run_e4_batch_v2.ps1": "e3a4c748e633aa0bcbd42dd8bf1d2a6c5b1551972bb9048c15f32904c89aebba"
+  },
+  "original_denominator": 135,
+  "existing_attempted_ids": [
+    "b16-compute-r1-control",
+    "b16-compute-r1-global",
+    "b16-compute-r1-local",
+    "b16-memory-r1-control",
+    "b16-memory-r1-global",
+    "b16-memory-r1-local",
+    "b16-intermittent-r1-control",
+    "b16-intermittent-r1-global",
+    "b16-intermittent-r1-local",
+    "b16-memory-r2-control",
+    "b16-memory-r2-local",
+    "b16-memory-r2-global",
+    "b16-intermittent-r2-control",
+    "b16-intermittent-r2-local",
+    "b16-intermittent-r2-global",
+    "b16-compute-r2-control",
+    "b16-compute-r2-local",
+    "b16-compute-r2-global",
+    "b16-intermittent-r3-control",
+    "b16-intermittent-r3-global",
+    "b16-intermittent-r3-local",
+    "b16-compute-r3-control",
+    "b16-compute-r3-global",
+    "b16-compute-r3-local",
+    "b16-memory-r3-control",
+    "b16-memory-r3-global",
+    "b16-memory-r3-local",
+    "b16-compute-r4-control",
+    "b16-compute-r4-local",
+    "b16-compute-r4-global",
+    "b16-memory-r4-control",
+    "b16-memory-r4-local",
+    "b16-memory-r4-global",
+    "b16-intermittent-r4-control",
+    "b16-intermittent-r4-local",
+    "b16-intermittent-r4-global",
+    "b16-memory-r5-control",
+    "b16-memory-r5-global",
+    "b16-memory-r5-local",
+    "b16-intermittent-r5-control",
+    "b16-intermittent-r5-global",
+    "b16-intermittent-r5-local",
+    "b16-compute-r5-control",
+    "b16-compute-r5-global",
+    "b16-compute-r5-local",
+    "b256-compute-r1-control",
+    "b256-compute-r1-global",
+    "b256-compute-r1-local",
+    "b256-memory-r1-control",
+    "b256-memory-r1-global",
+    "b256-memory-r1-local",
+    "b256-intermittent-r1-control",
+    "b256-intermittent-r1-global",
+    "b256-intermittent-r1-local",
+    "b256-memory-r2-control",
+    "b256-memory-r2-local",
+    "b256-memory-r2-global",
+    "b256-intermittent-r2-control",
+    "b256-intermittent-r2-local",
+    "b256-intermittent-r2-global",
+    "b256-compute-r2-control",
+    "b256-compute-r2-local",
+    "b256-compute-r2-global",
+    "b256-intermittent-r3-control",
+    "b256-intermittent-r3-global",
+    "b256-intermittent-r3-local",
+    "b256-compute-r3-control",
+    "b256-compute-r3-global",
+    "b256-compute-r3-local",
+    "b256-memory-r3-control",
+    "b256-memory-r3-global",
+    "b256-memory-r3-local",
+    "b256-compute-r4-control",
+    "b256-compute-r4-local",
+    "b256-compute-r4-global",
+    "b256-memory-r4-control",
+    "b256-memory-r4-local",
+    "b256-memory-r4-global",
+    "b256-intermittent-r4-control",
+    "b256-intermittent-r4-local",
+    "b256-intermittent-r4-global",
+    "b256-memory-r5-control",
+    "b256-memory-r5-global",
+    "b256-memory-r5-local",
+    "b256-intermittent-r5-control",
+    "b256-intermittent-r5-global",
+    "b256-intermittent-r5-local",
+    "b256-compute-r5-control",
+    "b256-compute-r5-global",
+    "b256-compute-r5-local",
+    "b1024-compute-r1-control",
+    "b1024-compute-r1-global",
+    "b1024-compute-r1-local",
+    "b1024-memory-r1-control",
+    "b1024-memory-r1-global",
+    "b1024-memory-r1-local",
+    "b1024-intermittent-r1-control",
+    "b1024-intermittent-r1-global",
+    "b1024-intermittent-r1-local",
+    "b1024-memory-r2-control"
+  ],
+  "remaining_ids_in_original_order": [
+    "b1024-memory-r2-local",
+    "b1024-memory-r2-global",
+    "b1024-intermittent-r2-control",
+    "b1024-intermittent-r2-local",
+    "b1024-intermittent-r2-global",
+    "b1024-compute-r2-control",
+    "b1024-compute-r2-local",
+    "b1024-compute-r2-global",
+    "b1024-intermittent-r3-control",
+    "b1024-intermittent-r3-global",
+    "b1024-intermittent-r3-local",
+    "b1024-compute-r3-control",
+    "b1024-compute-r3-global",
+    "b1024-compute-r3-local",
+    "b1024-memory-r3-control",
+    "b1024-memory-r3-global",
+    "b1024-memory-r3-local",
+    "b1024-compute-r4-control",
+    "b1024-compute-r4-local",
+    "b1024-compute-r4-global",
+    "b1024-memory-r4-control",
+    "b1024-memory-r4-local",
+    "b1024-memory-r4-global",
+    "b1024-intermittent-r4-control",
+    "b1024-intermittent-r4-local",
+    "b1024-intermittent-r4-global",
+    "b1024-memory-r5-control",
+    "b1024-memory-r5-global",
+    "b1024-memory-r5-local",
+    "b1024-intermittent-r5-control",
+    "b1024-intermittent-r5-global",
+    "b1024-intermittent-r5-local",
+    "b1024-compute-r5-control",
+    "b1024-compute-r5-global",
+    "b1024-compute-r5-local"
+  ],
+  "invalid_reference_ids_at_start": [
+    "b1024-memory-r2-local",
+    "b1024-memory-r2-global"
+  ],
+  "initially_executable_remaining_ids": [
+    "b1024-intermittent-r2-control",
+    "b1024-intermittent-r2-local",
+    "b1024-intermittent-r2-global",
+    "b1024-compute-r2-control",
+    "b1024-compute-r2-local",
+    "b1024-compute-r2-global",
+    "b1024-intermittent-r3-control",
+    "b1024-intermittent-r3-global",
+    "b1024-intermittent-r3-local",
+    "b1024-compute-r3-control",
+    "b1024-compute-r3-global",
+    "b1024-compute-r3-local",
+    "b1024-memory-r3-control",
+    "b1024-memory-r3-global",
+    "b1024-memory-r3-local",
+    "b1024-compute-r4-control",
+    "b1024-compute-r4-local",
+    "b1024-compute-r4-global",
+    "b1024-memory-r4-control",
+    "b1024-memory-r4-local",
+    "b1024-memory-r4-global",
+    "b1024-intermittent-r4-control",
+    "b1024-intermittent-r4-local",
+    "b1024-intermittent-r4-global",
+    "b1024-memory-r5-control",
+    "b1024-memory-r5-global",
+    "b1024-memory-r5-local",
+    "b1024-intermittent-r5-control",
+    "b1024-intermittent-r5-global",
+    "b1024-intermittent-r5-local",
+    "b1024-compute-r5-control",
+    "b1024-compute-r5-global",
+    "b1024-compute-r5-local"
+  ],
+  "existing_completed_evidence": [
+    {
+      "case_id": "b16-compute-r1-control",
+      "status": "PASS",
+      "completion_sha256": "5df93c016d180ae145a6b83d6ddc6d97b87f69682aef1c422155c33122a968e3",
+      "validation_sha256": "de7bd99d10860266e203e472cdf888c9e94ceff2fcc5a9bf6fe51e86bd9a5296",
+      "design_sha256": "896c38cac2b1240daa1dd77f5b9f7df4adb3e2524c19fc6b23f608075c1006fc",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r1-global",
+      "status": "PASS",
+      "completion_sha256": "eb6c5e37e95ca3064840b9b6be22f3393a8f2cede77bc70f4356ca0f13e82f40",
+      "validation_sha256": "8f50b22dbce5fb1edcadfe62aa1bc7b70276553bf16314ff92256e4253e06865",
+      "design_sha256": "d3d9031db7c49c829c453741405394354d80d9649834a4f62108239feb356b5e",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r1-local",
+      "status": "PASS",
+      "completion_sha256": "c47441f0430791c838ee12b4126d6ba0f97766f2609d074f075832705534a7f3",
+      "validation_sha256": "a83e07de12f79783c0622ff6938e9a7ccec750fa49fc469f4f77343292ec9a1e",
+      "design_sha256": "215f32e5b9327be20059637a15927f10139038714da444a0398d8524f70141d3",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r1-control",
+      "status": "PASS",
+      "completion_sha256": "4e62d6000dc01bcd27c2e58c362a9ed61145e6bfa8a89e49d8517f0532483abf",
+      "validation_sha256": "c7f0549874ab163a538402021607fc74c2fdd5710209b195fe59b345337d58be",
+      "design_sha256": "fbdfb2ae1a369b81df5f351df536e24bca34b3282f13d304eda866db3d915e44",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r1-global",
+      "status": "PASS",
+      "completion_sha256": "f45bb47b5fa68b3090646cc1ebf65ea9b5e1ecda55e21715b9df5d208f9f1141",
+      "validation_sha256": "a0d559c0c93197916c2894fcbe18c49a83cc57e65128e96aa594b55d31be0469",
+      "design_sha256": "6bf99e551a7eb4357752efeccbac62700aaf09ed87de20f601039510dfde0197",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r1-local",
+      "status": "PASS",
+      "completion_sha256": "05209b0883daea38146592233b6fdc77555b1044c92a392af9ad36390f0bd79e",
+      "validation_sha256": "0f847951512f0de12b1ba7acb6c321c7f648c28f960f63b2dec19f50ab2fcf83",
+      "design_sha256": "37b1bd3cc2eb43c2d2efd77712f7521014417f8c4d59b9f4430bd393a9fa8e07",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r1-control",
+      "status": "PASS",
+      "completion_sha256": "b4e0afec1dbf4da919d5c6ac2fedbd366f4ce85b162ecf3437adf4247ee15cc1",
+      "validation_sha256": "50f922bf5825b0db4d07e05af13a9378cb38f70a6104dc4f5371ed43c8b67a6f",
+      "design_sha256": "45864a6f14d8cbac0a2d7649ab990dd919305e76fb41eb59843f0d89dab9f368",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r1-global",
+      "status": "PASS",
+      "completion_sha256": "86b99122e93714224f7cbe42fb800b13956821891e3f6190a49c101d07895976",
+      "validation_sha256": "eabbef7eb3358448e7b5e6486e44a0ebc64278546e38a4233b32b6ac929fd318",
+      "design_sha256": "55233ea1c9906fee952d163f0351c66f4fd7dbac9ee2b6154c3b642f9ab6a8a1",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r1-local",
+      "status": "PASS",
+      "completion_sha256": "b889348d2134ecf032e68d4861570cc7d48cfe2f1289ba5fae33e4280576a06a",
+      "validation_sha256": "59f18ed508705ca5b4ec71635bf6a1280aa4492ce5c349905d051cd7563c64d5",
+      "design_sha256": "ff85154257006a28376849ba94e8209d3a2641fc3583d7bdef5dbe3d8b6cf31c",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r2-control",
+      "status": "PASS",
+      "completion_sha256": "dd19b97d76afd99b755e9691d39ec080f747bb1b65718fd9a6cab4656a338921",
+      "validation_sha256": "4b67102bec33cc94333029486a16856788e391a041f50cf9ec138203e6b5aeb2",
+      "design_sha256": "2da0bff34ca7aaa5db3a39d803236cee526d279a83ae700085c4f4affe0d6082",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r2-local",
+      "status": "PASS",
+      "completion_sha256": "d9693a0a6bcddd45492c4bf8f12b42aef795d565876265370ffd4bc21236eaf5",
+      "validation_sha256": "2436596b4eae0c69721c40d0cecf9cf164cea7723f7473a332524565a3001307",
+      "design_sha256": "a43ef33b259728576ac7a4864fc76772fd4055f18902b408de2cf8051cdf665e",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r2-global",
+      "status": "PASS",
+      "completion_sha256": "89b34af4c208bcca6707d3e6e6f02470cc358be3542aaf0b5ac0ba2bfbee3667",
+      "validation_sha256": "800e95fd7f1a0a4b5b621ff1fd2870274cf41e5f5c33b8d2c46affa3ba847f4e",
+      "design_sha256": "ff39120d2bec2764a66eebc76bc6bc85b30b0f00138f20f7a4b5cfa7d3046ac3",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r2-control",
+      "status": "PASS",
+      "completion_sha256": "5b3f391964613013844b244eeb5f3073b67a86e7c297a87c4731c5698507a876",
+      "validation_sha256": "5ac21e95d770341845655cfc5de2d785dfcb6010e0304cf800e95defe1eaca04",
+      "design_sha256": "3a09292f2ae2a11da168282113851dee3bc251c7d6750f55e0f0a6ac8f2eeb0b",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r2-local",
+      "status": "PASS",
+      "completion_sha256": "941dbd8aa0a5f4403bb1aa5d06ba6a71ab8f149a63e7c86eb20af2764e3b0f39",
+      "validation_sha256": "14e46658e7e95fc2b58216797930e4fffb71b17030472e008739f5981fec1214",
+      "design_sha256": "d2935a931df6e0208ee121e9ade64a6092af2dcea05becf355c7caa38276ddbe",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r2-global",
+      "status": "PASS",
+      "completion_sha256": "79d858cf742c95d2b02448cc18cb3b8774da3f3d5cb0f74ceb9c3e7b30499ab8",
+      "validation_sha256": "bd0567536a805fbb9bb4a1abba67d98e89d4c528e91f4470b2b0857105f4cf35",
+      "design_sha256": "b1f85ff696fab64c447355bbb5c780fc461b87c056a4a4e1aa497abaa0095788",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r2-control",
+      "status": "PASS",
+      "completion_sha256": "367321d69fe3aed78b2bb1028d33ff32d5b320ec4d32752a3c4d48b18a44a8bf",
+      "validation_sha256": "985067c294a1400f5ecfccf56dbfc767cc4cad99c399107fd31b8184b0262933",
+      "design_sha256": "e465fb0c512a77f92612af39fcb3c9a5e600542aa96a8507e4f35c2f39936b3e",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r2-local",
+      "status": "PASS",
+      "completion_sha256": "9cb478a5dfcca21a04e4723b4c37efa94e313f81eba297202b1b8a60d60bb3d5",
+      "validation_sha256": "5920ddeeb49b5a90d3a334273cd7e400804a1d65ca2424c25b62e2212c061b96",
+      "design_sha256": "1761693b57ae029d07c7ca2c1f0b2dfad425333204d0fdc157134603c44862df",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r2-global",
+      "status": "PASS",
+      "completion_sha256": "216b67f6eebc8340ee41e188b7dbc68a67ce52e4a5fd202fe5bfb56050f11e74",
+      "validation_sha256": "8f3529322264bfb30cd1964f183076bcce70b29b17dca7311f413b93421c04cd",
+      "design_sha256": "18308cc10e7a12663c320b1dcca0fe188e4b660cbe0eabd8456b5915cd64b950",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r3-control",
+      "status": "PASS",
+      "completion_sha256": "71c2fdac0790d56a82ac30b44163b1b2b15cd765949da7ed48b521059527322f",
+      "validation_sha256": "a617fce6713c5a1d0e4d6eee150032247401b84b039356c64170127cdf1475bf",
+      "design_sha256": "4faaaf8171dbc7311e1f319f55adc1d1d1c9b27846b9c0608f9971a6404a9ed5",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r3-global",
+      "status": "PASS",
+      "completion_sha256": "ad8ee7d603782ef2fc41d301b94c60f7332a7ddc1a961e609397a1cfba966714",
+      "validation_sha256": "0638b6a205e140d44052998c48c2212fe8ecc4417865c31513295e5f28a5cfbc",
+      "design_sha256": "869ed1d35ec2fc6b569242484fc06e0a07d265d493d6a7784bc68e78995f7edd",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r3-local",
+      "status": "PASS",
+      "completion_sha256": "3969690fa76458fab98c28975880d2bf382185d0a24610c88eccf25489749565",
+      "validation_sha256": "a7a1639618788a6ffd3997d5efedbbc10325f9da8752df360342b528b953c0de",
+      "design_sha256": "796f6d73730e33b8da65509045c1c0c832b17eecb2eaa88e731aaeba46765248",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r3-control",
+      "status": "PASS",
+      "completion_sha256": "4a772532bc56601696b20364ad978600ed92d0e47385e856f1f2858b377dc802",
+      "validation_sha256": "aea8fb1b9c3a4b256ab9517e29c271ad1054931cbb10d7d9be765e7cc71825f3",
+      "design_sha256": "74dba4248518da840050e5eba23f72f194e627582148b4ad68e05a25c7397cdb",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r3-global",
+      "status": "PASS",
+      "completion_sha256": "31a58ef4db3fb5591aa850096251cd5d768574d158a52c8c4271a9407f1fe91a",
+      "validation_sha256": "5c57c68961bfe9bfa00a97061c83ba0178467b2294ef4d241a17e39914c09add",
+      "design_sha256": "98956d8e3825bef4f132247a895e738fbf0bf263aeadf747130e3066af85645e",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r3-local",
+      "status": "PASS",
+      "completion_sha256": "a4ec61c7cf80e4ca7f12b8812940dc5e6c4aeb7e467ba7d375f70521d192c6c0",
+      "validation_sha256": "164c1072ae5208b71017d02866a9d6ca447436600b22e96c400f875dd6c5bb3c",
+      "design_sha256": "75edf2b35a6082443e497dadbd609844afa01295242af0072feb0e7a11f59809",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r3-control",
+      "status": "PASS",
+      "completion_sha256": "0a67fdf93930682fabb0680ee7bd39c0b203c5c65604c2493f92b5fac4400f4f",
+      "validation_sha256": "0362fc2bcad1ec3069027321aaa168c80dcbd613da545b7d61232c685b1be33b",
+      "design_sha256": "8baf98c8606386b8646a43d3412a1d76ef0639ecc8fea427120daa513b61707b",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r3-global",
+      "status": "PASS",
+      "completion_sha256": "1174170121f8c1ab91654e7c91eae19b5778082f52cd7c4ad58c75ac801a2c4c",
+      "validation_sha256": "69c360214b5c458597f58ec6ba4b0f1b042990e68b0d56f1d33188a454d0fa5f",
+      "design_sha256": "b9ae697f210c6c213b7b5eac76a39a750f690e44daf66f64feb1d937b3cb08a7",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r3-local",
+      "status": "PASS",
+      "completion_sha256": "63ce035f62abfd343ee97a22b24918960057bed2e39eebf9a4657c0c051ec45f",
+      "validation_sha256": "e7aecb1a202dfd5ba238c0b46db9f8fe84e1eedccf7611024b9f83d0a6ca7862",
+      "design_sha256": "ff0ce2da2ff6670eba416eba2881afa535e4a3c1f875a2ef26d55cf40d5d3939",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r4-control",
+      "status": "PASS",
+      "completion_sha256": "7ab71e9e1b5e58ed0d2f1cdd2bdd75064e4b40aa313e96226406b53761865505",
+      "validation_sha256": "af08718accb39c83a4b2067d4e57f2ef8ee8bb9d1868c144e6ce8bb305727bde",
+      "design_sha256": "56482ac02429afb3b1acfc4ad879de74875ee6e4bc7619833c05f0e748b4a6f8",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r4-local",
+      "status": "PASS",
+      "completion_sha256": "5df467bad76c640b3aa300664affcd0cf9db1fa47d574e85c0d0f5795ea20f2e",
+      "validation_sha256": "94764a545212a060202b75ed6a1cd41d12c801717fd62e6681c37d1d52ad45d6",
+      "design_sha256": "95f22a0b9d4a56e790982aca94d820ec53f4e5ebf500bbc9cfd0ba49b51e5b50",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r4-global",
+      "status": "PASS",
+      "completion_sha256": "85b7b2053f95f0f8523f567a390e8395b09c6ca5880c73373facb5e9323a0062",
+      "validation_sha256": "9372743b5b12e525b5c5c11dccaf0405802806b543f14d6c9f902b9b5f6066f0",
+      "design_sha256": "19b081ba8246b32a52d4ca05b57750f4b5b4262264b045e72671e69255efbf2b",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r4-control",
+      "status": "PASS",
+      "completion_sha256": "c146c3d33bf84160452ac9dea3c2968f0f60cdd91615c52832552d53efcadbe5",
+      "validation_sha256": "5b7abea09b8786267346f286571183c1dcbca55e25865cfea60d4522142568c7",
+      "design_sha256": "9f3027b8906904aeaa31564eead04e931946594a4fb9fbcdbe9a898a712308c8",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r4-local",
+      "status": "PASS",
+      "completion_sha256": "c0db0e399fb50f5f2d0810fbfe195a5c6c63b5e5df63da3b5a9c117f1d129f70",
+      "validation_sha256": "72589e6bab0cf0914a4df1f6f0ee55232bba67e734aff9cef1876cbcf704b9e2",
+      "design_sha256": "e3ded7584e77caf0a679ac6365e20c5f830fc020200ebd071ab98e9cb8bb9d48",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r4-global",
+      "status": "PASS",
+      "completion_sha256": "68ac6535c43107ebad0835369c0afe6078661d1496c2c2660bc2ca64bfeffbf2",
+      "validation_sha256": "c1dec6acad8f3dfbeb41ca5276d28b2ede686d0677deede24949fcb9e0be3df8",
+      "design_sha256": "2aaa36b2a8236692d1c082f10eca561832013ea6d50674fce75d9a2e3bbf31c5",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r4-control",
+      "status": "PASS",
+      "completion_sha256": "1ed0bd3059d851f89f00ce59e8d6bc36f29aa370ac99f1137c6dd377c6807d06",
+      "validation_sha256": "cb9058052695851c53f793ebe4f61464107bbae7c7248283c0baf45d2f424dce",
+      "design_sha256": "68cd8d336b65d440a1b4be9eef069a11474bd6d97e3b92f84d76a58de7c6b424",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r4-local",
+      "status": "PASS",
+      "completion_sha256": "35be77f79ac2b4d79f9527a133352983a357948d5b2b9e0cb40e973fc64c77c4",
+      "validation_sha256": "35d16f3e1e435f9cb8bc681521a12716eab42f4bd280c49d5ba9ed066337be39",
+      "design_sha256": "a5ba24e9447026b532b97e024df90562896cf804f26b0c8c435bbe49547d4585",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r4-global",
+      "status": "PASS",
+      "completion_sha256": "83fc6783b50ef76ae59d3defa444a6622388650ebefae06e8d097049ad43e7b4",
+      "validation_sha256": "6586237a0c94fd1d0580e1896625b5a12ed89e1e388f210f7479410e7bcf6364",
+      "design_sha256": "2d1f4b70923a4289d42212f6658e82535de36f196e2bdec54ed0b85a8d540acc",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r5-control",
+      "status": "PASS",
+      "completion_sha256": "446f04cad64f1c0f5982867af4142ac02c9fb8a0ab3e34c33f74bcc43aa13b34",
+      "validation_sha256": "b7badfabf7b7d3b37c302e496c66340f2efd98a60ce2f4e98dcffd6c8defe118",
+      "design_sha256": "39d56583ba3244414c43bccf263651cc3af20b652247cdbb240dacd933c96a26",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r5-global",
+      "status": "PASS",
+      "completion_sha256": "0b258eaf9906051335df8bcf1609b466ad7f9bd5e3fc228e77fd445c6ff65d82",
+      "validation_sha256": "7a44aa97e6ba18c237ba519f52c843d39b94c8f22d4b20096ce4c22a3d256608",
+      "design_sha256": "c3b26ee88e74ced3121cda7061fabcaab60c8ce5f20b0b97061142d9f81c1b15",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-memory-r5-local",
+      "status": "PASS",
+      "completion_sha256": "3d55dc48df4fec6e5163b6af965aec06a4d7b5adf08d6bc51da2a62ec0854027",
+      "validation_sha256": "9abde56e00cca7c30384b1b64a6fffd9eb49a781a43271cee9816a67ab40ba0e",
+      "design_sha256": "78bc5fb28dfc142cf683e4302b072c83dfa771f7e48078762c7f1d824bbc5edc",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r5-control",
+      "status": "PASS",
+      "completion_sha256": "7ca0a2708af2764935d19ce8c973e2dbc09a5d4d36cadbb610c51fcdbb8a398f",
+      "validation_sha256": "a322274cedbdce2f9a62ee6bddfc8a981dea312ee38b2372fd27f185a89654f5",
+      "design_sha256": "79ea646178f84fda8ffa1aa2e67adc02a0cc4252114f3cb932c1fbff1f62e234",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r5-global",
+      "status": "PASS",
+      "completion_sha256": "cca6ccea8aa432af6c22c8358f0870472e57f7e57ef33f6bcd3c52106d7181b4",
+      "validation_sha256": "9896e17f4bce470567af36c8c01c6a0aea9e95b7d28db8cc6857215834353662",
+      "design_sha256": "0347c982d33c10f18f626081584cd76cbf8935c27d38e479ada445969fff0756",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-intermittent-r5-local",
+      "status": "PASS",
+      "completion_sha256": "91f7af191c7c5ab04a703d9a6556a8e5da2d44aaa72d9c419481b0cf6844bcae",
+      "validation_sha256": "851220824008438d7af588534f5934ae88ba8ddea3bd918d7e95cb87ea17be0e",
+      "design_sha256": "e94f61583221f73355258508f519632a403759b56828d4050c34e5e5fa7c41b3",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r5-control",
+      "status": "PASS",
+      "completion_sha256": "59d7255b002dcabddbb008008f3d2fbc4066ca1ae269d71c25792a4fcf35d810",
+      "validation_sha256": "3a165b71bafb7f3697bb2ebf0b1f19f83aa8cbbe8126d90991000f0d99dc54dc",
+      "design_sha256": "d477a75394f648c9f5fdd35f3e55a793f4bc3f35187f3ae06c4b7539eca48b1d",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r5-global",
+      "status": "PASS",
+      "completion_sha256": "99d5354139e9ad483643ef9fbe1e05e6e9017a64e40279b1ccc487a2308cc5ba",
+      "validation_sha256": "5aa7687d7758a5d0b7f3db9b34177faf6e98e2ff6bed0a61c4240a1d79e45499",
+      "design_sha256": "64373e0b27267e37c8b2dc8639bd042c2adac690c511eaac161a2821144fae3e",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b16-compute-r5-local",
+      "status": "PASS",
+      "completion_sha256": "3641bfb1e73cb12e2f1fcf0f9bda1a5459e60746d36ad85f041bcaf8515cc947",
+      "validation_sha256": "e4f3d64070684372eb792f60706c45146f155165d6a96028274d8e947d8e4fa8",
+      "design_sha256": "c9d97155bb29c46fbae95ebc1ebdc8c8c56a01b8bc174234f96eaa44a78f1bb7",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r1-control",
+      "status": "PASS",
+      "completion_sha256": "0fa621d18d7a4f241aa2d4a81797e677be0576a9954ff8def38e403072e9e7b1",
+      "validation_sha256": "e5a7737a7cbb323be537817b7bc1521b33511723383921ddb1b48079aa28e965",
+      "design_sha256": "b5243a12257e0a4a62ad7640b461178c062afdd0cb085ccbe14c553527090b98",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r1-global",
+      "status": "PASS",
+      "completion_sha256": "b0c5e7cf9e9b95277f1930f76cfea3f74195df6bb41a696112406108e31adae3",
+      "validation_sha256": "29916bdec12ab7ce68870abd47cd91742523674b5849dc5ae777f2cd201f1479",
+      "design_sha256": "2a4e8daacfab00bc2f859b60aacbd6c27e189be5694da3767adbb361c231f74e",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r1-local",
+      "status": "PASS",
+      "completion_sha256": "133a5a9a298a7efa2e2befad7083c7cebf7521c73913169ded3db087fbb03f14",
+      "validation_sha256": "88c850b0c10c399ca625e1d6fb9cfe9872c99de0a3ce0074cb9a241f34ac33df",
+      "design_sha256": "5e92b73525fa4169862440e6110cb920f78a142254fabb237f256f02006f4e63",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r1-control",
+      "status": "PASS",
+      "completion_sha256": "89a37298b4aaa1c925024e319ecf9aa7f741a698d3ffd3786c5d1f403745dbed",
+      "validation_sha256": "aa6ba7d7801407b1e0f1a93b74505a2be1e6110167c690d59b6a1aafe39f1526",
+      "design_sha256": "efc4cc7dcd09e74a14da8215433d5f008d61e55d0f46f8649b622140d2b58484",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r1-global",
+      "status": "PASS",
+      "completion_sha256": "4d0ce7b893a4b86dfdc0a54848bb1db4d66720072b42d38a342bba5e65accb87",
+      "validation_sha256": "bbaa3df1f9ead21384084ae8908649ca89445c4cca3e977b833b7c039d7d8448",
+      "design_sha256": "0a0ff26f722cf0e265adb364b3bfc5d6b482fb8d8168e89436fbea8ce04d4e67",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r1-local",
+      "status": "PASS",
+      "completion_sha256": "7ca365fab50538916cbf9967fd337fcb3e4a363c78c81b104badb6476a9e809a",
+      "validation_sha256": "15d735cd4e0b48485ef4c46ce3679bff4de765908fce2f205723a27aaf039a22",
+      "design_sha256": "e7e4bd207a6ef7ca002138e738c858fcba744e7085b71a3f037974598367ad13",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r1-control",
+      "status": "PASS",
+      "completion_sha256": "59037c9ae5c7388bcc8e190d426bf4c05de90ea3585b8b77cb119b1ce58a1e5f",
+      "validation_sha256": "74d061df321ef41b0737bc588aefc875435d5c5a72dea33749f25b0610362079",
+      "design_sha256": "981878dbfd61054fbf579ef6d618996eafc58ff553190599cc90dc0b836d64c4",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r1-global",
+      "status": "PASS",
+      "completion_sha256": "3571c0a85373682410626cf2b743eb92c36ab3cdc91594f1f4b3ea075856f54c",
+      "validation_sha256": "aa21f69736b2a8ba7aaa613f3f693d8fe970a0e7ceae558b8d965b26e3cc10de",
+      "design_sha256": "e9f76afcb192bf71b70272300faf1e0a60ca1f7c04e63520ab16b3187e38620d",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r1-local",
+      "status": "PASS",
+      "completion_sha256": "c62d01ed716b5ad936d3f3ec187e838474b4414e95b3cf6a9abd2d3a66fa2826",
+      "validation_sha256": "19a1dc15e818adc03fc97341e9666d64245fbf245daf0a27cf043951970f49f1",
+      "design_sha256": "14d28c2e6fb9889f18572a706746228ce2c882e9a3937370856aa822fcaf7d53",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r2-control",
+      "status": "PASS",
+      "completion_sha256": "36647e11b9fb8fb67e3f49f31d791c544b5d3123612384b721dc158da4251f30",
+      "validation_sha256": "ff409d12b0871376bd1ca3e558e9f31c7cf9b829486458956329ef5deeedadf3",
+      "design_sha256": "f2e7bf49b2dbe0e1a8c6557281c5b88934ded8855ba291f58e3b79b3b1551ea5",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r2-local",
+      "status": "PASS",
+      "completion_sha256": "8007701e84cc76d25308d7f822dfe9bc4b16e87eb322decd80c599d24c31c2a0",
+      "validation_sha256": "e40f417e7e4a509d023082c8095d4bc125be36b1448c1bbb361807cece116b08",
+      "design_sha256": "cd580c3acdd72276c8ca9f70aad411cf35719a0bb937074eb2e12be8ef59df3c",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r2-global",
+      "status": "PASS",
+      "completion_sha256": "e47d7108d01847813e1dfbad05b39db4bf255efde234d6a1989bed819e8f8816",
+      "validation_sha256": "99a189cf4fffb48be75165691279ea00294ab63c11618b58ca020b47f915b85e",
+      "design_sha256": "3f59b839d81791d912999f6aa2093b80a3e7cb259c33a925adc9b2f4637dad1b",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r2-control",
+      "status": "PASS",
+      "completion_sha256": "222903c3b95f4c72a093cc336cc7e9a4cefef9ef79bc45727bfb465963097850",
+      "validation_sha256": "40b5fa4d0d349d88d60b42fe332291539bfd29684f2f465f69d9457b25cb4d5e",
+      "design_sha256": "adcbc9def38fd145a7f71424db0ec5a8b81f73d45c157db259dd0eaf5a7535d1",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r2-local",
+      "status": "PASS",
+      "completion_sha256": "fdd30c35b3185fe07bf7b945adc525355cb4d5510b972a0cb1b59c14be9391b6",
+      "validation_sha256": "e1e0c0648e9f401a9e30cea08d91e3940f8f6f5f748ef25253bf64e0ed295fc1",
+      "design_sha256": "9e2ef2605c5654d4af0a70efdc1b1ac037529b5f674d662d9ede7b17e0a7504d",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r2-global",
+      "status": "PASS",
+      "completion_sha256": "d1c120226f4864e008d0c0746f803cf55d79bdf358b0a69deb6b26595407cc47",
+      "validation_sha256": "a2714842db12b123b35aad7f20c13dda40fa86072bfccf209fce0e33ad07b783",
+      "design_sha256": "2f7ad283356d5f3ce54f1d6f762659204fa90f36b652a8962dfe53eee2ad3f19",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r2-control",
+      "status": "PASS",
+      "completion_sha256": "ea23407531199e01362ca1d6e3be293c25d83e83ce8cb0e8367b3c3691692209",
+      "validation_sha256": "478127c6090b808c772cd80ec0ab76a15983dd418a8113a0a00f1339a7bcf03c",
+      "design_sha256": "380a29810c76b4eef79484ba2828bf58bf5654e31ed5e8bd3ac5961ff8d529a2",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r2-local",
+      "status": "PASS",
+      "completion_sha256": "bac8a92083e12c73fff1640063d0f68630d5b490a979dce33a05a913a82fcdab",
+      "validation_sha256": "6c1adb4f380906d9a6b7958de42c3ee814d2743b420f6b19f9260308adc854b6",
+      "design_sha256": "21ec245e06b215e2021e13bec87a19e462d1a391eaed88eb8139c4ea6617b097",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r2-global",
+      "status": "PASS",
+      "completion_sha256": "6899ed6522389cd04999f6c2682e2dca71ddac3689fc651ef863fbb41ea85aeb",
+      "validation_sha256": "e4d19d14de29db04ec9464f67731a4238b12b114a7e283db4f218fba056cf364",
+      "design_sha256": "9901bda99865dde06a90970ff7e1bdeaee257ac96b6ce873f33d6c36e2492465",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r3-control",
+      "status": "PASS",
+      "completion_sha256": "b528abd9ab844b75c2d22912cb51a93a7172038bf8725571a03b13740338fab4",
+      "validation_sha256": "c179a7dbf941357dc95d6babfef03eea1d9b985affa07a48bd18033cdedba402",
+      "design_sha256": "b8fe6f99acfc8a4623d3f743df029a00bb17164c6f3fc5901414fc1929440b69",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r3-global",
+      "status": "PASS",
+      "completion_sha256": "5649d31e41e83c42a286438d12f00e007b0d5b3600fb25685eea7ac6c7a90589",
+      "validation_sha256": "486a11a62b78347f358b90bc1213bf959c21ba5df5c6a5ac3a5bcf3e66a2878b",
+      "design_sha256": "fc60c6331a14bd62896dc167bc478037092c9f8bbb7a318de49ed88f4ddcd989",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r3-local",
+      "status": "PASS",
+      "completion_sha256": "096701350ae3faeb2207b250d3b08851061e34cb8ed43817cfc4f32d374c25bc",
+      "validation_sha256": "d44b05e4aac49eb5e88e588421fe134d4ec70a26166addd813e552941fe2659a",
+      "design_sha256": "dbd20a77b5be28c5aacc62ec8f98da2026751119fa8d27e8cca958d7615cc071",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r3-control",
+      "status": "PASS",
+      "completion_sha256": "38925949bc5adaeaac14891676bf90ec736cc4bffb5564f97445bdb2f33e3e74",
+      "validation_sha256": "919b1e89399025c4b87ef1f6141e27907cd36b1a7cf0e99d7c9707956101ee7a",
+      "design_sha256": "f6f9f5e7c0331048ef48d9ab104d99d80770cc019de7abe29da54173674eca74",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r3-global",
+      "status": "PASS",
+      "completion_sha256": "71d1f0b014dc883ad2460e061135994ab0445d020373f8f3e044a0d26df557dc",
+      "validation_sha256": "f26d91d36f733b48a2622273b054bc1850b90eb0454b928bab3767db8cd3a84c",
+      "design_sha256": "0feb05fddcee03caaa94b0f610a5a8882097db29e2e622d7763d26f229978969",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r3-local",
+      "status": "PASS",
+      "completion_sha256": "817e7c3641ada67f980a32801c574581e410ee575ce2dcfade92d1fcad96fc76",
+      "validation_sha256": "790c82e1614a8d95a6b192ebdc6b9614818ac5f7f5475ccde2961125f028f91b",
+      "design_sha256": "5dffa2a3e5d4d5e0866a4d71ceac108294b6df5d1a8eefa81c7df70303c34943",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r3-control",
+      "status": "PASS",
+      "completion_sha256": "00deff60a3c84b73cf0679dfd0a8ee0adb35fd484fe26607483da099093183a6",
+      "validation_sha256": "434d29a63c64fc7a6bbaf0e511fd2b2e0ec29b170b43f06425fd1f0ab04f81d4",
+      "design_sha256": "afbd2629aca3bc5a025e300277563ee003c1c7f046ecf175fed798eb408978b6",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r3-global",
+      "status": "PASS",
+      "completion_sha256": "f4a3e3c011284df5e2e3e423afbd93c5d9c85f0e78fae2033bde474cc3f0886b",
+      "validation_sha256": "8a7c0971a5446ec1a541247f93436899a1895452350d80733519cd8197fa88fd",
+      "design_sha256": "8bfe73ca53214e3145a6b33cc9b4c225b3080e756b9bf26fedccd711111e9ec0",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r3-local",
+      "status": "PASS",
+      "completion_sha256": "74c4a64c658790bef9cc1ea08e93098a9ba4e6d5696d585fdc141e17ab97419a",
+      "validation_sha256": "14e1e2524f9ff6e353aab34a847dc6a34dfc989af7f42051d929b5a9ba7382be",
+      "design_sha256": "9fd808db9633709bdc8505b4a790ae4d5036072b45b28c514294236f397c7434",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r4-control",
+      "status": "PASS",
+      "completion_sha256": "b8a83d7a381e680f9671af51f91704186ed2d2406ea9c2db2dc66a1ac6e3752e",
+      "validation_sha256": "f871cd85165f047251cd6c12479f36c5c6a60e411db0ca979e585cd0321d7dc2",
+      "design_sha256": "051a9bf2c45400bd5fa44708234e5bb65466f428f134f4263d4984285d740231",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r4-local",
+      "status": "PASS",
+      "completion_sha256": "dc6d8bf6896c6d14a358b44a0a6796de7b2b1271906ed6777338705760b486b2",
+      "validation_sha256": "d9605b4473d4ebc914627a1041786a1974856a4a4fd9ab7b711c3883dede6a13",
+      "design_sha256": "41bba79b3823790cdcd25217d6c1c3004946fd0cb13bb1edb8ad968fbe241dc3",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r4-global",
+      "status": "PASS",
+      "completion_sha256": "df1fce333cdf35f65e9f1a2de0e034d10f84b7d250e16177a5fa3faaf9b0a28b",
+      "validation_sha256": "7dda37c444b4df23af9c4d51da711d4f435c091170ff4bce4910c5163b7474b6",
+      "design_sha256": "64e408b1ed0e8c2bc95f7e4f8129b3e8198d9e748f327313e9f88cdb709fdf37",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r4-control",
+      "status": "PASS",
+      "completion_sha256": "3c3ee734a1f7ceaad588d70c0821634c605d50d3e664eef3adb9ffb0c5409ec0",
+      "validation_sha256": "5a5ca27cd5bab3b34b0b35dec3184037e2b24841881908efed36026a9c5a6e14",
+      "design_sha256": "969d7c2cd752049aa587085a15a6dfd1c97680a45a2d695f0f9e8fa67e524d23",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r4-local",
+      "status": "PASS",
+      "completion_sha256": "396b4f6697f17f374e26124fdd98e166dcd57e467b50684b42053fa4537dc963",
+      "validation_sha256": "a5967cc640180fb83bf53387e8cd5de3fa10cb468e7aadea44f82f438f084570",
+      "design_sha256": "7dd821f2290bf4f7e88cd7649f54b6a5d56d50da61b41de2ba77b62314e51ad5",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r4-global",
+      "status": "PASS",
+      "completion_sha256": "fa6156c9a53b17a074e298d8cb3f8af2963208f326cebfa2a0692177ce0a4f9f",
+      "validation_sha256": "bdc8ec7d0fa50fe52b8fad38685ddcf01410f9809db43d6a64722ae23eb1bc00",
+      "design_sha256": "d330f20e62f832805cedfe3ab2c200109dacf727e3d2a0c01ada37f7b67cabb5",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r4-control",
+      "status": "PASS",
+      "completion_sha256": "8faf45efec9c5abc29bb19ab9cf0f22a480c34fb7cbf7921b588fb6efd5575b5",
+      "validation_sha256": "31e273cadc7b3f6460c5d47dfbb869fe81e1eceecc1756d622ce057d3c26b4be",
+      "design_sha256": "49006761ee72fcd26bcf39675848586e228038de4ed3b2f5eec7b2cba38d552f",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r4-local",
+      "status": "PASS",
+      "completion_sha256": "9bf7dd3a296912fdca8553b843b11fff457c3d38e07da176fba734f895f462b8",
+      "validation_sha256": "2cdfe293f973f95c6245cbcffe44035915d28912adfec70d63d933e2b1e929c8",
+      "design_sha256": "a2b268e6f67265a9dd33ac0796ca8cd927394498771ce8804064fc48f4ead76f",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r4-global",
+      "status": "PASS",
+      "completion_sha256": "a12ec70a0887a7f763a99c6424f4f92f464f8dfd78cc85a5647bf2285b9d8b8b",
+      "validation_sha256": "df4b1f6f555a7a05211a27bee1c0944393627d791fe5e6bb94c780cbd6759645",
+      "design_sha256": "b61a00ebeb0335996ca8e4961327c12a78202a65874553110dcca38b02963cb9",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r5-control",
+      "status": "PASS",
+      "completion_sha256": "c1722ba35e16ed2a7e3670c97a9a563894d0d256a3923ccdbc330e2edeacaf8e",
+      "validation_sha256": "cf52aacc41dade3d40a828f9870bb73ed9bbe05eaa43bca2b6865f9c31a0f9ff",
+      "design_sha256": "1046c4e09b7d86b669a1ff6488dc6b912106151cbe8164ed5631981eaa205deb",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r5-global",
+      "status": "PASS",
+      "completion_sha256": "46f57c388473b7bf6c991c1501f4f24f3b4385d8886769cd6adb2d18384528e5",
+      "validation_sha256": "476383ee9da1e35d1ccd46afa846f2533e34cff395a8eb820e4cbd790d472836",
+      "design_sha256": "d1ad51215fb367590f7b469134c57692fef353d59c95d543898e40befc8261b9",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-memory-r5-local",
+      "status": "PASS",
+      "completion_sha256": "567c9c8c9b510a805fa1e2e319845cacb77f47708d8e282f521c69fbc7826914",
+      "validation_sha256": "c5cb82fe3d05f87f1c56bc8271905bcc640dcb7a8984b5c4855bffeea38122c0",
+      "design_sha256": "a2376e77db2060e0daed4ac525044ae8b43f7fa1717cf81c7ca9ed1760b40abb",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r5-control",
+      "status": "PASS",
+      "completion_sha256": "bff0bada1272bc9c40791ab98b2908f9ffbf4f60fae0f42a82a3c3546b986b31",
+      "validation_sha256": "9c4231ef815950edc3c40b2fd0fb4ed0ebee4bed419fcf24a9cdb8f4c5d4437c",
+      "design_sha256": "5ce6aad310cc1dafa98943f18cc4896d324ecfb2690236e7fb10d84e51f05699",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r5-global",
+      "status": "PASS",
+      "completion_sha256": "e3c6d9c2de574802b5d835fdc647356ed5b714c3feda12584585d5dd9121c0a9",
+      "validation_sha256": "1b6a34d015cb492fd7e235d9b5e9101a59e9b6efbd6deef8e421763493b42bb7",
+      "design_sha256": "a561b11a8f87877d5bf117fbe6178b49e9a0c60b8f44883ee54570c01301ed6b",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-intermittent-r5-local",
+      "status": "PASS",
+      "completion_sha256": "d3060a86d07f0a6cee2cda27cfd52b76d537596463c39a45f322b899e9c84e8c",
+      "validation_sha256": "0cccc8f875a6e810302a45fe174a37ad83bb2c7c1b4e57422a833d7fd0cfcbd2",
+      "design_sha256": "3eff1b09f7a6468e2b19235d67bc1b5761ca966eba61f9015c6d607027709540",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r5-control",
+      "status": "PASS",
+      "completion_sha256": "acd19473699f3fa7bd4a0ad3966bae9f5f31b315d29409a4ff8953e17c090c0e",
+      "validation_sha256": "4656afa07f920773566ac57954d8a39d8ed0e5e11d49f9c58331f2e95103c0e6",
+      "design_sha256": "eba6d69e837ea30c64d11218d7db190ad8d51f022091553ec00fee76d01b86b0",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r5-global",
+      "status": "PASS",
+      "completion_sha256": "2d74fe507f1e4e9f25c6d095055792c34dfefee5d86292321cb910635d65878c",
+      "validation_sha256": "7f832ea27cf3c71f8fae7e2bfcb13ba906fb61433158b9d4aa95bd542090494a",
+      "design_sha256": "14b6c24670177cb3aa7d63508a1d54fc2221db4b15230f1792386d8e24891d77",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b256-compute-r5-local",
+      "status": "PASS",
+      "completion_sha256": "1859192f827c4ef624fa57e369c09f425a9fac60827d4e7962d71aef73a697ac",
+      "validation_sha256": "0013897df751f6c63da597992a1b0515a3b0796c36d1e719b650beb9c7d137a7",
+      "design_sha256": "ff269d4a820ac3c073efed23b2784cc6c65ef77a9031e109d3578e23dc453177",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-compute-r1-control",
+      "status": "PASS",
+      "completion_sha256": "408e52dd42798960dc0b7b794b57e5283154741da1481ef08a0578a486592c81",
+      "validation_sha256": "b8119ea260d45a0bb592e1a526df092c63ea901083ef5f525df2254f79193fb5",
+      "design_sha256": "da6ae5570c910356d21d8351efe46dec15fd965be46576b523045e30d97d7966",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-compute-r1-global",
+      "status": "PASS",
+      "completion_sha256": "72e82880248b21b5f9d37b4c97a41fa81cfa41bd7cafa7426b40cf293ac0a9b0",
+      "validation_sha256": "1dd37e1ab5f90fb7779df1b53dfa8a6cd97ea696352de80ac69a351ee7a81a2d",
+      "design_sha256": "b33271c730a534473b82f9ce408a2fc75994c16fe1a339f4ed849ea7372147b8",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-compute-r1-local",
+      "status": "PASS",
+      "completion_sha256": "ad5c37ae00f6f6a3ed36d089516bdaefe7186cd81b3198f345bad39180041394",
+      "validation_sha256": "de790c175a8c408e3b92f3adcb02d38a38590f84d195dc495298285339d79cb6",
+      "design_sha256": "bf482fce9653fb1aefb44d2f7e2ac984bd7ad48a21a30ef3f6ddc5518d3cae88",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-memory-r1-control",
+      "status": "PASS",
+      "completion_sha256": "ea7997ac206b7c23bd2a3f67815d8ad3ebc7d2ad2fce211af99658298ff90c24",
+      "validation_sha256": "6f6d3df5dfc04eff3aa8d791bb534bd0ab006a46e5674bb725e39b8e3ff362c3",
+      "design_sha256": "136b6a6ab112082c16e916e6c70348a71d24acd699dbb1f6b8d6b6647fb1d517",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-memory-r1-global",
+      "status": "PASS",
+      "completion_sha256": "66d3457d11e7152db47892010a66484cf64811093653336d49799f8f5efb0ce3",
+      "validation_sha256": "3ef48730b62b152929d746e29937d9504b0d60e638096c2e3b2a236f056e683e",
+      "design_sha256": "6c6a8276a32e89f4f748a8c5df0558d0824641d8765a4afd76d369bf154668f3",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-memory-r1-local",
+      "status": "PASS",
+      "completion_sha256": "f44e13276103291a9e85902f3858398d181c09d453f027612139b5152adfaf1f",
+      "validation_sha256": "a379f897e1f2addf0293f82728b5cac84c8289351dd8062bb46d7c680fa87e4b",
+      "design_sha256": "4d55958628da855ff3b65ee4351d45e58c222b3c56c24e9d03737cb66cdc44f4",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-intermittent-r1-control",
+      "status": "PASS",
+      "completion_sha256": "af1a5e2ab0a36c73b1fee8be5a1a72987fc727bd0c5cb9ef9fb7017f180fa339",
+      "validation_sha256": "9d9fe1937100fd472155796d71098e522fa000cb1ccf0e43f371c057d383c57a",
+      "design_sha256": "60102280b259b73a01def69fe3aa4278ed563a929a541770cf734e641a09f093",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-intermittent-r1-global",
+      "status": "PASS",
+      "completion_sha256": "e8afe7c14fb10bcb8cff08eee1f1c4abd2c61234f246d4782acde7b34ca2466f",
+      "validation_sha256": "b65d19f53e5d43dfa3add7668e66070a8524096fc65a6863a8df04c878f41b7d",
+      "design_sha256": "ca7b10fbdd386e024a9264b8315e02366e1ea3c593be983c967f8e5d68be3c13",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-intermittent-r1-local",
+      "status": "PASS",
+      "completion_sha256": "244e4583e51325d48483b1878463d4778ea42ef999281d2d65ae6a2fdf40a9b2",
+      "validation_sha256": "6ba257d4d611f1f4bb0d551306f034536aee776d88fbaaee1b448e43ab10567b",
+      "design_sha256": "658b8989b355ef83f9c22d76f51f6b363ee315468fc382c262176e21c8d10b56",
+      "missing_codes": []
+    },
+    {
+      "case_id": "b1024-memory-r2-control",
+      "status": "NOT_COVERED",
+      "completion_sha256": "6c6ec3e204e7db423b8e2590ff9890649be2799abdf3920bad6e7625ee27d9bc",
+      "validation_sha256": "e5feff765ddae0b99fa623ca31987c43cc8bc1dacd99942353e557081a6a4e59",
+      "design_sha256": "b53183f2911b43dc1809550d4c0bbe19f7caa481eb90e1a46af376748b9eebf7",
+      "missing_codes": [
+        "V2_SLOW_PREFLIGHT_ENTERED_FINAL_FAST_POLL_WINDOW",
+        "V2_SLOW_RESOURCE_QUERY_OVERLAPS_FAST_DISPATCH_WINDOW"
+      ]
+    }
+  ],
+  "original_host_guard": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/host-guard-e4formal-01",
+  "calibration_batch": "e4-calibration-02",
+  "pre_wsl_start_floor_bytes": 4831838208,
+  "inside_case_start_floor_bytes": 4294967296,
+  "allowed_scene_missing_codes": [
+    "V2_SLOW_PREFLIGHT_ENTERED_FINAL_FAST_POLL_WINDOW",
+    "V2_SLOW_RESOURCE_QUERY_OVERLAPS_FAST_DISPATCH_WINDOW",
+    "V2_BOUNDED_REQUEST_OUTSIDE_20MS_COVERAGE",
+    "TRANSFER_COMPLETED_AFTER_FIXED_OBSERVATION_WINDOW",
+    "A_REQUESTS_INCOMPLETE_AT_FIXED_WINDOW"
+  ],
+  "rules": [
+    "Never rerun or modify any attempted case or its existing progress row.",
+    "Keep original design, frozen scripts, case order, argv, seeds, resources, timing and denominator.",
+    "A control NOT_COVERED leaves its global/local dependents UNEXECUTED with INVALID_REFERENCE, then continues other original cells.",
+    "A noncontrol scene-only NOT_COVERED remains recorded and does not stop unrelated cells.",
+    "Any execution, resource, identity, numerical, protocol, cleanup, unknown status or unclassified missing-evidence failure stops.",
+    "No retry, replacement sampling, parameter changes, monitor restart, forced WSL shutdown or GPU parallelism."
+  ]
+}

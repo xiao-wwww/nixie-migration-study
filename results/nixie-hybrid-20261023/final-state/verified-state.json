@@ -1,0 +1,22 @@
+{
+  "timestamp_ns": 1792736738003745710,
+  "monotonic_ns": 240656662935145,
+  "daemon_pid": 368139,
+  "daemon_exe_sha256": "ae099ed0e4bf8882e7671745ffd2605912c66a27be8cd947366296068d287474",
+  "experiment_environment": {
+    "NIXIE_HYBRID_MAX_ACTIVE": null,
+    "NIXIE_HYBRID_TEST_FAIL_SYNC": null,
+    "NIXIE_RESIDENCY_BUDGET_MIB": null,
+    "NIXIE_RESEARCH_SCHEDULER": null,
+    "NIXIE_DIAGNOSTIC_EVICTION": null,
+    "NIXIE_EVENT_TRACE": null,
+    "LD_LIBRARY_PATH": "/usr/lib/wsl/lib"
+  },
+  "registered_processes": [],
+  "shared_memory_name_valid": true,
+  "resources": {
+    "mem_available_bytes": 6915555328,
+    "swap_free_bytes": 2146160640,
+    "gpu_free_bytes": 6043992064
+  }
+}

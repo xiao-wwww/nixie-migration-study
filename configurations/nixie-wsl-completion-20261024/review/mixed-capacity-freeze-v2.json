@@ -1,0 +1,28 @@
+{
+  "schema": "mixed-capacity-freeze-v2",
+  "observed_utc": "2026-10-23T19:22:49.2025153Z",
+  "cpu_tests": {
+    "count": 9,
+    "status": "PASS",
+    "gpu_execution": false
+  },
+  "files": [
+    {
+      "name": "run_mixed_capacity.py",
+      "sha256": "98bc385b8c73615d65e1034dfed61996939931547675b07acad764b13736972f",
+      "bytes": 16737
+    },
+    {
+      "name": "validate_mixed_capacity.py",
+      "sha256": "63ad6e9fcc3076e6f70562f4cca9c11b306d54ff8cc9b52c11972a54cdea9f27",
+      "bytes": 15950
+    },
+    {
+      "name": "test_mixed_capacity.py",
+      "sha256": "dba1a7ea3be5cca1dd3bc6b1092ee1a028a222c81742b98bddf0d8ea32d13121",
+      "bytes": 4652
+    }
+  ],
+  "previous_receipt": "mixed-capacity-freeze.json",
+  "revision": "Set batch priority only from stage 2 after first layer CUDA completion; require both foreground and this job priority confirmations before stage 4 first optimizer step. train1 still launches only after train0 first-step hold."
+}

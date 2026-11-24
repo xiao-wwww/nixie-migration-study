@@ -1,0 +1,1678 @@
+{
+  "schema": "native-admission-conservatism-audit-v1",
+  "solo": [
+    {
+      "run_id": "20261024-030526-451966-native-solo-screening-w8192-s41-n1",
+      "width": 8192,
+      "seed": 41,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 1982857216,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286250653664251,
+        "wall_ns": 1792782331994476629,
+        "pid": 680860,
+        "job": "train0",
+        "kind": "train",
+        "seed": 41,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1213088256,
+        "reserved_bytes": 1832910848,
+        "peak_allocated_bytes": 1749991936,
+        "peak_reserved_bytes": 1832910848
+      },
+      "final_peak_reserved_bytes": 1832910848,
+      "final_peak_allocated_bytes": 1749991936,
+      "inactive_reserved_upper_bound_bytes": 619822592,
+      "estimated_non_allocator_peak_delta_bytes": 149946368,
+      "post_first_step_sample_count": 8,
+      "post_first_step_physical_increment_min_bytes": 1961885696,
+      "post_first_step_physical_increment_max_bytes": 1982857216,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030526-451966-native-solo-screening-w8192-s41-n1/metadata.json",
+          "bytes": 4056,
+          "sha256": "9000e1cfa090fd30c1ceb979b7a42efea3ff45b0f420783207841f7a534daa61"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030526-451966-native-solo-screening-w8192-s41-n1/results.json",
+          "bytes": 6291,
+          "sha256": "52cf4f9d0892978893d4f7abe33c8f3fa266d49b0b9a54615621239e3363b95b"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030526-451966-native-solo-screening-w8192-s41-n1/train0.log",
+          "bytes": 33600,
+          "sha256": "262e6d09bf64f167d7ddb3e6527d53ea5cbd7704649bf83c318ce2b34855db41"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030526-451966-native-solo-screening-w8192-s41-n1/samples.jsonl",
+          "bytes": 168931,
+          "sha256": "72c6bd7e4d99b9fea326cf7e015c84f3c48f8a9def10882df0ab821555bf9fc0"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031231-631321-solo-w8192-s42-n1",
+      "width": 8192,
+      "seed": 42,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 1975517184,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286675739659354,
+        "wall_ns": 1792782757080471742,
+        "pid": 686582,
+        "job": "train0",
+        "kind": "train",
+        "seed": 42,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1213088256,
+        "reserved_bytes": 1832910848,
+        "peak_allocated_bytes": 1749991936,
+        "peak_reserved_bytes": 1832910848
+      },
+      "final_peak_reserved_bytes": 1832910848,
+      "final_peak_allocated_bytes": 1749991936,
+      "inactive_reserved_upper_bound_bytes": 619822592,
+      "estimated_non_allocator_peak_delta_bytes": 142606336,
+      "post_first_step_sample_count": 7,
+      "post_first_step_physical_increment_min_bytes": 1967128576,
+      "post_first_step_physical_increment_max_bytes": 1975517184,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031231-631321-solo-w8192-s42-n1/metadata.json",
+          "bytes": 4039,
+          "sha256": "a311aa0aa4418cb76b7dc4b78f736dac2dca263eab6b411b989f06cc4012a71f"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031231-631321-solo-w8192-s42-n1/results.json",
+          "bytes": 6291,
+          "sha256": "894ffc869b669fddb139f5fb758a6c7f236a74eecf67c2e643b0e72543ff39f6"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031231-631321-solo-w8192-s42-n1/train0.log",
+          "bytes": 33599,
+          "sha256": "36f357deaa1851601cbc8ffd1d14334b22d70c95a8b5378b8f6768fc377ec08b"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031231-631321-solo-w8192-s42-n1/samples.jsonl",
+          "bytes": 168307,
+          "sha256": "97ebfbf99631e83351f898b61dea73b598207017ac9d2c39213001e25f7e5541"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031244-991894-solo-w8192-s43-n1",
+      "width": 8192,
+      "seed": 43,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 1993342976,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286687012476786,
+        "wall_ns": 1792782768353289235,
+        "pid": 688942,
+        "job": "train0",
+        "kind": "train",
+        "seed": 43,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1213088256,
+        "reserved_bytes": 1832910848,
+        "peak_allocated_bytes": 1749991936,
+        "peak_reserved_bytes": 1832910848
+      },
+      "final_peak_reserved_bytes": 1832910848,
+      "final_peak_allocated_bytes": 1749991936,
+      "inactive_reserved_upper_bound_bytes": 619822592,
+      "estimated_non_allocator_peak_delta_bytes": 160432128,
+      "post_first_step_sample_count": 8,
+      "post_first_step_physical_increment_min_bytes": 1993342976,
+      "post_first_step_physical_increment_max_bytes": 1993342976,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031244-991894-solo-w8192-s43-n1/metadata.json",
+          "bytes": 4039,
+          "sha256": "388d151d95d9242eaa38ebe4cee520ad202b4ea031f65d471a65bc9e3075b2a1"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031244-991894-solo-w8192-s43-n1/results.json",
+          "bytes": 4968,
+          "sha256": "910ab850b12584fc51f1612a339dcaa637260d5f00b3d2c012dbe471e9f74c13"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031244-991894-solo-w8192-s43-n1/train0.log",
+          "bytes": 33607,
+          "sha256": "aea31cfaeaa5cac18bd5944a6d423e1159fb47e6ffd2026fadbd356566055271"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031244-991894-solo-w8192-s43-n1/samples.jsonl",
+          "bytes": 121338,
+          "sha256": "096d6798606cf52c9d0feb1fec17fdffc331b7aab7a35237d95677d2ff42526d"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031254-994800-solo-w8192-s44-n1",
+      "width": 8192,
+      "seed": 44,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 1973420032,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286697091736428,
+        "wall_ns": 1792782778432548826,
+        "pid": 690668,
+        "job": "train0",
+        "kind": "train",
+        "seed": 44,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1213088256,
+        "reserved_bytes": 1832910848,
+        "peak_allocated_bytes": 1749991936,
+        "peak_reserved_bytes": 1832910848
+      },
+      "final_peak_reserved_bytes": 1832910848,
+      "final_peak_allocated_bytes": 1749991936,
+      "inactive_reserved_upper_bound_bytes": 619822592,
+      "estimated_non_allocator_peak_delta_bytes": 140509184,
+      "post_first_step_sample_count": 7,
+      "post_first_step_physical_increment_min_bytes": 1973420032,
+      "post_first_step_physical_increment_max_bytes": 1973420032,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031254-994800-solo-w8192-s44-n1/metadata.json",
+          "bytes": 4039,
+          "sha256": "d927cd947b9046a50d4811b1c896dc4b8c90ca61382aef9c0d3d11c0a933aaa5"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031254-994800-solo-w8192-s44-n1/results.json",
+          "bytes": 4972,
+          "sha256": "5a8b01e277b5054424daa0b3b62b3a8bdf56688a8b5f4e04c4d94d977f96e112"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031254-994800-solo-w8192-s44-n1/train0.log",
+          "bytes": 33604,
+          "sha256": "c25db5aba120a944a6e46bf1e3731be64e29a4433546d5fef62b2e003d550633"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031254-994800-solo-w8192-s44-n1/samples.jsonl",
+          "bytes": 121441,
+          "sha256": "d2fe11b9a72fb1ce5a6a858e9b1089b90309e49ecd54cb56080b29bc28c2c7ca"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031304-949544-solo-w8192-s45-n1",
+      "width": 8192,
+      "seed": 45,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2013265920,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286707194637769,
+        "wall_ns": 1792782788535450137,
+        "pid": 692388,
+        "job": "train0",
+        "kind": "train",
+        "seed": 45,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1213088256,
+        "reserved_bytes": 1832910848,
+        "peak_allocated_bytes": 1749991936,
+        "peak_reserved_bytes": 1832910848
+      },
+      "final_peak_reserved_bytes": 1832910848,
+      "final_peak_allocated_bytes": 1749991936,
+      "inactive_reserved_upper_bound_bytes": 619822592,
+      "estimated_non_allocator_peak_delta_bytes": 180355072,
+      "post_first_step_sample_count": 7,
+      "post_first_step_physical_increment_min_bytes": 2013265920,
+      "post_first_step_physical_increment_max_bytes": 2013265920,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031304-949544-solo-w8192-s45-n1/metadata.json",
+          "bytes": 4039,
+          "sha256": "dee8ede06d7c6243622eb290770e2e013ad6fa8632d9b019dd9ab02fc75418b0"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031304-949544-solo-w8192-s45-n1/results.json",
+          "bytes": 4971,
+          "sha256": "022804d342fc4c9d3cc837252c688ec92d3d63857fa15f50226d7dee08ee03ee"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031304-949544-solo-w8192-s45-n1/train0.log",
+          "bytes": 33597,
+          "sha256": "ba6f89827aa17c42e45051cd15f1e9d33f8d9465567d07a15f619a9fa086678e"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031304-949544-solo-w8192-s45-n1/samples.jsonl",
+          "bytes": 126678,
+          "sha256": "18149cb3d8af2b5f5cee0433eed734927ebf8c2a55c12d9eea5b2d9b3164e053"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031315-118777-solo-w8192-s46-n1",
+      "width": 8192,
+      "seed": 46,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 1993342976,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286717310867995,
+        "wall_ns": 1792782798651680453,
+        "pid": 694301,
+        "job": "train0",
+        "kind": "train",
+        "seed": 46,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1213088256,
+        "reserved_bytes": 1832910848,
+        "peak_allocated_bytes": 1749991936,
+        "peak_reserved_bytes": 1832910848
+      },
+      "final_peak_reserved_bytes": 1832910848,
+      "final_peak_allocated_bytes": 1749991936,
+      "inactive_reserved_upper_bound_bytes": 619822592,
+      "estimated_non_allocator_peak_delta_bytes": 160432128,
+      "post_first_step_sample_count": 7,
+      "post_first_step_physical_increment_min_bytes": 1993342976,
+      "post_first_step_physical_increment_max_bytes": 1993342976,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031315-118777-solo-w8192-s46-n1/metadata.json",
+          "bytes": 4039,
+          "sha256": "f6d0bb1fa7f531b5b7b77b2c383c1bb90fed1b6fd2e8c15eef56cb04281be755"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031315-118777-solo-w8192-s46-n1/results.json",
+          "bytes": 4971,
+          "sha256": "51ff1bb71743410d808988b60497b9dd032742fb4998b068c285c74de4380aab"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031315-118777-solo-w8192-s46-n1/train0.log",
+          "bytes": 33601,
+          "sha256": "a1b8840cd0724392782f86bc7f3472602aaf129d44a0804e35226a08e496e678"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031315-118777-solo-w8192-s46-n1/samples.jsonl",
+          "bytes": 126701,
+          "sha256": "494439724b141b88a06a3a20e7ff7461e963b9929c2bdf2877023b18b99c95f4"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031524-180476-solo-w10240-s41-n1",
+      "width": 10240,
+      "seed": 41,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2920284160,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286846585432812,
+        "wall_ns": 1792782927926245340,
+        "pid": 716397,
+        "job": "train0",
+        "kind": "train",
+        "seed": 41,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1843151360,
+        "reserved_bytes": 2778726400,
+        "peak_allocated_bytes": 2682053120,
+        "peak_reserved_bytes": 2778726400
+      },
+      "final_peak_reserved_bytes": 2778726400,
+      "final_peak_allocated_bytes": 2682053120,
+      "inactive_reserved_upper_bound_bytes": 935575040,
+      "estimated_non_allocator_peak_delta_bytes": 141557760,
+      "post_first_step_sample_count": 11,
+      "post_first_step_physical_increment_min_bytes": 2920284160,
+      "post_first_step_physical_increment_max_bytes": 2920284160,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031524-180476-solo-w10240-s41-n1/metadata.json",
+          "bytes": 4042,
+          "sha256": "a684ee4e48ade5e8e5f55544e93379151340d2741564ae8ad70fafa6e85f5b20"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031524-180476-solo-w10240-s41-n1/results.json",
+          "bytes": 5965,
+          "sha256": "65d569e82394d31a4dc0f231e95763e7db0fd3e07aede2c72b0c31ddeef9b499"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031524-180476-solo-w10240-s41-n1/train0.log",
+          "bytes": 33598,
+          "sha256": "c3df97f6d2968c609bd826808fbe3832bec9938f7dff34544424735ce1c2ee58"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031524-180476-solo-w10240-s41-n1/samples.jsonl",
+          "bytes": 158843,
+          "sha256": "fa121c882d806647a9313fe8fab5e0fc667d69654630a9f8373ef2c0242de902"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031537-241531-solo-w10240-s42-n1",
+      "width": 10240,
+      "seed": 42,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2920284160,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286859664234051,
+        "wall_ns": 1792782941005046479,
+        "pid": 718611,
+        "job": "train0",
+        "kind": "train",
+        "seed": 42,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1843151360,
+        "reserved_bytes": 2778726400,
+        "peak_allocated_bytes": 2682053120,
+        "peak_reserved_bytes": 2778726400
+      },
+      "final_peak_reserved_bytes": 2778726400,
+      "final_peak_allocated_bytes": 2682053120,
+      "inactive_reserved_upper_bound_bytes": 935575040,
+      "estimated_non_allocator_peak_delta_bytes": 141557760,
+      "post_first_step_sample_count": 11,
+      "post_first_step_physical_increment_min_bytes": 2920284160,
+      "post_first_step_physical_increment_max_bytes": 2920284160,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031537-241531-solo-w10240-s42-n1/metadata.json",
+          "bytes": 4042,
+          "sha256": "76e90695ac40306a248a3fb02245add746030f687145ea1eeeb39c5f986762f0"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031537-241531-solo-w10240-s42-n1/results.json",
+          "bytes": 5961,
+          "sha256": "de8c4999773067d9485ae21c08b4e0907a6972b76f10d080ea19fca43f5692d8"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031537-241531-solo-w10240-s42-n1/train0.log",
+          "bytes": 33604,
+          "sha256": "759b43a344507d241ad1dea95caa0adb0f73540fca8865379c43da4e6a4b165c"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031537-241531-solo-w10240-s42-n1/samples.jsonl",
+          "bytes": 158882,
+          "sha256": "87cf73ed22f9d6b72296a4e37c40d25966aa830c10dbbdbc3d50b4c3c5a596ec"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031549-916194-solo-w10240-s43-n1",
+      "width": 10240,
+      "seed": 43,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2942304256,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286872308335213,
+        "wall_ns": 1792782953649147681,
+        "pid": 720822,
+        "job": "train0",
+        "kind": "train",
+        "seed": 43,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1843151360,
+        "reserved_bytes": 2778726400,
+        "peak_allocated_bytes": 2682053120,
+        "peak_reserved_bytes": 2778726400
+      },
+      "final_peak_reserved_bytes": 2778726400,
+      "final_peak_allocated_bytes": 2682053120,
+      "inactive_reserved_upper_bound_bytes": 935575040,
+      "estimated_non_allocator_peak_delta_bytes": 163577856,
+      "post_first_step_sample_count": 11,
+      "post_first_step_physical_increment_min_bytes": 2932867072,
+      "post_first_step_physical_increment_max_bytes": 2939158528,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031549-916194-solo-w10240-s43-n1/metadata.json",
+          "bytes": 4042,
+          "sha256": "b46c9617c398c5c5d9c6db85ac432f41b72eefba68ed4e127f8e09eb64333a62"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031549-916194-solo-w10240-s43-n1/results.json",
+          "bytes": 5957,
+          "sha256": "48d5a70eb96adad70cae0845c16bac0ed607599f9e82d7fff77312f4e9363e64"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031549-916194-solo-w10240-s43-n1/train0.log",
+          "bytes": 33606,
+          "sha256": "b51a7592c1386b7a51e5fe03455bf353892d378f7db970f9f053b17574aba82f"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031549-916194-solo-w10240-s43-n1/samples.jsonl",
+          "bytes": 158883,
+          "sha256": "151f2f03e6338fa54a89309b0d2c6c875fb425a12642dd8eae5c36350c865edd"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031602-633513-solo-w10240-s44-n1",
+      "width": 10240,
+      "seed": 44,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2939158528,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286885145964784,
+        "wall_ns": 1792782966486777162,
+        "pid": 723043,
+        "job": "train0",
+        "kind": "train",
+        "seed": 44,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1843151360,
+        "reserved_bytes": 2778726400,
+        "peak_allocated_bytes": 2682053120,
+        "peak_reserved_bytes": 2778726400
+      },
+      "final_peak_reserved_bytes": 2778726400,
+      "final_peak_allocated_bytes": 2682053120,
+      "inactive_reserved_upper_bound_bytes": 935575040,
+      "estimated_non_allocator_peak_delta_bytes": 160432128,
+      "post_first_step_sample_count": 11,
+      "post_first_step_physical_increment_min_bytes": 2939158528,
+      "post_first_step_physical_increment_max_bytes": 2939158528,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031602-633513-solo-w10240-s44-n1/metadata.json",
+          "bytes": 4042,
+          "sha256": "6f43a0e7e21571f68ba515bce3478ccf25284938a2ca3cf7b918195d014604e0"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031602-633513-solo-w10240-s44-n1/results.json",
+          "bytes": 5963,
+          "sha256": "fa0659a222fa26cb21887bfdf88733116ca04406542ecf41752924644cf7a585"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031602-633513-solo-w10240-s44-n1/train0.log",
+          "bytes": 33612,
+          "sha256": "1ca38912439b19e0fa32d8961fd5a398fb28b2795de09ed55766dce19a4640fd"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031602-633513-solo-w10240-s44-n1/samples.jsonl",
+          "bytes": 158876,
+          "sha256": "53a1016e145ed1f593f63b54a11bb887c01e84bdcb23d825fce7255c91d6247c"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031615-316135-solo-w10240-s45-n1",
+      "width": 10240,
+      "seed": 45,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2941255680,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286897792111543,
+        "wall_ns": 1792782979132923992,
+        "pid": 725266,
+        "job": "train0",
+        "kind": "train",
+        "seed": 45,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1843151360,
+        "reserved_bytes": 2778726400,
+        "peak_allocated_bytes": 2682053120,
+        "peak_reserved_bytes": 2778726400
+      },
+      "final_peak_reserved_bytes": 2778726400,
+      "final_peak_allocated_bytes": 2682053120,
+      "inactive_reserved_upper_bound_bytes": 935575040,
+      "estimated_non_allocator_peak_delta_bytes": 162529280,
+      "post_first_step_sample_count": 11,
+      "post_first_step_physical_increment_min_bytes": 2941255680,
+      "post_first_step_physical_increment_max_bytes": 2941255680,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031615-316135-solo-w10240-s45-n1/metadata.json",
+          "bytes": 4042,
+          "sha256": "1b362f33ddb4ae7654f3eff3dcbcb5925111fbe83a4f404299f77ba2a8d34ab3"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031615-316135-solo-w10240-s45-n1/results.json",
+          "bytes": 5964,
+          "sha256": "bad9253616e76de8c9211c66eb1f8e6a7e9e54115b246d546c574f470547d761"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031615-316135-solo-w10240-s45-n1/train0.log",
+          "bytes": 33597,
+          "sha256": "963c53ff7263ba4612d21370a3f1f4ecfdf8d83206a9f753cc69ec5e8ec6189c"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031615-316135-solo-w10240-s45-n1/samples.jsonl",
+          "bytes": 158892,
+          "sha256": "39040b48478da080ba2a6addd59ddfd124f7ee90c6251d4a61efa210f8df65eb"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031627-508306-solo-w10240-s46-n1",
+      "width": 10240,
+      "seed": 46,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 2959081472,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286909932298357,
+        "wall_ns": 1792782991273110826,
+        "pid": 727485,
+        "job": "train0",
+        "kind": "train",
+        "seed": 46,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 1843151360,
+        "reserved_bytes": 2778726400,
+        "peak_allocated_bytes": 2682053120,
+        "peak_reserved_bytes": 2778726400
+      },
+      "final_peak_reserved_bytes": 2778726400,
+      "final_peak_allocated_bytes": 2682053120,
+      "inactive_reserved_upper_bound_bytes": 935575040,
+      "estimated_non_allocator_peak_delta_bytes": 180355072,
+      "post_first_step_sample_count": 11,
+      "post_first_step_physical_increment_min_bytes": 2955935744,
+      "post_first_step_physical_increment_max_bytes": 2959081472,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031627-508306-solo-w10240-s46-n1/metadata.json",
+          "bytes": 4042,
+          "sha256": "154895cffab020b0b4a6e6a79c7f6e6f5432daeccd38c5235e2cef911a5eedeb"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031627-508306-solo-w10240-s46-n1/results.json",
+          "bytes": 5962,
+          "sha256": "a43d198422ee794bd5f9e182b1b606388b263b0e894129fd97a81e0762314b22"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031627-508306-solo-w10240-s46-n1/train0.log",
+          "bytes": 33603,
+          "sha256": "1916b3f34d186eb22289b6cbf6fecf12f4e003571727873c91673475a4ea41fe"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031627-508306-solo-w10240-s46-n1/samples.jsonl",
+          "bytes": 164284,
+          "sha256": "3bb2df2f41360831649c53837bb6caaa35ddc1ca7d206f59a8e9e693233e2e57"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031756-169630-solo-w12288-s41-n1",
+      "width": 12288,
+      "seed": 41,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 4105175040,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 286999280827672,
+        "wall_ns": 1792783080621640151,
+        "pid": 742937,
+        "job": "train0",
+        "kind": "train",
+        "seed": 41,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 2607432192,
+        "reserved_bytes": 3944742912,
+        "peak_allocated_bytes": 3815440896,
+        "peak_reserved_bytes": 3944742912
+      },
+      "final_peak_reserved_bytes": 3944742912,
+      "final_peak_allocated_bytes": 3815440896,
+      "inactive_reserved_upper_bound_bytes": 1337310720,
+      "estimated_non_allocator_peak_delta_bytes": 160432128,
+      "post_first_step_sample_count": 15,
+      "post_first_step_physical_increment_min_bytes": 4105175040,
+      "post_first_step_physical_increment_max_bytes": 4105175040,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031756-169630-solo-w12288-s41-n1/metadata.json",
+          "bytes": 4043,
+          "sha256": "ced65d5282ab45aec6a8dd9ecc4cb0519ec81bf70053d2b62a4d0b8cf38e562c"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031756-169630-solo-w12288-s41-n1/results.json",
+          "bytes": 6950,
+          "sha256": "ea2ffeca0c288efc61d1b06deec01e40f30b722c5af7bdeea0657c293fa2afef"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031756-169630-solo-w12288-s41-n1/train0.log",
+          "bytes": 33599,
+          "sha256": "07808f43cc04c2fb89cfdc20b149710aaad8289573319d5fb28784559ac93bc6"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031756-169630-solo-w12288-s41-n1/samples.jsonl",
+          "bytes": 201503,
+          "sha256": "7c3ae16dbbc3c067728339131ae2aed815ce140ba0e95b94fda56973bff13dee"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031812-018884-solo-w12288-s42-n1",
+      "width": 12288,
+      "seed": 42,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 4102029312,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 287015227048052,
+        "wall_ns": 1792783096567860430,
+        "pid": 745743,
+        "job": "train0",
+        "kind": "train",
+        "seed": 42,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 2607432192,
+        "reserved_bytes": 3944742912,
+        "peak_allocated_bytes": 3815440896,
+        "peak_reserved_bytes": 3944742912
+      },
+      "final_peak_reserved_bytes": 3944742912,
+      "final_peak_allocated_bytes": 3815440896,
+      "inactive_reserved_upper_bound_bytes": 1337310720,
+      "estimated_non_allocator_peak_delta_bytes": 157286400,
+      "post_first_step_sample_count": 15,
+      "post_first_step_physical_increment_min_bytes": 4088397824,
+      "post_first_step_physical_increment_max_bytes": 4102029312,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031812-018884-solo-w12288-s42-n1/metadata.json",
+          "bytes": 4043,
+          "sha256": "5386613b071636b9a06d4f905e4ce6081cba0c84976cb6a1a91ef01efb7358fb"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031812-018884-solo-w12288-s42-n1/results.json",
+          "bytes": 6955,
+          "sha256": "ccbac9ec1f6b5ffc59de13ede53abfebdf73761e71c0b9529ed08dbea8337420"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031812-018884-solo-w12288-s42-n1/train0.log",
+          "bytes": 33600,
+          "sha256": "a8e7598c827c8a8fdd6750e1a22e1a45747c0fbcfebf51f73a5c7d2d55d863ac"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031812-018884-solo-w12288-s42-n1/samples.jsonl",
+          "bytes": 201509,
+          "sha256": "ad270b2b889d4d36fd5e19952c205afc2d67ff975bc9133729ba53ab0cb391d5"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031827-820138-solo-w12288-s43-n1",
+      "width": 12288,
+      "seed": 43,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 4125097984,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 287030852271721,
+        "wall_ns": 1792783112193084229,
+        "pid": 748534,
+        "job": "train0",
+        "kind": "train",
+        "seed": 43,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 2607432192,
+        "reserved_bytes": 3944742912,
+        "peak_allocated_bytes": 3815440896,
+        "peak_reserved_bytes": 3944742912
+      },
+      "final_peak_reserved_bytes": 3944742912,
+      "final_peak_allocated_bytes": 3815440896,
+      "inactive_reserved_upper_bound_bytes": 1337310720,
+      "estimated_non_allocator_peak_delta_bytes": 180355072,
+      "post_first_step_sample_count": 15,
+      "post_first_step_physical_increment_min_bytes": 4105175040,
+      "post_first_step_physical_increment_max_bytes": 4105175040,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031827-820138-solo-w12288-s43-n1/metadata.json",
+          "bytes": 4043,
+          "sha256": "ef3352cc359980cb733b73ddcd4065318065124a7644f9fc742a29295f9e68c3"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031827-820138-solo-w12288-s43-n1/results.json",
+          "bytes": 6957,
+          "sha256": "1d4289cc78a06de14634101c3e3ceb89e77c7e83baa1b43ef67dbeb8680a4824"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031827-820138-solo-w12288-s43-n1/train0.log",
+          "bytes": 33613,
+          "sha256": "72827b2c7f74efd3e95a82ca0b64c4d7031e5339a3761eb4b98dabb23c37f470"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031827-820138-solo-w12288-s43-n1/samples.jsonl",
+          "bytes": 196124,
+          "sha256": "5514033e2b0da757bf54642a37788d1b7332b6c74847b965cc2557d04cadd921"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031843-237201-solo-w12288-s44-n1",
+      "width": 12288,
+      "seed": 44,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 4125097984,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 287046249908380,
+        "wall_ns": 1792783127590720808,
+        "pid": 751240,
+        "job": "train0",
+        "kind": "train",
+        "seed": 44,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 2607432192,
+        "reserved_bytes": 3944742912,
+        "peak_allocated_bytes": 3815440896,
+        "peak_reserved_bytes": 3944742912
+      },
+      "final_peak_reserved_bytes": 3944742912,
+      "final_peak_allocated_bytes": 3815440896,
+      "inactive_reserved_upper_bound_bytes": 1337310720,
+      "estimated_non_allocator_peak_delta_bytes": 180355072,
+      "post_first_step_sample_count": 14,
+      "post_first_step_physical_increment_min_bytes": 4105175040,
+      "post_first_step_physical_increment_max_bytes": 4125097984,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031843-237201-solo-w12288-s44-n1/metadata.json",
+          "bytes": 4043,
+          "sha256": "5417ef501dd39814573c823cdca00e5e1009d0d96231bf5ff40dafebd6ace67d"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031843-237201-solo-w12288-s44-n1/results.json",
+          "bytes": 6957,
+          "sha256": "c6f33bc4adba034240a1951e470d8212bc53864dd71d297d69800b255d0b4c00"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031843-237201-solo-w12288-s44-n1/train0.log",
+          "bytes": 33610,
+          "sha256": "54215e0678419ec7606ef96e3d4ea932b8ae3309aeb15a6dec8e2d34c9665b7c"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031843-237201-solo-w12288-s44-n1/samples.jsonl",
+          "bytes": 201460,
+          "sha256": "213d63699d2954d3d1d5d81dc107c1d2d056d8d1d863dfd4b075d1176119e315"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031859-012368-solo-w12288-s45-n1",
+      "width": 12288,
+      "seed": 45,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 4105175040,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 287061985990181,
+        "wall_ns": 1792783143326802569,
+        "pid": 754015,
+        "job": "train0",
+        "kind": "train",
+        "seed": 45,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 2607432192,
+        "reserved_bytes": 3944742912,
+        "peak_allocated_bytes": 3815440896,
+        "peak_reserved_bytes": 3944742912
+      },
+      "final_peak_reserved_bytes": 3944742912,
+      "final_peak_allocated_bytes": 3815440896,
+      "inactive_reserved_upper_bound_bytes": 1337310720,
+      "estimated_non_allocator_peak_delta_bytes": 160432128,
+      "post_first_step_sample_count": 16,
+      "post_first_step_physical_increment_min_bytes": 4105175040,
+      "post_first_step_physical_increment_max_bytes": 4105175040,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031859-012368-solo-w12288-s45-n1/metadata.json",
+          "bytes": 4043,
+          "sha256": "71e7932881cba94544d8f3635c1b04642bb4b65c2d0e4e65950248b68a70fba1"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031859-012368-solo-w12288-s45-n1/results.json",
+          "bytes": 6952,
+          "sha256": "b03ba7c37fe6757f41047832aa81ffd0c7967edae56b7d3e1bc17062a0b843ef"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031859-012368-solo-w12288-s45-n1/train0.log",
+          "bytes": 33609,
+          "sha256": "fe42da2178f66b1880624b14506c18589a0726591a15b151e8bf13164f03c61e"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031859-012368-solo-w12288-s45-n1/samples.jsonl",
+          "bytes": 196122,
+          "sha256": "b561c985d47acaded1b9cb48a3f414e0e26066159b4b9daf2c221c57453ee968"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031914-665086-solo-w12288-s46-n1",
+      "width": 12288,
+      "seed": 46,
+      "steps": 64,
+      "physical_solo_peak_increment_bytes": 4091543552,
+      "after_first_step": {
+        "event": "allocation_stage_complete",
+        "monotonic_ns": 287077690132426,
+        "wall_ns": 1792783159030944804,
+        "pid": 756776,
+        "job": "train0",
+        "kind": "train",
+        "seed": 46,
+        "stage": 4,
+        "name": "first_training_step",
+        "allocated_bytes": 2607432192,
+        "reserved_bytes": 3944742912,
+        "peak_allocated_bytes": 3815440896,
+        "peak_reserved_bytes": 3944742912
+      },
+      "final_peak_reserved_bytes": 3944742912,
+      "final_peak_allocated_bytes": 3815440896,
+      "inactive_reserved_upper_bound_bytes": 1337310720,
+      "estimated_non_allocator_peak_delta_bytes": 146800640,
+      "post_first_step_sample_count": 15,
+      "post_first_step_physical_increment_min_bytes": 4091543552,
+      "post_first_step_physical_increment_max_bytes": 4091543552,
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031914-665086-solo-w12288-s46-n1/metadata.json",
+          "bytes": 4043,
+          "sha256": "32f664b88f7f971496b0dc00087101e8ac1f16b58344eb17f82b3020a298003d"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031914-665086-solo-w12288-s46-n1/results.json",
+          "bytes": 6957,
+          "sha256": "7f0eaeb3770d1c9e84ac9bd8d29fc629530c4bd56685187773dee99f785ef5b5"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031914-665086-solo-w12288-s46-n1/train0.log",
+          "bytes": 33614,
+          "sha256": "28fc0c9c4138a18fb17401b10ee595c22ad20cec678f6b3c157f3408398ff412"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031914-665086-solo-w12288-s46-n1/samples.jsonl",
+          "bytes": 196132,
+          "sha256": "da058183c56958269954ec6bc31c6789c7d93d0b667e24750ec31489543dadd4"
+        }
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "run_id": "20261024-031325-255709-native-concurrent-w8192-s41-n2",
+      "width": 8192,
+      "seed": 41,
+      "policy": "native-concurrent",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5557452800,
+      "static_two_solo_demand_bytes": 3965714432,
+      "static_excess_over_safe_capacity_bytes": -1591738368,
+      "first_step_holds": [
+        {
+          "job": "train0",
+          "event": {
+            "event": "first_step_ready",
+            "monotonic_ns": 286727407388869,
+            "wall_ns": 1792782808748201218,
+            "pid": 696105,
+            "job": "train0",
+            "kind": "train",
+            "seed": 41,
+            "allocated_bytes": 1213088256,
+            "reserved_bytes": 1832910848,
+            "peak_allocated_bytes": 1749991936,
+            "peak_reserved_bytes": 1832910848
+          }
+        },
+        {
+          "job": "train1",
+          "event": {
+            "event": "first_step_ready",
+            "monotonic_ns": 286730949111332,
+            "wall_ns": 1792782812289923661,
+            "pid": 696975,
+            "job": "train1",
+            "kind": "train",
+            "seed": 42,
+            "allocated_bytes": 1213088256,
+            "reserved_bytes": 1832910848,
+            "peak_allocated_bytes": 1749991936,
+            "peak_reserved_bytes": 1832910848
+          }
+        }
+      ],
+      "preflight": {
+        "admit": true,
+        "reasons": [],
+        "projected_free_gpu_bytes": 2665480192,
+        "projected_free_ram_bytes": 5469913088
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031325-255709-native-concurrent-w8192-s41-n2/metadata.json",
+          "bytes": 4082,
+          "sha256": "044750312a6dd8e7c569155c2d4d6c83c31c2b0974789282195b11d5eac9c5d3"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031325-255709-native-concurrent-w8192-s41-n2/results.json",
+          "bytes": 9324,
+          "sha256": "3ad0eab6f103c1343734c0a4f1af6bcdcb3130eec36abde29797c92a1cb6efc1"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031344-569880-native-admission-w8192-s43-n2",
+      "width": 8192,
+      "seed": 43,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5557452800,
+      "static_two_solo_demand_bytes": 3986685952,
+      "static_excess_over_safe_capacity_bytes": -1570766848,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": true,
+        "reasons": [],
+        "projected_free_gpu_bytes": 2644508672,
+        "projected_free_ram_bytes": 5470044160
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031344-569880-native-admission-w8192-s43-n2/metadata.json",
+          "bytes": 4081,
+          "sha256": "db9fee596514b744c138ece7c83d984e5724ebcaac3fcadafb10758a5e0bc86c"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031344-569880-native-admission-w8192-s43-n2/results.json",
+          "bytes": 9486,
+          "sha256": "d0ace27f21aaad73f248d28c2d488b63d3259355ada95891ce24a8152408d22f"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031404-200289-native-concurrent-w8192-s45-n2",
+      "width": 8192,
+      "seed": 45,
+      "policy": "native-concurrent",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5557452800,
+      "static_two_solo_demand_bytes": 4026531840,
+      "static_excess_over_safe_capacity_bytes": -1530920960,
+      "first_step_holds": [
+        {
+          "job": "train0",
+          "event": {
+            "event": "first_step_ready",
+            "monotonic_ns": 286766361021820,
+            "wall_ns": 1792782847701834198,
+            "pid": 702838,
+            "job": "train0",
+            "kind": "train",
+            "seed": 45,
+            "allocated_bytes": 1213088256,
+            "reserved_bytes": 1832910848,
+            "peak_allocated_bytes": 1749991936,
+            "peak_reserved_bytes": 1832910848
+          }
+        },
+        {
+          "job": "train1",
+          "event": {
+            "event": "first_step_ready",
+            "monotonic_ns": 286769982324038,
+            "wall_ns": 1792782851323136386,
+            "pid": 703705,
+            "job": "train1",
+            "kind": "train",
+            "seed": 46,
+            "allocated_bytes": 1213088256,
+            "reserved_bytes": 1832910848,
+            "peak_allocated_bytes": 1749991936,
+            "peak_reserved_bytes": 1832910848
+          }
+        }
+      ],
+      "preflight": {
+        "admit": true,
+        "reasons": [],
+        "projected_free_gpu_bytes": 2604662784,
+        "projected_free_ram_bytes": 5470527488
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031404-200289-native-concurrent-w8192-s45-n2/metadata.json",
+          "bytes": 4082,
+          "sha256": "5cfc5bdf0c5a4625dba1fcda80ff28792d6ca5cfac4fc858de13d57f49ea061e"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031404-200289-native-concurrent-w8192-s45-n2/results.json",
+          "bytes": 9156,
+          "sha256": "06abccdd8736430b846b1db35ba749d3a4fa189df0cfaef2e554c9e767c9365e"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031424-464557-native-admission-w8192-s45-n2",
+      "width": 8192,
+      "seed": 45,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5519704064,
+      "static_two_solo_demand_bytes": 4026531840,
+      "static_excess_over_safe_capacity_bytes": -1493172224,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": true,
+        "reasons": [],
+        "projected_free_gpu_bytes": 2566914048,
+        "projected_free_ram_bytes": 5461094400
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031424-464557-native-admission-w8192-s45-n2/metadata.json",
+          "bytes": 4081,
+          "sha256": "e748458b36aae42c4c4cf2d735111128bb25ce7805861c7b49a55b7bc874690d"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031424-464557-native-admission-w8192-s45-n2/results.json",
+          "bytes": 9650,
+          "sha256": "22446185617f62cf6ec0f88fc4d1331663b195bec090d6f3a47bb210a009b9fb"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031443-242537-native-concurrent-w8192-s43-n2",
+      "width": 8192,
+      "seed": 43,
+      "policy": "native-concurrent",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5553258496,
+      "static_two_solo_demand_bytes": 3986685952,
+      "static_excess_over_safe_capacity_bytes": -1566572544,
+      "first_step_holds": [
+        {
+          "job": "train0",
+          "event": {
+            "event": "first_step_ready",
+            "monotonic_ns": 286805359165948,
+            "wall_ns": 1792782886699978407,
+            "pid": 709590,
+            "job": "train0",
+            "kind": "train",
+            "seed": 43,
+            "allocated_bytes": 1213088256,
+            "reserved_bytes": 1832910848,
+            "peak_allocated_bytes": 1749991936,
+            "peak_reserved_bytes": 1832910848
+          }
+        },
+        {
+          "job": "train1",
+          "event": {
+            "event": "first_step_ready",
+            "monotonic_ns": 286808757194996,
+            "wall_ns": 1792782890098007344,
+            "pid": 710457,
+            "job": "train1",
+            "kind": "train",
+            "seed": 44,
+            "allocated_bytes": 1213088256,
+            "reserved_bytes": 1832910848,
+            "peak_allocated_bytes": 1749991936,
+            "peak_reserved_bytes": 1832910848
+          }
+        }
+      ],
+      "preflight": {
+        "admit": true,
+        "reasons": [],
+        "projected_free_gpu_bytes": 2640314368,
+        "projected_free_ram_bytes": 5453103104
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031443-242537-native-concurrent-w8192-s43-n2/metadata.json",
+          "bytes": 4082,
+          "sha256": "d2529cbb3318d373e053ad9ca8687d501833b5af78621cc33a800aa70d9da797"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031443-242537-native-concurrent-w8192-s43-n2/results.json",
+          "bytes": 9157,
+          "sha256": "0b35ac04e87f1d427374b88144de64a047ad0355a7c86a9ef0c1857dafc1bab9"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031503-978062-native-admission-w8192-s41-n2",
+      "width": 8192,
+      "seed": 41,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 3965714432,
+      "static_excess_over_safe_capacity_bytes": -1589641216,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": true,
+        "reasons": [],
+        "projected_free_gpu_bytes": 2663383040,
+        "projected_free_ram_bytes": 5467512832
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031503-978062-native-admission-w8192-s41-n2/metadata.json",
+          "bytes": 4081,
+          "sha256": "49448d3d169bbb713abb41bc0cb2cf5f0c8ede9e3a1651f651f47b9955aa6ef7"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031503-978062-native-admission-w8192-s41-n2/results.json",
+          "bytes": 9653,
+          "sha256": "5d0500a517e162412cf4637f97edd7be43c94b2c4a17dbfc87e4982b74e41cb2"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031641-319472-native-admission-w10240-s43-n2",
+      "width": 10240,
+      "seed": 43,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5536481280,
+      "static_two_solo_demand_bytes": 5884608512,
+      "static_excess_over_safe_capacity_bytes": 348127232,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": 725614592,
+        "projected_free_ram_bytes": 5469097984
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031641-319472-native-admission-w10240-s43-n2/metadata.json",
+          "bytes": 4114,
+          "sha256": "6da18d46606e5d84cdabb3406b00be726ae083f059bd4416c7a916b8a137f9c5"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031641-319472-native-admission-w10240-s43-n2/results.json",
+          "bytes": 11468,
+          "sha256": "ce595b7a50ebcca3c33c31fe0bc2b106d781587e57f3a23151c75ada44a573f2"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031706-318238-native-admission-w10240-s45-n2",
+      "width": 10240,
+      "seed": 45,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5551161344,
+      "static_two_solo_demand_bytes": 5918162944,
+      "static_excess_over_safe_capacity_bytes": 367001600,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": 706740224,
+        "projected_free_ram_bytes": 5468491776
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031706-318238-native-admission-w10240-s45-n2/metadata.json",
+          "bytes": 4114,
+          "sha256": "2e3d4f7b5cf058e959d5caf7e9d24720daa7ec478221147d512d2afcb27b7589"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031706-318238-native-admission-w10240-s45-n2/results.json",
+          "bytes": 11307,
+          "sha256": "c4025d8b933ceb6b29bc8047e3fb653934d4c78705fec59d0e6d254aa3aabc0c"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031731-016019-native-concurrent-w10240-s41-n2",
+      "width": 10240,
+      "seed": 41,
+      "policy": "native-concurrent",
+      "source_status": "NOT_RUN_SAFETY",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 5840568320,
+      "static_excess_over_safe_capacity_bytes": 285212672,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": 788529152,
+        "projected_free_ram_bytes": 5466939392
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031731-016019-native-concurrent-w10240-s41-n2/metadata.json",
+          "bytes": 4115,
+          "sha256": "837d4bbdc081098a7ee1cb2873d8ab65d2325adde35cadaa4e106de92cab9599"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031731-016019-native-concurrent-w10240-s41-n2/results.json",
+          "bytes": 254,
+          "sha256": "f1c8c0242c0b7ec78c1058ce6b167f6b4b94615f2734556e4792cdec82343204"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031731-162177-native-concurrent-w10240-s45-n2",
+      "width": 10240,
+      "seed": 45,
+      "policy": "native-concurrent",
+      "source_status": "NOT_RUN_SAFETY",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 5918162944,
+      "static_excess_over_safe_capacity_bytes": 362807296,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": 710934528,
+        "projected_free_ram_bytes": 5466951680
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031731-162177-native-concurrent-w10240-s45-n2/metadata.json",
+          "bytes": 4115,
+          "sha256": "ad9b91958cbc6bee13b7c2ee8e02555844f6945b1a6316aae2f2093a8a7c9e1c"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031731-162177-native-concurrent-w10240-s45-n2/results.json",
+          "bytes": 254,
+          "sha256": "f1c8c0242c0b7ec78c1058ce6b167f6b4b94615f2734556e4792cdec82343204"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031731-302525-native-admission-w10240-s41-n2",
+      "width": 10240,
+      "seed": 41,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 5840568320,
+      "static_excess_over_safe_capacity_bytes": 285212672,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": 788529152,
+        "projected_free_ram_bytes": 5467271168
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031731-302525-native-admission-w10240-s41-n2/metadata.json",
+          "bytes": 4114,
+          "sha256": "565635ef5beac88fb3e8f97ed2af97eda6ba5132d397d8496f1032fb41d55242"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031731-302525-native-admission-w10240-s41-n2/results.json",
+          "bytes": 11474,
+          "sha256": "b465a55303ae37bb3fb54f3ff9de52d66cd67ce5ccf515d3e5c895fd5fba26bf"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031755-997157-native-concurrent-w10240-s43-n2",
+      "width": 10240,
+      "seed": 43,
+      "policy": "native-concurrent",
+      "source_status": "NOT_RUN_SAFETY",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 5884608512,
+      "static_excess_over_safe_capacity_bytes": 329252864,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": 744488960,
+        "projected_free_ram_bytes": 5468848128
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031755-997157-native-concurrent-w10240-s43-n2/metadata.json",
+          "bytes": 4115,
+          "sha256": "bd74c9100c9ca32e67329b1452bf534024e9b9058528be84467206c48497f2f6"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031755-997157-native-concurrent-w10240-s43-n2/results.json",
+          "bytes": 254,
+          "sha256": "f1c8c0242c0b7ec78c1058ce6b167f6b4b94615f2734556e4792cdec82343204"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-031930-441264-native-admission-w12288-s43-n2",
+      "width": 12288,
+      "seed": 43,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5537529856,
+      "static_two_solo_demand_bytes": 8250195968,
+      "static_excess_over_safe_capacity_bytes": 2712666112,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": -1638924288,
+        "projected_free_ram_bytes": 5468774400
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031930-441264-native-admission-w12288-s43-n2/metadata.json",
+          "bytes": 4117,
+          "sha256": "4483a9f69e532e8bf67cd4ea346a8db2592819467db40a89bc28e865debdbde0"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-031930-441264-native-admission-w12288-s43-n2/results.json",
+          "bytes": 13950,
+          "sha256": "ae88a7026f2db13b50fd6f8a54857e5953f8624418d6c693aa91e3a98115b1ee"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-032003-504729-native-admission-w12288-s45-n2",
+      "width": 12288,
+      "seed": 45,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 8210350080,
+      "static_excess_over_safe_capacity_bytes": 2654994432,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": -1581252608,
+        "projected_free_ram_bytes": 5466353664
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032003-504729-native-admission-w12288-s45-n2/metadata.json",
+          "bytes": 4117,
+          "sha256": "9ea0128b3b1e86aca75db4faaa35fc4f865a6b880cc135fb71ed42e64d01ab15"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032003-504729-native-admission-w12288-s45-n2/results.json",
+          "bytes": 13617,
+          "sha256": "79c40ec7521df55ffb09b10239a1f61cef96e7b1b6272005a3ea1dacfd4537ed"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-032035-271683-native-concurrent-w12288-s45-n2",
+      "width": 12288,
+      "seed": 45,
+      "policy": "native-concurrent",
+      "source_status": "NOT_RUN_SAFETY",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 8210350080,
+      "static_excess_over_safe_capacity_bytes": 2654994432,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": -1581252608,
+        "projected_free_ram_bytes": 5471678464
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032035-271683-native-concurrent-w12288-s45-n2/metadata.json",
+          "bytes": 4118,
+          "sha256": "d1c2058bcbe88018f3fc40e20901ab5450076d3aeff0ec710f528dc56fd4b773"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032035-271683-native-concurrent-w12288-s45-n2/results.json",
+          "bytes": 254,
+          "sha256": "f1c8c0242c0b7ec78c1058ce6b167f6b4b94615f2734556e4792cdec82343204"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-032035-435905-native-admission-w12288-s41-n2",
+      "width": 12288,
+      "seed": 41,
+      "policy": "native-admission",
+      "source_status": "PASS",
+      "safety_capacity_bytes": 5555355648,
+      "static_two_solo_demand_bytes": 8210350080,
+      "static_excess_over_safe_capacity_bytes": 2654994432,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": -1581252608,
+        "projected_free_ram_bytes": 5471109120
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032035-435905-native-admission-w12288-s41-n2/metadata.json",
+          "bytes": 4117,
+          "sha256": "0f2015878b111dd705094cdfef042df0dabd6f1bb0523a96e56e0e882cf60cd3"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032035-435905-native-admission-w12288-s41-n2/results.json",
+          "bytes": 13282,
+          "sha256": "353b58a3073216a7fed250d11cce8ff828aa888019a257d11418d36cf12c806a"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-032106-016913-native-concurrent-w12288-s43-n2",
+      "width": 12288,
+      "seed": 43,
+      "policy": "native-concurrent",
+      "source_status": "NOT_RUN_SAFETY",
+      "safety_capacity_bytes": 5522849792,
+      "static_two_solo_demand_bytes": 8250195968,
+      "static_excess_over_safe_capacity_bytes": 2727346176,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": -1653604352,
+        "projected_free_ram_bytes": 5468770304
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032106-016913-native-concurrent-w12288-s43-n2/metadata.json",
+          "bytes": 4118,
+          "sha256": "e2e0b5e4cb278977150ca8d8c3ced5768a58cc398721c1561e1f5f9027fcc2db"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032106-016913-native-concurrent-w12288-s43-n2/results.json",
+          "bytes": 254,
+          "sha256": "f1c8c0242c0b7ec78c1058ce6b167f6b4b94615f2734556e4792cdec82343204"
+        }
+      ]
+    },
+    {
+      "run_id": "20261024-032106-161241-native-concurrent-w12288-s41-n2",
+      "width": 12288,
+      "seed": 41,
+      "policy": "native-concurrent",
+      "source_status": "NOT_RUN_SAFETY",
+      "safety_capacity_bytes": 5522849792,
+      "static_two_solo_demand_bytes": 8210350080,
+      "static_excess_over_safe_capacity_bytes": 2687500288,
+      "first_step_holds": [],
+      "preflight": {
+        "admit": false,
+        "reasons": [
+          "GPU_SAFETY_FLOOR"
+        ],
+        "projected_free_gpu_bytes": -1613758464,
+        "projected_free_ram_bytes": 5468659712
+      },
+      "receipts": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032106-161241-native-concurrent-w12288-s41-n2/metadata.json",
+          "bytes": 4118,
+          "sha256": "745a4edd7c1894fed049371316b7e148fa5cfd1d8722003b9da1f5a30a999b43"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032106-161241-native-concurrent-w12288-s41-n2/results.json",
+          "bytes": 254,
+          "sha256": "f1c8c0242c0b7ec78c1058ce6b167f6b4b94615f2734556e4792cdec82343204"
+        }
+      ]
+    }
+  ],
+  "counterfactual_bounds": [
+    {
+      "run_id": "20261024-031325-255709-native-concurrent-w8192-s41-n2",
+      "width": 8192,
+      "seed": 41,
+      "safety_capacity_bytes": 5557452800,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 1982857216,
+      "second_B_solo_peak_increment_bytes": 1975517184,
+      "estimated_unchanged_worker_margin_bytes": 1599078400,
+      "optimistic_full_inactive_cache_release_margin_bytes": 2218900992,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-031404-200289-native-concurrent-w8192-s45-n2",
+      "width": 8192,
+      "seed": 45,
+      "safety_capacity_bytes": 5557452800,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 2013265920,
+      "second_B_solo_peak_increment_bytes": 1993342976,
+      "estimated_unchanged_worker_margin_bytes": 1550843904,
+      "optimistic_full_inactive_cache_release_margin_bytes": 2170666496,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-031443-242537-native-concurrent-w8192-s43-n2",
+      "width": 8192,
+      "seed": 43,
+      "safety_capacity_bytes": 5553258496,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 1993342976,
+      "second_B_solo_peak_increment_bytes": 1973420032,
+      "estimated_unchanged_worker_margin_bytes": 1586495488,
+      "optimistic_full_inactive_cache_release_margin_bytes": 2206318080,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-031731-016019-native-concurrent-w10240-s41-n2",
+      "width": 10240,
+      "seed": 41,
+      "safety_capacity_bytes": 5555355648,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 2920284160,
+      "second_B_solo_peak_increment_bytes": 2920284160,
+      "estimated_unchanged_worker_margin_bytes": -285212672,
+      "optimistic_full_inactive_cache_release_margin_bytes": 650362368,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-031731-162177-native-concurrent-w10240-s45-n2",
+      "width": 10240,
+      "seed": 45,
+      "safety_capacity_bytes": 5555355648,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 2941255680,
+      "second_B_solo_peak_increment_bytes": 2959081472,
+      "estimated_unchanged_worker_margin_bytes": -344981504,
+      "optimistic_full_inactive_cache_release_margin_bytes": 590593536,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-031755-997157-native-concurrent-w10240-s43-n2",
+      "width": 10240,
+      "seed": 43,
+      "safety_capacity_bytes": 5555355648,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 2942304256,
+      "second_B_solo_peak_increment_bytes": 2939158528,
+      "estimated_unchanged_worker_margin_bytes": -326107136,
+      "optimistic_full_inactive_cache_release_margin_bytes": 609467904,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-032035-271683-native-concurrent-w12288-s45-n2",
+      "width": 12288,
+      "seed": 45,
+      "safety_capacity_bytes": 5555355648,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 4105175040,
+      "second_B_solo_peak_increment_bytes": 4091543552,
+      "estimated_unchanged_worker_margin_bytes": -2641362944,
+      "optimistic_full_inactive_cache_release_margin_bytes": -1304052224,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-032106-016913-native-concurrent-w12288-s43-n2",
+      "width": 12288,
+      "seed": 43,
+      "safety_capacity_bytes": 5522849792,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 4125097984,
+      "second_B_solo_peak_increment_bytes": 4125097984,
+      "estimated_unchanged_worker_margin_bytes": -2727346176,
+      "optimistic_full_inactive_cache_release_margin_bytes": -1390035456,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    },
+    {
+      "run_id": "20261024-032106-161241-native-concurrent-w12288-s41-n2",
+      "width": 12288,
+      "seed": 41,
+      "safety_capacity_bytes": 5522849792,
+      "held_A_reserved_plus_observed_nonallocator_delta_bytes": 4105175040,
+      "second_B_solo_peak_increment_bytes": 4102029312,
+      "estimated_unchanged_worker_margin_bytes": -2684354560,
+      "optimistic_full_inactive_cache_release_margin_bytes": -1347043840,
+      "scope": "Estimates from separately sampled global solo traces, not observed concurrent physical usage. Optimistic cache release is not measured or guaranteed."
+    }
+  ],
+  "conclusions": [
+    "Static sum-solo-peak refusal is conservative admission, not measured OOM.",
+    "First-step reserved bytes retain allocator cache; allocated logical live bytes are smaller.",
+    "Post-first-step global samples may include desktop/external GPU variation; they are not isolated per-process residency.",
+    "Do not label a Nixie completion vs static refusal as hard physical capacity benefit.",
+    "Cache trimming, if tested, requires explicit separate worker/cohort and same-workload numerical references; no such GPU run is performed by this audit."
+  ]
+}

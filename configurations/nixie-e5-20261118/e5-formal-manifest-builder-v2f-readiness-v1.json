@@ -1,0 +1,29 @@
+{
+  "schema": "e5-formal-builder-offline-readiness-v1",
+  "status": "PASS_CPU_PREPARATION_ONLY",
+  "created_utc": "2026-11-19T06:48:07.3015308+00:00",
+  "builder": {
+    "file": "e5_formal_manifest_builder_v2f.py",
+    "sha256": "011270ec4f19797548b248217afaf8d9e8fcc666ff574bc508a5ad123ad2c107"
+  },
+  "test": {
+    "file": "test_e5_formal_manifest_builder_v2f.py",
+    "sha256": "1a26060174430ecdc823a48fcfe9937036e59e1f59f73382efb052cf0366738d",
+    "tests": 24,
+    "failures": 0
+  },
+  "pilot_plan": {
+    "file": "e5-final6-pilot-batch02-plan-v1.json",
+    "sha256": "229ed60f953196751b32ee9ac964a9142c2dd10557993b7a7b87c3205ae50a15"
+  },
+  "predecessor": "e5_formal_manifest_builder_v2e.py",
+  "changes": [
+    "Pilot evidence root suffix fixed to new batch02 -02 and explicit batch/execution identity.",
+    "Raw receipt and leaf must bind same prospective plan SHA and all six exact new executions; no prior success can substitute.",
+    "Formal eighteen-cell order/workload/core/runtime unchanged."
+  ],
+  "runtime_changed": false,
+  "prior_files_changed": false,
+  "formal_launch_authorized": false,
+  "actual_final6_gate_created": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "e5-process-exit-retirement-raw-negative-tests-v1",
+  "status": "PASS",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "original_files_unchanged": true,
+  "original_inputs_sha256": {
+    "A.log": "1fc671de40a00e074cd80f723eee116ab0e3a3af633f02938427dfe06eae6d7d",
+    "B.log": "e6336c29cd422580afb070f8079edc29c84e13a364f735f76d58dfa8e9e330fd",
+    "C.log": "8425f39449f4d4359f5faa5700192237d50d9d7c33d1b6c667e034045dff18ee",
+    "daemon.trace.log": "9981457d511cf887ce12bd072481be5979947acb3117350cb407b343c8a5f0e2",
+    "source-manifest.json": "409100042433da1fb007eded520d25d49bec8791f72ffe0c64384806ed57dc00",
+    "exits/A.json": "99f33f8f9ce90b7e8c974eb35a835c1d7d4d6cebdfd0acf7ab6e07fe4e65d8fd",
+    "exits/B.json": "06d044d5ee706e21e3aadf092300acf406e3bde4cf713fa5c4b8d9045f1d15cb",
+    "exits/C.json": "269e68dbe8a30b94cf39b237e6fad24b4bef0e45f3e1fca3bf35272e452a8bf6"
+  },
+  "checker_sha256": "548b69e4015a3d624eb5490a4bb31cdf5c92345c54537fe1b181c567dc5db1fa",
+  "GPU_or_WSL_executed": false
+}

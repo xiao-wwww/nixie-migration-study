@@ -1,0 +1,40 @@
+{
+  "status": "INHERITED_READ_ONLY_USER_PASTED_TRACE",
+  "chat": "chatgpt-conversation://6adb90c7-d2c8-83ee-a070-eeef49787c85",
+  "inputs": [
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-gap-study-20261023/server-checkpoint1/README.md",
+      "bytes": 2921,
+      "sha256": "813f6a6f0fdab68bac13d7b055e6fbfca8f5a214690e376d1ac30d37249f4715"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-gap-study-20261023/server-checkpoint1/thread-export.json",
+      "bytes": 19823,
+      "sha256": "8986d3849cad12f612ac5b5de286d56183fcab1f3cf427db124e3a5e7512889d"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-gap-study-20261023/analysis/server_checkpoint1_analysis.json",
+      "bytes": 1133,
+      "sha256": "bbfb2dc79d8c6beec064894e7803ea20c826626898d76c11c71b6b2c0625dbe2"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-gap-study-20261023/analysis/server_checkpoint1_kernel_intervals.csv",
+      "bytes": 831,
+      "sha256": "a12e4008bde1be69030671845cb0251ca6c9b06490060476c4359c85b09f25be"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-cublas-20261024/reference/origins.json",
+      "bytes": 743,
+      "sha256": "545653015ce09e01e42e73825ee1704c9cbadcf81c433dc04023ad301dbf9873"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-cublas-20261024/reference/server-checkpoint1-prior-summary.md",
+      "bytes": 851,
+      "sha256": "50cbb0921ecc11eddc2c43ee347fd54723ec15af933831f5eab845dc7cdcbfa1"
+    }
+  ],
+  "prior_summary_hash_verified": true,
+  "new_server_connection": false,
+  "new_server_experiment": false,
+  "application_to_current_plan": "Positive historical Native+MPS kernel-interval observation; motivates separate WSL CUPTI/negative controls and preserves unverified Nixie+MPS/VMM migration compatibility."
+}

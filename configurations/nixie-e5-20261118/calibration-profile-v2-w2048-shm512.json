@@ -1,0 +1,46 @@
+{
+  "schema": "e5-cohort-profile-v1",
+  "status": "EXPLORATORY_CANDIDATE_NOT_FORMAL_PRESSURE_PROOF",
+  "training": {
+    "width": 2048,
+    "batch": 128,
+    "steps": 64,
+    "B_warmup_steps": 1,
+    "hash_chunk_mib": 8,
+    "evaluation_samples": 2048
+  },
+  "managed_mib": 512,
+  "quota_mib": {
+    "A": 192,
+    "B": 256,
+    "C": 256
+  },
+  "shmem_mib": 512,
+  "c_arrival_offset_ns": 50000000,
+  "native_references": {
+    "1": {
+      "A": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-steady-01",
+        "audit_sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33",
+        "audit_file": "independent-native-audit-v1.json"
+      },
+      "B": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w2048-r1-01",
+        "audit_sha256": "bc25a921466516eaef21208719d60fe221570c1c08ba2c5b8e2c4738f095bfcb",
+        "audit_file": "independent-native-audit-v2.json"
+      },
+      "C": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w2048-r1-01",
+        "audit_sha256": "cfe66163c904b3aa37345e923b4b8f1a81ce9ac56f23c65e3c2dcf98fe0da9c4",
+        "audit_file": "independent-native-audit-v2.json"
+      }
+    }
+  },
+  "decision": "Smaller pre-formal W2048/512MiB SHM candidate after cal04 host-memory failure. All original guards unchanged. New BC Native refs; A exact computation equivalence gate. Managed512 and quotas are calibration ceilings, not measured pressure. C fixed epoch+50ms; no restore delay.",
+  "pressure_claim": "Actual AB/AC/AB-restore peak and conservative ABC residency remain unmeasured. Quota sums are not measurements.",
+  "driver_version": "621.14",
+  "native_A_equivalence": {
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/native-A-worker-equivalence-gate-v1.json",
+    "sha256": "763ea19b9053e92e0ff3726a1a07516ad74907c213635b70d926a1420dd73b9a"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "e5-cohort-v5-freeze-v1",
+  "status": "FROZEN_CPU_PRELOAD_PILOT_READY_FORMAL_EXTERNALLY_GATED",
+  "utc": "2026-11-18T09:16:50.977682+00:00",
+  "files": {
+    "e5_cohort_case_v5.py": "137b2db5c83aff96f3c083a3a36530cd6b596f07b75cd37f59ebe8d0c5d0e2a3",
+    "e5_formal_admission_v1.py": "76dd698b2d9362919789ffd96d056f4b6372415b3d063b4f296d330223e3140d",
+    "e5_restore_schedule_v1.py": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee",
+    "e5_app_worker_v3.py": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "e5_role_audit_v3.py": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594",
+    "e5_native_audit_v3.py": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb"
+  },
+  "cpu_readiness": {
+    "file": "e5-cohort-v5-cpu-readiness.json",
+    "sha256": "e59b63b87db6593a79937898e7e6ad3696030bed6dc371685e7c868b4e41c9d4",
+    "tests_passed": 39
+  },
+  "independent_source_review": {
+    "status": "PASS",
+    "scope": "Final launch-lock/Popen and cleanup barrier; unchanged application/core/guards; exact controller SHA verified by memory_source_review"
+  },
+  "independent_schema_coordination": {
+    "status": "ALIGNED",
+    "scope": "Restore receipt/publication schema and exact6 raw metadata contract coordinated with evidence_review; final whole9/runtime acceptance remains independent"
+  },
+  "phases": [
+    "cpu_preload",
+    "calibration",
+    "pilot",
+    "formal"
+  ],
+  "same_bytes_required_for_all_phases": true,
+  "formal_launch_authorized": false,
+  "gpu_executed": false,
+  "formal_extra_input_freeze_keys": [
+    "formal_manifest_sha256",
+    "formal_gates_sha256",
+    "formal_case_id",
+    "formal_raw_adapter_sha256"
+  ],
+  "formal_CLI": [
+    "--formal-manifest",
+    "--formal-case-id",
+    "--formal-gates",
+    "--execution-ledger"
+  ],
+  "scientific_profile_selected_by_root_not_controller": true
+}

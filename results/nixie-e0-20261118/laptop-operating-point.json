@@ -1,0 +1,395 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Shanghai",
+  "status": "LAPTOP_DIAGNOSTIC_CONFIGURATION_VERIFIED_ONCE_PER_POLICY",
+  "configuration": {
+    "gpu": "RTX 5060 Laptop",
+    "driver": "621.14",
+    "training_width": 8192,
+    "training_jobs": 2,
+    "steps_per_training_job": 32,
+    "training_seeds": [
+      20,
+      21
+    ],
+    "foreground_requests": 48,
+    "tokens_per_request": 16,
+    "arrival": "4 requests every 4 seconds",
+    "all_priorities": "interactive",
+    "shmem_mib": 512,
+    "hostmem_mib": 256,
+    "hostmem_burst_mib": 0,
+    "managed_mib": 4096,
+    "quantum_ms": 250,
+    "windows_stage_start_floor_gib": 4,
+    "windows_runtime_floor_gib": 1,
+    "wsl_runtime_floor_mib": 1536,
+    "gpu_runtime_floor_gib": 1
+  },
+  "operating_procedure": [
+    "Generate training numerical references separately from mixed controls. Reuse explicitly bound valid references; do not regenerate immediately before every mixed run.",
+    "Run Hybrid and Temporal as separate bounded stages, each with fresh resource admission. Preserve the 4 GiB Windows starting floor and all runtime guards.",
+    "Treat this as a new W8192/512m laptop configuration. Preserve W10240/2048m and W10240/512m resource-aborted trials separately."
+  ],
+  "initialization_calibrations": [
+    {
+      "run": "resume-20261118-memory-01",
+      "status": "PASS",
+      "shmem": "2048m",
+      "windows_initial_bytes": 4976975872,
+      "windows_minimum_bytes": 1238953984,
+      "shm_maximum_allocated_bytes": 2147483648,
+      "foreground_maximum_pss_bytes": 3561891840,
+      "numerical_status": "PASS",
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          373
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false,
+        "foreground_exit": 0
+      },
+      "requests": 1,
+      "training_jobs": 0
+    },
+    {
+      "run": "resume-20261118-memory-02",
+      "status": "PASS",
+      "shmem": "512m",
+      "windows_initial_bytes": 5149380608,
+      "windows_minimum_bytes": 2814947328,
+      "shm_maximum_allocated_bytes": 536870912,
+      "foreground_maximum_pss_bytes": 1929915392,
+      "numerical_status": "PASS",
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          360
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false,
+        "foreground_exit": 0
+      },
+      "requests": 1,
+      "training_jobs": 0
+    }
+  ],
+  "mixed_results": [
+    {
+      "policy": "hybrid",
+      "status": "PASS",
+      "run_directory": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-low-hybrid-01/mixed-capacity-runs/20261118-010910-636100-hybrid-w8192-s20-n2",
+      "requests_completed": 48,
+      "training_steps": {
+        "train0": 32,
+        "train1": 32
+      },
+      "numerical_protocol_status": "PASS",
+      "validation_status": "PASS",
+      "backend_order_status": "NOT_APPLICABLE_NO_MIGRATION",
+      "scene": {
+        "status": "COVERED",
+        "state_interval_ns": [
+          260252382175,
+          263532216608
+        ],
+        "overlap_ns": 3279834433,
+        "overlapping_request_ids": [
+          10,
+          11,
+          12
+        ],
+        "training_progress": {
+          "train0": {
+            "steps_in_joint_state_window": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "steps_during_foreground_service": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          },
+          "train1": {
+            "steps_in_joint_state_window": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "steps_during_foreground_service": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ]
+          }
+        },
+        "scope": "CPU-observed service intervals, logical state lifetimes and training step completions; not GPU simultaneous execution."
+      },
+      "minimum_windows_available_bytes": 1685135360,
+      "migration_layers": {
+        "by_direction": {},
+        "malformed_lines": [],
+        "scope": "Cumulative successful traffic by memory layer, not unique state size."
+      },
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          357
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false
+      },
+      "formal_repetitions": 0
+    },
+    {
+      "policy": "temporal",
+      "status": "PASS",
+      "run_directory": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-low-temporal-01/mixed-capacity-runs/20261118-011114-558494-temporal-w8192-s20-n2",
+      "requests_completed": 48,
+      "training_steps": {
+        "train0": 32,
+        "train1": 32
+      },
+      "numerical_protocol_status": "PASS",
+      "validation_status": "PASS",
+      "backend_order_status": "NOT_APPLICABLE_NO_MIGRATION",
+      "scene": {
+        "status": "COVERED",
+        "state_interval_ns": [
+          384886911249,
+          389230976625
+        ],
+        "overlap_ns": 4344065376,
+        "overlapping_request_ids": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "training_progress": {
+          "train0": {
+            "steps_in_joint_state_window": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "steps_during_foreground_service": []
+          },
+          "train1": {
+            "steps_in_joint_state_window": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "steps_during_foreground_service": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        },
+        "scope": "CPU-observed service intervals, logical state lifetimes and training step completions; not GPU simultaneous execution."
+      },
+      "minimum_windows_available_bytes": 1839030272,
+      "migration_layers": {
+        "by_direction": {},
+        "malformed_lines": [],
+        "scope": "Cumulative successful traffic by memory layer, not unique state size."
+      },
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          378
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false
+      },
+      "formal_repetitions": 0
+    }
+  ],
+  "reference_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e0-20261118/resume-20261118-low-refs-01",
+  "reused_llm_reference": "resume-20261118-e1-03/mixed-capacity-runs/20261118-003328-894297-native-llm-solo-w10240-s20-n0",
+  "current_turn_counts": {
+    "initialization_calibrations_passed": 2,
+    "w10240_reduced_shm_hybrid_aborted": 1,
+    "new_w8192_native_training_references_passed": 2,
+    "w8192_mixed_controls_passed": 2,
+    "formal_e1_repetitions": 0
+  },
+  "limits": [
+    "One successful exploratory run per strategy, not repeatability or performance ranking.",
+    "Both successful W8192 mixed controls had zero actual migration. State lifetime/service overlap does not establish simultaneous GPU execution or migration benefit.",
+    "Temporal train0 had no optimizer-step completion inside foreground service intervals, although both training jobs progressed within the complete-state common window.",
+    "Reduced SHM can change fallback tiers. The failed W10240/512m attempt copied 896 MiB cumulatively to storage and is not an equivalent pure-SHM condition."
+  ],
+  "next": [
+    "Freeze this laptop configuration and complete the original-priority versus equal-priority E1 contrast; keep formal runs separate from these calibration/exploration runs.",
+    "Use a separately frozen small recovery scenario for E2; begin with 256 MiB and explicitly trigger actual eviction/recovery."
+  ],
+  "cleanup": {
+    "all_run_cleanups_passed": true,
+    "windows_memory_monitors_stopped": true,
+    "nixie_repository_modified": false,
+    "old_per_run_evidence_modified": false,
+    "cloud_updated": false
+  }
+}

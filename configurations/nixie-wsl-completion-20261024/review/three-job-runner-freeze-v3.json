@@ -1,0 +1,22 @@
+{
+  "status": "CPU_READY_HIGH_PILOT_PRECONDITION_PENDING",
+  "gpu_actions": false,
+  "test_exit_code": 0,
+  "cpu_tests": 27,
+  "test_log": "three-job-runner-cpu-v3.log",
+  "files": {
+    "run_three_job_capacity.py": "1f1270e5ef3477e592efef0839526ef8bb3ac43fe08edced51dedce074c5b966",
+    "test_three_job_capacity.py": "d1907a7b450c7f08fa713a96e0ea5b8af8df1d36a4a2233dc830b62185952463",
+    "aggregate_capacity.py": "e1063c0ca8bfe9e4531dbb8baec7bbc35fd3d5ebcc70591c0d2072b87dd4d5d9",
+    "test_aggregate_capacity.py": "14a8c562ade5ec51dc917b43e85dadb2e4094c0ac321bbfc4b30bc34551f399c",
+    "build_evidence_index.py": "febd88e8bb4b573b6b35ac33b169a5ebb4213c5f0bfb274257b0ddab5ab66736",
+    "test_evidence_index.py": "d10687238b2fb040060125aa68d62b41e50e021a19182a33f864d1d79d5a37bc",
+    "capacity_worker.py": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+    "monitor_cohort.py": "1386077ce0fe7b27886fccfb07b0a21a95d10ea65c55cdf133958fa4a5595fb6",
+    "nvml_memory_probe.py": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+    "monitor_cohort_v2.py": "e1595d087b69c7ad521062fb4a4465ea52ff8acd02d41e4acf4462a32db7d70e",
+    "nvml_persistent_probe.py": "287e31b951051beeb75158e8d64c821449b54cecf38da8abf78fb8accec977bc"
+  },
+  "design_sha256": "1e9287d059964c7b70e841a644e4986aaae093886a416972aea9f990b8036c4d",
+  "boundary": "Explicit direct/persistent providers only; matching final high-point gate required before GPU. Monitor dependency hashes identify this snapshot and must be recorded afresh by prepare before any execution."
+}

@@ -1,0 +1,194 @@
+{
+  "data_status": "VALID_CUPTI_ACTIVITY_AND_DEVICE_SAMPLES",
+  "backend": "native",
+  "mode": "dual-stream",
+  "errors": [],
+  "kernel_count": 8,
+  "cupti_activity_envelope_overlap_ns": 39256994,
+  "cupti_activity_envelope_overlap_observed": true,
+  "internal_globaltimer_envelope_overlap_ns": 39252480,
+  "internal_short_progress_span_overlap_ns": 39244768,
+  "source_pairing": "Unique CUPTI correlation IDs ordered by launch, paired with frozen round/lane launch order; lane/stream consistency verified.",
+  "actual_simultaneous_sm_execution": "UNKNOWN",
+  "cross_process_gpu_clock_error_bound_ns": null,
+  "cross_process_error_bounded_overlap_claim": "NOT_APPLICABLE",
+  "timing_limits": "CUPTI activity timestamps are actual profiler records on a normalized clock. Per-process host brackets bound the timestamp query offset at query instants, not GPU interpolation error. Conditional device/CUPTI offset intersections assume one constant clock offset and enclosing activity timestamps; they are consistency checks, not an independently calibrated bound. Kernel envelopes may include preemption. No SM co-residency, issue overlap, or real-application throughput claim is made.",
+  "performance_comparison_allowed": false,
+  "per_process": [
+    {
+      "task": 1,
+      "pid": 680461,
+      "cupti_api": 130301,
+      "library_sha256": "f92e74caf8e788df6b8319ae62de3fecc78ccd7834fadb7c980d5c1618d8269e",
+      "kernel_count": 8,
+      "lane_streams": {
+        "0": [
+          13
+        ],
+        "1": [
+          14
+        ]
+      },
+      "clock_brackets": {
+        "before": {
+          "offset_lower_ns": 877708054578,
+          "offset_upper_ns": 877708054918,
+          "bracket_width_ns": 340,
+          "cupti_ns": 285273121940458
+        },
+        "after": {
+          "offset_lower_ns": 877708043340,
+          "offset_upper_ns": 877708043651,
+          "bracket_width_ns": 311,
+          "cupti_ns": 285273692587548
+        }
+      },
+      "host_offset_observed_envelope_ns": [
+        877708029725,
+        877708055299
+      ],
+      "conditional_constant_device_to_cupti_offset_intersection_ns": null,
+      "duration_difference_min_ns": 973,
+      "duration_difference_max_ns": 1261,
+      "independently_verified_gpu_interpolation_error_bound_ns": null
+    }
+  ],
+  "kernels": [
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 0,
+      "lane": 0,
+      "group": 0,
+      "contextId": 1,
+      "streamId": 13,
+      "correlationId": 1,
+      "cupti_start_ns": 285273470800350,
+      "cupti_end_ns": 285273480802027,
+      "device_begin_ns": 1792782231314019296,
+      "device_end_ns": 1792782231324019872,
+      "duration_difference_ns": 1101,
+      "conditional_offset_lower_ns": -1792496957843218946,
+      "conditional_offset_upper_ns": -1792496957843217845
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 0,
+      "lane": 1,
+      "group": 1,
+      "contextId": 1,
+      "streamId": 14,
+      "correlationId": 2,
+      "cupti_start_ns": 285273471532079,
+      "cupti_end_ns": 285273481533500,
+      "device_begin_ns": 1792782231314750976,
+      "device_end_ns": 1792782231324751424,
+      "duration_difference_ns": 973,
+      "conditional_offset_lower_ns": -1792496957843218897,
+      "conditional_offset_upper_ns": -1792496957843217924
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 1,
+      "lane": 0,
+      "group": 0,
+      "contextId": 1,
+      "streamId": 13,
+      "correlationId": 3,
+      "cupti_start_ns": 285273508542780,
+      "cupti_end_ns": 285273518544329,
+      "device_begin_ns": 1792782231351760992,
+      "device_end_ns": 1792782231361761280,
+      "duration_difference_ns": 1261,
+      "conditional_offset_lower_ns": -1792496957843218212,
+      "conditional_offset_upper_ns": -1792496957843216951
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 1,
+      "lane": 1,
+      "group": 1,
+      "contextId": 1,
+      "streamId": 14,
+      "correlationId": 4,
+      "cupti_start_ns": 285273508548604,
+      "cupti_end_ns": 285273518550186,
+      "device_begin_ns": 1792782231351766688,
+      "device_end_ns": 1792782231361767264,
+      "duration_difference_ns": 1006,
+      "conditional_offset_lower_ns": -1792496957843218084,
+      "conditional_offset_upper_ns": -1792496957843217078
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 2,
+      "lane": 0,
+      "group": 0,
+      "contextId": 1,
+      "streamId": 13,
+      "correlationId": 5,
+      "cupti_start_ns": 285273548918265,
+      "cupti_end_ns": 285273558919974,
+      "device_begin_ns": 1792782231392135520,
+      "device_end_ns": 1792782231402136000,
+      "duration_difference_ns": 1229,
+      "conditional_offset_lower_ns": -1792496957843217255,
+      "conditional_offset_upper_ns": -1792496957843216026
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 2,
+      "lane": 1,
+      "group": 1,
+      "contextId": 1,
+      "streamId": 14,
+      "correlationId": 6,
+      "cupti_start_ns": 285273548924122,
+      "cupti_end_ns": 285273558925606,
+      "device_begin_ns": 1792782231392141312,
+      "device_end_ns": 1792782231402141760,
+      "duration_difference_ns": 1036,
+      "conditional_offset_lower_ns": -1792496957843217190,
+      "conditional_offset_upper_ns": -1792496957843216154
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 3,
+      "lane": 0,
+      "group": 0,
+      "contextId": 1,
+      "streamId": 13,
+      "correlationId": 7,
+      "cupti_start_ns": 285273586398322,
+      "cupti_end_ns": 285273596399678,
+      "device_begin_ns": 1792782231429614656,
+      "device_end_ns": 1792782231439614784,
+      "duration_difference_ns": 1228,
+      "conditional_offset_lower_ns": -1792496957843216334,
+      "conditional_offset_upper_ns": -1792496957843215106
+    },
+    {
+      "task": 1,
+      "pid": 680461,
+      "round": 3,
+      "lane": 1,
+      "group": 1,
+      "contextId": 1,
+      "streamId": 14,
+      "correlationId": 8,
+      "cupti_start_ns": 285273586404209,
+      "cupti_end_ns": 285273596405855,
+      "device_begin_ns": 1792782231429620480,
+      "device_end_ns": 1792782231439621088,
+      "duration_difference_ns": 1038,
+      "conditional_offset_lower_ns": -1792496957843216271,
+      "conditional_offset_upper_ns": -1792496957843215233
+    }
+  ]
+}

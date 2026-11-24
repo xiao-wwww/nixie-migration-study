@@ -1,0 +1,42 @@
+{
+  "planned": 3,
+  "formal_repetitions": 0,
+  "phase": "E2_INDEPENDENT_PRESSURE_CALIBRATION",
+  "order": [
+    {
+      "condition": "a-c",
+      "root_name": "resume-20261118-e2pilot-a-c-02",
+      "status": "UNEXECUTED"
+    },
+    {
+      "condition": "roomy",
+      "root_name": "resume-20261118-e2pilot-roomy-02",
+      "status": "UNEXECUTED"
+    },
+    {
+      "condition": "pressure",
+      "root_name": "resume-20261118-e2pilot-pressure-02",
+      "status": "UNEXECUTED"
+    }
+  ],
+  "helpers": {
+    "e2_pressure_pilot_v2.py": "a62a35d57e37d7765021c7c521d91673276e6a5db216edeaa43f6ff16cfde597",
+    "e2_pressure_worker.py": "bcc3f12cb61fc0b51440ba892e217868ae4ed8280ff3f012f15fa1003f3b73b5"
+  },
+  "requests": 100,
+  "interval_ms": 10,
+  "trigger_offset_ms": 500,
+  "A_mib": 8,
+  "B_mib": 256,
+  "C_mib": 256,
+  "managed_mib": {
+    "pressure": 288,
+    "roomy": 544,
+    "a-c": 288
+  },
+  "shmem_mib": 512,
+  "max_active": 2,
+  "kernel_work_per_request": "1024 x 128 MAD",
+  "scope": "Three new single attempts. Auxiliary C is present in every condition; this is not the original formal E2 matrix. Pressure coverage requires independent protocol audit.",
+  "stop_rule": "Stop on any workload, resource, protocol, ownership or cleanup failure; missing pressure coverage is retained. No automatic retry."
+}

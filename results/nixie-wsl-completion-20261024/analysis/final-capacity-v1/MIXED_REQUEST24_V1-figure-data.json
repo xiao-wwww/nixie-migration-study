@@ -1,0 +1,554 @@
+{
+  "schema": "capacity-figures-v2-explicit-comparison",
+  "comparison_set": "MIXED_REQUEST24_V1",
+  "requests_per_run": 24,
+  "cohorts": [
+    {
+      "name": "monitor-20261024-052113-863583-mixed-native",
+      "phase": "mixed-native",
+      "status": "PASS",
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "performance_allowed": true
+    },
+    {
+      "name": "monitor-20261024-052829-039543-mixed-nixie",
+      "phase": "mixed-nixie",
+      "status": "FAIL",
+      "planned": 12,
+      "attempted": 1,
+      "unexecuted": 11,
+      "performance_allowed": false
+    }
+  ],
+  "cells": [
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "hybrid",
+      "planned": 3,
+      "points": [],
+      "status_counts": {
+        "PASS": 1
+      },
+      "censored_pass": 1,
+      "cohorts": [
+        "monitor-20261024-052829-039543-mixed-nixie"
+      ],
+      "configuration": null,
+      "unexecuted": 2,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "native-admission",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-052528-229716-native-admission-w10240-s20-n2",
+          "seed": 20,
+          "makespan_s": 20.459031908,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052528-229716-native-admission-w10240-s20-n2/independent-mixed-validation.json",
+            "bytes": 13720,
+            "sha256": "b7cd6d9e369797cba46f7a73cf8b65483e837013a14ef27811108147845e265d"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 1209.5454723999999,
+          "tpot_ms": 35.60554111999999,
+          "queue_ms": 1163.57771525,
+          "requests": 24,
+          "interval_ms": 4000
+        },
+        {
+          "run_id": "20261024-052634-604699-native-admission-w10240-s20-n2",
+          "seed": 20,
+          "makespan_s": 20.526617199,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052634-604699-native-admission-w10240-s20-n2/independent-mixed-validation.json",
+            "bytes": 14697,
+            "sha256": "3db10d5be1f192b0aee9cc1aba6597d0157e3a71bf863913d2c554c682e1d283"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 1152.8160133499998,
+          "tpot_ms": 33.78002636333332,
+          "queue_ms": 1141.3607888499998,
+          "requests": 24,
+          "interval_ms": 4000
+        },
+        {
+          "run_id": "20261024-052740-949655-native-admission-w10240-s20-n2",
+          "seed": 20,
+          "makespan_s": 20.593829464,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052740-949655-native-admission-w10240-s20-n2/independent-mixed-validation.json",
+            "bytes": 15668,
+            "sha256": "1a578d78f9939799d00e30d072e4693a75f9fe9bb31e5fdca94bc34204719087"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 1220.3285156999996,
+          "tpot_ms": 35.75231442333333,
+          "queue_ms": 1207.2517804999998,
+          "requests": 24,
+          "interval_ms": 4000
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052113-863583-mixed-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": "4ac88960ec5b284941e9540c3d181765013c652956d9b201b7f0d9edfd107aab",
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": "971a7ec6d2768871fba98950ca288ddc8dcaf99e080acf90fbf4c9d4838f1b16",
+        "managed_budget_bytes": null,
+        "model_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/model-manifest.json",
+          "sha256": "869952ad49010409fea1e31e5db3dc159d6a78621a97201884ecb8426b88f4ec"
+        },
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-admission",
+        "quantum_ms": null,
+        "requests": 24,
+        "runner_sha256": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+        "sampler_sha256": null,
+        "shmem": "128m",
+        "steps": 32,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 20.526617199,
+        "ttft_ms": 1209.5454723999999,
+        "tpot_ms": 35.60554111999999,
+        "queue_ms": 1163.57771525
+      }
+    },
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "native-llm-solo",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-052454-931198-native-llm-solo-w10240-s20-n0",
+          "seed": 20,
+          "makespan_s": 20.573775528,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052454-931198-native-llm-solo-w10240-s20-n0/independent-mixed-validation.json",
+            "bytes": 7700,
+            "sha256": "ab32660ee430ce664bb66ed7e0ee6d562c80b90e58ab56f0e0163b2db8ca29ed"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 433.20829789999993,
+          "tpot_ms": 10.032473743333334,
+          "queue_ms": 425.13781994999994,
+          "requests": 24,
+          "interval_ms": 4000
+        },
+        {
+          "run_id": "20261024-052601-659840-native-llm-solo-w10240-s20-n0",
+          "seed": 20,
+          "makespan_s": 20.468405195,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052601-659840-native-llm-solo-w10240-s20-n0/independent-mixed-validation.json",
+            "bytes": 8651,
+            "sha256": "d63fb7b898cde8d5801e54d95c177ee8fb82dc1dbfcd4d94fb4c4b34ea71d577"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 394.20999445,
+          "tpot_ms": 9.241662046666667,
+          "queue_ms": 387.57240935,
+          "requests": 24,
+          "interval_ms": 4000
+        },
+        {
+          "run_id": "20261024-052708-158218-native-llm-solo-w10240-s20-n0",
+          "seed": 20,
+          "makespan_s": 20.494083258,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052708-158218-native-llm-solo-w10240-s20-n0/independent-mixed-validation.json",
+            "bytes": 9638,
+            "sha256": "c1fa7333b693b5cd37bbd7cadf9a540e5ea5275042b3bd849b0d88c73671abd4"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 424.81715659999986,
+          "tpot_ms": 9.383653863333333,
+          "queue_ms": 410.7998832499999,
+          "requests": 24,
+          "interval_ms": 4000
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052113-863583-mixed-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": "4ac88960ec5b284941e9540c3d181765013c652956d9b201b7f0d9edfd107aab",
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 0,
+        "llm_worker_sha256": "971a7ec6d2768871fba98950ca288ddc8dcaf99e080acf90fbf4c9d4838f1b16",
+        "managed_budget_bytes": null,
+        "model_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/model-manifest.json",
+          "sha256": "869952ad49010409fea1e31e5db3dc159d6a78621a97201884ecb8426b88f4ec"
+        },
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-llm-solo",
+        "quantum_ms": null,
+        "requests": 24,
+        "runner_sha256": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+        "sampler_sha256": null,
+        "shmem": "128m",
+        "steps": 32,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 20.494083258,
+        "ttft_ms": 424.81715659999986,
+        "tpot_ms": 9.383653863333333,
+        "queue_ms": 410.7998832499999
+      }
+    },
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "temporal",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052829-039543-mixed-nixie"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "hybrid",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052829-039543-mixed-nixie"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "native-admission",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-052151-946005-native-admission-w10240-s20-n2",
+          "seed": 20,
+          "makespan_s": 23.121816129,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052151-946005-native-admission-w10240-s20-n2/independent-mixed-validation.json",
+            "bytes": 13731,
+            "sha256": "28931012dc8e01d31e8fa4f1b6cbc84802aefda4a5d4331e122d0df68113e402"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 28.576452949999993,
+          "tpot_ms": 33.69923373333333,
+          "queue_ms": 1.3235154999999998,
+          "requests": 24,
+          "interval_ms": 1000
+        },
+        {
+          "run_id": "20261024-052304-956565-native-admission-w10240-s20-n2",
+          "seed": 20,
+          "makespan_s": 23.14884584,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052304-956565-native-admission-w10240-s20-n2/independent-mixed-validation.json",
+            "bytes": 14703,
+            "sha256": "4db9f6fc95deb97d3f27e8e397cd4f40f36a5882694407257d05e8017bdc4514"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 36.79482789999999,
+          "tpot_ms": 29.425451246666665,
+          "queue_ms": 1.3392605,
+          "requests": 24,
+          "interval_ms": 1000
+        },
+        {
+          "run_id": "20261024-052418-282799-native-admission-w10240-s20-n2",
+          "seed": 20,
+          "makespan_s": 23.121071982,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052418-282799-native-admission-w10240-s20-n2/independent-mixed-validation.json",
+            "bytes": 15649,
+            "sha256": "7e76e39836559ba0b27bd0e31a3faa891a5fac401ec71b55dc6affdf73d8116e"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 34.11660829999999,
+          "tpot_ms": 32.98504572,
+          "queue_ms": 1.40813215,
+          "requests": 24,
+          "interval_ms": 1000
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052113-863583-mixed-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": "5f19c2a8c1d11f7516f16070249b674ae95a949ac222b8d934b5427d6ab45d13",
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": "971a7ec6d2768871fba98950ca288ddc8dcaf99e080acf90fbf4c9d4838f1b16",
+        "managed_budget_bytes": null,
+        "model_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/model-manifest.json",
+          "sha256": "869952ad49010409fea1e31e5db3dc159d6a78621a97201884ecb8426b88f4ec"
+        },
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-admission",
+        "quantum_ms": null,
+        "requests": 24,
+        "runner_sha256": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+        "sampler_sha256": null,
+        "shmem": "128m",
+        "steps": 32,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 23.121816129,
+        "ttft_ms": 34.11660829999999,
+        "tpot_ms": 32.98504572,
+        "queue_ms": 1.3392605
+      }
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "native-llm-solo",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-052113-994186-native-llm-solo-w10240-s20-n0",
+          "seed": 20,
+          "makespan_s": 23.123744157,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052113-994186-native-llm-solo-w10240-s20-n0/independent-mixed-validation.json",
+            "bytes": 7691,
+            "sha256": "a0a3ae0c2636503efb630b7587e43de9ed9b848880cf633d8ee194464bc31563"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 24.37776794999999,
+          "tpot_ms": 9.266554386666668,
+          "queue_ms": 1.3947583999999997,
+          "requests": 24,
+          "interval_ms": 1000
+        },
+        {
+          "run_id": "20261024-052228-694485-native-llm-solo-w10240-s20-n0",
+          "seed": 20,
+          "makespan_s": 23.151419924,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052228-694485-native-llm-solo-w10240-s20-n0/independent-mixed-validation.json",
+            "bytes": 8648,
+            "sha256": "78dbf85b7018dc6c6b16baffb5c69a609cbe4c021576438d6c6a795d8e0f6a66"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 25.026055149999987,
+          "tpot_ms": 9.436067216666666,
+          "queue_ms": 1.3063392,
+          "requests": 24,
+          "interval_ms": 1000
+        },
+        {
+          "run_id": "20261024-052342-012173-native-llm-solo-w10240-s20-n0",
+          "seed": 20,
+          "makespan_s": 23.150295151,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052342-012173-native-llm-solo-w10240-s20-n0/independent-mixed-validation.json",
+            "bytes": 9621,
+            "sha256": "9143004569ae110aaba7ca061a2ea12e3b91edddb8ee355baee9c6e7220ca920"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+          "ttft_ms": 27.943123399999994,
+          "tpot_ms": 9.479023703333333,
+          "queue_ms": 1.36135075,
+          "requests": 24,
+          "interval_ms": 1000
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052113-863583-mixed-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": "5f19c2a8c1d11f7516f16070249b674ae95a949ac222b8d934b5427d6ab45d13",
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 0,
+        "llm_worker_sha256": "971a7ec6d2768871fba98950ca288ddc8dcaf99e080acf90fbf4c9d4838f1b16",
+        "managed_budget_bytes": null,
+        "model_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/model-manifest.json",
+          "sha256": "869952ad49010409fea1e31e5db3dc159d6a78621a97201884ecb8426b88f4ec"
+        },
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-llm-solo",
+        "quantum_ms": null,
+        "requests": 24,
+        "runner_sha256": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+        "sampler_sha256": null,
+        "shmem": "128m",
+        "steps": 32,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 23.150295151,
+        "ttft_ms": 25.026055149999987,
+        "tpot_ms": 9.436067216666666,
+        "queue_ms": 1.36135075
+      }
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "temporal",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-052829-039543-mixed-nixie"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    }
+  ],
+  "identity_groups": {
+    "mixed": [
+      [
+        "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+        "971a7ec6d2768871fba98950ca288ddc8dcaf99e080acf90fbf4c9d4838f1b16"
+      ]
+    ]
+  },
+  "blocked_width": 12288,
+  "blocked_reason": "BLOCKED_MONITOR_PRECONDITION; no interpolation or capacity claim",
+  "capacity_scope": "Two real training jobs; 64 steps each, disjoint final seed pairs 41/42, 43/44, 45/46; all startup/queue/hold/evaluation/hash overhead included.",
+  "mixed_scope": "Fresh-process repeats of fixed arrival/data. Background seeds 20/21 overlap tuning, not a fully held-out training test. Per-run p95 uses 24 requests; no pooled tail or P99/significance claim.",
+  "budget_scope": "Native free-minus-1GiB admission and Nixie 4096MiB managed VMM budget are not the same physical hard cap.",
+  "cache_scope": "Old cache-control timings excluded. Cache cooperation with serial compute is a separate mechanism control.",
+  "foreground_only_scope": "Foreground-only runs have no training jobs and are a latency reference, not a same-total-workload speedup baseline.",
+  "input_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/design.json",
+      "sha256": "6abf904d63e33f11d9193ba5e8e2e710a6ed3cef09c4245309a5565b79977dab",
+      "bytes": 284784
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/aggregate.json",
+      "sha256": "33e27e45e82b709ba5ac8dc000b57d09f8c31e2167f3559ac5089c3c042fbfea",
+      "bytes": 930372
+    }
+  ]
+}

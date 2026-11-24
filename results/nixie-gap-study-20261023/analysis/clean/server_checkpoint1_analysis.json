@@ -1,0 +1,32 @@
+{
+  "status": "OBSERVED_IN_USER_PASTED_TRACE_RAW_REPORT_NOT_ACQUIRED",
+  "kernel_records": 12,
+  "kernel_name_overlap_ns": 82447876,
+  "kernel_busy_union_ns": 82450084,
+  "overlap_fraction_of_kernel_busy_union": 0.9999732201606975,
+  "first_to_last_kernel_span_ns": 82457252,
+  "no_mps_elapsed_ms": [
+    405.985,
+    247.771,
+    725.26,
+    488.87,
+    298.3
+  ],
+  "mps_elapsed_ms": [
+    370.687,
+    250.945,
+    322.461,
+    300.356,
+    203.367
+  ],
+  "no_mps_median_ms": 405.985,
+  "mps_median_ms": 300.356,
+  "elapsed_median_reduction_percent": 26.017956328435787,
+  "caveats": [
+    "Distinct kernel names are paired with two READY/DONE client logs, but raw PID/kernel mapping and source are not independently audited.",
+    "Context 1 / stream 7 are shown for both names under MPS; they cannot alone identify client PID.",
+    "No no-MPS device trace in received checkpoint; elapsed comparison alone does not establish concurrency.",
+    "Single MPS profiled probe, not Nixie or Hybrid; no physical pressure or migration claim.",
+    "Server and WSL are different hosts/GPU/software; measurements are never pooled."
+  ]
+}

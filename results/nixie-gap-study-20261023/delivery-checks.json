@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "timestamp_ns": 1792777732582315082,
+  "checks": [
+    "8 numbered/gap reports and README exist",
+    "local report links resolve",
+    "30 screening + 30 independent clean runs PASS",
+    "clean runs have zero dependency-setup overlap",
+    "13 Native application runs PASS",
+    "final registered client set empty"
+  ],
+  "limits": [
+    "Current supported scope only; not a general CUDA safety proof",
+    "ZIP seal verifies artifact integrity, not scientific claims"
+  ]
+}

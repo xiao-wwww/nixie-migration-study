@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025600-103716-hybrid-gate-w4096-s20-n1",
+    "width": 4096,
+    "jobs": 1,
+    "status": "PASS",
+    "migration": {
+      "status": "PASS",
+      "errors": [],
+      "successful_matched_gpu_migrations": 0,
+      "gpu_migration_bytes_by_pid": {}
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2",
+    "width": 8192,
+    "jobs": 2,
+    "status": "PASS",
+    "migration": {
+      "status": "PASS",
+      "errors": [],
+      "successful_matched_gpu_migrations": 0,
+      "gpu_migration_bytes_by_pid": {}
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schema": "e5-native-w2048-remaining-external-inputs-v2",
+  "created_at": "2026-11-18T15:27:11.5218466+08:00",
+  "scope": "Fresh B/C numerical references for smaller pre-formal calibration candidate. No E5 formal cases.",
+  "files": {
+    "e5_app_worker_v2.py": "6fcafbb87f8ce5219e09acceed0fc4dc1f8e78d0335ad2d29007437a7ce8a00c",
+    "e5_native_case_v2.py": "6ea811d740cb51e58cba7a4432e0a2171e7117a3aa2becd4211d3f61007ceab2",
+    "e5_native_audit_v2.py": "f4e0063bcb8bf11567386200e53165692af78e543c0cd80f0be5b9cd02acf63e",
+    "watch_memory_bounded.ps1": "8924be9a27e039ff920a43fcca49be333dcba48d36cfe3114e2110481917d0ff",
+    "run_native_w2048_remaining_v2.ps1": "72b37266bbeba2847e486b97a5ffc426c738ff45ee5d769389134fd073bb81d3"
+  },
+  "cases": [
+    {
+      "role": "C",
+      "repeat": 2,
+      "width": 2048,
+      "arrival": "steady",
+      "root": "e5-native-c-w2048-r2-01"
+    },
+    {
+      "role": "B",
+      "repeat": 3,
+      "width": 2048,
+      "arrival": "steady",
+      "root": "e5-native-b-w2048-r3-01"
+    },
+    {
+      "role": "C",
+      "repeat": 3,
+      "width": 2048,
+      "arrival": "steady",
+      "root": "e5-native-c-w2048-r3-01"
+    }
+  ],
+  "old_references_preserved": true,
+  "continuation": "Only three never-launched roots; previous B r2 PASS and original outer resource stop retained. Prelaunch waits up to120sec for unchanged4.5GiB floor; no WSL/workload while waiting."
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20",
+    "seed": 20,
+    "max_active": 1,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020442-485071-native-seed20",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020802-237907-nixie-seed20",
+    "seed": 20,
+    "max_active": 2,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020442-485071-native-seed20",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020802-237907-nixie-seed20",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020830-123681-nixie-seed21",
+    "seed": 21,
+    "max_active": 1,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020520-977391-native-seed21",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020830-123681-nixie-seed21",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020859-091981-nixie-seed21",
+    "seed": 21,
+    "max_active": 2,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020520-977391-native-seed21",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020859-091981-nixie-seed21",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020926-783223-nixie-seed22",
+    "seed": 22,
+    "max_active": 1,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020556-493725-native-seed22",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020926-783223-nixie-seed22",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020953-996377-nixie-seed22",
+    "seed": 22,
+    "max_active": 2,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020556-493725-native-seed22",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020953-996377-nixie-seed22",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021021-119191-nixie-seed20-resume",
+    "seed": 20,
+    "max_active": 2,
+    "resume": true,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020442-485071-native-seed20",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021021-119191-nixie-seed20-resume",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021049-286660-nixie-seed21-resume",
+    "seed": 21,
+    "max_active": 2,
+    "resume": true,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020520-977391-native-seed21",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021049-286660-nixie-seed21-resume",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021116-837291-nixie-seed22-resume",
+    "seed": 22,
+    "max_active": 2,
+    "resume": true,
+    "comparison": {
+      "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020556-493725-native-seed22",
+      "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021116-837291-nixie-seed22-resume",
+      "checks": {
+        "full_model_adam_state_identical": true,
+        "initial_training_state_identical": true,
+        "all_token_ids_and_full_logits_identical": true,
+        "training_accuracy_identical": true,
+        "every_training_loss_identical": true
+      },
+      "status": "PASS"
+    }
+  }
+]

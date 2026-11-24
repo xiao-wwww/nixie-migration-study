@@ -1,0 +1,27 @@
+{
+  "cpu_tests": 17,
+  "v1_changed": false,
+  "real_nvml_used_by_tests": false,
+  "test_exit_code": 0,
+  "files": [
+    {
+      "path": "scripts/nvml_persistent_probe.py",
+      "sha256": "287e31b951051beeb75158e8d64c821449b54cecf38da8abf78fb8accec977bc"
+    },
+    {
+      "path": "scripts/test_nvml_persistent_probe.py",
+      "sha256": "15314496c3b7661128758e92a646751739e839b5c7e2f5a472ab45367080579d"
+    },
+    {
+      "path": "scripts/test_nvml_memory_probe.py",
+      "sha256": "114a3360a4ab64ce1f533b520c2f72722c452162f8635198353269a032171e29"
+    },
+    {
+      "path": "review/nvml-persistent-probe-cpu-tests.log",
+      "sha256": "1d03bc17381cc755a2925cacc86cefec9fcf7375cdecf16294194156bc7fb061"
+    }
+  ],
+  "original_launcher_changed": false,
+  "schema": "nvml-persistent-monitor-source-freeze-v2",
+  "rust_changed": false
+}

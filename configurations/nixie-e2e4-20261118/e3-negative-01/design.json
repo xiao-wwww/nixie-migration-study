@@ -1,0 +1,32 @@
+{
+  "schema": "e3-three-negative-regressions-v1",
+  "planned": 3,
+  "frozen_files": {
+    "e3_negative_case_v2.py": "382ba1dd8cfc038410257eac340d762987e9b485c3b8bde3696edebf4db6a9cb",
+    "e3e4_worker_v2.py": "6fb4d18947b512a0feb15d10d344f8d34b0dee6380895d29d88fe04a6294435b",
+    "e3_local_case_v2.py": "87e3d1236c118d62caa02aef83c007cb6011541cdbdb2d4a8f7387df49c6f1f6",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "build-bounded-01/build-manifest.json": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+    "core-bounded-source-review/source-manifest.json": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+    "run_e3_negatives.ps1": "d5367adf02a51fae9e7b762a06780a729f97f010cb243c81378c05bfa8fddb3e"
+  },
+  "rows": [
+    {
+      "fault": "default-off",
+      "root_name": "resume-e3-negative-01-default-off",
+      "status": "UNEXECUTED"
+    },
+    {
+      "fault": "wrong-generation",
+      "root_name": "resume-e3-negative-01-wrong-generation",
+      "status": "UNEXECUTED"
+    },
+    {
+      "fault": "held-replay",
+      "root_name": "resume-e3-negative-01-held-replay",
+      "status": "UNEXECUTED"
+    }
+  ],
+  "scope": "Expected refusal is recorded separately from deliberate positive-controller abort. Never counted in E3 successful migration or reference denominators.",
+  "stop_rule": "Stop at first unexpected result or failed owned cleanup."
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "e5-cohort-controller-cpu-readiness-v1",
+  "status": "PASS_STATIC_READY_FOR_ROOT_OWNED_CPU_PRELOAD",
+  "utc": "2026-11-18T06:02:48.628168+00:00",
+  "controller": {
+    "file": "e5_cohort_case.py",
+    "sha256": "b1f6f84bd37d15f12532c5d39326622242568adb1f5f96d351b445d05bf3b2c5"
+  },
+  "contract": {
+    "file": "e5-cohort-controller-contract.json",
+    "sha256": "52a172e680517ec1a3353e7e942b668a86a0844ba4c163cd7530120f54985219"
+  },
+  "candidate_profile": {
+    "file": "e5-cohort-profile-candidate.json",
+    "sha256": "53f0685fbbd70873966b8a20546992e39b5b7631db3923144874722ce60ad591",
+    "formal_pressure_proof": false
+  },
+  "worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+  "role_checker_sha256": "87f844b1e95a2dbd7be347d526f03f31838963b074240e7cef9b4d60076ee9de",
+  "native_checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+  "checks": [
+    "AST parse passed",
+    "candidate reference approvals exist in Windows mount mirrors and SHA match",
+    "frozen worker unchanged",
+    "independent evidence reviewer found no necessary CPU preload/controller flow blocker",
+    "source agent confirmed actual common/cohort.rs JSON fields, snake_case phases and b_held contract",
+    "freeze_cohort_inputs_v1.py maps match controller required script/helper sets",
+    "C actual emitted arrival remains distinct from planned fixed timestamp",
+    "C exit0 plus bounded3s registry drain and exact Native numerical PASS precede core c_released and B restore",
+    "B independently exits after restored work; A continues fixed48 requests",
+    "strict whole-B staging threshold, physical restore headroom, original Windows/WSL/GPU guards",
+    "owned-only termination and new root/mirror; no existing source/worker/Native/core edits"
+  ],
+  "limitations": [
+    "No execution of this controller",
+    "No GPU run or build by this task",
+    "Build/CPU regressions must PASS and external input freeze must match before runtime",
+    "CPU preload result does not prove arbitrary hidden library/driver behavior",
+    "Quotas do not prove actual ABC pressure",
+    "Only calibration/pilot supported; full independent cohort/protocol/resource/scene acceptance remains separate"
+  ],
+  "gpu_executed": false,
+  "existing_experiment_files_modified": false
+}

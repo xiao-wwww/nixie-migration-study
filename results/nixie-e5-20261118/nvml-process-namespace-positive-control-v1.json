@@ -1,0 +1,127 @@
+{
+  "schema": "e5-wsl-native-gpu-pid-positive-control-v1",
+  "root": "/home/biubiu/nixie-experiments/e5-native-a-w4096-r2-burst-01",
+  "identity_before": {
+    "pid": 415,
+    "starttime_ticks": 56302,
+    "pgid": 415
+  },
+  "identity_after": {
+    "pid": 415,
+    "starttime_ticks": 56302,
+    "pgid": 415
+  },
+  "query_start_ns": 601428797130,
+  "query_end_ns": 601483777834,
+  "exit_code": 0,
+  "stdout": "415\n",
+  "stderr": "",
+  "parsed_pids": [
+    415
+  ],
+  "owned_native_gpu_pid_reported": true,
+  "fd_targets": [
+    {
+      "fd": 0,
+      "target": "pipe:[34919]"
+    },
+    {
+      "fd": 1,
+      "target": "/home/biubiu/nixie-experiments/e5-native-a-w4096-r2-burst-01/A.log"
+    },
+    {
+      "fd": 10,
+      "target": "/usr/lib/wsl/drivers/nvami.inf_amd64_d3b44a50a40d6b73/nvcubins.bin"
+    },
+    {
+      "fd": 11,
+      "target": "/home/biubiu/.nv/ComputeCache/.metadata"
+    },
+    {
+      "fd": 12,
+      "target": "/home/biubiu/.nv/ComputeCache/.gclock"
+    },
+    {
+      "fd": 13,
+      "target": "anon_inode:[eventfd]"
+    },
+    {
+      "fd": 14,
+      "target": "anon_inode:[eventfd]"
+    },
+    {
+      "fd": 15,
+      "target": "anon_inode:[eventfd]"
+    },
+    {
+      "fd": 16,
+      "target": "anon_inode:[eventfd]"
+    },
+    {
+      "fd": 17,
+      "target": "pipe:[34935]"
+    },
+    {
+      "fd": 18,
+      "target": "pipe:[34935]"
+    },
+    {
+      "fd": 19,
+      "target": "anon_inode:[eventfd]"
+    },
+    {
+      "fd": 2,
+      "target": "/home/biubiu/nixie-experiments/e5-native-a-w4096-r2-burst-01/A.log"
+    },
+    {
+      "fd": 20,
+      "target": "pipe:[34936]"
+    },
+    {
+      "fd": 21,
+      "target": "pipe:[34936]"
+    },
+    {
+      "fd": 3,
+      "target": "/dev/dxg"
+    },
+    {
+      "fd": 4,
+      "target": "anon_inode:[eventfd]"
+    },
+    {
+      "fd": 5,
+      "target": "pipe:[34924]"
+    },
+    {
+      "fd": 6,
+      "target": "pipe:[34924]"
+    },
+    {
+      "fd": 7,
+      "target": "pipe:[34925]"
+    },
+    {
+      "fd": 8,
+      "target": "pipe:[34925]"
+    },
+    {
+      "fd": 9,
+      "target": "/dev/dxg"
+    }
+  ],
+  "gpu_device_fd_targets": [
+    {
+      "fd": 3,
+      "target": "/dev/dxg"
+    },
+    {
+      "fd": 9,
+      "target": "/dev/dxg"
+    }
+  ],
+  "identity_stable": true,
+  "fresh": true,
+  "script_sha256": "28af2631e7e9c5c552529cb749614b2b570d61b6517919f3d0936b4336025dc0",
+  "scope": "Positive control only. No process mutation and no additional application CUDA call."
+}

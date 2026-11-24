@@ -1,0 +1,146 @@
+diff --git a/src/common/src/shm_buffer.rs b/src/common/src/shm_buffer.rs
+index 3ea7c66..c52d297 100644
+--- a/src/common/src/shm_buffer.rs
++++ b/src/common/src/shm_buffer.rs
+@@ -1,8 +1,9 @@
+ use nix::libc;
++use std::ffi::CString;
+ 
+ pub struct ShmBuffer {
+     // control data
+-    shm_path: String,
++    shm_path: CString,
+     shm_fd: i32,
+     is_creator: bool,
+     // buffer
+@@ -17,7 +18,9 @@ impl ShmBuffer {
+         } else {
+             libc::O_RDWR
+         };
+-        let cstr_shm_path = std::ffi::CString::new(shm_path).unwrap();
++        let cstr_shm_path = CString::new(shm_path).map_err(|err| {
++            std::io::Error::new(std::io::ErrorKind::InvalidInput, err)
++        })?;
+         let shm_fd =
+             unsafe { libc::shm_open(cstr_shm_path.as_ptr(), oflag, libc::S_IRUSR | libc::S_IWUSR) };
+         if shm_fd < 0 {
+@@ -25,11 +28,12 @@ impl ShmBuffer {
+         }
+ 
+         if unsafe { libc::ftruncate(shm_fd, shm_size as libc::off_t) } < 0 {
++            let error = std::io::Error::last_os_error();
+             unsafe { libc::close(shm_fd) };
+             if is_creator {
+                 unsafe { libc::shm_unlink(cstr_shm_path.as_ptr()) };
+             }
+-            return Err(std::io::Error::last_os_error());
++            return Err(error);
+         }
+ 
+         let shm_addr = unsafe {
+@@ -43,15 +47,16 @@ impl ShmBuffer {
+             )
+         };
+         if shm_addr == libc::MAP_FAILED {
++            let error = std::io::Error::last_os_error();
+             unsafe { libc::close(shm_fd) };
+             if is_creator {
+                 unsafe { libc::shm_unlink(cstr_shm_path.as_ptr()) };
+             }
+-            return Err(std::io::Error::last_os_error());
++            return Err(error);
+         }
+ 
+         Ok(Self {
+-            shm_path: shm_path.to_string(),
++            shm_path: cstr_shm_path,
+             shm_fd,
+             shm_size,
+             shm_addr: shm_addr as u64,
+@@ -79,8 +84,84 @@ impl Drop for ShmBuffer {
+             libc::munmap(self.shm_addr as *mut libc::c_void, self.shm_size);
+             libc::close(self.shm_fd);
+             if self.is_creator {
+-                libc::shm_unlink(self.shm_path.as_ptr() as *const i8);
++                libc::shm_unlink(self.shm_path.as_ptr());
+             }
+         }
+     }
+ }
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use std::sync::atomic::{AtomicU64, Ordering};
++
++    fn unique_name() -> String {
++        static NEXT_ID: AtomicU64 = AtomicU64::new(0);
++        format!(
++            "/nixie-shm-test-{}-{}-{}",
++            std::process::id(),
++            std::time::SystemTime::now()
++                .duration_since(std::time::UNIX_EPOCH)
++                .unwrap()
++                .as_nanos(),
++            NEXT_ID.fetch_add(1, Ordering::Relaxed)
++        )
++    }
++
++    fn assert_name_missing(name: &str) {
++        let name = CString::new(name).unwrap();
++        let fd = unsafe { libc::shm_open(name.as_ptr(), libc::O_RDWR, 0) };
++        if fd >= 0 {
++            unsafe { libc::close(fd) };
++            panic!("shared memory name still exists");
++        }
++        assert_eq!(
++            std::io::Error::last_os_error().raw_os_error(),
++            Some(libc::ENOENT)
++        );
++    }
++
++    #[test]
++    fn only_creator_unlinks_and_existing_mapping_remains_valid() {
++        let name = unique_name();
++        let creator = ShmBuffer::new(&name, 4096, true).unwrap();
++        let attached = ShmBuffer::new(&name, 4096, false).unwrap();
++        unsafe {
++            creator.at_offset(0, 1).unwrap().write(0x5a);
++            assert_eq!(attached.at_offset(0, 1).unwrap().read(), 0x5a);
++        }
++
++        // A client exit must not remove the name needed by later clients.
++        drop(attached);
++        let attached = ShmBuffer::new(&name, 4096, false).unwrap();
++        drop(creator);
++        assert_name_missing(&name);
++        // POSIX unlink removes the name, while existing mappings survive.
++        unsafe {
++            assert_eq!(attached.at_offset(0, 1).unwrap().read(), 0x5a);
++        }
++        drop(attached);
++    }
++
++    #[test]
++    fn attaching_missing_name_returns_enoent() {
++        let name = unique_name();
++        let error = ShmBuffer::new(&name, 4096, false).err().unwrap();
++        assert_eq!(error.raw_os_error(), Some(libc::ENOENT));
++        assert_name_missing(&name);
++    }
++
++    #[test]
++    fn failed_mapping_preserves_errno_and_removes_creator_name() {
++        let name = unique_name();
++        let error = ShmBuffer::new(&name, 0, true).err().unwrap();
++        assert_eq!(error.raw_os_error(), Some(libc::EINVAL));
++        assert_name_missing(&name);
++    }
++    #[test]
++    fn interior_nul_returns_invalid_input() {
++        let name = format!("{}\0trailing", unique_name());
++        let error = ShmBuffer::new(&name, 4096, true).err().unwrap();
++        assert_eq!(error.kind(), std::io::ErrorKind::InvalidInput);
++    }
++}
+\ No newline at end of file

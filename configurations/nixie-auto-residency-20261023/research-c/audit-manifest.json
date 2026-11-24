@@ -1,0 +1,18 @@
+{
+  "source_sha256": {
+    "src/daemon/src/runtime/schedule/scheduler.rs": "b25e23ec559a06e0bf5106078142578c1f2557c70ae85b19c74c33daba02c8a6",
+    "src/daemon/src/runtime/schedule/policy.rs": "cf36caafc87624db2768419bd276eb3c71ae82da939f7e0304b01581e964941e",
+    "src/sidecar/src/schedule/mod.rs": "4cd1d897e85e34c0ac1dba6a8a4f69d5bb38db899363e1312ae098bfde619ee7",
+    "src/sidecar/src/intercept_launch.rs": "0791b17ef986f5a21230ccdc8bcf904b1d208dc10b38eaad5d2d4854a053d393",
+    "src/sidecar/src/intercept.rs": "ee9b217728243618a9bc4899d91df206b999a4541c1271e6a170e0529a1d5a4e"
+  },
+  "source_inspection_findings": [
+    "Daemon ActiveClientState stores one PID, not an active set.",
+    "Current planner distinguishes one active PID from potential migration victims; that invariant must be changed before spatial groups.",
+    "Launch permission is released before the runtime launch call in intercept_launch.rs; source inspection identifies a possible admission/Disable interleaving, not an observed data-corruption result.",
+    "Disable uses warning-only CUDA synchronization checks and a TODO explicitly marks capture handling unsound.",
+    "Two registered processes and budget co-fit do not demonstrate simultaneous device kernel execution."
+  ],
+  "runtime_status": "HYBRID_RUNTIME_NOT_IMPLEMENTED_OR_VALIDATED",
+  "offline_cases": 204
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "e5-calibration-failed-attempts-01-03-summary-v1",
+  "formal_attempts": 0,
+  "calibration_attempts": 3,
+  "failed_attempts_preserved": true,
+  "rows": [
+    {
+      "root": "e5-cohort-cal-wait-steady-r1-01",
+      "status": "FAIL",
+      "error": "RuntimeError('Uncovered/wrong CUDA or cuBLAS binding: A/cublasSetStream_v2')",
+      "cleanup": "PASS",
+      "gpu_roles_started": [
+        "A"
+      ],
+      "daemon_started": true,
+      "controller_sha256": "b1f6f84bd37d15f12532c5d39326622242568adb1f5f96d351b445d05bf3b2c5",
+      "completion_sha256": "2a7b2b4ab7921e00721613094824ffce22469bc4b9789211f3b4914e93055965",
+      "last_host_status": "PASS",
+      "last_host_available_bytes": 3301068800,
+      "last_host_minimum_bytes": 1073741824,
+      "classification": "CONTROLLER_API_BINDING_EXPECTATION_ERROR"
+    },
+    {
+      "root": "e5-cohort-cal-wait-steady-r1-02",
+      "status": "FAIL",
+      "error": "HostResourceError(\"HOST_RESOURCE_GUARD: ValueError('Windows host-memory floor reached')\")",
+      "cleanup": "PASS",
+      "gpu_roles_started": [],
+      "daemon_started": false,
+      "controller_sha256": "e6b9b012bbf59dcf094b1854bcb70886d9cd586c42ef72804b5178fd3e584a74",
+      "completion_sha256": "1703683e4ab87cd7ccd548eb87681cb43bb2bcf9c3615e9f2705bca3832e272d",
+      "last_host_status": "FAIL",
+      "last_host_available_bytes": 4054695936,
+      "last_host_minimum_bytes": 4294967296,
+      "classification": "PRE_DAEMON_START_RESOURCE_GATE"
+    },
+    {
+      "root": "e5-cohort-cal-wait-steady-r1-03",
+      "status": "FAIL",
+      "error": "HostResourceError(\"HOST_RESOURCE_GUARD: ValueError('Windows host-memory floor reached')\")",
+      "cleanup": "PASS",
+      "gpu_roles_started": [],
+      "daemon_started": false,
+      "controller_sha256": "e6b9b012bbf59dcf094b1854bcb70886d9cd586c42ef72804b5178fd3e584a74",
+      "completion_sha256": "a2bd2a26456c655d16a536d7cbb0443eb3de6e397d94f37a58c9d2d858fa87f6",
+      "last_host_status": "FAIL",
+      "last_host_available_bytes": 3900903424,
+      "last_host_minimum_bytes": 4294967296,
+      "classification": "PRE_DAEMON_START_RESOURCE_GATE"
+    }
+  ],
+  "next_design_change": "New controller v3 starts an Unopened daemon before CPU preload, with the original fresh 4GiB actual startup guard and 1GiB runtime guard; config/Open/GPU permits still follow all three CPU-ready identities.",
+  "limits": "Startup order changes do not reduce or prove total peak memory demand. Any subsequent runtime resource failure remains a failure."
+}

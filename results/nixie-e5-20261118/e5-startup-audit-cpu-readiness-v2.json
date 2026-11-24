@@ -1,0 +1,8 @@
+{
+  "schema": "e5-startup-audit-cpu-readiness-v2",
+  "status": "PASS_CPU_TESTS",
+  "tests": 8,
+  "checker_sha256": "5114fd255bbb20fd002f10e833794a2b376be371bd36a22555abfd2162a51035",
+  "whole_case_v4_unchanged_sha256": "c2e7d86a7650cbc4b47cd9b2a2bb6c6bcbf4289ea3d520dd4ac9d6ddf4fbccf8",
+  "change": "Additionally bind final frozen controller raw status stdout files and SHA for both closed daemon observations; v1 preserved"
+}

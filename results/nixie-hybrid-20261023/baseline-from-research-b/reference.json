@@ -1,0 +1,34 @@
+{
+  "status": "SEALED_PRIOR_PHASE_BASELINE",
+  "source": "/home/biubiu/nixie-experiments/auto-residency-20261023/source-final",
+  "manifest": {
+    "source_files_sha256": {
+      "src/common/src/constant.rs": "8bab69828173a6991281e519e3ca1be83e02cf22cd6ed06a5e62ed401a4cfaad",
+      "src/common/src/general.rs": "7086d1e1bcb923c6a9c08cfc9754c7c683e64af5772c1343001845ee42210fd3",
+      "src/common/src/shm_buffer.rs": "8565129eef3ed4dbe80370c713dcf6ce7760e8151780d0c051311ece36c3c019",
+      "src/daemon/src/runtime/migration/channel.rs": "8c3bbf17ef06700880b890f5d6bf038f64a5c8d4012d2763d251cb3dcb88471d",
+      "src/daemon/src/runtime/migration/execution.rs": "0412256c19793d89e65368bbde1e443e03eebd2d3f556b914d6f2b958a5557e6",
+      "src/daemon/src/runtime/migration/migration_plan.rs": "98656c5abcb37d0341afd93e4f69144487a617350d84204acef8fcf196916ba4",
+      "src/daemon/src/runtime/migration/mod.rs": "98d3d304763511a2ac78a2a40e6d1eabd0d1654a885433e8be36f35e6acbea8c",
+      "src/daemon/src/runtime/proc_ctl.rs": "ab89449ef91d53b79b716e61d420f6a24ab48fd589f47f0df4fd44d8a96b274a",
+      "src/daemon/src/runtime/schedule/mod.rs": "4b4ace951923e33b6463d67c2784ad7a4b20785469a67625164d92fc63f6dd51",
+      "src/daemon/src/runtime/schedule/policy.rs": "cf36caafc87624db2768419bd276eb3c71ae82da939f7e0304b01581e964941e",
+      "src/daemon/src/runtime/schedule/scheduler.rs": "b25e23ec559a06e0bf5106078142578c1f2557c70ae85b19c74c33daba02c8a6",
+      "src/daemon/src/staticly.rs": "fee8cab3dc34765d109c8fd74dea2450da107054f6436361c53918702ee43444",
+      "src/sidecar/src/intercept.rs": "ee9b217728243618a9bc4899d91df206b999a4541c1271e6a170e0529a1d5a4e",
+      "src/sidecar/src/memory/mod.rs": "7155a84cf5037a883b87bd38feafc0bb229c0896d8035d3e479286660469f9b0",
+      "src/sidecar/src/memory/streaming.rs": "c0d8c34884fdc8cde8f05669cbe3fade97241e084a2a4c7ada1edd4fb2c564e0",
+      "src/sidecar/src/schedule/mod.rs": "4cd1d897e85e34c0ac1dba6a8a4f69d5bb38db899363e1312ae098bfde619ee7",
+      "src/sidecar/src/utils.rs": "7f0d2688f4ddc7f3a67e9042466559e0c338dfaa7c0704296936357b80f2c580",
+      "src/daemon/src/runtime/schedule/research.rs": "55ec01d06fbe76d503c8fa9d50a00824b13d9029f6a9dfef69877b8570035bb4"
+    },
+    "git_head": "eebf5839a869041e8ee2f342775b4b3041ab2fd0",
+    "binary_sha256": {
+      "nixie": "5e599122f4240edb323a924f6a693be48bd79a831fe7342d7b7fe4543077e718",
+      "libnixiesidecar.so": "9f5efba6f039f022c42f6a2fbfea03195439ccc6b1245c2166d23f93abef6e8b"
+    },
+    "commit_or_push_performed": false
+  },
+  "prior_archive_sha256": "c078f59c00262883a016e78fae37c6ab753c1219757d4e5d909514769255639d",
+  "current_phase": "Hybrid single-GPU controlled runtime-API prototype; source under implementation; no new GPU result inferred"
+}

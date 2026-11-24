@@ -1,0 +1,35 @@
+{
+  "schema": "e5-independent-resident-pressure-readiness-v2",
+  "status": "PASS_CPU_AND_TWO_RAW_CALIBRATIONS",
+  "formal_eligible": false,
+  "checker_sha256": "e2f558e0488fe455bc75bb7b4ca9fc727ff74d25a831c7ecfb4ea5973c93f904",
+  "test_sha256": "1a2bd2be9d440b5fee81eecc366a201a6c72b4250fd230ffe58f58088e8d306e",
+  "cpu_tests": 25,
+  "cpu_failures": 0,
+  "raw_cases": [
+    {
+      "status": "PASS_RAW_RESIDENT_BOUND",
+      "report": "independent-resident-pressure-audit-v2.json",
+      "qualified_intervals": 1,
+      "maximum_counterfactual_ABC_bytes": 255852544,
+      "rejected_intervals": 0,
+      "root": "e5-cohort-cal-w1024-global-steady-r1-01",
+      "sha256": "88563c8e657d2f93d86ec3265ed4c22e4c3c56e9faabccc6b54c92c341fd1191"
+    },
+    {
+      "status": "PASS_RAW_RESIDENT_BOUND",
+      "report": "independent-resident-pressure-audit-v2.json",
+      "qualified_intervals": 1,
+      "maximum_counterfactual_ABC_bytes": 255852544,
+      "rejected_intervals": 0,
+      "root": "e5-cohort-cal-w1024-local-steady-r1-01",
+      "sha256": "633e8ae71cbb698115e534c04e76651bab924624febade8b967937ef89717bf5"
+    }
+  ],
+  "preserved_draft_01": "Initial cross-thread total-log timestamp assertion falsely rejected valid ACK/submit interleaving; original script and FAIL report retained. V2 checks the single-submitter mutation order only.",
+  "limits": [
+    "No GPU/WSL execution by this audit",
+    "Calibration managed-resident bounds only; six final-profile pilots and scene gates still required",
+    "No physical OOM, irreducible tensor demand or natural ABC concurrency claim"
+  ]
+}

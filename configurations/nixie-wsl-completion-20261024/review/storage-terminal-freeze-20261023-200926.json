@@ -1,0 +1,23 @@
+{
+  "utc": "20261023-200926",
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "unittest",
+    "test_storage_terminal",
+    "test_app_storage_validator",
+    "test_validate_terminal_d2h",
+    "test_validate_capacity",
+    "test_mixed_capacity",
+    "-v"
+  ],
+  "exit_code": 0,
+  "gpu_actions": false,
+  "files": {
+    "validate_storage_terminal.py": "f89bc5262c4042d366ac376c2063d3e159ce241ffbb9c408b0a239e254abc869",
+    "test_storage_terminal.py": "390fe5ee8583b2cbcdee314b95f23bc463da187f4d5accd735d9548ca0b5ecc0",
+    "validate_terminal_d2h.py": "a861bb9d95eb9392d57e5ae9e62357d48494ba0500fbc2d0900436a276b56fcc",
+    "validate_capacity.py": "e720ae6450f3349aeda984d2f2468d973cf5ec3c20b4bce3a1077b2f8cfcfe09",
+    "validate_mixed_capacity.py": "b6662aa1c07345ebc244d2eea9cb51820a72bdca29afc039a935edc064bdcc2e"
+  }
+}

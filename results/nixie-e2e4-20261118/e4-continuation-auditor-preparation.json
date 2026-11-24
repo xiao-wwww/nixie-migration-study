@@ -1,0 +1,12 @@
+{
+  "schema": "nixie-e4-continuation-auditor-preparation-v1",
+  "status": "PREPARED_NOT_RUN_ON_FINAL_STATE",
+  "auditor_sha256": "2e0fe5aace1794b4b4c5dff2250e3e148cce16611407c4f83b51ee1f11c7e274",
+  "cpu_checks": {
+    "AST": "PASS",
+    "original_argv_independently_reconstructed": 100,
+    "duplicate_row_rejected": true,
+    "both_original_snapshot_pairs_byte_identical": true
+  },
+  "scope": "Only immutable original snapshots/manifests and small code inspected. Full final audit awaits parent confirmation that continuation has ended. No WSL/GPU/binary-buffer reads."
+}

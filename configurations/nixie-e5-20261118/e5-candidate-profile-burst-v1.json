@@ -1,0 +1,153 @@
+{
+  "schema": "e5-cohort-profile-v1",
+  "status": "PREFORMAL_FROZEN_CANDIDATE_NOT_YET_PILOT_VALIDATED",
+  "training": {
+    "width": 1024,
+    "batch": 128,
+    "steps": 64,
+    "B_warmup_steps": 1,
+    "hash_chunk_mib": 8,
+    "evaluation_samples": 2048
+  },
+  "managed_mib": 192,
+  "quota_mib": {
+    "A": 104,
+    "B": 88,
+    "C": 88
+  },
+  "shmem_mib": 384,
+  "c_arrival_offset_ns": 50000000,
+  "native_references": {
+    "1": {
+      "A": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-burst-01",
+        "audit_file": "independent-native-audit-v1.json",
+        "audit_sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850"
+      },
+      "B": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+        "audit_file": "independent-native-audit-v3.json",
+        "audit_sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+      },
+      "C": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+        "audit_file": "independent-native-audit-v3.json",
+        "audit_sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+      }
+    },
+    "2": {
+      "A": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r2-burst-01",
+        "audit_file": "independent-native-audit-v1.json",
+        "audit_sha256": "0def9a4908cf0354e3412c79e0f8484fb7f87a01846d01dc250a94b4b3a0ab49"
+      },
+      "B": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r2-01",
+        "audit_file": "independent-native-audit-v3.json",
+        "audit_sha256": "739512b6c76f9f43f0941e52dbb9c92f5dfff0f5ebe9d1bad3adf859e3aef7e4"
+      },
+      "C": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r2-01",
+        "audit_file": "independent-native-audit-v3.json",
+        "audit_sha256": "85fb83bbf67da281126b006597ba2582d319285d15f7ecf69260b3d449e3ad11"
+      }
+    },
+    "3": {
+      "A": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r3-burst-01",
+        "audit_file": "independent-native-audit-v1.json",
+        "audit_sha256": "c52f6600e07502a3acf2df6e69fa34554bac1d95a131e6fa79f774f8fb4e3d80"
+      },
+      "B": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r3-01",
+        "audit_file": "independent-native-audit-v3.json",
+        "audit_sha256": "4eb8c13e22356f58b9665c00115cf2b6ce1449b01fb9f47118202b2cdbde59d2"
+      },
+      "C": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r3-01",
+        "audit_file": "independent-native-audit-v3.json",
+        "audit_sha256": "87ce02ef92ccaa6807659c6698eb6936fe4ced553dd0665956608818016bc7d0"
+      }
+    }
+  },
+  "decision": "Prospective common next-original-A-arrival restore rule after C exit, independent numerical PASS and c_released. No A/C arrival is changed; no request is added or A artificially held; all extra B hold is reported. Selected event is attempted once; missed pending window remains NOT_COVERED. No-future fallback completes work immediately and forces NOT_COVERED.",
+  "pressure_claim": "192MiB is a pre-pilot candidate selected from calibrated same-scope managed residency with predeclared margins; formal eligibility requires six final-profile pilots and independent pressure/scene gates.",
+  "driver_version": "621.14",
+  "native_A_equivalence": {
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/native-A-worker-equivalence-gate-v2.json",
+    "sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+  },
+  "arrival_pattern": "burst",
+  "budget_selection": {
+    "schema": "e5-prospective-budget-selection-v1",
+    "status": "CANDIDATE_SELECTED_PENDING_SIX_PILOTS",
+    "method_contract_sha256": "e10ed59041c08b952563fe1101542550ed4db8a8d8f46a01550698feead1642a",
+    "independent_calibration_reports": [
+      {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-cal-w1024-global-steady-r1-01",
+        "report": "independent-resident-pressure-audit-v2.json",
+        "sha256": "88563c8e657d2f93d86ec3265ed4c22e4c3c56e9faabccc6b54c92c341fd1191"
+      },
+      {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-cal-w1024-local-steady-r1-01",
+        "report": "independent-resident-pressure-audit-v2.json",
+        "sha256": "633e8ae71cbb698115e534c04e76651bab924624febade8b967937ef89717bf5"
+      }
+    ],
+    "role_reservation_upper_bytes": {
+      "A": 96468992,
+      "B": 79691776,
+      "C": 79691776
+    },
+    "pair_conservative_upper_bytes": 176160768,
+    "full_managed_resident_counterfactual_lower_bytes": 255852544,
+    "pair_margin_bytes": 25165824,
+    "role_margin_bytes": 12582912,
+    "quota_rounding_bytes": 2097152,
+    "cap_rounding_bytes": 8388608,
+    "selected_managed_cap_bytes": 201326592,
+    "selected_role_quota_bytes": {
+      "A": 109051904,
+      "B": 92274688,
+      "C": 92274688
+    },
+    "selected_SHM_bytes": 402653184,
+    "strict_SHM_reserve_bytes": 268435456,
+    "formal_eligible": false,
+    "final_pilots_complete": false,
+    "scope": "Complete audited managed VMM residency under the frozen Torch/cache policy with B held at its sealed checkpoint; includes runtime/cache allocations. Not minimum named tensor state, physical GPU capacity exhaustion, optimized empty_cache demand, or naturally concurrent B computation.",
+    "mandatory_next_gate": "All six fixed strategy x arrival repeat1 pilots under these profiles and one final controller; all hard gates plus required pending windows; independent raw budget replay across all six.",
+    "legacy_device_limit_note": "Actual g:0.5 is 50% of device memory on the ordinary path. The E5 managed cap is independently enforced by the residency budget, manifest, role credits and admission phases."
+  },
+  "scene_policy": {
+    "required_pending_windows": {
+      "wait": [
+        "wait_to_C_admission"
+      ],
+      "global": [
+        "arrival",
+        "restore_b"
+      ],
+      "local": [
+        "arrival",
+        "restore_b"
+      ]
+    },
+    "max_C_emission_lateness_ns": 10000000
+  },
+  "restore_policy": {
+    "schema": "e5-next-fixed-A-arrival-v1",
+    "selection": "earliest_scheduled_strictly_after_selection_ns",
+    "tie_break": "minimum_request_id",
+    "selection_after": [
+      "C_exit0_registry_drained",
+      "C_independent_numerical_PASS",
+      "c_released_terminal"
+    ],
+    "dispatch": "once_on_selected_original_marker",
+    "no_future": "immediate_restore_force_scene_NOT_COVERED",
+    "resource_max_age_ns": 3000000000,
+    "strict_restore_gpu_extra_bytes": 1073741824,
+    "no_followup_selection": true
+  }
+}

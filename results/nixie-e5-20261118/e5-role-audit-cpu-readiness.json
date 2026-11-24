@@ -1,0 +1,26 @@
+{
+  "schema": "e5-role-audit-cpu-readiness-v1",
+  "status": "PASS",
+  "checks": [
+    {
+      "test": "B raw self-reference schema compatibility",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test": "C raw self-reference schema compatibility",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "test": "wrong reference approval hash rejected",
+      "status": "PASS",
+      "errors": [
+        "REFERENCE_APPROVAL_HASH_CHANGED"
+      ]
+    }
+  ],
+  "checker_sha256": "87f844b1e95a2dbd7be347d526f03f31838963b074240e7cef9b4d60076ee9de",
+  "GPU_or_WSL_executed": false,
+  "scope": "Raw schema/self-reference checks only, not Nixie evidence"
+}

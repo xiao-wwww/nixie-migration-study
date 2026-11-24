@@ -1,0 +1,3307 @@
+{
+  "status": "INCONCLUSIVE",
+  "schema": "application-storage-migration-v1",
+  "errors": [],
+  "missing_requirements": [
+    "PID 537445 (train): parameters lack complete observed bidirectional storage coverage",
+    "PID 537445 (train): optimizer lack complete observed bidirectional storage coverage",
+    "PID 537453 (llm): parameters lack complete observed bidirectional storage coverage",
+    "No positive successful paired GPU migration"
+  ],
+  "warnings": [],
+  "applications": {
+    "537445": {
+      "kind": "train",
+      "completion_ns": 282703178942726,
+      "allocation_maps": 5,
+      "requirements": {
+        "parameters": {
+          "required": true,
+          "names": [
+            "parameter.0.bias",
+            "parameter.0.weight",
+            "parameter.2.bias",
+            "parameter.2.weight",
+            "parameter.4.bias",
+            "parameter.4.weight"
+          ],
+          "fully_bidirectional_names": [],
+          "unproven_names": [
+            "parameter.0.bias",
+            "parameter.0.weight",
+            "parameter.2.bias",
+            "parameter.2.weight",
+            "parameter.4.bias",
+            "parameter.4.weight"
+          ],
+          "any_recorded_name_fully_bidirectional": false,
+          "all_recorded_names_fully_bidirectional": false
+        },
+        "optimizer": {
+          "required": true,
+          "names": [
+            "optimizer.0.exp_avg",
+            "optimizer.0.exp_avg_sq",
+            "optimizer.1.exp_avg",
+            "optimizer.1.exp_avg_sq",
+            "optimizer.2.exp_avg",
+            "optimizer.2.exp_avg_sq",
+            "optimizer.3.exp_avg",
+            "optimizer.3.exp_avg_sq",
+            "optimizer.4.exp_avg",
+            "optimizer.4.exp_avg_sq",
+            "optimizer.5.exp_avg",
+            "optimizer.5.exp_avg_sq"
+          ],
+          "fully_bidirectional_names": [],
+          "unproven_names": [
+            "optimizer.0.exp_avg",
+            "optimizer.0.exp_avg_sq",
+            "optimizer.1.exp_avg",
+            "optimizer.1.exp_avg_sq",
+            "optimizer.2.exp_avg",
+            "optimizer.2.exp_avg_sq",
+            "optimizer.3.exp_avg",
+            "optimizer.3.exp_avg_sq",
+            "optimizer.4.exp_avg",
+            "optimizer.4.exp_avg_sq",
+            "optimizer.5.exp_avg",
+            "optimizer.5.exp_avg_sq"
+          ],
+          "any_recorded_name_fully_bidirectional": false,
+          "all_recorded_names_fully_bidirectional": false
+        }
+      },
+      "storage_instances": [
+        {
+          "name": "parameter.0.weight",
+          "ptr": 34359738368,
+          "bytes": 802816,
+          "start_ns": 282692333472104,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "ready",
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34359738368,
+              "right": 34360541184,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 0,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 802816
+        },
+        {
+          "name": "parameter.0.bias",
+          "ptr": 34360541184,
+          "bytes": 1024,
+          "start_ns": 282692333472104,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "ready",
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34360541184,
+              "right": 34360542208,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 1,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1024
+        },
+        {
+          "name": "parameter.2.weight",
+          "ptr": 34360542208,
+          "bytes": 131072,
+          "start_ns": 282692333472104,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "ready",
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34360542208,
+              "right": 34360673280,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 2,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 131072
+        },
+        {
+          "name": "parameter.2.bias",
+          "ptr": 34360673280,
+          "bytes": 512,
+          "start_ns": 282692333472104,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "ready",
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34360673280,
+              "right": 34360673792,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 3,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.4.weight",
+          "ptr": 34360673792,
+          "bytes": 5120,
+          "start_ns": 282692333472104,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "ready",
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34360673792,
+              "right": 34360678912,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 4,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 5120
+        },
+        {
+          "name": "parameter.4.bias",
+          "ptr": 34360678912,
+          "bytes": 40,
+          "start_ns": 282692333472104,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "ready",
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34360678912,
+              "right": 34360678952,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 5,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 40
+        },
+        {
+          "name": "optimizer.0.exp_avg",
+          "ptr": 34363932672,
+          "bytes": 802816,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "4<1>",
+              "left": 34363932672,
+              "right": 34364735488,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 6,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 802816
+        },
+        {
+          "name": "optimizer.0.exp_avg_sq",
+          "ptr": 34364735488,
+          "bytes": 802816,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "4<1>",
+              "left": 34364735488,
+              "right": 34365538304,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 7,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 802816
+        },
+        {
+          "name": "optimizer.1.exp_avg",
+          "ptr": 34361087488,
+          "bytes": 1024,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361087488,
+              "right": 34361088512,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 8,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1024
+        },
+        {
+          "name": "optimizer.1.exp_avg_sq",
+          "ptr": 34361088512,
+          "bytes": 1024,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361088512,
+              "right": 34361089536,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 9,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1024
+        },
+        {
+          "name": "optimizer.2.exp_avg",
+          "ptr": 34363686912,
+          "bytes": 131072,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34363686912,
+              "right": 34363817984,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 10,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 131072
+        },
+        {
+          "name": "optimizer.2.exp_avg_sq",
+          "ptr": 34360679424,
+          "bytes": 131072,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34360679424,
+              "right": 34360810496,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 11,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 131072
+        },
+        {
+          "name": "optimizer.3.exp_avg",
+          "ptr": 34361093120,
+          "bytes": 512,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361093120,
+              "right": 34361093632,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 12,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "optimizer.3.exp_avg_sq",
+          "ptr": 34361089536,
+          "bytes": 512,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361089536,
+              "right": 34361090048,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 13,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "optimizer.4.exp_avg",
+          "ptr": 34361736192,
+          "bytes": 5120,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361736192,
+              "right": 34361741312,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 14,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 5120
+        },
+        {
+          "name": "optimizer.4.exp_avg_sq",
+          "ptr": 34361741312,
+          "bytes": 5120,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361741312,
+              "right": 34361746432,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 15,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 5120
+        },
+        {
+          "name": "optimizer.5.exp_avg",
+          "ptr": 34361090048,
+          "bytes": 40,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361090048,
+              "right": 34361090088,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 16,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 40
+        },
+        {
+          "name": "optimizer.5.exp_avg_sq",
+          "ptr": 34361090560,
+          "bytes": 40,
+          "start_ns": 282694032469578,
+          "end_ns": 282703178942726,
+          "manifest_phases": [
+            "after_first_optimizer_step"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34361090560,
+              "right": 34361090600,
+              "valid_until_ns": 282703178942726
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 17,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 40
+        }
+      ]
+    },
+    "537453": {
+      "kind": "llm",
+      "completion_ns": 282698187626641,
+      "allocation_maps": 7,
+      "requirements": {
+        "parameters": {
+          "required": true,
+          "names": [
+            "parameter.embed_out.weight",
+            "parameter.gpt_neox.embed_in.weight",
+            "parameter.gpt_neox.final_layer_norm.bias",
+            "parameter.gpt_neox.final_layer_norm.weight",
+            "parameter.gpt_neox.layers.0.attention.dense.bias",
+            "parameter.gpt_neox.layers.0.attention.dense.weight",
+            "parameter.gpt_neox.layers.0.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.0.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.0.input_layernorm.bias",
+            "parameter.gpt_neox.layers.0.input_layernorm.weight",
+            "parameter.gpt_neox.layers.0.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.0.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.0.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.0.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.0.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.0.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.1.attention.dense.bias",
+            "parameter.gpt_neox.layers.1.attention.dense.weight",
+            "parameter.gpt_neox.layers.1.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.1.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.1.input_layernorm.bias",
+            "parameter.gpt_neox.layers.1.input_layernorm.weight",
+            "parameter.gpt_neox.layers.1.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.1.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.1.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.1.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.1.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.1.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.2.attention.dense.bias",
+            "parameter.gpt_neox.layers.2.attention.dense.weight",
+            "parameter.gpt_neox.layers.2.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.2.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.2.input_layernorm.bias",
+            "parameter.gpt_neox.layers.2.input_layernorm.weight",
+            "parameter.gpt_neox.layers.2.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.2.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.2.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.2.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.2.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.2.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.3.attention.dense.bias",
+            "parameter.gpt_neox.layers.3.attention.dense.weight",
+            "parameter.gpt_neox.layers.3.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.3.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.3.input_layernorm.bias",
+            "parameter.gpt_neox.layers.3.input_layernorm.weight",
+            "parameter.gpt_neox.layers.3.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.3.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.3.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.3.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.3.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.3.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.4.attention.dense.bias",
+            "parameter.gpt_neox.layers.4.attention.dense.weight",
+            "parameter.gpt_neox.layers.4.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.4.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.4.input_layernorm.bias",
+            "parameter.gpt_neox.layers.4.input_layernorm.weight",
+            "parameter.gpt_neox.layers.4.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.4.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.4.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.4.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.4.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.4.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.5.attention.dense.bias",
+            "parameter.gpt_neox.layers.5.attention.dense.weight",
+            "parameter.gpt_neox.layers.5.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.5.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.5.input_layernorm.bias",
+            "parameter.gpt_neox.layers.5.input_layernorm.weight",
+            "parameter.gpt_neox.layers.5.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.5.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.5.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.5.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.5.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.5.post_attention_layernorm.weight"
+          ],
+          "fully_bidirectional_names": [],
+          "unproven_names": [
+            "parameter.embed_out.weight",
+            "parameter.gpt_neox.embed_in.weight",
+            "parameter.gpt_neox.final_layer_norm.bias",
+            "parameter.gpt_neox.final_layer_norm.weight",
+            "parameter.gpt_neox.layers.0.attention.dense.bias",
+            "parameter.gpt_neox.layers.0.attention.dense.weight",
+            "parameter.gpt_neox.layers.0.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.0.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.0.input_layernorm.bias",
+            "parameter.gpt_neox.layers.0.input_layernorm.weight",
+            "parameter.gpt_neox.layers.0.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.0.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.0.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.0.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.0.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.0.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.1.attention.dense.bias",
+            "parameter.gpt_neox.layers.1.attention.dense.weight",
+            "parameter.gpt_neox.layers.1.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.1.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.1.input_layernorm.bias",
+            "parameter.gpt_neox.layers.1.input_layernorm.weight",
+            "parameter.gpt_neox.layers.1.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.1.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.1.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.1.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.1.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.1.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.2.attention.dense.bias",
+            "parameter.gpt_neox.layers.2.attention.dense.weight",
+            "parameter.gpt_neox.layers.2.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.2.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.2.input_layernorm.bias",
+            "parameter.gpt_neox.layers.2.input_layernorm.weight",
+            "parameter.gpt_neox.layers.2.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.2.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.2.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.2.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.2.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.2.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.3.attention.dense.bias",
+            "parameter.gpt_neox.layers.3.attention.dense.weight",
+            "parameter.gpt_neox.layers.3.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.3.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.3.input_layernorm.bias",
+            "parameter.gpt_neox.layers.3.input_layernorm.weight",
+            "parameter.gpt_neox.layers.3.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.3.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.3.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.3.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.3.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.3.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.4.attention.dense.bias",
+            "parameter.gpt_neox.layers.4.attention.dense.weight",
+            "parameter.gpt_neox.layers.4.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.4.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.4.input_layernorm.bias",
+            "parameter.gpt_neox.layers.4.input_layernorm.weight",
+            "parameter.gpt_neox.layers.4.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.4.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.4.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.4.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.4.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.4.post_attention_layernorm.weight",
+            "parameter.gpt_neox.layers.5.attention.dense.bias",
+            "parameter.gpt_neox.layers.5.attention.dense.weight",
+            "parameter.gpt_neox.layers.5.attention.query_key_value.bias",
+            "parameter.gpt_neox.layers.5.attention.query_key_value.weight",
+            "parameter.gpt_neox.layers.5.input_layernorm.bias",
+            "parameter.gpt_neox.layers.5.input_layernorm.weight",
+            "parameter.gpt_neox.layers.5.mlp.dense_4h_to_h.bias",
+            "parameter.gpt_neox.layers.5.mlp.dense_4h_to_h.weight",
+            "parameter.gpt_neox.layers.5.mlp.dense_h_to_4h.bias",
+            "parameter.gpt_neox.layers.5.mlp.dense_h_to_4h.weight",
+            "parameter.gpt_neox.layers.5.post_attention_layernorm.bias",
+            "parameter.gpt_neox.layers.5.post_attention_layernorm.weight"
+          ],
+          "any_recorded_name_fully_bidirectional": false,
+          "all_recorded_names_fully_bidirectional": false
+        },
+        "optimizer": {
+          "required": false,
+          "names": [],
+          "fully_bidirectional_names": [],
+          "unproven_names": [],
+          "any_recorded_name_fully_bidirectional": false,
+          "all_recorded_names_fully_bidirectional": false
+        }
+      },
+      "storage_instances": [
+        {
+          "name": "parameter.gpt_neox.embed_in.weight",
+          "ptr": 34359738368,
+          "bytes": 25755648,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "1<1>",
+              "left": 34359738368,
+              "right": 34385494016,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 0,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 25755648
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.input_layernorm.weight",
+          "ptr": 34387001344,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387001344,
+              "right": 34387001856,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 1,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.input_layernorm.bias",
+          "ptr": 34387001856,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387001856,
+              "right": 34387002368,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 2,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.post_attention_layernorm.weight",
+          "ptr": 34387002368,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387002368,
+              "right": 34387002880,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 3,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.post_attention_layernorm.bias",
+          "ptr": 34387002880,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387002880,
+              "right": 34387003392,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 4,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.attention.query_key_value.weight",
+          "ptr": 34387003392,
+          "bytes": 196608,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387003392,
+              "right": 34387200000,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 5,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 196608
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.attention.query_key_value.bias",
+          "ptr": 34387200000,
+          "bytes": 1536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387200000,
+              "right": 34387201536,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 6,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.attention.dense.weight",
+          "ptr": 34387201536,
+          "bytes": 65536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387201536,
+              "right": 34387267072,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 7,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 65536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.attention.dense.bias",
+          "ptr": 34387267072,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387267072,
+              "right": 34387267584,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 8,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.mlp.dense_h_to_4h.weight",
+          "ptr": 34387267584,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387267584,
+              "right": 34387529728,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 9,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.mlp.dense_h_to_4h.bias",
+          "ptr": 34387529728,
+          "bytes": 2048,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387529728,
+              "right": 34387531776,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 10,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 2048
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.mlp.dense_4h_to_h.weight",
+          "ptr": 34387531776,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387531776,
+              "right": 34387793920,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 11,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.0.mlp.dense_4h_to_h.bias",
+          "ptr": 34387793920,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387793920,
+              "right": 34387794432,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 12,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.input_layernorm.weight",
+          "ptr": 34387794432,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387794432,
+              "right": 34387794944,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 13,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.input_layernorm.bias",
+          "ptr": 34387794944,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387794944,
+              "right": 34387795456,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 14,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.post_attention_layernorm.weight",
+          "ptr": 34387795456,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387795456,
+              "right": 34387795968,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 15,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.post_attention_layernorm.bias",
+          "ptr": 34387795968,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387795968,
+              "right": 34387796480,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 16,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.attention.query_key_value.weight",
+          "ptr": 34387796480,
+          "bytes": 196608,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387796480,
+              "right": 34387993088,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 17,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 196608
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.attention.query_key_value.bias",
+          "ptr": 34387993088,
+          "bytes": 1536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387993088,
+              "right": 34387994624,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 18,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.attention.dense.weight",
+          "ptr": 34387994624,
+          "bytes": 65536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34387994624,
+              "right": 34388060160,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 19,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 65536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.attention.dense.bias",
+          "ptr": 34388060160,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388060160,
+              "right": 34388060672,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 20,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.mlp.dense_h_to_4h.weight",
+          "ptr": 34388060672,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388060672,
+              "right": 34388322816,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 21,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.mlp.dense_h_to_4h.bias",
+          "ptr": 34388322816,
+          "bytes": 2048,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388322816,
+              "right": 34388324864,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 22,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 2048
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.mlp.dense_4h_to_h.weight",
+          "ptr": 34388324864,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388324864,
+              "right": 34388587008,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 23,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.1.mlp.dense_4h_to_h.bias",
+          "ptr": 34388587008,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388587008,
+              "right": 34388587520,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 24,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.input_layernorm.weight",
+          "ptr": 34388587520,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388587520,
+              "right": 34388588032,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 25,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.input_layernorm.bias",
+          "ptr": 34388588032,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388588032,
+              "right": 34388588544,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 26,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.post_attention_layernorm.weight",
+          "ptr": 34388588544,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388588544,
+              "right": 34388589056,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 27,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.post_attention_layernorm.bias",
+          "ptr": 34388589056,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388589056,
+              "right": 34388589568,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 28,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.attention.query_key_value.weight",
+          "ptr": 34388589568,
+          "bytes": 196608,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388589568,
+              "right": 34388786176,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 29,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 196608
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.attention.query_key_value.bias",
+          "ptr": 34388786176,
+          "bytes": 1536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388786176,
+              "right": 34388787712,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 30,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.attention.dense.weight",
+          "ptr": 34388787712,
+          "bytes": 65536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388787712,
+              "right": 34388853248,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 31,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 65536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.attention.dense.bias",
+          "ptr": 34388853248,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388853248,
+              "right": 34388853760,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 32,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.mlp.dense_h_to_4h.weight",
+          "ptr": 34389098496,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34389098496,
+              "right": 34389360640,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 33,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.mlp.dense_h_to_4h.bias",
+          "ptr": 34388853760,
+          "bytes": 2048,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388853760,
+              "right": 34388855808,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 34,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 2048
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.mlp.dense_4h_to_h.weight",
+          "ptr": 34389360640,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34389360640,
+              "right": 34389622784,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 35,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.2.mlp.dense_4h_to_h.bias",
+          "ptr": 34388855808,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388855808,
+              "right": 34388856320,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 36,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.input_layernorm.weight",
+          "ptr": 34388856320,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388856320,
+              "right": 34388856832,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 37,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.input_layernorm.bias",
+          "ptr": 34388856832,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388856832,
+              "right": 34388857344,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 38,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.post_attention_layernorm.weight",
+          "ptr": 34388857344,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388857344,
+              "right": 34388857856,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 39,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.post_attention_layernorm.bias",
+          "ptr": 34388857856,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388857856,
+              "right": 34388858368,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 40,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.attention.query_key_value.weight",
+          "ptr": 34388858368,
+          "bytes": 196608,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34388858368,
+              "right": 34389054976,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 41,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 196608
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.attention.query_key_value.bias",
+          "ptr": 34389054976,
+          "bytes": 1536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389054976,
+              "right": 34389056512,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 42,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.attention.dense.weight",
+          "ptr": 34389622784,
+          "bytes": 65536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34389622784,
+              "right": 34389688320,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 43,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 65536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.attention.dense.bias",
+          "ptr": 34389056512,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389056512,
+              "right": 34389057024,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 44,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.mlp.dense_h_to_4h.weight",
+          "ptr": 34389688320,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34389688320,
+              "right": 34389950464,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 45,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.mlp.dense_h_to_4h.bias",
+          "ptr": 34389057024,
+          "bytes": 2048,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389057024,
+              "right": 34389059072,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 46,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 2048
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.mlp.dense_4h_to_h.weight",
+          "ptr": 34389950464,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34389950464,
+              "right": 34390212608,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 47,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.3.mlp.dense_4h_to_h.bias",
+          "ptr": 34389059072,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389059072,
+              "right": 34389059584,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 48,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.input_layernorm.weight",
+          "ptr": 34389059584,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389059584,
+              "right": 34389060096,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 49,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.input_layernorm.bias",
+          "ptr": 34389060096,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389060096,
+              "right": 34389060608,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 50,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.post_attention_layernorm.weight",
+          "ptr": 34389060608,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389060608,
+              "right": 34389061120,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 51,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.post_attention_layernorm.bias",
+          "ptr": 34389061120,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389061120,
+              "right": 34389061632,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 52,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.attention.query_key_value.weight",
+          "ptr": 34390212608,
+          "bytes": 196608,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34390212608,
+              "right": 34390409216,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 53,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 196608
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.attention.query_key_value.bias",
+          "ptr": 34389061632,
+          "bytes": 1536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389061632,
+              "right": 34389063168,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 54,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.attention.dense.weight",
+          "ptr": 34390409216,
+          "bytes": 65536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34390409216,
+              "right": 34390474752,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 55,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 65536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.attention.dense.bias",
+          "ptr": 34389063168,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389063168,
+              "right": 34389063680,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 56,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.mlp.dense_h_to_4h.weight",
+          "ptr": 34390474752,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34390474752,
+              "right": 34390736896,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 57,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.mlp.dense_h_to_4h.bias",
+          "ptr": 34389063680,
+          "bytes": 2048,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389063680,
+              "right": 34389065728,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 58,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 2048
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.mlp.dense_4h_to_h.weight",
+          "ptr": 34390736896,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34390736896,
+              "right": 34390999040,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 59,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.4.mlp.dense_4h_to_h.bias",
+          "ptr": 34389065728,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389065728,
+              "right": 34389066240,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 60,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.input_layernorm.weight",
+          "ptr": 34389066240,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389066240,
+              "right": 34389066752,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 61,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.input_layernorm.bias",
+          "ptr": 34389066752,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389066752,
+              "right": 34389067264,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 62,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.post_attention_layernorm.weight",
+          "ptr": 34389067264,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389067264,
+              "right": 34389067776,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 63,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.post_attention_layernorm.bias",
+          "ptr": 34389067776,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389067776,
+              "right": 34389068288,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 64,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.attention.query_key_value.weight",
+          "ptr": 34390999040,
+          "bytes": 196608,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "3<1>",
+              "left": 34390999040,
+              "right": 34391195648,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 65,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 196608
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.attention.query_key_value.bias",
+          "ptr": 34389068288,
+          "bytes": 1536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389068288,
+              "right": 34389069824,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 66,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 1536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.attention.dense.weight",
+          "ptr": 34391195648,
+          "bytes": 65536,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "4<1>",
+              "left": 34391195648,
+              "right": 34391261184,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 67,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 65536
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.attention.dense.bias",
+          "ptr": 34389069824,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389069824,
+              "right": 34389070336,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 68,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.mlp.dense_h_to_4h.weight",
+          "ptr": 34391261184,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "4<1>",
+              "left": 34391261184,
+              "right": 34391523328,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 69,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.mlp.dense_h_to_4h.bias",
+          "ptr": 34389070336,
+          "bytes": 2048,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389070336,
+              "right": 34389072384,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 70,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 2048
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.mlp.dense_4h_to_h.weight",
+          "ptr": 34391523328,
+          "bytes": 262144,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "4<1>",
+              "left": 34391523328,
+              "right": 34391785472,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 71,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 262144
+        },
+        {
+          "name": "parameter.gpt_neox.layers.5.mlp.dense_4h_to_h.bias",
+          "ptr": 34389072384,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389072384,
+              "right": 34389072896,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 72,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.final_layer_norm.weight",
+          "ptr": 34389072896,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389072896,
+              "right": 34389073408,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 73,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.gpt_neox.final_layer_norm.bias",
+          "ptr": 34389073408,
+          "bytes": 512,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "2<1>",
+              "left": 34389073408,
+              "right": 34389073920,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 74,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 512
+        },
+        {
+          "name": "parameter.embed_out.weight",
+          "ptr": 34393292800,
+          "bytes": 25755648,
+          "start_ns": 282693184645629,
+          "end_ns": 282698187626641,
+          "manifest_phases": [
+            "ready"
+          ],
+          "fragments": [
+            {
+              "allocation_id": "5<1>",
+              "left": 34393292800,
+              "right": 34419048448,
+              "valid_until_ns": 282698187626641
+            }
+          ],
+          "matched_migrations": [],
+          "instance": 75,
+          "coverage": {
+            "gpu->shm": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            },
+            "shm->gpu": {
+              "unique_storage_bytes_covered": 0,
+              "whole_storage_covered": false
+            }
+          },
+          "full_storage_bidirectional": false,
+          "mapped_storage_bytes": 25755648
+        }
+      ]
+    }
+  },
+  "matched_positive_gpu_migration_pairs": 0,
+  "state_attributed_operations": 0,
+  "state_attributed_full_handle_transfer_bytes": 0,
+  "all_apps_have_some_parameter_and_required_optimizer_state_fully_bidirectional": false,
+  "partial_handle_transfers_without_offset": [],
+  "migration_pair_validation": {
+    "status": "PASS",
+    "errors": [],
+    "successful_matched_gpu_migrations": 0,
+    "gpu_migration_bytes_by_pid": {}
+  },
+  "coverage_rule": "Every recorded model parameter name, plus every recorded CUDA optimizer-state name for training, needs one valid observed storage lifetime whose entire byte range was covered in both directions. Fragments from different lifetimes are never combined.",
+  "limitations": [
+    "No claim of full KV-cache, gradients, buffers, CPU optimizer state or arbitrary application-state coverage.",
+    "Tensor suballocation lifetime relies on the instrumented worker manifest/invalidation protocol; allocator maps alone cannot detect same-handle suballocation reuse.",
+    "New overlapping allocation generations conservatively invalidate old mappings. A partial-handle transfer without byte offset establishes no specific tensor-byte coverage.",
+    "This report proves recorded address/range attribution only; numerical correctness, cuBLAS interception and quiescence protocol are validated separately."
+  ],
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020610-937865-nixie-seed22/llm.log",
+      "bytes": 14952754,
+      "sha256": "0e532775a6d9f5359913e8913e7d65960de03e5efae7f97f83bb5f5061de2826"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020610-937865-nixie-seed22/train.log",
+      "bytes": 33795499,
+      "sha256": "4e7990c3d40e7e154c5bed32e7c64f0e08321a3b378818d009795d81c2a72e95"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020610-937865-nixie-seed22/daemon.trace.log",
+      "bytes": 90370,
+      "sha256": "ecfa4012c31b8c02ec878efe357b7a9d8f9eaa6a44bcc813b4f79c98e71a12c1"
+    }
+  ]
+}

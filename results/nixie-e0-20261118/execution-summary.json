@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Shanghai",
+  "platform": "RTX 5060 Laptop / WSL2 Ubuntu-22.04",
+  "driver": "621.14",
+  "overall": "E0_PASSED_E1_RESOURCE_LIMITED",
+  "nixie_repository_modified": false,
+  "old_evidence_modified": false,
+  "cloud_updated": false,
+  "E0": {
+    "status": "PASS_WITHIN_TESTED_SCOPE",
+    "completion": "resume-20261118-e0-01/completion.json",
+    "planned_cases": 2,
+    "completed_cases": 2,
+    "seed": 20,
+    "training_steps_each": 512,
+    "inference_requests_each": 4,
+    "tokens_per_request": 16,
+    "losses_identical": 512,
+    "generated_tokens_and_full_logits_identical": 64,
+    "initial_and_final_model_adam_state_identical": true,
+    "native_and_nixie_accuracy": 0.9547,
+    "checkpoint_restore_at_step": 256,
+    "state_migration_coverage": {
+      "pythia_parameter_names": 76,
+      "training_parameter_names": 6,
+      "cuda_adam_state_names": 12,
+      "rule": "At least one valid lifetime for each recorded name was fully transferred in both GPU/SHM directions. Not a claim that every recreated lifetime was migrated.",
+      "successful_migration_start_end_pairs": 73,
+      "state_attributed_full_handle_transfer_bytes": 167772160,
+      "counting_note": "73 counts individual transfer operations, not round trips. 160 MiB is cumulative attributed whole-allocation traffic, not unique model state size."
+    },
+    "checks": "Source, exact numerical/state/loss comparison, storage coverage, cuBLAS, quiescence protocol and backend order passed; independent CPU evidence recheck agreed.",
+    "limitations": [
+      "Instrumented single-host-thread, primary-context, FP32 eager supported paths only.",
+      "Initialization had descriptive resource samples but the old app runner does not enforce its active resource guard inside the ready wait. All observed initialization samples were above floors; unsampled peaks are not excluded.",
+      "This small correctness run did not establish a foreground-service/full-Adam-state common window and is not E1/E2 performance evidence."
+    ]
+  },
+  "E1": {
+    "status": "INCOMPLETE_RESOURCE_ABORT",
+    "final_cohort_completion": "resume-20261118-e1-03/completion.json",
+    "final_cohort_planned": 5,
+    "final_cohort_attempted": 4,
+    "fresh_native_references_completed": 3,
+    "native_references": "Two W10240/32-step training solos, seeds 20 and 21; one Pythia 48-request burst solo, seed 20. Explicit paths/hashes in resume-20261118-e1-03/explicit-native-references.json.",
+    "hybrid": "Aborted during foreground initialization by Windows host-memory floor; only LLM process launched, no training launches and no requests published.",
+    "temporal": "NOT_EXECUTED_AFTER_STOP_RULE",
+    "formal_repetitions_completed": 0,
+    "formal_repetitions_planned_in_future": 12,
+    "trigger": {
+      "windows_available_bytes": 959111168,
+      "windows_floor_bytes": 1073741824,
+      "windows_receipt_roundtrip_ns": 47138069,
+      "windows_nonce": "2d89932396cd4b76ae59bc848609e4e2",
+      "adjacent_wsl_available_bytes": 4733018112,
+      "adjacent_gpu_free_bytes": 7263645696,
+      "interpretation": "Windows host-memory admission/safety constraint, not an observed GPU OOM or numerical mismatch. WSL available memory and Windows available memory are not independent pools."
+    },
+    "earlier_instrumentation_attempts": [
+      {
+        "cohort": "resume-20261118-e1-01",
+        "workload_cases_attempted": 1,
+        "completed": 0,
+        "cause": "New Windows guard incorrectly subtracted Windows and WSL wall clocks; a -62 ms apparent age stopped Native initialization."
+      },
+      {
+        "cohort": "resume-20261118-e1-02",
+        "workload_cases_attempted": 0,
+        "completed": 0,
+        "cause": "Windows reader held the shared request file open during replacement; stopped before daemon/workload start."
+      }
+    ],
+    "monitor_fix": "V3 uses unique per-nonce request/response paths and a WSL-local monotonic 3-second response deadline; resource floors unchanged. Twenty real CPU transport checks passed before the final cohort.",
+    "secondary_log_observation": "Seven make_resident_idle state-accounting ERROR messages occurred about 0.410-0.853 seconds after the host-memory stop, during cleanup waiting. statistics.rs logs when asked to mark an already Idle/ResidentIdle client idle and still updates state; repeated yield/stop paths account for these records. Same-class messages also exist in the passed E0 and old successful Hybrid run. They are retained as a separate state-accounting issue, not a newly demonstrated CUDA fault or the direct abort cause; absence of harm beyond checked paths is not proven."
+  },
+  "cleanup": {
+    "all_experiment_cohorts_report_cleanup_pass": true,
+    "remaining_nixie_daemons": 0,
+    "remaining_experiment_workers_observed": 0,
+    "nixie_shared_memory_name_exists": false,
+    "all_three_windows_memory_monitor_processes_exited": true
+  },
+  "next": [
+    "Characterize host-memory consumption across daemon buffer creation, foreground initialization and training state creation; retain the separately identified repeat-stop state-accounting messages for maintenance.",
+    "Freeze a feasible Windows/WSL host-memory budget and starting conditions before another E1 cohort. Keep the existing memory floors and preserve this resource-aborted denominator.",
+    "Prefer explicit reuse of these current-driver Native references when all workload/environment identities still match; do not regenerate them merely because a new run directory is used.",
+    "Complete a matched Hybrid/Temporal exploratory pair before the formal E1 matrix. E2 and local-pause E3 have not been entered."
+  ]
+}

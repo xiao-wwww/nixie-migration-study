@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "timestamp_unix_ns": 1792792220917347757,
+  "daemon_pid": 1286289,
+  "client_count": 0,
+  "argv": [
+    "/home/biubiu/Nixie/target/release/nixie",
+    "daemon",
+    "--shmem",
+    "128m",
+    "--hostmem",
+    "256m",
+    "--device-limit",
+    "g:0.5",
+    "--auto-prefetch",
+    "false"
+  ],
+  "experiment_switches": {
+    "NIXIE_EVENT_TRACE": null,
+    "NIXIE_DIAGNOSTIC_EVICTION": null,
+    "NIXIE_RESIDENCY_BUDGET_MIB": null,
+    "NIXIE_RESEARCH_SCHEDULER": null,
+    "NIXIE_HYBRID_MAX_ACTIVE": null,
+    "NIXIE_RESEARCH_QUANTUM_MS": null,
+    "NIXIE_HOSTMEM_BURST_MIB": null,
+    "NIXIE_HYBRID_TEST_FAIL_SYNC": null
+  },
+  "ld_library_path": "/usr/lib/wsl/lib",
+  "shm_named_and_not_deleted": true,
+  "resources": {
+    "mem_available_bytes": 7113637888,
+    "swap_free_bytes": 1998110720,
+    "gpu_free_bytes": 6743392256
+  },
+  "binary_sha256": {
+    "nixie": "59fee76e6dd47c14a9229971d261ec99ebb0e7942e64d5d9cdd0fba7f2689508",
+    "libnixiesidecar.so": "412eadcc9f461be35ec273e8ac37ef0ddd8ac7a3659bd6dbba3e31fd8dfa2a40"
+  },
+  "source_diff_sha256": "de47c3211b250989d58ac3be4e84732523330304c6438375254b819a8a0bd597",
+  "untracked_source_sha256": {
+    "src/daemon/src/runtime/schedule/hybrid.rs": "98d467c68f010c471bc87a579dda676fd9c14aa56ad3268c997be9769b53b20e",
+    "src/daemon/src/runtime/schedule/research.rs": "e2238225f072542f77fcc099b6f740c174b7d3ea6252036ded109fe35817ad46",
+    "src/sidecar/src/intercept_cublas.rs": "9621a4d09c895a6914058ae659d1673c00b8e12d0fed04e8ac9af7260c86f8c0"
+  },
+  "git_head": "eebf5839a869041e8ee2f342775b4b3041ab2fd0",
+  "source_snapshot": "/home/biubiu/nixie-experiments/wsl-completion-20261024/source-dead-admission-fixed",
+  "source_snapshot_files_verified": 31,
+  "running_daemon_sha256": "59fee76e6dd47c14a9229971d261ec99ebb0e7942e64d5d9cdd0fba7f2689508",
+  "final_environment": "/home/biubiu/nixie-experiments/wsl-completion-20261024/final-environment/20261024-055020-164599",
+  "scope": "Read-only end-of-experiment snapshot; ordinary daemon intentionally remains running."
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "e5-final-manifest-bindings-v2",
+  "status": "DRAFT_EXPLICIT_BINDINGS_REQUIRED",
+  "profiles": {
+    "steady": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-candidate-profile-steady-v1.json",
+      "sha256": "2e7e606880717e9242853366d43d9e73ff8777a7c56540be0eea274b240bc3a8"
+    },
+    "burst": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-candidate-profile-burst-v1.json",
+      "sha256": "f6ad0afb28dcb66a3cc93869b383d760e0cd15e139b9bbf9d2b81cf258e93f03"
+    }
+  },
+  "components": {
+    "formal_controller": {
+      "path": null,
+      "sha256": null
+    },
+    "worker": {
+      "path": null,
+      "sha256": null
+    },
+    "formal_admission": {
+      "path": null,
+      "sha256": null
+    },
+    "restore_scheduler": {
+      "path": null,
+      "sha256": null
+    },
+    "native_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "role_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "whole_case_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "protocol_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "startup_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "restore_scene_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "budget_analyzer": {
+      "path": null,
+      "sha256": null
+    },
+    "resident_pressure_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "formal_raw_adapter": {
+      "path": null,
+      "sha256": null
+    },
+    "raw_validation_checker": {
+      "path": null,
+      "sha256": null
+    },
+    "core_source_manifest": {
+      "path": null,
+      "sha256": null
+    },
+    "core_build_manifest": {
+      "path": null,
+      "sha256": null
+    },
+    "nixie_binary": {
+      "path": null,
+      "sha256": null
+    },
+    "sidecar_library": {
+      "path": null,
+      "sha256": null
+    },
+    "cuda_forward_library_manifest": {
+      "path": null,
+      "sha256": null
+    }
+  },
+  "preformal_gates": {
+    "path": null,
+    "sha256": null
+  },
+  "raw_validation_checker_sha256": null,
+  "mirror_base": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118",
+  "execution_ledger_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-formal-execution-ledger-01",
+  "instructions": "Fill exact reviewed artifacts only. No newest-file lookup. Leaf gate and raw validation receipt precede planned manifest and contain no formal manifest SHA. Final freeze rehashes every explicit small binding; full raw rehash is delegated to the prior certified receipt and batch-end gate."
+}

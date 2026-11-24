@@ -1,0 +1,107 @@
+{
+  "schema": "e3-frozen-batch-v2-exit-lifecycle",
+  "phase": "pilot",
+  "planned_runs": 4,
+  "cases": [
+    {
+      "case_id": "b16-s20-control",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 20,
+      "roundtrips": 2,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-pilot-02-b16-s20-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-s20-local",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 20,
+      "roundtrips": 2,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-pilot-02-b16-s20-local",
+      "reference_case_id": "b16-s20-control"
+    },
+    {
+      "case_id": "b256-s20-control",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 20,
+      "roundtrips": 2,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-pilot-02-b256-s20-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-s20-local",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 20,
+      "roundtrips": 2,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-pilot-02-b256-s20-local",
+      "reference_case_id": "b256-s20-control"
+    }
+  ],
+  "planned_migration_roundtrips": 4,
+  "planned_reference_roundtrips": 4,
+  "progress_policy": "per_size_seed_pause_direction_at_least_one_v1",
+  "frozen_files": {
+    "e3_local_case_v2.py": "87e3d1236c118d62caa02aef83c007cb6011541cdbdb2d4a8f7387df49c6f1f6",
+    "e3e4_worker_v2.py": "6fb4d18947b512a0feb15d10d344f8d34b0dee6380895d29d88fe04a6294435b",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "build-bounded-01/build-manifest.json": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+    "core-bounded-source-review/source-manifest.json": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+    "run_e3_batch_v2.ps1": "3f89c9d50a4b83f217da5e6ec8b30fbaf8f206db0a32e0cdee41511feb4030d2"
+  },
+  "E2_entry": "E3_ENTRY_CONDITIONAL_ON_PRESERVED_SUCCESSFUL_TRIPLETS",
+  "E2_eligible_repeats": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "E2_total_denominator": 15,
+  "E2_pressure_total_denominator": 5,
+  "source_root": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+  "pilot_batch": "",
+  "stop_rule": "Stop on any execution, numerical, identity, protocol, resource or cleanup error. Preserve scene-only misses and never replace formal cases.",
+  "progress_rule": "Retain every direction-window observation. Require at least one checksum-verified complete A request inside a positive copy RPC per size/seed/planned pause/direction; all B roundtrips must be numerically and protocol-correct."
+}

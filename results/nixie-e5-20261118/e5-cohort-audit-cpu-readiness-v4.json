@@ -1,0 +1,10 @@
+{
+  "schema": "e5-whole-case-audit-cpu-readiness-v4",
+  "status": "PASS_CPU_FIXTURES",
+  "tests": 23,
+  "checker_sha256": "c2e7d86a7650cbc4b47cd9b2a2bb6c6bcbf4289ea3d520dd4ac9d6ddf4fbccf8",
+  "test_sha256": "bc4a365c99f0fe963e0d8ebe38b6429cf42ad03ad970522b53d6e8df404880fd",
+  "new_full_cohort_runtime_validation": "NOT_YET_EXECUTED",
+  "formal_raw_budget_adapter": "NOT_YET_FROZEN",
+  "change": "Bind new controller external canonical forward DSO hash, actual preserved compute prefix, primary receipt, and prior compute/getter resolutions to all final trace calls; earlier files preserved"
+}

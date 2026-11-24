@@ -1,0 +1,13 @@
+{
+  "status": "CPU_READY",
+  "cpu_tests": 4,
+  "no_gpu_or_daemon_action": true,
+  "scope": "Two predeclared attribution cases only, not formal performance",
+  "files": {
+    "run_mixed_capacity.py": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+    "run_mixed_equal_priority.py": "85a9381447ad25a9a05a2025a4a663487a4243991035e6e52037d77e86c5fbb0",
+    "prepare_mixed_equal_priority.py": "dbdf7bdbdc99156dca1ef0521bad2dabcef878c22f9af2ae07a25a11f6747f5d",
+    "test_mixed_equal_priority.py": "7fd48414594f59d8cbd5282e467a9903ab4c4fea2da109f51645a9e0cca55607",
+    "audit_mixed_priority_wait.py": "ea1e6d16c6a12248828576f5da999347f5e53552d57502c7af492a85f3493d4d"
+  }
+}

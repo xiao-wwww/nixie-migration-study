@@ -1,0 +1,108 @@
+{
+  "schema": "direct-monitor-independent-audit-v1",
+  "run_id": "20261024-043343-818696-direct-monitor-gate-w12288-s41-n2",
+  "monitor_dir": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-043343-324424-pilot",
+  "source_status": "FAIL",
+  "source_errors": [
+    "ProbeError('query_timeout {\"parent_end_ns\": 291698840124389, \"parent_start_ns\": 291695241141331, \"timeout_seconds\": 3.0}')"
+  ],
+  "source_exit_codes": {
+    "train0": -15,
+    "train1": -15
+  },
+  "source_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-043343-818696-direct-monitor-gate-w12288-s41-n2/results.json",
+      "sha256": "c592776f6e2a32b9e05d3167eee9fa42315c36d135da9ded8d4c2958ce8aa9b0",
+      "bytes": 535726
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-043343-818696-direct-monitor-gate-w12288-s41-n2/metadata.json",
+      "sha256": "d04ae143dda8992bea89136560bf2e563024b40a80604093493dabed38a70b59",
+      "bytes": 7355
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-043343-324424-pilot/monitor-identity.json",
+      "sha256": "891a6a1b0f4ea2d13f04f5f527959291014eb2688ba510adf71fdd726576dcf7",
+      "bytes": 796
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-043343-324424-pilot/monitor-queries.jsonl",
+      "sha256": "f3d9073bf00c28264c9073ad95822d48ecbc03f75df702875dbe67b6da5ce3d6",
+      "bytes": 406770
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-043343-324424-pilot/summary.json",
+      "sha256": "cd5aa68743814bd7870e00fe66ce27d017dff0461c3203bb63ecaf16981f66e0",
+      "bytes": 2105
+    }
+  ],
+  "resource_observations": 307,
+  "successful_observations": 306,
+  "failed_observations": 1,
+  "total_query": {
+    "count": 306,
+    "min_ns": 68904407,
+    "median_ns": 82696439.5,
+    "p95_ns": 204279552.5,
+    "p99_ns": 588856997.349998,
+    "max_ns": 1687725146
+  },
+  "child_request": {
+    "count": 306,
+    "min_ns": 27088749,
+    "median_ns": 31931347.5,
+    "p95_ns": 60926532.25,
+    "p99_ns": 235839672.74999914,
+    "max_ns": 1424118275
+  },
+  "memory_api": {
+    "count": 306,
+    "min_ns": 51266,
+    "median_ns": 98555.0,
+    "p95_ns": 185438.25,
+    "p99_ns": 234379.99999999994,
+    "max_ns": 303108
+  },
+  "parent_begin_to_child_request": {
+    "count": 306,
+    "min_ns": 26584036,
+    "median_ns": 34612443.5,
+    "p95_ns": 86859151.5,
+    "p99_ns": 374352230.7999991,
+    "max_ns": 1640219175
+  },
+  "child_request_end_to_parent_end": {
+    "count": 306,
+    "min_ns": 10192464,
+    "median_ns": 13599119.0,
+    "p95_ns": 29418657.5,
+    "p99_ns": 46616953.59999992,
+    "max_ns": 66947980
+  },
+  "successful_query_over_3s": 0,
+  "min_accepted_gpu_free_bytes": 2194989056,
+  "min_accepted_ram_available_bytes": 2719911936,
+  "failures": [
+    {
+      "success": false,
+      "begin_ns": 291695232537090,
+      "end_ns": 291698966915407,
+      "error": "ProbeError('query_timeout {\"parent_end_ns\": 291698840124389, \"parent_start_ns\": 291695241141331, \"timeout_seconds\": 3.0}')",
+      "receipt": {
+        "parent_start_ns": 291695241141331,
+        "parent_end_ns": 291698840124389,
+        "timeout_seconds": 3.0
+      }
+    }
+  ],
+  "phase_diagnosis": [
+    {
+      "request": null,
+      "matching_phases": [],
+      "conclusion": "UNKNOWN_STAGE: no per-stage evidence for this failed request."
+    }
+  ],
+  "phase_parse_errors": [],
+  "interpretation": "Latency distributions exclude failed requests but their count and raw receipts are retained separately. No causal identification of an uninstrumented stalled phase. No old FAIL reclassification."
+}

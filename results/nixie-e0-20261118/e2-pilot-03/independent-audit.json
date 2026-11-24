@@ -1,0 +1,2764 @@
+{
+  "schema": "nixie-e2-independent-audit-v1",
+  "status": "PASS_LIMITED_CALIBRATION_AUDIT",
+  "formal_E2_pass": false,
+  "formal_repetitions": 0,
+  "batch03": {
+    "planned": 3,
+    "attempted": 3,
+    "workload_passed": 3,
+    "cleanup_passed": 3
+  },
+  "cases": [
+    {
+      "condition": "a-c",
+      "status": "PASS_LIMITED_CALIBRATION",
+      "original_scene_status": "NO_MIGRATION_CONTROL_OBSERVED",
+      "independent_observation": "GROUP_STOP_AND_ACTUAL_A_KERNEL_WAIT_WITHOUT_COPY",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03",
+      "exit_codes": {
+        "A": 0,
+        "C": 0
+      },
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          382
+        ],
+        "client_drain": {
+          "status": "PASS",
+          "timeout_seconds": 3.0,
+          "polls": 1,
+          "last_observation": {
+            "poll": 1,
+            "monotonic_ns": 9610388878,
+            "elapsed_seconds": 0.00953511500000026,
+            "exit_code": 0,
+            "output": "[]\n",
+            "clients": []
+          },
+          "elapsed_seconds": 0.009609139000000155
+        },
+        "remaining_daemons": [],
+        "shm_name_exists": false
+      },
+      "managed_mib": 288,
+      "A_completed": 100,
+      "A_checksum_independently_recomputed": true,
+      "B_verified_bytes": null,
+      "C_allocation_request": {
+        "event": "allocation_requested",
+        "role": "C",
+        "pid": 964,
+        "monotonic_ns": 8483587060,
+        "bytes": 268435456,
+        "_line": 3,
+        "_file": "C.log"
+      },
+      "C_allocation_return": {
+        "event": "allocation_returned",
+        "role": "C",
+        "pid": 964,
+        "monotonic_ns": 8635467693,
+        "pointer": 34359738368,
+        "bytes": 268435456,
+        "request_ns": 8483586138,
+        "_line": 32,
+        "_file": "C.log"
+      },
+      "group_stop": {
+        "active_pids": [
+          590
+        ],
+        "budget_bytes": 301989888,
+        "epoch": 4,
+        "event_type": "hybrid_stop_start",
+        "max_active": 2,
+        "monotonic_ns": 8631159805,
+        "reason": "capacity_or_residency",
+        "target_pids": [
+          590,
+          964
+        ],
+        "_line": 26,
+        "_file": "daemon.trace.log"
+      },
+      "all_stopped": {
+        "acknowledged_pids": [
+          590,
+          964
+        ],
+        "active_pids": [],
+        "all_quiesced": true,
+        "budget_bytes": 301989888,
+        "epoch": 5,
+        "event_type": "hybrid_active_set",
+        "max_active": 2,
+        "monotonic_ns": 8631724958,
+        "os_confirmed_dead_pids": [],
+        "quiesced_pids": [
+          590,
+          964
+        ],
+        "reason": "all_live_stopped",
+        "target_pids": [
+          590,
+          964
+        ],
+        "_line": 27,
+        "_file": "daemon.trace.log"
+      },
+      "quiescence": {
+        "A": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 590,
+            "monotonic_ns": 8631321202,
+            "sequence": 4,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 161,
+            "_file": "A.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 590,
+            "tid": 657,
+            "monotonic_ns": 8631329120,
+            "epoch": null,
+            "sequence": 4,
+            "active_leases": 0,
+            "_line": 162,
+            "_file": "A.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 590,
+            "tid": 657,
+            "monotonic_ns": 8631341885,
+            "sequence": 4,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x6182c22ba3f0",
+            "_line": 166,
+            "_file": "A.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 590,
+            "monotonic_ns": 8631345274,
+            "sequence": 4,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 168,
+            "_file": "A.log"
+          }
+        },
+        "C": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 964,
+            "monotonic_ns": 8631606447,
+            "sequence": 2,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 13,
+            "_file": "C.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 964,
+            "tid": 1031,
+            "monotonic_ns": 8631610044,
+            "epoch": null,
+            "sequence": 2,
+            "active_leases": 0,
+            "_line": 14,
+            "_file": "C.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 964,
+            "tid": 1031,
+            "monotonic_ns": 8631621610,
+            "sequence": 2,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x618085ecc3f0",
+            "_line": 18,
+            "_file": "C.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 964,
+            "monotonic_ns": 8631624890,
+            "sequence": 2,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 20,
+            "_file": "C.log"
+          }
+        }
+      },
+      "migration_task_start": {
+        "allocation_id": null,
+        "bytes": null,
+        "destination": null,
+        "device": null,
+        "duration_ns": null,
+        "event_type": "migration_task_start",
+        "monotonic_ns": 8632405649,
+        "pid": 964,
+        "source": "scheduler",
+        "_line": 32,
+        "_file": "daemon.trace.log"
+      },
+      "migration_task_end": {
+        "allocation_id": null,
+        "bytes": null,
+        "destination": null,
+        "device": null,
+        "duration_ns": 23637,
+        "event_type": "migration_task_end",
+        "monotonic_ns": 8632429286,
+        "pid": 964,
+        "source": "scheduler",
+        "_line": 35,
+        "_file": "daemon.trace.log"
+      },
+      "copy_rpc_pairs": [],
+      "A_block": {
+        "event_type": "launch_block",
+        "source": "sidecar",
+        "kind": "Kernel",
+        "pid": 590,
+        "device": null,
+        "monotonic_ns": 8633484137,
+        "duration_ns": null,
+        "_line": 170,
+        "_file": "A.log"
+      },
+      "A_resume": {
+        "event_type": "launch_resume",
+        "source": "sidecar",
+        "kind": "Kernel",
+        "pid": 590,
+        "device": null,
+        "monotonic_ns": 8938548478,
+        "duration_ns": 305064341,
+        "_line": 187,
+        "_file": "A.log"
+      },
+      "A_enable_confirmation": {
+        "active_pids": [
+          590
+        ],
+        "budget_bytes": 301989888,
+        "enabled_pid": 590,
+        "epoch": 9,
+        "event_type": "hybrid_active_set",
+        "max_active": 2,
+        "monotonic_ns": 8938613459,
+        "reason": "enable",
+        "_line": 55,
+        "_file": "daemon.trace.log"
+      },
+      "A_blocked_request": {
+        "event": "request_complete",
+        "role": "A",
+        "pid": 590,
+        "monotonic_ns": 8940145137,
+        "wall_ns": 1794965881113563535,
+        "request_id": 65,
+        "scheduled_ns": 8633092442,
+        "emitted_ns": 8633165741,
+        "visible_ns": 8633449876,
+        "service_start_ns": 8633458320,
+        "launch_return_ns": 8938617569,
+        "sync_end_ns": 8939778342,
+        "verified_ns": 8940139132,
+        "device_begin_ns": 1794965880479647680,
+        "device_end_ns": 1794965880480482144,
+        "checksum_validated": true,
+        "iterations": 1024,
+        "mad_operations": 131072,
+        "final_checksum": 8890588168162509866
+      },
+      "A_subsequent_selection": {
+        "aging_enabled": true,
+        "candidates": [
+          {
+            "off_gpu_bytes": 0,
+            "off_gpu_physical_buffers": 0,
+            "overdue": false,
+            "pid": 590,
+            "predicted_h2d_ms": 0.0,
+            "prediction_status": "PREDICTED",
+            "priority": 4,
+            "wait_ms": 303.10404600000004
+          }
+        ],
+        "event_type": "research_policy_selection",
+        "max_wait_ms": 1500,
+        "model_scope": "incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops",
+        "monotonic_ns": 8936771191,
+        "pid": 590,
+        "policy": "fifo",
+        "quantum_ms": 250,
+        "source": "scheduler",
+        "yield_exempt": false,
+        "_line": 41,
+        "_file": "daemon.trace.log"
+      },
+      "A_selected_candidate_queue_wait_ms": 303.10404600000004,
+      "timing_ms": {
+        "C_request_to_return": 151.880633,
+        "C_request_to_group_stop": 147.572745,
+        "group_stop_to_all_quiesced": 0.565153,
+        "migration_task": 0.023637,
+        "A_observed_kernel_block": 305.064341,
+        "migration_task_end_to_A_resume": 306.119192,
+        "A_request_response_to_sync": 306.612601
+      },
+      "minimum_windows_available_bytes": 4922699776,
+      "maximum_observed_managed_bytes": 276824064
+    },
+    {
+      "condition": "roomy",
+      "status": "PASS_LIMITED_CALIBRATION",
+      "original_scene_status": "NO_MIGRATION_CONTROL_OBSERVED",
+      "independent_observation": "GROUP_STOP_AND_ACTUAL_A_KERNEL_WAIT_WITHOUT_COPY",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03",
+      "exit_codes": {
+        "B": 0,
+        "A": 0,
+        "C": 0
+      },
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          348
+        ],
+        "client_drain": {
+          "status": "PASS",
+          "timeout_seconds": 3.0,
+          "polls": 1,
+          "last_observation": {
+            "poll": 1,
+            "monotonic_ns": 38353268061,
+            "elapsed_seconds": 0.010633550000001435,
+            "exit_code": 0,
+            "output": "[]\n",
+            "clients": []
+          },
+          "elapsed_seconds": 0.01070581199999765
+        },
+        "remaining_daemons": [],
+        "shm_name_exists": false
+      },
+      "managed_mib": 544,
+      "A_completed": 100,
+      "A_checksum_independently_recomputed": true,
+      "B_verified_bytes": 268435456,
+      "C_allocation_request": {
+        "event": "allocation_requested",
+        "role": "C",
+        "pid": 1205,
+        "monotonic_ns": 36860798188,
+        "bytes": 268435456,
+        "_line": 3,
+        "_file": "C.log"
+      },
+      "C_allocation_return": {
+        "event": "allocation_returned",
+        "role": "C",
+        "pid": 1205,
+        "monotonic_ns": 36966842997,
+        "pointer": 34359738368,
+        "bytes": 268435456,
+        "request_ns": 36860797426,
+        "_line": 32,
+        "_file": "C.log"
+      },
+      "group_stop": {
+        "active_pids": [
+          897
+        ],
+        "budget_bytes": 570425344,
+        "epoch": 11,
+        "event_type": "hybrid_stop_start",
+        "max_active": 2,
+        "monotonic_ns": 36962797585,
+        "reason": "capacity_or_residency",
+        "target_pids": [
+          556,
+          897,
+          1205
+        ],
+        "_line": 63,
+        "_file": "daemon.trace.log"
+      },
+      "all_stopped": {
+        "acknowledged_pids": [
+          556,
+          897,
+          1205
+        ],
+        "active_pids": [],
+        "all_quiesced": true,
+        "budget_bytes": 570425344,
+        "epoch": 12,
+        "event_type": "hybrid_active_set",
+        "max_active": 2,
+        "monotonic_ns": 36963671761,
+        "os_confirmed_dead_pids": [],
+        "quiesced_pids": [
+          556,
+          1205,
+          897
+        ],
+        "reason": "all_live_stopped",
+        "target_pids": [
+          556,
+          897,
+          1205
+        ],
+        "_line": 64,
+        "_file": "daemon.trace.log"
+      },
+      "quiescence": {
+        "B": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 556,
+            "monotonic_ns": 36962984478,
+            "sequence": 8,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 68,
+            "_file": "B.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 556,
+            "tid": 623,
+            "monotonic_ns": 36962993102,
+            "epoch": null,
+            "sequence": 8,
+            "active_leases": 0,
+            "_line": 69,
+            "_file": "B.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 556,
+            "tid": 623,
+            "monotonic_ns": 36963013957,
+            "sequence": 8,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x60f1cb3903b0",
+            "_line": 73,
+            "_file": "B.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 556,
+            "monotonic_ns": 36963017683,
+            "sequence": 8,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 75,
+            "_file": "B.log"
+          }
+        },
+        "A": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 897,
+            "monotonic_ns": 36963303875,
+            "sequence": 4,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 153,
+            "_file": "A.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 897,
+            "tid": 964,
+            "monotonic_ns": 36963315034,
+            "epoch": null,
+            "sequence": 4,
+            "active_leases": 0,
+            "_line": 154,
+            "_file": "A.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 897,
+            "tid": 964,
+            "monotonic_ns": 36963328106,
+            "sequence": 4,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x57f0793c63b0",
+            "_line": 158,
+            "_file": "A.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 897,
+            "monotonic_ns": 36963331542,
+            "sequence": 4,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 160,
+            "_file": "A.log"
+          }
+        },
+        "C": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 1205,
+            "monotonic_ns": 36963548239,
+            "sequence": 2,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 13,
+            "_file": "C.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 1205,
+            "tid": 1272,
+            "monotonic_ns": 36963552356,
+            "epoch": null,
+            "sequence": 2,
+            "active_leases": 0,
+            "_line": 14,
+            "_file": "C.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 1205,
+            "tid": 1272,
+            "monotonic_ns": 36963565077,
+            "sequence": 2,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x61e969eb13b0",
+            "_line": 18,
+            "_file": "C.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 1205,
+            "monotonic_ns": 36963568453,
+            "sequence": 2,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 20,
+            "_file": "C.log"
+          }
+        }
+      },
+      "migration_task_start": {
+        "allocation_id": null,
+        "bytes": null,
+        "destination": null,
+        "device": null,
+        "duration_ns": null,
+        "event_type": "migration_task_start",
+        "monotonic_ns": 36964113383,
+        "pid": 1205,
+        "source": "scheduler",
+        "_line": 69,
+        "_file": "daemon.trace.log"
+      },
+      "migration_task_end": {
+        "allocation_id": null,
+        "bytes": null,
+        "destination": null,
+        "device": null,
+        "duration_ns": 52368,
+        "event_type": "migration_task_end",
+        "monotonic_ns": 36964165751,
+        "pid": 1205,
+        "source": "scheduler",
+        "_line": 72,
+        "_file": "daemon.trace.log"
+      },
+      "copy_rpc_pairs": [],
+      "A_block": {
+        "event_type": "launch_block",
+        "source": "sidecar",
+        "kind": "Kernel",
+        "pid": 897,
+        "device": null,
+        "monotonic_ns": 36971120676,
+        "duration_ns": null,
+        "_line": 162,
+        "_file": "A.log"
+      },
+      "A_resume": {
+        "event_type": "launch_resume",
+        "source": "sidecar",
+        "kind": "Kernel",
+        "pid": 897,
+        "device": null,
+        "monotonic_ns": 37276848928,
+        "duration_ns": 305728252,
+        "_line": 179,
+        "_file": "A.log"
+      },
+      "A_enable_confirmation": {
+        "active_pids": [
+          897
+        ],
+        "budget_bytes": 570425344,
+        "enabled_pid": 897,
+        "epoch": 16,
+        "event_type": "hybrid_active_set",
+        "max_active": 2,
+        "monotonic_ns": 37276908365,
+        "reason": "enable",
+        "_line": 92,
+        "_file": "daemon.trace.log"
+      },
+      "A_blocked_request": {
+        "event": "request_complete",
+        "role": "A",
+        "pid": 897,
+        "monotonic_ns": 37278521972,
+        "wall_ns": 1794965909451940309,
+        "request_id": 61,
+        "scheduled_ns": 36970167547,
+        "emitted_ns": 36970215825,
+        "visible_ns": 36971089624,
+        "service_start_ns": 36971097618,
+        "launch_return_ns": 37276914558,
+        "sync_end_ns": 37278216742,
+        "verified_ns": 37278516002,
+        "device_begin_ns": 1794965908705871648,
+        "device_end_ns": 1794965908706705472,
+        "checksum_validated": true,
+        "iterations": 1024,
+        "mad_operations": 131072,
+        "final_checksum": 7613599758174520358
+      },
+      "A_subsequent_selection": {
+        "aging_enabled": true,
+        "candidates": [
+          {
+            "off_gpu_bytes": 0,
+            "off_gpu_physical_buffers": 0,
+            "overdue": false,
+            "pid": 897,
+            "predicted_h2d_ms": 0.0,
+            "prediction_status": "PREDICTED",
+            "priority": 4,
+            "wait_ms": 303.04459
+          }
+        ],
+        "event_type": "research_policy_selection",
+        "max_wait_ms": 1500,
+        "model_scope": "incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops",
+        "monotonic_ns": 37274310017,
+        "pid": 897,
+        "policy": "fifo",
+        "quantum_ms": 250,
+        "source": "scheduler",
+        "yield_exempt": false,
+        "_line": 78,
+        "_file": "daemon.trace.log"
+      },
+      "A_selected_candidate_queue_wait_ms": 303.04459,
+      "timing_ms": {
+        "C_request_to_return": 106.044809,
+        "C_request_to_group_stop": 101.999397,
+        "group_stop_to_all_quiesced": 0.874176,
+        "migration_task": 0.052368,
+        "A_observed_kernel_block": 305.728252,
+        "migration_task_end_to_A_resume": 312.683177,
+        "A_request_response_to_sync": 308.000917
+      },
+      "minimum_windows_available_bytes": 4768714752,
+      "maximum_observed_managed_bytes": 545259520
+    },
+    {
+      "condition": "pressure",
+      "status": "PASS_LIMITED_CALIBRATION",
+      "original_scene_status": "NOT_COVERED",
+      "independent_observation": "OBSERVED_MIXED_CAUSE_PAUSE_NOT_FORMAL_E2",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03",
+      "exit_codes": {
+        "B": 0,
+        "A": 0,
+        "C": 0
+      },
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          362
+        ],
+        "client_drain": {
+          "status": "PASS",
+          "timeout_seconds": 3.0,
+          "polls": 1,
+          "last_observation": {
+            "poll": 1,
+            "monotonic_ns": 67142118652,
+            "elapsed_seconds": 0.010448588999992126,
+            "exit_code": 0,
+            "output": "[]\n",
+            "clients": []
+          },
+          "elapsed_seconds": 0.010527602999999885
+        },
+        "remaining_daemons": [],
+        "shm_name_exists": false
+      },
+      "managed_mib": 288,
+      "A_completed": 100,
+      "A_checksum_independently_recomputed": true,
+      "B_verified_bytes": 268435456,
+      "C_allocation_request": {
+        "event": "allocation_requested",
+        "role": "C",
+        "pid": 1186,
+        "monotonic_ns": 65625875112,
+        "bytes": 268435456,
+        "_line": 3,
+        "_file": "C.log"
+      },
+      "C_allocation_return": {
+        "event": "allocation_returned",
+        "role": "C",
+        "pid": 1186,
+        "monotonic_ns": 65903609778,
+        "pointer": 34359738368,
+        "bytes": 268435456,
+        "request_ns": 65625874292,
+        "_line": 32,
+        "_file": "C.log"
+      },
+      "group_stop": {
+        "active_pids": [
+          878
+        ],
+        "budget_bytes": 301989888,
+        "epoch": 11,
+        "event_type": "hybrid_stop_start",
+        "max_active": 2,
+        "monotonic_ns": 65723836643,
+        "reason": "capacity_or_residency",
+        "target_pids": [
+          537,
+          878,
+          1186
+        ],
+        "_line": 63,
+        "_file": "daemon.trace.log"
+      },
+      "all_stopped": {
+        "acknowledged_pids": [
+          537,
+          878,
+          1186
+        ],
+        "active_pids": [],
+        "all_quiesced": true,
+        "budget_bytes": 301989888,
+        "epoch": 12,
+        "event_type": "hybrid_active_set",
+        "max_active": 2,
+        "monotonic_ns": 65724743934,
+        "os_confirmed_dead_pids": [],
+        "quiesced_pids": [
+          878,
+          1186,
+          537
+        ],
+        "reason": "all_live_stopped",
+        "target_pids": [
+          537,
+          878,
+          1186
+        ],
+        "_line": 64,
+        "_file": "daemon.trace.log"
+      },
+      "quiescence": {
+        "B": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 537,
+            "monotonic_ns": 65724042671,
+            "sequence": 8,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 68,
+            "_file": "B.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 537,
+            "tid": 604,
+            "monotonic_ns": 65724051502,
+            "epoch": null,
+            "sequence": 8,
+            "active_leases": 0,
+            "_line": 69,
+            "_file": "B.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 537,
+            "tid": 604,
+            "monotonic_ns": 65724072230,
+            "sequence": 8,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x6375b704abd0",
+            "_line": 73,
+            "_file": "B.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 537,
+            "monotonic_ns": 65724075856,
+            "sequence": 8,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 75,
+            "_file": "B.log"
+          }
+        },
+        "A": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 878,
+            "monotonic_ns": 65724367693,
+            "sequence": 4,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 151,
+            "_file": "A.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 878,
+            "tid": 945,
+            "monotonic_ns": 65724375491,
+            "epoch": null,
+            "sequence": 4,
+            "active_leases": 0,
+            "_line": 152,
+            "_file": "A.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 878,
+            "tid": 945,
+            "monotonic_ns": 65724388534,
+            "sequence": 4,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x575b7b7b7bd0",
+            "_line": 156,
+            "_file": "A.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 878,
+            "monotonic_ns": 65724391997,
+            "sequence": 4,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 158,
+            "_file": "A.log"
+          }
+        },
+        "C": {
+          "begin": {
+            "event_type": "quiesce_begin",
+            "source": "sidecar",
+            "pid": 1186,
+            "monotonic_ns": 65724615005,
+            "sequence": 2,
+            "in_flight": 0,
+            "sync_success": false,
+            "_line": 13,
+            "_file": "C.log"
+          },
+          "lease_drained": {
+            "event_type": "quiesce_leases_drained",
+            "source": "sidecar",
+            "pid": 1186,
+            "tid": 1253,
+            "monotonic_ns": 65724623450,
+            "epoch": null,
+            "sequence": 2,
+            "active_leases": 0,
+            "_line": 14,
+            "_file": "C.log"
+          },
+          "context_sync_success": {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 1186,
+            "tid": 1253,
+            "monotonic_ns": 65724638245,
+            "sequence": 2,
+            "stage": "context_synchronize",
+            "cuda_result": 0,
+            "cuda_result_name": "CUDA_SUCCESS",
+            "context": "0x5cd52f762bd0",
+            "_line": 18,
+            "_file": "C.log"
+          },
+          "end": {
+            "event_type": "quiesce_end",
+            "source": "sidecar",
+            "pid": 1186,
+            "monotonic_ns": 65724641729,
+            "sequence": 2,
+            "in_flight": 0,
+            "sync_success": true,
+            "_line": 20,
+            "_file": "C.log"
+          }
+        }
+      },
+      "migration_task_start": {
+        "allocation_id": null,
+        "bytes": null,
+        "destination": null,
+        "device": null,
+        "duration_ns": null,
+        "event_type": "migration_task_start",
+        "monotonic_ns": 65725248444,
+        "pid": 1186,
+        "source": "scheduler",
+        "_line": 69,
+        "_file": "daemon.trace.log"
+      },
+      "migration_task_end": {
+        "allocation_id": null,
+        "bytes": null,
+        "destination": null,
+        "device": null,
+        "duration_ns": 176274995,
+        "event_type": "migration_task_end",
+        "monotonic_ns": 65901523439,
+        "pid": 1186,
+        "source": "scheduler",
+        "_line": 93,
+        "_file": "daemon.trace.log"
+      },
+      "copy_rpc_pairs": [
+        {
+          "start": {
+            "allocation_id": "1<1>",
+            "bytes": null,
+            "destination": "shm",
+            "device": 0,
+            "duration_ns": null,
+            "error": null,
+            "event_type": "migration_start",
+            "migration_cycle_id": 4,
+            "monotonic_ns": 65725497294,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "gpu",
+            "success": null,
+            "_line": 73,
+            "_file": "daemon.trace.log"
+          },
+          "end": {
+            "allocation_id": "1<1>",
+            "bytes": 134217728,
+            "destination": "shm",
+            "device": 0,
+            "duration_ns": 11064676,
+            "error": null,
+            "event_type": "migration_end",
+            "migration_cycle_id": 4,
+            "monotonic_ns": 65736561970,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "gpu",
+            "success": true,
+            "_line": 75,
+            "_file": "daemon.trace.log"
+          },
+          "duration_ms": 11.064676
+        },
+        {
+          "start": {
+            "allocation_id": "1<1>",
+            "bytes": null,
+            "destination": "hostmem",
+            "device": 0,
+            "duration_ns": null,
+            "error": null,
+            "event_type": "migration_start",
+            "migration_cycle_id": 4,
+            "monotonic_ns": 65736642779,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "shm",
+            "success": null,
+            "_line": 80,
+            "_file": "daemon.trace.log"
+          },
+          "end": {
+            "allocation_id": "1<1>",
+            "bytes": 134217728,
+            "destination": "hostmem",
+            "device": 0,
+            "duration_ns": 153395593,
+            "error": null,
+            "event_type": "migration_end",
+            "migration_cycle_id": 4,
+            "monotonic_ns": 65890038372,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "shm",
+            "success": true,
+            "_line": 82,
+            "_file": "daemon.trace.log"
+          },
+          "duration_ms": 153.395593
+        },
+        {
+          "start": {
+            "allocation_id": "2<1>",
+            "bytes": null,
+            "destination": "shm",
+            "device": 0,
+            "duration_ns": null,
+            "error": null,
+            "event_type": "migration_start",
+            "migration_cycle_id": 4,
+            "monotonic_ns": 65890155645,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "gpu",
+            "success": null,
+            "_line": 85,
+            "_file": "daemon.trace.log"
+          },
+          "end": {
+            "allocation_id": "2<1>",
+            "bytes": 134217728,
+            "destination": "shm",
+            "device": 0,
+            "duration_ns": 11200042,
+            "error": null,
+            "event_type": "migration_end",
+            "migration_cycle_id": 4,
+            "monotonic_ns": 65901355687,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "gpu",
+            "success": true,
+            "_line": 86,
+            "_file": "daemon.trace.log"
+          },
+          "duration_ms": 11.200042
+        }
+      ],
+      "A_block": {
+        "event_type": "launch_block",
+        "source": "sidecar",
+        "kind": "Kernel",
+        "pid": 878,
+        "device": null,
+        "monotonic_ns": 65724711892,
+        "duration_ns": null,
+        "_line": 160,
+        "_file": "A.log"
+      },
+      "A_resume": {
+        "event_type": "launch_resume",
+        "source": "sidecar",
+        "kind": "Kernel",
+        "pid": 878,
+        "device": null,
+        "monotonic_ns": 66208620670,
+        "duration_ns": 483908778,
+        "_line": 177,
+        "_file": "A.log"
+      },
+      "A_enable_confirmation": {
+        "active_pids": [
+          878
+        ],
+        "budget_bytes": 301989888,
+        "enabled_pid": 878,
+        "epoch": 16,
+        "event_type": "hybrid_active_set",
+        "max_active": 2,
+        "monotonic_ns": 66208681318,
+        "reason": "enable",
+        "_line": 113,
+        "_file": "daemon.trace.log"
+      },
+      "A_blocked_request": {
+        "event": "request_complete",
+        "role": "A",
+        "pid": 878,
+        "monotonic_ns": 66210135281,
+        "wall_ns": 1794965938383553383,
+        "request_id": 60,
+        "scheduled_ns": 65724338682,
+        "emitted_ns": 65724441123,
+        "visible_ns": 65724680500,
+        "service_start_ns": 65724689452,
+        "launch_return_ns": 66208693606,
+        "sync_end_ns": 66209781769,
+        "verified_ns": 66210129930,
+        "device_begin_ns": 1794965937699442592,
+        "device_end_ns": 1794965937700284256,
+        "checksum_validated": true,
+        "iterations": 1024,
+        "mad_operations": 131072,
+        "final_checksum": 16517724692532298789
+      },
+      "A_subsequent_selection": {
+        "aging_enabled": true,
+        "candidates": [
+          {
+            "off_gpu_bytes": 0,
+            "off_gpu_physical_buffers": 0,
+            "overdue": false,
+            "pid": 878,
+            "predicted_h2d_ms": 0.0,
+            "prediction_status": "PREDICTED",
+            "priority": 4,
+            "wait_ms": 303.47355999999996
+          }
+        ],
+        "event_type": "research_policy_selection",
+        "max_wait_ms": 1500,
+        "model_scope": "incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops",
+        "monotonic_ns": 66205798013,
+        "pid": 878,
+        "policy": "fifo",
+        "quantum_ms": 250,
+        "source": "scheduler",
+        "yield_exempt": false,
+        "_line": 99,
+        "_file": "daemon.trace.log"
+      },
+      "A_selected_candidate_queue_wait_ms": 303.47355999999996,
+      "timing_ms": {
+        "C_request_to_return": 277.734666,
+        "C_request_to_group_stop": 97.961531,
+        "group_stop_to_all_quiesced": 0.907291,
+        "migration_task": 176.274995,
+        "A_observed_kernel_block": 483.908778,
+        "migration_task_end_to_A_resume": 307.097231,
+        "A_request_response_to_sync": 485.340646
+      },
+      "minimum_windows_available_bytes": 4691083264,
+      "maximum_observed_managed_bytes": 276824064,
+      "eviction_cycle_id": 4,
+      "B_copied_space_tokens": [
+        {
+          "allocation_id": "1<1>",
+          "copy_success": true,
+          "device": 0,
+          "event_type": "gpu_space_token",
+          "migration_cycle_id": 4,
+          "monotonic_ns": 65736598527,
+          "pid": 537,
+          "reason": "Copied",
+          "released_bytes": 134217728,
+          "_line": 77,
+          "_file": "daemon.trace.log"
+        },
+        {
+          "allocation_id": "2<1>",
+          "copy_success": true,
+          "device": 0,
+          "event_type": "gpu_space_token",
+          "migration_cycle_id": 4,
+          "monotonic_ns": 65901454932,
+          "pid": 537,
+          "reason": "Copied",
+          "released_bytes": 134217728,
+          "_line": 88,
+          "_file": "daemon.trace.log"
+        }
+      ],
+      "workers_drained": {
+        "active_workers": 0,
+        "event_type": "migration_workers_drained",
+        "migration_cycle_id": 4,
+        "monotonic_ns": 65901518058,
+        "_line": 92,
+        "_file": "daemon.trace.log"
+      },
+      "B_restoration_pairs": [
+        {
+          "start": {
+            "allocation_id": "1<1>",
+            "bytes": null,
+            "destination": "gpu",
+            "device": 0,
+            "duration_ns": null,
+            "error": null,
+            "event_type": "migration_start",
+            "migration_cycle_id": 6,
+            "monotonic_ns": 66711961141,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "shm",
+            "success": null,
+            "_line": 148,
+            "_file": "daemon.trace.log"
+          },
+          "end": {
+            "allocation_id": "1<1>",
+            "bytes": 134217728,
+            "destination": "gpu",
+            "device": 0,
+            "duration_ns": 14057281,
+            "error": null,
+            "event_type": "migration_end",
+            "migration_cycle_id": 6,
+            "monotonic_ns": 66726018422,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "shm",
+            "success": true,
+            "_line": 149,
+            "_file": "daemon.trace.log"
+          }
+        },
+        {
+          "start": {
+            "allocation_id": "2<1>",
+            "bytes": null,
+            "destination": "gpu",
+            "device": 0,
+            "duration_ns": null,
+            "error": null,
+            "event_type": "migration_start",
+            "migration_cycle_id": 6,
+            "monotonic_ns": 66683930895,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "shm",
+            "success": null,
+            "_line": 137,
+            "_file": "daemon.trace.log"
+          },
+          "end": {
+            "allocation_id": "2<1>",
+            "bytes": 134217728,
+            "destination": "gpu",
+            "device": 0,
+            "duration_ns": 14019195,
+            "error": null,
+            "event_type": "migration_end",
+            "migration_cycle_id": 6,
+            "monotonic_ns": 66697950090,
+            "pid": 537,
+            "planned_bytes": 134217728,
+            "source": "shm",
+            "success": true,
+            "_line": 138,
+            "_file": "daemon.trace.log"
+          }
+        }
+      ],
+      "A_migrations": 0,
+      "pretrigger_migrations": 0,
+      "pause_components": {
+        "B_gpu_to_shm_rpc_ms": [
+          11.064676,
+          11.200042
+        ],
+        "other_eviction_layer_rpc_ms": [
+          {
+            "direction": "shm->hostmem",
+            "bytes": 134217728,
+            "duration_ms": 153.395593
+          }
+        ]
+      },
+      "why_original_candidate_missed": "The first C-related stop did not enable A before the next group stop. The frozen candidate checker therefore omitted the continuous blocked call spanning repeated stops; original NOT_COVERED is retained."
+    }
+  ],
+  "previous_failed_batches": [
+    {
+      "batch": "01",
+      "planned": 3,
+      "attempted": 1,
+      "passed": 0,
+      "original_failure": "RuntimeError('Unknown registered client; refuse work and leave it untouched: [969]')",
+      "original_exit_codes": {
+        "A": -15,
+        "C": 0
+      },
+      "original_cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          387
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false
+      },
+      "remaining_conditions": "roomy and pressure unexecuted"
+    },
+    {
+      "batch": "02",
+      "planned": 3,
+      "attempted": 1,
+      "passed": 0,
+      "original_failure": "RuntimeError('Unknown registered client; refuse work and leave it untouched: [929]')",
+      "original_exit_codes": {
+        "A": -15,
+        "C": 0
+      },
+      "original_cleanup": {
+        "status": "FAIL",
+        "owned_daemon_pids": [
+          380
+        ],
+        "error": "RuntimeError('Cannot certify zero clients before daemon shutdown')"
+      },
+      "remaining_conditions": "roomy and pressure unexecuted"
+    }
+  ],
+  "input_files": {
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\completion.json": {
+      "sha256": "748553c218ca7af24404ddaa7cacd8dd6e9fbe03e2f9a4cc6948b6ba14140556",
+      "bytes": 77904
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\design.json": {
+      "sha256": "15f719f57bc5972f559ca9fa8141a8fe3c18460b54dabd954edf4e7780538c55",
+      "bytes": 20344
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\ready-identities.json": {
+      "sha256": "e18cd8604130ef4c6c3e61d82543423d137691c3be90df5c7900a07cfe210cb3",
+      "bytes": 876
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\scene.json": {
+      "sha256": "08818070dee117859e61bc25dcacc784269aa199517932cd7797c9988626129b",
+      "bytes": 3168
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\backend-order-gate.json": {
+      "sha256": "33473d7c00df1a9d9965ce589653b54d298566d607dd2716ad8b2d89f1bd6c1a",
+      "bytes": 1675
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\daemon.trace.log": {
+      "sha256": "c84b2f5d230a3e3a03508b15b37768779a6b748e9e8d42fb77c545172f22fdec",
+      "bytes": 21322
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\A.log": {
+      "sha256": "7e2b778d9ad8e8253ea19f2efe7b68e2a95e3cbaae9e474ce3d21b42a5ae8dae",
+      "bytes": 85063
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\C.log": {
+      "sha256": "e6a44d9703e75137eb43af3f04e670817e6ee53e967d6b326b8d5e8484127456",
+      "bytes": 9634
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\A\\result.json": {
+      "sha256": "08eddb6607daebd182598880d9b170a7312db66726ca1c66f88001c7d0f32ceb",
+      "bytes": 66288
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\C\\result.json": {
+      "sha256": "86d55b7ecdb5bb350c2bc730000cc702758b8667878ed596481b320597d539b6",
+      "bytes": 1654
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\trigger.json": {
+      "sha256": "cba5abd6056e57ba2ffcc03c0e46d984cbecd40f0da2bbab24913428844482d0",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\000.json": {
+      "sha256": "8554aa77b6008a045ca638cbee1baba589ab2de671317b655b94f66970cd85b1",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\001.json": {
+      "sha256": "6cf6bb3ba6c7785438e4cc7011e26927b722779f33ad7f319bdd78123f138fe3",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\002.json": {
+      "sha256": "537ec607dd49ac202d7b7547d75cca4d4d6b602bbc6da70a2841683337d0e60c",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\003.json": {
+      "sha256": "96adcb180bd2bf2d34437bcb7d827acc3b9a75d9dd6e44dbf37485ce5d02eda7",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\004.json": {
+      "sha256": "456150ae117e890f40a2750c05eed9673162077cace5716812c29f7408a3122c",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\005.json": {
+      "sha256": "ec7c23330a1b3fd463f4ff2ebd2092b7ecb0e26cea28a351a80b1fa57e03c22c",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\006.json": {
+      "sha256": "40eeca7730e5fcf85e46c43948e3b5a1cbe9479f62f4d5007fca655f5b486944",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\007.json": {
+      "sha256": "af591992a8410ae2a28aa08ad2e22ec47920b1c39fbc3a2838dd6eef37bc8d1e",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\008.json": {
+      "sha256": "e10ee1a0f52f844d43507e43c6a3f8ad63c8ec8625a83aa8e93ccfd2bc91767a",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\009.json": {
+      "sha256": "ba137a5e0f723305a91922c06041ac440fbd08a694d8173f26d243d1d862d70f",
+      "bytes": 79
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\010.json": {
+      "sha256": "ff91cffd9ea26c7fe3a16e9889ec872e4f9202f918f21b4f9c7d9c897d283876",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\011.json": {
+      "sha256": "ef17f8cd917e775e681054d10ee48fa65c493359cbdf77b3b09717a0c3d222b7",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\012.json": {
+      "sha256": "f4ec70c5ce49bc6fd594a4e8dd667587e09ac3921b47416ba81a341332ab43ae",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\013.json": {
+      "sha256": "095d1a96a0269024b27b71bc41aee335e9c4c78175917f4ebba3390b92295693",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\014.json": {
+      "sha256": "fb138c36d8235759f4040fa66e65549e4e932186155fa384150ccc5b721e582e",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\015.json": {
+      "sha256": "90f7f2e4e30e0297a972570d4ff36ca636e3b153de1f122a321abb756af229c6",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\016.json": {
+      "sha256": "bd0ce2577f93b6932cb9a1f138e06f62404fb44324c278392c33ce99b662d842",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\017.json": {
+      "sha256": "075a978cc48f680f4e9e02990c0f2ca7b4cef1ca82e5be9d6f2e1fdb8a83495a",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\018.json": {
+      "sha256": "749fb109f5cbb57a6fcf532a94f48c72b32639863f52bd2a3ac886e0e0f2278f",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\019.json": {
+      "sha256": "04a039a8df4b692cb6870ff3d14a0bb0b0129773a9db3a498c979eb6af2a556b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\020.json": {
+      "sha256": "7d2e4cac66e60269da1e6e559a168b4370695b18cc1aee773953b826f478712a",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\021.json": {
+      "sha256": "ab5b18d567b8c34bd7450dd5c2fd56c8e6fdfa402e3a7cf2d361e0e88a4ed020",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\022.json": {
+      "sha256": "7b60af795a9b6a865aea4e2a938cd6f5000362af721ba50763d658047bf304e8",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\023.json": {
+      "sha256": "4c90b1979b966fedf7ddced83d2308a4fc743d9686c7e93d88d89aa81c6624dd",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\024.json": {
+      "sha256": "29db5c688113c2cb423f7654ec0a8affbca1778fc6dc0920692185a37f4f566f",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\025.json": {
+      "sha256": "72d8ae106a760283bc809377be233f292dc88ccbf5d654ad89cf40b9a3a1feae",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\026.json": {
+      "sha256": "53a34d90c46d9e542c1b2f75f2d29475f37fc861e2a522aebcbbaf915a3f1331",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\027.json": {
+      "sha256": "8ae3abeda763a0dd4cf6066415c696d7e3945194de91583202c7e7e9b057bb3f",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\028.json": {
+      "sha256": "f9df72f43e354c642e8fa5f5033dedcbd01ae14880de8ce70c996e36bfac4cb2",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\029.json": {
+      "sha256": "50cbadba7b0e1454514b56fe04a9199f4b71db1850211b7c3870a7f29cf0accb",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\030.json": {
+      "sha256": "14de3ec956711991a76106594821d65b3464737fbe589799752772ac958a3c4c",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\031.json": {
+      "sha256": "0a54a8ac2b356737b84aaa681615daea97d77ff281c66ac4ef2657079d1666c5",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\032.json": {
+      "sha256": "005b4b243027521494e9cc2b2f9dc43880362e9b7851ea0d1f10b3cb71d03c38",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\033.json": {
+      "sha256": "be3106f331ea10e5c300026eef49d9b160c8ee810059ada6ad80dbf1b89015e9",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\034.json": {
+      "sha256": "d3e444322ebc10297be77ba1352027c1fbd97ddb634b987eadcb3c3258a257e9",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\035.json": {
+      "sha256": "8f78fac9ee83ec317b600993b3f006978a4199ffed2a9f8f1c083a0ae7400671",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\036.json": {
+      "sha256": "f4519887d5300bcb058dcfd1d0e4ea6be021f10de9b57a4e6fb1a7977a76e8eb",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\037.json": {
+      "sha256": "77096df75c685b5591045b67faac261502fc5f26016702395e89f8b2c950ee7a",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\038.json": {
+      "sha256": "654b37afae4099000ecfaf3a5b3896a3095cfa8044a83669430b443a7607417b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\039.json": {
+      "sha256": "599f82dcd4dff03ea118db93841477e2c458a70d9e6e0136879b654c10e7829b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\040.json": {
+      "sha256": "34160ff8c582ecce3afacd89c37676a84eb252536793e8ac40f897e28048a9eb",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\041.json": {
+      "sha256": "9b7aeabfaff4f71a1031714a95801b4b9e3a32c110e0fb119a0ff3ab6796e74a",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\042.json": {
+      "sha256": "6e52d4df2fdd7ed92263c810343ff39897d72acdf0d66bea3f8bc7404f8b1526",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\043.json": {
+      "sha256": "7542d7513c4f98d97583e7319d3ec3bff9a0b6c345457a9eb498a196be9e6b97",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\044.json": {
+      "sha256": "7049825614f91047de22a01c08c39d0f2957ec5e868b8566d6da9c0ee78d84ae",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\045.json": {
+      "sha256": "7dbcb7cc5c476e624f8b09d5ad18af7244bf3d650db38663ce84f58ad1187677",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\046.json": {
+      "sha256": "c8cd5d7688fc76de48c501f9be5022dc57b3f5867b01a91d1e0e1d8d7ffd95d3",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\047.json": {
+      "sha256": "5b87bbefb344d6998484aff4c76ad6e2e4f88b5f646b83502ac0d10f2054b930",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\048.json": {
+      "sha256": "3d8206b95683d58ceec1ecb3f2526e2cc87a39b58caee296e148fd4d8960df8b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\049.json": {
+      "sha256": "dd189bf364e99a0829b6cfd7b6dbd6797714ebe46e23c6cb037aea3cae4117ba",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\050.json": {
+      "sha256": "490b1fd0429dc6c86997078d1d516e1c36068254ab57b39b69983b6598bd6631",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\051.json": {
+      "sha256": "f4c293ca5c136f6ed281151ca515323c89335e1a6e2ce5c9f54ea8335025c957",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\052.json": {
+      "sha256": "13a94d3dea8f48ecf2eecbf706fe42f4b2bfe09f40ee105bd6d1268766952647",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\053.json": {
+      "sha256": "7116f8b328b0ef90b2472914c991d7a0e9f20be6abb9adff76580f3c3175a205",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\054.json": {
+      "sha256": "5bd11abeb5d0461136b15944013c38d1e208fee19be85e13cfdb730275af13d7",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\055.json": {
+      "sha256": "ee7dc73f8030a7ef55424249e84675982fefbcd96a7cd79073e7b2a849cf01c1",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\056.json": {
+      "sha256": "d4146da623ccdd37b10a05828b98ccdca17416b118f8f696078ffcbf2f012902",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\057.json": {
+      "sha256": "966d6558c35c17870e35f7c300bc41a816baa468490a6e54e4b2ca31eef22227",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\058.json": {
+      "sha256": "f48c08c2888cee749f024ce1c28ed4feef9b46fb82434360233bf370b068cef3",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\059.json": {
+      "sha256": "4fa45c9882fb61075eafb4df0689b5db30a7fd961576b25ee11c55e5395bd21e",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\060.json": {
+      "sha256": "0fd9f8cfd8d6dcccff9884751657881328b483d7539a9f7016a041549cc80e98",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\061.json": {
+      "sha256": "05f19cf4440ce274fa4176fed5bf0cad93abe94201c2441a5f10bff3ecd74abf",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\062.json": {
+      "sha256": "9cfb5eadefcf55797a1f351d91c0c52fd6997aa33ab61e4ee89eccf8cfc5ece8",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\063.json": {
+      "sha256": "f1b9fd1b483e781d1cfafb18845ca1738860dacefa4cc0af74c5625e62e0e578",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\064.json": {
+      "sha256": "3fd9e0069d6389e63b0ea075d0fb8900e6108390a752681f5b3c1794dc11049f",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\065.json": {
+      "sha256": "6ad0eb1d53cfe6595f75df77380b61615eac485f4deda67b70e016581a3cb433",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\066.json": {
+      "sha256": "bfecb0eb367dc7d50f7d485ca7ec794730d7bb46bf2f28b47284160e4a63303e",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\067.json": {
+      "sha256": "9f6d2727d92a66fa8ce561759b0fcaaf6ccb5f6de4a72023a181540f1ee9f673",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\068.json": {
+      "sha256": "c3e550d086cda9f77da8132f957a38a81853b3590ce6436891a5c1366cf8ba74",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\069.json": {
+      "sha256": "a41d4a5a83716c0792a5b28d6b4d8bc2009a729dbbb6ca733ae3e91c9df4f03b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\070.json": {
+      "sha256": "d3cf687ccdf1873cc3cb6184dc76e8c610a64a61212ac362e63ba6dad39ee8da",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\071.json": {
+      "sha256": "df10df1e734045df79054a09b9ca581a5e13af58517682a45e53e2da08c3b306",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\072.json": {
+      "sha256": "f42e013017636d95347f6fbd057a33b635c063b177d2a1130697853233d1a227",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\073.json": {
+      "sha256": "d00f0133823a76bd196f125472d4b612b95aa50eb4f9098743adbfa45b586d3d",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\074.json": {
+      "sha256": "68357d1312d1b3053245ab3d9b9f042d3b4e27c94610fbbff50b159db9a1a73f",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\075.json": {
+      "sha256": "146f03245697e2b395777564f8722ca32e1ad206982cf2947360d9800ab03114",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\076.json": {
+      "sha256": "9cd9733b95c23679a2460fac25f5d6fc9e63b2a2e3d9d4bb449fb6bccb370f7b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\077.json": {
+      "sha256": "86cd839ae3736ebb7caefd9f08f985862e360324230b3790f854d9c19d760251",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\078.json": {
+      "sha256": "d260f4e2f2c9b5b0541bb046e1d8db0b8d5f19d19175454a52a6f32457f13883",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\079.json": {
+      "sha256": "44548989f4a796cc8459828b3d10a4b2b9789072a033738480390f12659e3e33",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\080.json": {
+      "sha256": "43989347eedaef64ba0ebe63b7f797d223e56954a8956887d6cd2bf175f1be24",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\081.json": {
+      "sha256": "6607eb7f8c8a3ac1bc604cc5f0019e25042aa48da2fa4bfbb5fd8e7615559e89",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\082.json": {
+      "sha256": "a37925ded972ec0c6077bf9dfd4ddefd91796c2f8e8ec274ea52030b57ac5e78",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\083.json": {
+      "sha256": "bf45d17af9610035e768ef77664f53f590c3108c0631161fe06c7d39c3eb762d",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\084.json": {
+      "sha256": "d05e6958f812677c66459f867994378d35c7cec5f496ac75451f58e543ceb9b7",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\085.json": {
+      "sha256": "c90c0fafdf3797dc228fd6ff074680f0c1853193c514d72e1882042b23cac5b2",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\086.json": {
+      "sha256": "f19bc28f685e4428a91ef24b40c21ed6c06fce97d8250cb6091e2d78dcb4ac0f",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\087.json": {
+      "sha256": "69295114a43804a0ac96a06022b4423db34a9734e1b2693466c3920fe9e1a31b",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\088.json": {
+      "sha256": "e51e34c2eacaec98cd91a38e3f3ff12b3f64422a99bd1b02e214e8bfed3d9997",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\089.json": {
+      "sha256": "a385482c26f456a436031ff9ed28f9e2deece6c35f5eed4e05d7bdd0a02a6efe",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\090.json": {
+      "sha256": "782c3d5d1fb7b90f250c52e21d59b6716f19729a180c53689f0c3c9bec540a6c",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\091.json": {
+      "sha256": "864a1fd48ab847cd65f193861e76ccb3a10c6748973a104e4f82ebd5b5a4973c",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\092.json": {
+      "sha256": "a3523e98992addbb33a26155bf7a22c0fb8a523981da0fe919e15f04c95c134d",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\093.json": {
+      "sha256": "c4fb484fc502c86bf72fa90338b0d6be1176b31e872ebff41ce05848d8429b1a",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\094.json": {
+      "sha256": "f98c6251635863f722810994c81b85fdbb64e45fa9378014089e941e52b9db3c",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\095.json": {
+      "sha256": "0678c9542ca35078d2dd642ccb4386324b7b73539f4112d69f3bd09a2921e4ee",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\096.json": {
+      "sha256": "be3a61a405e256bb3fbc85f13198bb83a3b32a08435be82e5089f0dd0d3e1883",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\097.json": {
+      "sha256": "660fbf7b33b517765eada90da3a297a0bb861c3a13a446580ce51ab7ae9455be",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\098.json": {
+      "sha256": "0c6b866bca9bea05d985ec9dba02a74b221b6474906dc0a91ef16408eb881002",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\arrivals\\099.json": {
+      "sha256": "b0904afe9f5c1b014bd786e39877ff7443926dceddda62b3ba259fc5ac197fcb",
+      "bytes": 80
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-03\\resource-samples.jsonl": {
+      "sha256": "061bf0ab6c11b0143c13e6f1c3321847c04b227f990f5f0d75f81e56539de2d2",
+      "bytes": 80133
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\completion.json": {
+      "sha256": "296911bae584aa32a3977b3175e461ea1783fa1107dd873cb5077fe67be52201",
+      "bytes": 81163
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\design.json": {
+      "sha256": "07a78fbc8db3b2f1886156d4236f3e8ebd7031def6769842e6bec569faa5a494",
+      "bytes": 20366
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\ready-identities.json": {
+      "sha256": "7e94bcea1da3159eb630e2d68fac6d7c49856c05d5af1fbdc5b22bfab2758883",
+      "bytes": 1596
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\scene.json": {
+      "sha256": "b14947a7cec8ad72d9f33200c512105f8dcc21f41392efb3151964aef3186ba8",
+      "bytes": 3519
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\backend-order-gate.json": {
+      "sha256": "9c522e0a7344e11c64170781ab02e9bc0e427506b86ca8f0b938441aa59ed534",
+      "bytes": 1677
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\daemon.trace.log": {
+      "sha256": "70efd7363d420f5f9f29a934dc1238362df3eb00047b74abce4a8fb809db8830",
+      "bytes": 36576
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\B.log": {
+      "sha256": "298c86ee4eb31ac45653499253ab565777ce1d71a74b50e710feee7188d7e26d",
+      "bytes": 18201
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\A.log": {
+      "sha256": "c625825ecbe10cea593bff799e21d233fd471809687d07b0d157dac426bc5a5c",
+      "bytes": 86323
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\C.log": {
+      "sha256": "99ddf2adafc3d349f506fe2be012bde29e587401f933080c68e38cecd51db958",
+      "bytes": 9743
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\B\\result.json": {
+      "sha256": "8c875ece224861ef135b2c0751f3db92542ce1446f7adb5db3617c93255ef706",
+      "bytes": 2078
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\A\\result.json": {
+      "sha256": "bf19433610f86db72a544e4976a0165a0afb395e1cd605b9b816953c2ef3bf4d",
+      "bytes": 67089
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\C\\result.json": {
+      "sha256": "4928ee87a7ce799d8630d2398306d2b501aeb3452737d4a430dec98c0fc1d116",
+      "bytes": 1657
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\trigger.json": {
+      "sha256": "18b09bfea3b940084e894d4138474eb082f63556c1fbc1ade30881b065e3c3c1",
+      "bytes": 84
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\000.json": {
+      "sha256": "6bcc84fc6d5fea88b074fb1160210829c8c802c31aab3c8eaf5ac3893cdddd95",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\001.json": {
+      "sha256": "7c5739c77e5f71b7fca74ad7367339cc5a5637371545ca967184edac1fce109b",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\002.json": {
+      "sha256": "78fbde01a36e5a2d4888e7b31f24094105ef7ab1d750ea09b116e5080eda2fdc",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\003.json": {
+      "sha256": "8fc5073af43991ca924984ab87d8282c837c68819b18051ed83e2a29ebab553e",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\004.json": {
+      "sha256": "feeeca882868d578edae265f47134d967bb49aa91c6022f6cc3e75363d05ab14",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\005.json": {
+      "sha256": "dfc4c0eacdcc4be411c41a26bdceb28e299d0a69108698c7584b629300b7c2bc",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\006.json": {
+      "sha256": "ad8a3979e0ecdeee243f7cf7bd3cf4dcdde3781dc01ee6744a55f69fb582be20",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\007.json": {
+      "sha256": "7da1155990134138445c3568faa5f89277309c9e29e0aa5dd6f57896ba0469d3",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\008.json": {
+      "sha256": "675a61bd24c4710b2e78700d25c07a6aca0e637e98f2ac7861eacd26adf21a00",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\009.json": {
+      "sha256": "918fd597883f00827ad2d4c414c47371a9c11417adf14cd73e8d3fb7cee48404",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\010.json": {
+      "sha256": "b72ffc82a8de781f6e9704e5f91e9a915c5ca6b09c1b5f07d3a2929fb814d3c7",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\011.json": {
+      "sha256": "84e7e5bde4a28859253b9c5dfc3fd1e3378f1b662eb4f5d607c54245e8939b2b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\012.json": {
+      "sha256": "c9bb2a9757aecf751fe11fa442482681f34ee489d7aa0e55eb05d4d297a99699",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\013.json": {
+      "sha256": "7b480453611ce8d0521759abc441f6a85396409cc211a81155f8de8191e15935",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\014.json": {
+      "sha256": "2696c08bbe5e85643c1cea48bd6e29346cfc7970f2732c46ce547b1602da2827",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\015.json": {
+      "sha256": "b89bf174ca058362e07b95bd7ff48899f0d1381ef318934359d61899e1c552f2",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\016.json": {
+      "sha256": "217e1cefc47abb9654322e7ef81248da2b4716aa93a172c98848908d5d320578",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\017.json": {
+      "sha256": "a0b7f995248bdca298ca8fd55f85e6f3d33abe243bb8051f40ca727d9a8c7b67",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\018.json": {
+      "sha256": "a7208f3c8194adfc0797efd2d58a65fea5e2eef16baa38d4246bcc5d404f19cd",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\019.json": {
+      "sha256": "340b6c444cd7d3e57f1ecb6298e7fa7955ed11e680228673ba6ecc807cd31b63",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\020.json": {
+      "sha256": "5677b334945815f5fa6174a5ed36539c09fc2ad0a72bd057b5aa625d82d081f1",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\021.json": {
+      "sha256": "e0fdd96ca30eadba1036c777b294a71ec3c19b733c2e8f07196f35026c1c6443",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\022.json": {
+      "sha256": "7e616312e81acbad03db39922e083d0c8fa400723dfeb4b7345cf430385a3653",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\023.json": {
+      "sha256": "a71696461d19766c2ac7de02bdac3dec40bf526c78f36b56aae908a947345d9c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\024.json": {
+      "sha256": "80d59393fef0d017d234c1375419c65ac1e015a4132ba5833ee2dad3d9257402",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\025.json": {
+      "sha256": "3c26eb85a0b29ea55df2d0f77c176a2c1f585fa92bd2c24320333aec92b38f8c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\026.json": {
+      "sha256": "91d283717889fbd3764c204b6f588ab572095301725f4d97324189ff5bc78fef",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\027.json": {
+      "sha256": "7e79d22217d5b2ad4bf8fd38f0bf0a11bb57236937b7633c781160fd7cb82d86",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\028.json": {
+      "sha256": "f2ebd46d80053c50e490b68a32d5f61b4a98935d958bf4862a00695a98ff010c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\029.json": {
+      "sha256": "5975cb70d2fc9e6050235209af3d8791cb7b10c049e97dd81aa3cc17e72b418b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\030.json": {
+      "sha256": "cb53f4dd7f9dfa1fe1bf100299bcb77a5690e839ea90f1fab70804b878cc49ca",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\031.json": {
+      "sha256": "37e89a73c43359c0fc8e863b48b5b93d1e45011c8e4064074906bba198e53221",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\032.json": {
+      "sha256": "41db7ab84b687db367e9281c75f3433cff49396dd0e6654ae02537138d2b4448",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\033.json": {
+      "sha256": "1c7cb08ced5f62c992be22e94a26a10238081d7023bbf6fd839f5933738aea9a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\034.json": {
+      "sha256": "5bb7a4e0806672800c9d9c8b1a3f3c5da32a54ce50516b7f5a0889730c16c7a3",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\035.json": {
+      "sha256": "c81f0d868360ad03de62b8344f7d4eff932ee39219d84fd5a4e5ce76712ab322",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\036.json": {
+      "sha256": "6ed495770e84c80a0b72877e87d0f90689f14235387a9d514b4a3552f7d300c3",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\037.json": {
+      "sha256": "6d09d03004a2668ee09e88df87d59ac6f3731861f9d679297216437143963168",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\038.json": {
+      "sha256": "ed337f3a0396afa429f0a483f414ed1884137f64b92a3aa911e76ecf3a0ac593",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\039.json": {
+      "sha256": "1409be09aa09eeee5a592df963fb51360557b835448ca000696ad2e8a439eee4",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\040.json": {
+      "sha256": "ccb3061595e1d0928c40c32885d75bdfb5c355996789faeb8f57000c25a69545",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\041.json": {
+      "sha256": "e074bd83901f5590a83232736d678b4e479801630a40a8297838d45138ac3646",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\042.json": {
+      "sha256": "962630b1e7d2725dba7730f7d7f0ef90eff3aea4ed7c36c0875a6cfaeed7188a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\043.json": {
+      "sha256": "99e4e5e4db443c8d9452485d508cdb20dd5c983624505abd4d11f5c8ad6e64b2",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\044.json": {
+      "sha256": "1d9be34f8ab977b0399d34a6dd318c7920d49e2be94b30dee96184dbb9e006ce",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\045.json": {
+      "sha256": "87591b221b33437b3370458a6e4f4e2969759774fb32e17f02304ca9205f854b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\046.json": {
+      "sha256": "4921d302a76ba9891d5ea45eaddaa91fe1010a88cce37c8cb6b1d502a657144f",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\047.json": {
+      "sha256": "9f0f59097b2a40ee1cb248031cfc5daf31e8319aba56640a18bf70b431261163",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\048.json": {
+      "sha256": "6ec90162f95a0083fe62317687a003eb2cef92c0e74bad92019f5579cb53507a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\049.json": {
+      "sha256": "9df5c3bfd483509a657559ac8295df5f82ae7faa7fcf14dd5d59e759b62848df",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\050.json": {
+      "sha256": "3c58c66f8b4673f34c0551d83b824e8132a3ad1ceca6090d3f007ebd0cbd028e",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\051.json": {
+      "sha256": "d83ee28b28dd1df597374f24dc73e5d5b37873d1193c0a81268332f6d6d2ef67",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\052.json": {
+      "sha256": "91ae87beb3b51e78e4a9b2404cbd44318dc2b2f3ab02ef6ef99a3420ce3aaa05",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\053.json": {
+      "sha256": "988543d7860d49579e9fe933f551e814aab468381cea97f33d1e41c1020aca58",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\054.json": {
+      "sha256": "fe18350d209bc676775bb1384af6c9ff861961a8a66d87f0162508ac1233be65",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\055.json": {
+      "sha256": "0943040aa01f09cd37f61cb9e86db7c6b254deced760c8a22d1128db46035368",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\056.json": {
+      "sha256": "3cd7d6e105c15e24d465d9f1ea9b24de3a36f05aa2571f6437a7936a5225d0eb",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\057.json": {
+      "sha256": "add51b2371608aa26595a88f39f0eef55c5d2a1f4edb29616eb80eb515a3e90a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\058.json": {
+      "sha256": "3ae92558f3780488ca19dbdc55f87f5acc5f81da2c9fa7a0595d60f98a8a1d22",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\059.json": {
+      "sha256": "973a63cce73168ee7d2616982d4d3b971f01b0aaf1959da460807e8c51b94f01",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\060.json": {
+      "sha256": "f214bd2c131c3cc2717087a23d138c4aa8b09260f5e924f0921e7ee9e73d6578",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\061.json": {
+      "sha256": "5ac9386add350a7883122ea63963046b85064212a7dca6ce98bedd1be3c24071",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\062.json": {
+      "sha256": "47fd691ff8416ec23866df7f6f081a7f1d7fef83872dd3189706d9a1620ea4df",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\063.json": {
+      "sha256": "cd33ae5ca7bba83a6bb7c2e4eeb6fbfe0a138fa67f757927ad8183435d37c8b9",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\064.json": {
+      "sha256": "daee25472cd305290a1c3eb2d13e53ee77dc5eccaf1f0383c6770f0078e72944",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\065.json": {
+      "sha256": "fd582ad5c6dd63b284402a316661ae9811d9e65389a48f3797e0c9ae4b805052",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\066.json": {
+      "sha256": "4627d2a0db9783de9be68defddf09800f989824692d60f04ddeaec0622161a61",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\067.json": {
+      "sha256": "1acbf6b0f639ce43e44ad02da6963c48683ccbf0c7e016f4dd171904ce6b68d7",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\068.json": {
+      "sha256": "105b813bfc8fe1a76ab4cf984a5f432067ded2f3338bb16751d7c95c032885ab",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\069.json": {
+      "sha256": "27d8ad0f8afd1381cc0d1daaae618faf19398e45b3da33aa6edd17fc1e7cd4f1",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\070.json": {
+      "sha256": "e012778dc3e9a3c49e52c676665aa52fc88abc3ffd31c573c8845e17cbe283e8",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\071.json": {
+      "sha256": "04188f3c0ad8129f0dcda9a54de80c08e6a334ec239b3d17d0efc51b7adf638d",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\072.json": {
+      "sha256": "20813b81f3d2bb8751d76f51086c509af2763e3ac69500ef13139f5051217c27",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\073.json": {
+      "sha256": "a485f57bed230ae68622588c3940d4d18fbd484b5fc090813fa1aab0f7f63d66",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\074.json": {
+      "sha256": "87ff57018cc190e7ab980a5afc492640cfead206b96391625f8828aad86036ef",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\075.json": {
+      "sha256": "cf738b9def341afe85967eabc4e2f0e5329d339d0947c6a81eff5a6863c50ed0",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\076.json": {
+      "sha256": "db93bd57ce98ade765ce5571c94040ed88d38227d0e916859ed807e77b6431f4",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\077.json": {
+      "sha256": "12c96454c022775e8cd2f526d37eb0f4cfe815523945ed858ef95da7db7774f3",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\078.json": {
+      "sha256": "5ab4da41b31c6d0892d0cbf18008edea903ca767721073586b43902c7313679a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\079.json": {
+      "sha256": "a2925cf9329097eca1fec8e0a87fdd9a0b4f4f146896a2345a61d38e007234ce",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\080.json": {
+      "sha256": "46ff5e5bd87a2ed05bf425eba16599fd592be2a6355d4124ddb771715abeb983",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\081.json": {
+      "sha256": "7ac04d913c774f3b82cb145daed7456ac7f8e6c8fb58168ad64bf49941bb5e91",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\082.json": {
+      "sha256": "76c09965a08b6ede05d83f3224797bbe22906d622ba5e9c27dd3bef0f4376eb4",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\083.json": {
+      "sha256": "506da29ee82720a9a3fa14b5cf59507b746095b974ff52b2b193c00a4f0d0caf",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\084.json": {
+      "sha256": "bb4ba925e02ce54d7d102b5a6c2f953e22a48b02f111d9733b7129c70bd707da",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\085.json": {
+      "sha256": "41a31e5cf0fd7cd8d232d1561a4c9320e0e343e458a9c0a9fd68886ceece0e42",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\086.json": {
+      "sha256": "8a19fe083036959a62e232930fe1fff500448b2232b29527400bffbe30ae71e7",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\087.json": {
+      "sha256": "90773fcef2da0ed71d9db5b2fded772a92b9948c7cadd82ebc9ff37fd661b6b1",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\088.json": {
+      "sha256": "5b4a22e0e50ed0a9f589947005048290743bf0afc3cfc3e20676b695ae210e75",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\089.json": {
+      "sha256": "880de8d0c6af1ba48e9b49dea39c9361d8445ddeceb77c2f815f081b7ebcac9f",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\090.json": {
+      "sha256": "67d9b468632f88ce135f59aa4fd21e3545e0951ebd870a31d565cb2b2e6eb28d",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\091.json": {
+      "sha256": "534d80660c2dd55c4e48e4bd80995a0d9fd32957653cbf69d5b54aa1f1834be6",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\092.json": {
+      "sha256": "51ee0ae8569eda1576dfbeb6589565efa27c09ebb0499f78421958d87299c54a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\093.json": {
+      "sha256": "8f45d1b32b66823c6cd503c851a2e1d14fbb7d6de4d6b07f7e60bed8922d565b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\094.json": {
+      "sha256": "ca5c54c4af7ccfa3da0b95d67d5ffdb18e4d664d7c919a2215fbe496d66ef147",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\095.json": {
+      "sha256": "47756529704300f18b8a7453fbedb23a392f24b62ea62957459968fc9affdbc3",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\096.json": {
+      "sha256": "b3d8e5b7c8610f9f37940ce28ec65f4627a960be2d4758ec0124c4a9d60cacf6",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\097.json": {
+      "sha256": "756f79b0989ef7c28a4245d624e5f3444a790688879487ba49a470fef35e9840",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\098.json": {
+      "sha256": "7696c0a17cace8de8e6a85a3ac91a0bd0b54a622a77b13917591dfa4e68ff97d",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\arrivals\\099.json": {
+      "sha256": "3279cf1755f92c7439b01538201a0657ccc747ba38f5214c1110353fc99a7766",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-roomy-03\\resource-samples.jsonl": {
+      "sha256": "3bc230625f7dfbcc0e71c3a178709257b0c48852c3c42ee2edb1a41931f75c22",
+      "bytes": 113187
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\completion.json": {
+      "sha256": "9a70d8f0f3beda58d32fed3cc67c9fed6e65021dfc07bcf545e0ad73ffe51422",
+      "bytes": 81143
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\design.json": {
+      "sha256": "ee1d7fb243cfe1ebe63b90f22f05176b99de83c5dc9cc2a81c33b8642fd024c9",
+      "bytes": 20369
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\ready-identities.json": {
+      "sha256": "2c3d6028c5e85f9cc65b7a1dc39af1e59abd79649dc454acb7d04c27cc68c242",
+      "bytes": 1596
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\scene.json": {
+      "sha256": "ae33d941538ba40f21525a42f686bbcea53ffa256e97c0577d769545bbc46115",
+      "bytes": 6049
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\backend-order-gate.json": {
+      "sha256": "b30f8cb9b1ea475a98c6473b6dbcf76cb9b849f343d2895a9815f35b84ce37e7",
+      "bytes": 1968
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\daemon.trace.log": {
+      "sha256": "dd31116443d419499996c8c0f0e81dad124dbf78337a3de40a497aec012ce36c",
+      "bytes": 51207
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\B.log": {
+      "sha256": "9301f79f0a9236e4a2bbd870201f5af02735f5164036af69abb7822f583d8ad3",
+      "bytes": 19727
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\A.log": {
+      "sha256": "70c3298f5b9247ced5c51881eb94701a4ad6d3c243a95224ece68440cba1c13a",
+      "bytes": 86323
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\C.log": {
+      "sha256": "6365fecc253b83f0fec3a81f0c0e1b304361e569ffc75f59c13faaf2a4bf100b",
+      "bytes": 9745
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\B\\result.json": {
+      "sha256": "aab9e34f7ff304f676e946fecf2011b7e563410dcd0752baa0816c2a5678680d",
+      "bytes": 2078
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\A\\result.json": {
+      "sha256": "8edd47850d4f216f91588f7cb08f3bb0da9e8215ffd4f8dbaf7caf0f7b3c50ee",
+      "bytes": 67089
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\C\\result.json": {
+      "sha256": "7bd9972a08f44706c021cbfb710a4d0b7e686c6a0f245ab827f6b734fc80b14f",
+      "bytes": 1657
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\trigger.json": {
+      "sha256": "e9090b746b17c0502778c27072a4ad1c8bfa6415d85a03aa80b47bee6b9862a0",
+      "bytes": 84
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\000.json": {
+      "sha256": "3300cc4c9d39ffb7c715a6b1d55f383d0bfa10e52a92e484d6d380221998df3e",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\001.json": {
+      "sha256": "57640616878d380d41486aab720e2064e47c8e3d874d15d6cdb6b0b08c62e8ee",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\002.json": {
+      "sha256": "a7eb0e9c8f76f99dced40f4f44ab9b02f8f3d0b29b884b14d89b4d72e7dfa11c",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\003.json": {
+      "sha256": "58da01340377645024ddea02462d719d1c51a5b55de58d70b23c13cd1daef457",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\004.json": {
+      "sha256": "af6de2b0e62a93d35e715fd62859e695fe8653c79696d764e4d8c5ff0844bfa7",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\005.json": {
+      "sha256": "f8ef32cd294432df89706f97d162eec2b3e9a5c13381a03b26c38beac5ac8b4d",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\006.json": {
+      "sha256": "5667accbc58bfdf6e8e68ae23cbc3275cf49e6d9ae2114d0f8ac668e052b6629",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\007.json": {
+      "sha256": "02e5b975b3e1699a73d2f6f5722e9d06d496ffd9b3c5bc37835b7d3ab086e463",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\008.json": {
+      "sha256": "9f71a1009e8a008402a6b8a864564308e2eee5c15797e9b5361aa51e114b4c11",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\009.json": {
+      "sha256": "796c15af2408f94194df18c0ca1635d284bb99a29a9231c9594f00b10a762830",
+      "bytes": 81
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\010.json": {
+      "sha256": "fa0b4ca84f04e3cd2d2ebbd156402d53fd9ec266fc0cc69a538319f5631359e5",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\011.json": {
+      "sha256": "a9a61eba22a4fac035fa67eabe5defef62a99a8d1e433aa35ff4e7dbf31de06c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\012.json": {
+      "sha256": "01d8e6cdc5369007e2afad4ab588071cf2d117e38ba9877a5970f5d7aeb1be8f",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\013.json": {
+      "sha256": "3973c29de17792ebf7709a149b1f58c303ad073eae151ef1637b0b3da5b35f68",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\014.json": {
+      "sha256": "ee5271252c740263dea9baab324df15377f4334cc13f64a06bf70d5b73ad9556",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\015.json": {
+      "sha256": "d158aa5177d8da10fd9a2d8bb5a382663fc197bfb68b0cf920bc43c04372a280",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\016.json": {
+      "sha256": "da0a69f0c67882d01d5f04f2bfd1dea73425861967afab0024455ea3729369ec",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\017.json": {
+      "sha256": "4bc3e17244e6cf6208dba950668b3dd9be671c63ad8bce05e10ddc01fa458c81",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\018.json": {
+      "sha256": "1045a53abd83a642d9956b31e147c0df7bbb6a8f61016052c42af3b87bf148f4",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\019.json": {
+      "sha256": "ebd51a2e69fcccd78bff37b12c2ebcadee7250536724661989413b0f2f1f9561",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\020.json": {
+      "sha256": "4ea40ddff625a131e710182f335aebee5602164eb61e36728905d96e208947f3",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\021.json": {
+      "sha256": "943e8328ba93f91acdd2ab43ef5090ba16bbac74fc51cbf30e91b63c009d6462",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\022.json": {
+      "sha256": "070fa08ba5141eacc63d581bb546087904481c163a0321aaf679453ffcfcc0ae",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\023.json": {
+      "sha256": "e570d2efca88b816e4dc421e1258fa2406182211f3746e29d49dba9734eb397b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\024.json": {
+      "sha256": "9544bae71b9764a36adf5306402545818d27ab6e315c20138b6fe82e581291a2",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\025.json": {
+      "sha256": "488563ef3d4716a6a16560097aafdc9e38713f0e05a64588d500675d5b5775f6",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\026.json": {
+      "sha256": "4efb5d291374921883ba3abeec5f2317c0bd4633666fa82f7199eba745267246",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\027.json": {
+      "sha256": "72d92eb47f9c013b2aa1a494fca93a26cf96539203b65ecd4ce537f73b1b8469",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\028.json": {
+      "sha256": "4732793f82ad1139ed5465bff4909d2656c286d8847730d25d0a01721ea0a962",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\029.json": {
+      "sha256": "ba74e7a799d5862212bf3c46c3f686bcda914f1270024fb4aac237000482b846",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\030.json": {
+      "sha256": "752fadf00c2f16b5fc2ffac3bff89a7651a3150094a8f33e081028b6a6d91f9a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\031.json": {
+      "sha256": "a4508aa708066670acae1bb79d3903fbc2e8d9ab4f27bd06d085f7552ff3f231",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\032.json": {
+      "sha256": "671a68619d81ef10ad349643a268ba102e059e23d8e4b90c19276bc983e792f3",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\033.json": {
+      "sha256": "85d90ebf9a6d5911df54b202fa4fc7593274bfa9632f20f62855be3038d66735",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\034.json": {
+      "sha256": "403c653df69e675d494d932dc2b870c133010149e90384be0e3444242c6e2821",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\035.json": {
+      "sha256": "3a6e6351c43295dc13109fdcc06f84e315677a76b7f0cbe7ac0d02a4807ae192",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\036.json": {
+      "sha256": "50e69730ea786fabeef6c236f19a82eebb487e4365a5fcd1cce2d89d851440af",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\037.json": {
+      "sha256": "667538ab3168ece3955a7c7fd91265dfc1d3f9321640db1baed41c07e976688c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\038.json": {
+      "sha256": "7fa7d6d19d5a87d3df6a8b64121fd4d3de1cdc7f336d7ee2cc2b3e533586e89a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\039.json": {
+      "sha256": "12baa23d767bb400312dcfa2570cf5104f9e43285b8103a5bc45e52a91d42f66",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\040.json": {
+      "sha256": "4a36dfd4202fe6f4f8019ede96311dfab110c4b28f341a07e383091a67cfa884",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\041.json": {
+      "sha256": "000b231830f4a232547f32d5e4a2dff000ee48044096af42e456d699f24e3684",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\042.json": {
+      "sha256": "cd70a016aeaea4062cc10c66a93562c8717fe888369f544b97eb120d76bc624e",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\043.json": {
+      "sha256": "52492fecf4004a85dfa0a7860ff714a04669d681949cf344866ccb50fdbeb791",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\044.json": {
+      "sha256": "27dfee2a016ccd4a26912f31e4c28d9425f8ed5861de622cb24646bf3d65ccfe",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\045.json": {
+      "sha256": "f3bdaa29dbd1f394b69d3b8d1d88af6b1358295ed783523637345886d8e1314d",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\046.json": {
+      "sha256": "b210c872ec5ec0befdb733fbd9c3aa025990bd911ebfb03212b0d44cc2944930",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\047.json": {
+      "sha256": "eb144290c57558f0636c6517b01d2c17441ae7eb613f556dd6d545824d8fcbca",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\048.json": {
+      "sha256": "b37baa9cf1cba43cb81b1f5887c0b732ade0e80ca8638a3dbd4b486622260e6c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\049.json": {
+      "sha256": "7c2ab2d9474a76edb753ab0ec555c9c1ccf074fc3327ee036385431b6a6a10df",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\050.json": {
+      "sha256": "1b32b17304c406c80e507d26c6e8d4ddc359edcf3286d7a189f7653aece2f299",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\051.json": {
+      "sha256": "3a2736a8c5c004a24a895e618670e65a0734e9b4c404b94b589a8ec882322775",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\052.json": {
+      "sha256": "3d07a6a3fee969487e232641c8c88f8b0f706e5e92bb6644b23feb12b3647796",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\053.json": {
+      "sha256": "579a11a2366ccccdf3f9aea0177dc4fd0d49cb99d7c5d01b7efe3c2f559d3a90",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\054.json": {
+      "sha256": "e6cedaf918b0885591d466de31899925eebbf8a3f5f7d6960821be5ac1380aa2",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\055.json": {
+      "sha256": "fbbe7d7279a4f7168423107361118609b6cdb74e05f8cfb57f2c85136ab54dbb",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\056.json": {
+      "sha256": "9b6c9c8f91ce1d69d6391258726ae5b3777bde636483a9da957c8d51d7a1982b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\057.json": {
+      "sha256": "28c77192bc5925f5ef06968ebc6bedc539a8b3a8f7db36b8d52c093c834daf46",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\058.json": {
+      "sha256": "07f85d56f5fa821223d5f39e73ff312e7b39f871519358ca5ab590918a1158c9",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\059.json": {
+      "sha256": "016141627ca09b77a100112842f24fed39412c18c0f1c84321b809a02b9d2b60",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\060.json": {
+      "sha256": "a198a89616e08e6818674222311f3807a73d034412b5468b61142ddae2080b16",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\061.json": {
+      "sha256": "24e3afe3a3c3bdb184f4295673f5054607448a9425f90ec5b58f37632279252b",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\062.json": {
+      "sha256": "50ecad94b58dda68bb7289915aad0f767036a6580e4c2d1ad9cbbbcb2753197e",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\063.json": {
+      "sha256": "6a2ecd65ce1ca6aab5c8fafd0c4f9bd633ee467afd89c847811d9a6313d391fb",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\064.json": {
+      "sha256": "a7f45dc9c24d36d92e629c417a2f48c09febd74231d18cadeb193e2fd53f5610",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\065.json": {
+      "sha256": "2c1a70a60f0f28bd588db7e1bc01529e2e412d810ab9ef5a73c8a78447e589da",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\066.json": {
+      "sha256": "ad88b6a6cf963b4c95e29ad5b7378d3ea71a03570e576aecf0db233a74d92b2c",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\067.json": {
+      "sha256": "48506866c2ae7063ddc46bb21d353ad9abe73482766ccabae32b1500a7205811",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\068.json": {
+      "sha256": "4d8ca46bf6846539ffb8c28a9319789ba81d803b457a0fd4e08e3eac9e1384b2",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\069.json": {
+      "sha256": "5e1b598f4483f3e424fbb1b47e7928a799dda0d0f850de9b0ef60272d5eeb214",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\070.json": {
+      "sha256": "dc04c5abb28874158ff6d37a47f76ef4c8da3c682972ac7a9860af7d15bfa719",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\071.json": {
+      "sha256": "3a68f431307f97cde2aceff9541c39634e6835c9038197dcccc18e30d56f0308",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\072.json": {
+      "sha256": "89b81c96fbdb14e1d5b70d2e5a561ed2ec92f3533478cf0cb30c5ce90c8e3b10",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\073.json": {
+      "sha256": "f184eefb081b23de187c1f213f29dd83576b01fde25dbce671ded56f0b5e9ec7",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\074.json": {
+      "sha256": "2f1b7366bcd9d7b0383ce8949ac570f40406b11b78e776f9edb48df1fe960049",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\075.json": {
+      "sha256": "5f4db7a5b69c17f512754d3a6d5cb7953faa7f986b2e0d7d5ec3a75c3bc55209",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\076.json": {
+      "sha256": "631f3e6cb23001313f755905b7284a0a1b0622bc90c69145f1a67e13b1c04db8",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\077.json": {
+      "sha256": "0f36fcf4b993078c1889a70fc22f1ff490548dea486c115e3aadd1be21924b1a",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\078.json": {
+      "sha256": "3048965d014b610f70dbffd17ace14bc13f2ac3b38ee4948205ef95fa31258f5",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\079.json": {
+      "sha256": "9e4778c5e08275c160f18a98ce8de33004b1de46c80218b5e26fbcf798ddb1f8",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\080.json": {
+      "sha256": "b862fae26fa065efef949180fce1af6f1ef00cb6d7399acd60aabef2ab99ebcf",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\081.json": {
+      "sha256": "6d531077cd4daa9648934e365edc851c0dba39e2194b3af76187d981c32f8e63",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\082.json": {
+      "sha256": "e7cc5c5ce6536c8ea8d44b71f71a91fb2e12078d7254806f547d84e402d3a0a7",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\083.json": {
+      "sha256": "82d18f534a58a4201556f343b98ef608e633e1599e1cdd82f113d33f0bcf8ace",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\084.json": {
+      "sha256": "16f06ada5b49085d1d595808d7c20b0aeb180d4b9f7bf625d94696ff109ffdd8",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\085.json": {
+      "sha256": "1d1a5667451781f49f7190267e621384e9eaaf99d891eca8aa584f161cab2f4f",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\086.json": {
+      "sha256": "f29804bc03d98e1a4632976322d9533068a75175aa0bac132671c44c603ed9c9",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\087.json": {
+      "sha256": "c729c047330d4d07bf06bc609bb50d6e503413040b49ae1b3ae6b67f315fd7be",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\088.json": {
+      "sha256": "face9e2f6bbb189b0dd7953e1a17c3d354af6cfd190c2532b7f57e94e6c186c6",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\089.json": {
+      "sha256": "27407ca4f2680f0d7b5357bb8b27953f8460adf2caeb7e7dd17a9f8fe8b0bca2",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\090.json": {
+      "sha256": "bcfbfb5accc80e0bf2f9129ff98728553543904384da844128ac67d3b9953ebe",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\091.json": {
+      "sha256": "1cb95f2b940f5a4d6ad661b8f79954fed4e150f3218310d34d6ff63717605e57",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\092.json": {
+      "sha256": "51cf19f139dbf5bbfb03094db5b13ce5551f3db5e7c831519bdf113650a57ec0",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\093.json": {
+      "sha256": "6e8aa24b3cc9a3f5c412c5fae8f9ccc40e6bf17cebab5e9d577e69c0783c514e",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\094.json": {
+      "sha256": "e779bb7e5f7fcf440d19e3df5e99e10fb2ef4e113ff4d35ea43879e08e499895",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\095.json": {
+      "sha256": "2b488bf10012b81c18d1b7a6640476d92361fc3d1aee62861912d3d085718d65",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\096.json": {
+      "sha256": "9c00b87301657d6d36c478d20dceecb6e52eae5f3a25fbcea8f0ced47842bfc9",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\097.json": {
+      "sha256": "93f1b18cd459681ef2c6cded1717b0c947a98d76581e952743c7cb58a6fda6dd",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\098.json": {
+      "sha256": "d041b06f60a274d24d82641f99d5a451a2bc31535a8f59d95e887372b587aaab",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\arrivals\\099.json": {
+      "sha256": "7acc029339e582b3fb91dbf18338dd3da5cf54b383960984e921de869096ef60",
+      "bytes": 82
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\resource-samples.jsonl": {
+      "sha256": "3d9ecb105efede242046740d31f48fc00ccc85e37ef1ac795117622520233a84",
+      "bytes": 112934
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-pressure-03\\release-B.json": {
+      "sha256": "2c8b4d3fd507f421a34520b8f21ae27b115b896b849f22eae8b9cbfcb5531ef9",
+      "bytes": 33
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\e2-pilot-01\\progress.json": {
+      "sha256": "c0e6c86da07a2a8b33ddb25bc031d08454f4e689023dc75e71e1a2f738931669",
+      "bytes": 772
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-01\\completion.json": {
+      "sha256": "2f8a8c5a6651fd029b58fc96441da7068e2b76ba99fe39158e614793f5f33431",
+      "bytes": 471
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\e2-pilot-02\\progress.json": {
+      "sha256": "d7fef375cf80aadd18b23017ad51974fcdc3fe4abca6c1f907d2c967f4852731",
+      "bytes": 772
+    },
+    "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e0-20261118\\resume-20261118-e2pilot-a-c-02\\completion.json": {
+      "sha256": "c1e261edbe30a2897cdc2968033d694c59a066dd0bf73b64c332d19f5f086d0b",
+      "bytes": 772
+    }
+  },
+  "conclusion": "C-triggered full-group quiescence, complete 256 MiB B eviction/restoration and A actual blocking are observed, but A pause mixes GPU-to-SHM RPC envelopes, an extra SHM-to-HostMem hop and later scheduling/readmission. Preserve original pressure NOT_COVERED and do not promote to formal E2.",
+  "limits": [
+    "All copy durations are host RPC envelopes, not GPU DMA durations.",
+    "Actual A launch_block/resume pairs can span multiple stop requests; daemon enable acknowledgement can follow sidecar resume slightly.",
+    "The three runs are one calibration per condition with different declared managed budgets, not five paired formal repetitions.",
+    "B is a byte-pattern payload and C an allocation-pressure helper, not a real A/B/C application switch.",
+    "SHM=512 MiB did not imply a pure-SHM eviction path: one 128 MiB item moved into HostMem.",
+    "No local-pause safety or benefit has been tested."
+  ]
+}

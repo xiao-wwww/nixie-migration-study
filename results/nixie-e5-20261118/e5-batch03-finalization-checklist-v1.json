@@ -1,0 +1,132 @@
+{
+  "schema": "e5-batch03-finalization-preparation-v1",
+  "status": "STATIC_PREPARATION_ONLY_AWAITING_ALL_SIX_REAL_PASSES",
+  "created_utc": "2026-11-19T07:08:18.8992600+00:00",
+  "formal_launch_authorized": false,
+  "runtime_changed": false,
+  "new_final_builder_or_raw_adapter_written": false,
+  "pilot_plan": {
+    "file": "e5-final6-pilot-batch03-plan-v1.json",
+    "sha256": "3b389ae9e5569dcf97fd5cd4a909a79680c25deaf949880b73d1d8b3fd522276"
+  },
+  "identity": {
+    "batch_id": "batch03",
+    "logical_case_id": "e5-pilot-r1-{arrival}-{strategy}",
+    "execution_case_id": "e5-pilot-batch03-r1-{arrival}-{strategy}",
+    "pilot_root_suffix": "-03",
+    "all_six_new_cases_required": true
+  },
+  "unchanged_runtime_components": [
+    "e5_cohort_case_v5.py",
+    "e5_app_worker_v3.py",
+    "e5_formal_admission_v1.py",
+    "e5_restore_schedule_v1.py",
+    "e5_native_audit_v3.py",
+    "e5_role_audit_v3.py"
+  ],
+  "unchanged_offline_checkers": [
+    "e5_cohort_audit_v10.py",
+    "e5_protocol_audit_v3.py",
+    "e5_startup_audit_v7.py",
+    "e5_restore_schedule_audit_v2.py",
+    "e5_formal_metadata_audit_v2.py",
+    "e5_calibration_analysis_v3b.py",
+    "e5_resident_pressure_audit_v2.py",
+    "e5_budget_gate_v1.py"
+  ],
+  "deferred_code_deltas": [
+    {
+      "source": "e5_formal_manifest_builder_v2f.py",
+      "action": "One new version only after six real PASS. Replace current pilot plan filename/SHA, batch02 labels, pilot execution IDs and -02 roots with batch03/-03. Keep actual formal eighteen-case rows and admission untouched. Existing validate_batch02_join becomes the same exact prospective batch03 join."
+    },
+    {
+      "source": "e5_preformal_raw_audit_v4.py",
+      "action": "One new version binds current batch03 plan SHA, BATCH_ID, exact -03 roots and unique batch03 execution IDs. Keep existing numerical/protocol/scene/budget gates. Do not mechanically replace PRIOR_PLAN_SHA: it still identifies batch01 as the original audit-amendment ancestor. Bind preserved batch01/batch02 outcomes from current plan."
+    },
+    {
+      "source": "e5_batch02_gate_inputs_v1.py",
+      "action": "One new batch03 helper with exact new plan/raw/builder filenames and finalized SHAs. Same compatible receipt/leaf schemas and logical case IDs. Keep actual CPU raw gate distinct from independent whole10 preload approval."
+    }
+  ],
+  "stable_host_evidence": {
+    "policy_sha_source": "Frozen batch03 plan",
+    "wrapper_file": "wait_host_then_launch_v1.ps1",
+    "wrapper_sha256": "335ce0e1b3c5427d49d5016d1569d5ea0993ec50016992788ee5ab5a82287681",
+    "minimum_bytes": 6979321856,
+    "stable_seconds": 30,
+    "maximum_wait_seconds": 180,
+    "bind": "Explicit successful per-case host-wait observation log and its launch SHA; existing timeout logs retained separately, without treating them as workload attempts.",
+    "scope": "Lightweight evidence binding in the same raw spec/checker, without another audit layer or runtime change."
+  },
+  "bindings_draft_source": {
+    "file": "e5-final-manifest-bindings-batch02-draft-v1.json",
+    "sha256": "cfcffaf6975234038b151e5b162674c79af5cc7d75de814d615abf936f215dea"
+  },
+  "unchanged_binding_components": [
+    "formal_controller",
+    "worker",
+    "formal_admission",
+    "restore_scheduler",
+    "native_checker",
+    "role_checker",
+    "whole_case_checker",
+    "protocol_checker",
+    "startup_checker",
+    "restore_scene_checker",
+    "budget_analyzer",
+    "resident_pressure_checker",
+    "core_source_manifest",
+    "core_build_manifest",
+    "nixie_binary",
+    "sidecar_library",
+    "cuda_forward_library_manifest"
+  ],
+  "binding_deltas": [
+    "Create a new bindings file; never overwrite batch02 draft.",
+    "Update components.formal_raw_adapter and components.raw_validation_checker to the one actual new raw checker path/SHA.",
+    "Update raw_validation_checker_sha256 to that same SHA.",
+    "Update informational batch_id/pilot_plan and creator/finalization text.",
+    "Fill preformal_gates.path/sha256 only from the actual successful complete raw-replay leaf."
+  ],
+  "unchanged_artifacts": {
+    "cuda_forward_library_manifest": "e5-cuda-forward-library-manifest-v1.json",
+    "cuda_forward_library_manifest_sha256": "17f2c66f9f9b6c69971e2d0aa4f0b1ec420fdccedace35d0f23f0ae41e561c04",
+    "binary_snapshots": [
+      "build-e5-01/binaries/nixie",
+      "build-e5-01/binaries/libnixiesidecar.so"
+    ],
+    "profiles": [
+      "e5-candidate-profile-steady-v1.json",
+      "e5-candidate-profile-burst-v1.json"
+    ],
+    "cpu_preloads": [
+      "e5-cohort-cpu-preload-v5-steady-01",
+      "e5-cohort-cpu-preload-v5-burst-01"
+    ]
+  },
+  "final_execution_unchanged": {
+    "formal_case_count": 18,
+    "formal_case_id": "e5-formal-r{repeat}-{arrival}-{strategy}",
+    "formal_root_suffix": "-01",
+    "execution_ledger": "e5-formal-execution-ledger-01",
+    "input_freezer": "freeze_cohort_inputs_v6.py",
+    "launch_creator": "create_final_launch_v1.py",
+    "runner": "run_final_cohort_v1.ps1",
+    "formal_args": [
+      "--formal-manifest",
+      "--formal-case-id",
+      "--formal-gates",
+      "--execution-ledger"
+    ]
+  },
+  "cli_sequence": [
+    "After all six whole10/startup7/required-scene PASS, finalize the new small offline versions and identities while GPU idle.",
+    "Windows Python: new batch03 helper prepare-spec --output FRESH_SPEC.json.",
+    "Windows Python: new raw checker FRESH_SPEC.json --output-dir FRESH_RAW_DIRECTORY; all raw replay must PASS.",
+    "Windows Python: new batch03 helper freeze-leaf --spec FRESH_SPEC.json --receipt FRESH_RAW_DIRECTORY/raw-validation-receipt.json --output FRESH_LEAF.json.",
+    "Write fresh explicit component bindings; Windows Python: new builder --bindings FRESH_BINDINGS.json --output FRESH_FORMAL_MANIFEST.json --kind formal --final.",
+    "Only afterward create per-case input freezes in WSL using existing freezer6 formal arguments; create fresh launch receipts and use unchanged formal controller admission/claim."
+  ],
+  "path_portability": "Final manifest component/profile/Native approval bindings all use /mnt/c and can be verified by Windows builder without starting WSL. Formal execution roots remain Linux /home paths. Large CUDA libraries are verified by existing runtime direct-I/O routine; do not reread them during preparation.",
+  "preparation_observations": "Read-only script and small JSON inspection, plus this checklist. No CPU tests, payload replay, GPU/WSL launch, or formal authorization performed."
+}

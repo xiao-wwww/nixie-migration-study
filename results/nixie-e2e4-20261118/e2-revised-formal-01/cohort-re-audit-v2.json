@@ -1,0 +1,980 @@
+{
+  "schema": "e2-revised-cohort-re-audit-v2-cross-platform-path-keys",
+  "decision": "E3_ENTRY_CONDITIONAL_ON_PRESERVED_SUCCESSFUL_TRIPLETS",
+  "planned_runs": 15,
+  "attempted_runs": 15,
+  "pass_runs": 14,
+  "scene_not_covered_runs": 1,
+  "failed_runs": 0,
+  "pressure_planned": 5,
+  "pressure_pass": 4,
+  "eligible_complete_triplet_repeats": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "hard_errors": [],
+  "paired": [
+    {
+      "repeat": 1,
+      "complete_triplet_pass": true,
+      "pressure_minus_roomy_p95_ms": 23.001509999999996,
+      "pressure_minus_ac_p95_ms": 24.436562000000038,
+      "pressure_kernel_wait_ms": [
+        328.81142
+      ],
+      "roomy_kernel_wait_ms": [
+        305.775701
+      ],
+      "ac_kernel_wait_ms": [
+        304.636099
+      ],
+      "pending_kernel_copy_rpc_overlap_ms": 21.935175
+    },
+    {
+      "repeat": 2,
+      "complete_triplet_pass": true,
+      "pressure_minus_roomy_p95_ms": 18.948980999999947,
+      "pressure_minus_ac_p95_ms": 19.70622899999995,
+      "pressure_kernel_wait_ms": [
+        324.837461
+      ],
+      "roomy_kernel_wait_ms": [
+        306.214047
+      ],
+      "ac_kernel_wait_ms": [
+        305.429372
+      ],
+      "pending_kernel_copy_rpc_overlap_ms": 16.225009
+    },
+    {
+      "repeat": 3,
+      "complete_triplet_pass": true,
+      "pressure_minus_roomy_p95_ms": 18.522266000000002,
+      "pressure_minus_ac_p95_ms": 18.140205999999978,
+      "pressure_kernel_wait_ms": [
+        323.147561
+      ],
+      "roomy_kernel_wait_ms": [
+        305.782059
+      ],
+      "ac_kernel_wait_ms": [
+        305.456277
+      ],
+      "pending_kernel_copy_rpc_overlap_ms": 15.590558
+    },
+    {
+      "repeat": 4,
+      "complete_triplet_pass": false,
+      "pressure_minus_roomy_p95_ms": 21.760460999999964,
+      "pressure_minus_ac_p95_ms": 18.449291999999957,
+      "pressure_kernel_wait_ms": [],
+      "roomy_kernel_wait_ms": [],
+      "ac_kernel_wait_ms": [
+        305.397908
+      ],
+      "pending_kernel_copy_rpc_overlap_ms": 0.0
+    },
+    {
+      "repeat": 5,
+      "complete_triplet_pass": true,
+      "pressure_minus_roomy_p95_ms": 12.449312999999961,
+      "pressure_minus_ac_p95_ms": 23.590419999999995,
+      "pressure_kernel_wait_ms": [
+        323.003961
+      ],
+      "roomy_kernel_wait_ms": [
+        306.887455
+      ],
+      "ac_kernel_wait_ms": [],
+      "pending_kernel_copy_rpc_overlap_ms": 16.042614
+    }
+  ],
+  "runs": [
+    {
+      "repeat": 1,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r1-a-c",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.701271,
+          "p95": 263.397007,
+          "p99": 298.174494,
+          "max": 306.718701
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.082658,
+          "p95": 4.676581,
+          "p99": 4.90776,
+          "max": 305.744748
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.074802,
+          "p95": 0.113292,
+          "p99": 0.20877,
+          "max": 0.382625
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.110852,
+          "p95": 13.808608,
+          "p99": 314.754725,
+          "max": 314.754725
+        },
+        "measured_kernel_wait_ms": [
+          304.636099
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.323933
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4482932736,
+        "wsl_bytes": 6034862080,
+        "gpu_bytes": 6903431168
+      },
+      "audit_sha256": "d9515054e597f5f0289a92414952fe9fb9360c73ec07a4af7af4c669a9e979e0",
+      "completion_sha256": "bccebae7113ca0f6dc3e42386622ab2b716c0f587eac4e954d7dbf37ff7e5638"
+    },
+    {
+      "repeat": 1,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r1-roomy",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.462946,
+          "p95": 264.832059,
+          "p99": 299.603873,
+          "max": 308.122163
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.061568,
+          "p95": 2.838733,
+          "p99": 4.4571,
+          "max": 306.951301
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.082623,
+          "p95": 0.134613,
+          "p99": 0.152622,
+          "max": 0.159909
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.234192,
+          "p95": 11.582881,
+          "p99": 316.067053,
+          "max": 316.067053
+        },
+        "measured_kernel_wait_ms": [
+          305.775701
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.204178
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4106235904,
+        "wsl_bytes": 5894356992,
+        "gpu_bytes": 6528987136
+      },
+      "audit_sha256": "ca3fd276fbdb0196c010b05a60d3d2916760c09d43daa4a86f88a259e7c65a05",
+      "completion_sha256": "9e53b506bb2f818da9467b4904bcf4133d2a9bf3913678e35d3159f1ad42d435"
+    },
+    {
+      "repeat": 1,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r1-pressure",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.256495,
+          "p95": 287.833569,
+          "p99": 322.400254,
+          "max": 330.814065
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.066884,
+          "p95": 1.209907,
+          "p99": 2.725987,
+          "max": 329.980035
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.074995,
+          "p95": 0.109534,
+          "p99": 0.165373,
+          "max": 0.172781
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.997109,
+          "p95": 10.46016,
+          "p99": 339.065799,
+          "max": 339.065799
+        },
+        "measured_kernel_wait_ms": [
+          328.81142
+        ],
+        "pressure_bound_kernel_wait_ms": [
+          328.81142
+        ],
+        "trigger_dispatch_lateness_ms": 0.319124
+      },
+      "migration_layers": {
+        "gpu->shm": {
+          "operations": 2,
+          "bytes": 268435456
+        },
+        "shm->gpu": {
+          "operations": 2,
+          "bytes": 268435456
+        }
+      },
+      "outbound_copy_rpc_ms": 21.935175,
+      "pending_A_kernel_copy_rpc_overlap_ms": 21.935175,
+      "resource_minima_bytes": {
+        "windows_bytes": 4323627008,
+        "wsl_bytes": 5886779392,
+        "gpu_bytes": 6797422592
+      },
+      "audit_sha256": "364fa582a20980170ca5930f7db469eb4afb28df16d0dde3f02b372291f6f752",
+      "completion_sha256": "5957a4c5a4fa9bf65db3f7d157c382b0b91b823c39271af2ec7f74b05330939e"
+    },
+    {
+      "repeat": 2,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r2-roomy",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.34665,
+          "p95": 264.854727,
+          "p99": 299.554184,
+          "max": 308.112734
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.062088,
+          "p95": 3.933859,
+          "p99": 5.116275,
+          "max": 307.323962
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.073538,
+          "p95": 0.114149,
+          "p99": 0.130869,
+          "max": 0.146322
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.372476,
+          "p95": 12.895023,
+          "p99": 316.433662,
+          "max": 316.433662
+        },
+        "measured_kernel_wait_ms": [
+          306.214047
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.161768
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4334485504,
+        "wsl_bytes": 5884854272,
+        "gpu_bytes": 6528987136
+      },
+      "audit_sha256": "2b9c9d8d28593261a411e5722faf71102b17f7165a1e25667573e39d4d494575",
+      "completion_sha256": "21c32ed19684cef53a723f6dfb7c34205e3b55aab28761d9ad5def1a0f17b335"
+    },
+    {
+      "repeat": 2,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r2-pressure",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.283487,
+          "p95": 283.803708,
+          "p99": 318.493612,
+          "max": 326.991455
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.089397,
+          "p95": 1.752106,
+          "p99": 2.418117,
+          "max": 326.035925
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.080545,
+          "p95": 0.122585,
+          "p99": 0.136867,
+          "max": 0.154479
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.323924,
+          "p95": 10.843784,
+          "p99": 334.199382,
+          "max": 334.199382
+        },
+        "measured_kernel_wait_ms": [
+          324.837461
+        ],
+        "pressure_bound_kernel_wait_ms": [
+          324.837461
+        ],
+        "trigger_dispatch_lateness_ms": 0.388263
+      },
+      "migration_layers": {
+        "gpu->shm": {
+          "operations": 2,
+          "bytes": 268435456
+        },
+        "shm->gpu": {
+          "operations": 2,
+          "bytes": 268435456
+        }
+      },
+      "outbound_copy_rpc_ms": 22.945704,
+      "pending_A_kernel_copy_rpc_overlap_ms": 16.225009,
+      "resource_minima_bytes": {
+        "windows_bytes": 4303020032,
+        "wsl_bytes": 5875884032,
+        "gpu_bytes": 6797357056
+      },
+      "audit_sha256": "a43c0a0c5a2273ec0e598f638cd0b5898b97bf6c09ecb2a9d15c5ba089604552",
+      "completion_sha256": "be76b2829299bc132dae91f895cc124fb7c4cdbc5b0710b90e64447036aed855"
+    },
+    {
+      "repeat": 2,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r2-a-c",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.107294,
+          "p95": 264.097479,
+          "p99": 298.812844,
+          "max": 307.352496
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.085058,
+          "p95": 1.163546,
+          "p99": 2.356458,
+          "max": 306.54833
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.078346,
+          "p95": 0.137322,
+          "p99": 0.27954,
+          "max": 0.330849
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 10.101013,
+          "p95": 10.44204,
+          "p99": 315.629028,
+          "max": 315.629028
+        },
+        "measured_kernel_wait_ms": [
+          305.429372
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.164771
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4385751040,
+        "wsl_bytes": 6029885440,
+        "gpu_bytes": 6899499008
+      },
+      "audit_sha256": "5e960a01b2a9c8e97107a0d25bf7bf39aed25c54593cc227663e1a793913cb6a",
+      "completion_sha256": "d2d6feffd20a66bbe403b8d86428ad990c03d02fe11aa122f6a5c59611fa5c0b"
+    },
+    {
+      "repeat": 3,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r3-pressure",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.200498,
+          "p95": 282.621509,
+          "p99": 317.247737,
+          "max": 325.770998
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.070612,
+          "p95": 1.221809,
+          "p99": 2.580748,
+          "max": 324.380342
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.076689,
+          "p95": 0.135422,
+          "p99": 0.243393,
+          "max": 0.33158
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.45775,
+          "p95": 10.407862,
+          "p99": 333.888205,
+          "max": 333.888205
+        },
+        "measured_kernel_wait_ms": [
+          323.147561
+        ],
+        "pressure_bound_kernel_wait_ms": [
+          323.147561
+        ],
+        "trigger_dispatch_lateness_ms": 0.379265
+      },
+      "migration_layers": {
+        "gpu->shm": {
+          "operations": 2,
+          "bytes": 268435456
+        },
+        "shm->gpu": {
+          "operations": 2,
+          "bytes": 268435456
+        }
+      },
+      "outbound_copy_rpc_ms": 22.307084,
+      "pending_A_kernel_copy_rpc_overlap_ms": 15.590558,
+      "resource_minima_bytes": {
+        "windows_bytes": 4354453504,
+        "wsl_bytes": 5885399040,
+        "gpu_bytes": 6797422592
+      },
+      "audit_sha256": "24b0167fe955ea55705d1b2371b1f3ed457ae0de309a68309e0863bcecd55f14",
+      "completion_sha256": "cea0c5af9db687f21ebcaba4d5c1ab82799cb54baf5d5b4a494d5926dc3f2d71"
+    },
+    {
+      "repeat": 3,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r3-a-c",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.360736,
+          "p95": 264.481303,
+          "p99": 298.977488,
+          "max": 307.46262
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.093995,
+          "p95": 4.261226,
+          "p99": 5.782741,
+          "max": 306.579982
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.073975,
+          "p95": 0.122257,
+          "p99": 0.206851,
+          "max": 0.295204
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.168486,
+          "p95": 13.225829,
+          "p99": 315.765494,
+          "max": 315.765494
+        },
+        "measured_kernel_wait_ms": [
+          305.456277
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.215142
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4359282688,
+        "wsl_bytes": 6017335296,
+        "gpu_bytes": 6899499008
+      },
+      "audit_sha256": "d826bbc527d307963ca83ba902add5b4758b58c63123b12c645eb302aa6cbca0",
+      "completion_sha256": "a6a0880824ecece87686599862cebd003268b850dadb02ddb85b24cd4cd353f4"
+    },
+    {
+      "repeat": 3,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r3-roomy",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.150264,
+          "p95": 264.099243,
+          "p99": 298.823584,
+          "max": 307.296458
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.067294,
+          "p95": 2.675533,
+          "p99": 4.25809,
+          "max": 306.929551
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.074434,
+          "p95": 0.110539,
+          "p99": 0.117909,
+          "max": 0.123688
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 10.012687,
+          "p95": 11.742417,
+          "p99": 315.91109,
+          "max": 315.91109
+        },
+        "measured_kernel_wait_ms": [
+          305.782059
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.16684
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4284747776,
+        "wsl_bytes": 5886455808,
+        "gpu_bytes": 6528987136
+      },
+      "audit_sha256": "6fbcaafd56045f55c92e4df79a9b69857b4c4d281befc79b1025573bf941afb6",
+      "completion_sha256": "5610e1b65a8cfec71ac53962a0ecc49085e0b25dc6a886a845f16a8689306f22"
+    },
+    {
+      "repeat": 4,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r4-a-c",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.325875,
+          "p95": 264.555422,
+          "p99": 299.19284,
+          "max": 307.76255
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.100589,
+          "p95": 3.737149,
+          "p99": 4.606589,
+          "max": 306.699249
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.083091,
+          "p95": 0.125836,
+          "p99": 0.138945,
+          "max": 0.149215
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.386345,
+          "p95": 12.568475,
+          "p99": 315.895981,
+          "max": 315.895981
+        },
+        "measured_kernel_wait_ms": [
+          305.397908
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.322554
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4438908928,
+        "wsl_bytes": 6027505664,
+        "gpu_bytes": 6902185984
+      },
+      "audit_sha256": "f27b839bfdd6f2b363746ae7e541dc9c66407a620808b1159696a5f957be6d50",
+      "completion_sha256": "fc1d99932cbe3d100d9dbc0cfa3df87baaff100ba35aeae9e4afbac504a56a32"
+    },
+    {
+      "repeat": 4,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r4-pressure",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "NOT_COVERED",
+      "errors": [],
+      "missing_evidence": [
+        "No unique actual pending A Kernel block/resume covering B reclamation"
+      ],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.542005,
+          "p95": 283.004714,
+          "p99": 317.712591,
+          "max": 326.399014
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.084069,
+          "p95": 3.984117,
+          "p99": 4.353852,
+          "max": 4.868158
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.080801,
+          "p95": 0.117065,
+          "p99": 0.129051,
+          "max": 0.169875
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.132164,
+          "p95": 13.177608,
+          "p99": 333.943952,
+          "max": 333.943952
+        },
+        "measured_kernel_wait_ms": [],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.163931
+      },
+      "migration_layers": {
+        "gpu->shm": {
+          "operations": 2,
+          "bytes": 268435456
+        },
+        "shm->gpu": {
+          "operations": 2,
+          "bytes": 268435456
+        }
+      },
+      "outbound_copy_rpc_ms": 22.262155,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4169486336,
+        "wsl_bytes": 5890674688,
+        "gpu_bytes": 6796177408
+      },
+      "audit_sha256": "5eb3612e6abc2b55a5eb516d955e4baae41b6ffe69cb3c04e46d114b6b43f655",
+      "completion_sha256": "1eb88b2396f47337e0b396efec154c0d91a389ff69940fb9b237ea284ff29ce2"
+    },
+    {
+      "repeat": 4,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r4-roomy",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 4.26597,
+          "p95": 261.244253,
+          "p99": 296.025202,
+          "max": 304.703662
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.090678,
+          "p95": 4.704511,
+          "p99": 4.928103,
+          "max": 4.939827
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.076494,
+          "p95": 0.128364,
+          "p99": 0.205169,
+          "max": 0.237311
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 8.166107,
+          "p95": 13.789032,
+          "p99": 310.437692,
+          "max": 310.437692
+        },
+        "measured_kernel_wait_ms": [],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.187824
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4106706944,
+        "wsl_bytes": 5872975872,
+        "gpu_bytes": 6527741952
+      },
+      "audit_sha256": "16c6b23fcfbe7245d2d066b8ae33213ad06052f93f8d83b9800cf5e2c4e12d1c",
+      "completion_sha256": "11001ce4b1d2503a934356a2a693b2458f6a37b43e1a953491c45ab17e925b61"
+    },
+    {
+      "repeat": 5,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r5-pressure",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 3.200547,
+          "p95": 281.558725,
+          "p99": 316.310287,
+          "max": 324.871315
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.086552,
+          "p95": 4.278994,
+          "p99": 4.470837,
+          "max": 324.114211
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.077234,
+          "p95": 0.128241,
+          "p99": 0.17951,
+          "max": 0.200431
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 9.103344,
+          "p95": 13.03037,
+          "p99": 333.309877,
+          "max": 333.309877
+        },
+        "measured_kernel_wait_ms": [
+          323.003961
+        ],
+        "pressure_bound_kernel_wait_ms": [
+          323.003961
+        ],
+        "trigger_dispatch_lateness_ms": 0.165059
+      },
+      "migration_layers": {
+        "gpu->shm": {
+          "operations": 2,
+          "bytes": 268435456
+        },
+        "shm->gpu": {
+          "operations": 2,
+          "bytes": 268435456
+        }
+      },
+      "outbound_copy_rpc_ms": 22.393216,
+      "pending_A_kernel_copy_rpc_overlap_ms": 16.042614,
+      "resource_minima_bytes": {
+        "windows_bytes": 4127682560,
+        "wsl_bytes": 5870362624,
+        "gpu_bytes": 6796177408
+      },
+      "audit_sha256": "6420e3a298304e790df37312bf2b722ace360db4241a6151891f0e0b4911ad71",
+      "completion_sha256": "f55c3f4da00ee163333a77fbfe78d707d8a5f678b7d4fadb3f55c153b420cdc7"
+    },
+    {
+      "repeat": 5,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r5-roomy",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.216564,
+          "p95": 269.109412,
+          "p99": 300.46633,
+          "max": 309.012576
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.07344,
+          "p95": 1.149574,
+          "p99": 4.274285,
+          "max": 308.106249
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.075886,
+          "p95": 0.114028,
+          "p99": 0.146197,
+          "max": 0.171189
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 10.0674,
+          "p95": 10.387434,
+          "p99": 317.292733,
+          "max": 317.292733
+        },
+        "measured_kernel_wait_ms": [
+          306.887455
+        ],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.169483
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4139515904,
+        "wsl_bytes": 5868703744,
+        "gpu_bytes": 6527741952
+      },
+      "audit_sha256": "c620c9f98298a7104416d6599a73d84a09749169812043cfc62bfd92132dabd3",
+      "completion_sha256": "741444ac401711444e9e28dfd4b15f98e34f1d89af8eb7cf375dbe29aaea6956"
+    },
+    {
+      "repeat": 5,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r5-a-c",
+      "execution_status": "PASS",
+      "cleanup_status": "PASS",
+      "gate_status": "PASS",
+      "errors": [],
+      "missing_evidence": [],
+      "metrics": {
+        "e2e_ms": {
+          "n": 100,
+          "p50": 2.102678,
+          "p95": 257.968305,
+          "p99": 292.65965,
+          "max": 301.308634
+        },
+        "service_ms": {
+          "n": 100,
+          "p50": 1.091778,
+          "p95": 1.201205,
+          "p99": 2.295346,
+          "max": 2.339255
+        },
+        "arrival_lateness_ms": {
+          "n": 100,
+          "p50": 0.074878,
+          "p95": 0.111895,
+          "p99": 0.12847,
+          "max": 0.129501
+        },
+        "completion_gap_ms": {
+          "n": 99,
+          "p50": 10.142295,
+          "p95": 10.464863,
+          "p99": 309.12763,
+          "max": 309.12763
+        },
+        "measured_kernel_wait_ms": [],
+        "pressure_bound_kernel_wait_ms": [],
+        "trigger_dispatch_lateness_ms": 0.234477
+      },
+      "migration_layers": {},
+      "outbound_copy_rpc_ms": 0.0,
+      "pending_A_kernel_copy_rpc_overlap_ms": 0.0,
+      "resource_minima_bytes": {
+        "windows_bytes": 4281982976,
+        "wsl_bytes": 6010089472,
+        "gpu_bytes": 6902185984
+      },
+      "audit_sha256": "1329b497a9b0fed6fa2ef9e39a478048274e98dcbb1a66ee42b92d6296c37ae7",
+      "completion_sha256": "efbeedd6803b5fe88ed22f16faf850b06b467d3f242bf9725f747bb36f8e9f99"
+    }
+  ],
+  "scope": [
+    "v1 audit classified Windows/Linux path separator key differences as integrity errors; v2 normalizes keys only and still compares every byte digest.",
+    "Revised independent C helper cohort, not the original literal A-alone design.",
+    "All 15 cases retained, including scene-only misses. Subset eligibility is unrelated to latency direction.",
+    "Copy RPC envelopes and host blocking overlap are measured; hardware DMA overlap is unknown.",
+    "Control waits include the conservative C reservation/selection behavior. Their entire wait is not a migration cost.",
+    "E3 must use a separate bounded protocol and checker. E4 compares same-build control/global/local to avoid conflating controller changes."
+  ],
+  "batch_progress_sha256": "ef695b7a1df396b652feb9536b02891007a32242d8d9eecc031549fa2c1e056c",
+  "analyzer_sha256": "48fd539d6ecb2316ceeaac67bbeab01c909fc27f6831b61ebdb5617efccb46d6"
+}

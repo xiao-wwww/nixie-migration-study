@@ -1,0 +1,95 @@
+{
+  "schema": "e5-native-A-worker-equivalence-gate-v2",
+  "status": "PASS",
+  "errors": [],
+  "role": "A",
+  "candidate_worker_sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+  "reference_worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+  "source_proof": {
+    "errors": [],
+    "old_worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "new_worker_sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "sole_byte_change": {
+      "before": "width not in (4096,6144,8192)",
+      "after": "width not in (1024,2048,4096,6144,8192)"
+    },
+    "normalized_complete_AST_equal": true,
+    "role_A_branch_AST_sha256": [
+      "a86f06087a08faaa87bdb703d7a95d113cdfccdd658ad23587b5a0b046ca643b",
+      "2ef7ca7d8cba63bdf4ce861d19e6f8a39e8bee76d34574bb595a470f2a1fbd02",
+      "4b4b5b4e8cf0ae0ae6f37e98b3aaa155d2d4a536a4d45d226a3e2eab9962421f",
+      "632273a88f16ec3217c260c027940edae21edbe3d12f0ace84295dd3f7ea0206"
+    ],
+    "valid_scope": "Role A model/tokenizer/inputs/warmup/48x16 greedy compute/logit collection/flags/barriers unchanged; both selected width values pass their respective guard."
+  },
+  "approved_references": [
+    {
+      "root": "e5-native-a-w4096-r1-steady-01",
+      "repeat": 1,
+      "arrival": "steady",
+      "seed": 20,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33",
+      "numerical_profile_sha256": "1e6981a8630da27c0b764cbadcf45fa4494195ed5e48aa083745bfb22f374c49"
+    },
+    {
+      "root": "e5-native-a-w4096-r1-burst-01",
+      "repeat": 1,
+      "arrival": "burst",
+      "seed": 20,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850",
+      "numerical_profile_sha256": "1e6981a8630da27c0b764cbadcf45fa4494195ed5e48aa083745bfb22f374c49"
+    },
+    {
+      "root": "e5-native-a-w4096-r2-steady-01",
+      "repeat": 2,
+      "arrival": "steady",
+      "seed": 21,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "5ed7d695ec07ff3f715d881a753aee6c38de0999473c113acdd806fc558ad49e",
+      "numerical_profile_sha256": "841cb5e9fafd358f984d670a5cce266df9d170d905d380371b412c3ae4a75758"
+    },
+    {
+      "root": "e5-native-a-w4096-r2-burst-01",
+      "repeat": 2,
+      "arrival": "burst",
+      "seed": 21,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "0def9a4908cf0354e3412c79e0f8484fb7f87a01846d01dc250a94b4b3a0ab49",
+      "numerical_profile_sha256": "841cb5e9fafd358f984d670a5cce266df9d170d905d380371b412c3ae4a75758"
+    },
+    {
+      "root": "e5-native-a-w4096-r3-steady-01",
+      "repeat": 3,
+      "arrival": "steady",
+      "seed": 22,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "fae63bf7008a898a469bc80ef39083ae9ed557a391131a38bc08a1d2a52213d5",
+      "numerical_profile_sha256": "1620b2c8832fc719e45f5e724683a802c9a53ef46dc82539fd84c1b47de8d20f"
+    },
+    {
+      "root": "e5-native-a-w4096-r3-burst-01",
+      "repeat": 3,
+      "arrival": "burst",
+      "seed": 22,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "c52f6600e07502a3acf2df6e69fa34554bac1d95a131e6fa79f774f8fb4e3d80",
+      "numerical_profile_sha256": "1620b2c8832fc719e45f5e724683a802c9a53ef46dc82539fd84c1b47de8d20f"
+    }
+  ],
+  "per_case_requirements": [
+    "Actual candidate A numerical-profile must equal the selected same-seed/same-arrival Native A profile.",
+    "All selected Native approval inputs must rehash; candidate all768 raw logits/tokens and timing arithmetic must pass exact comparison.",
+    "Bind this gate raw SHA in candidate profile/input-freeze; recheck exact worker pair and sole byte/AST change."
+  ],
+  "disallowed": [
+    "No reuse of old width4096 or width2048 B/C numeric references for width1024.",
+    "No reuse of old Native timing or memory observations as a new-width complete-cohort performance/feasibility result.",
+    "No general equivalence authorization for future worker edits."
+  ],
+  "checker_sha256": "37d1588f23368440fe63da70ba512e95131939e237975a25d6bdee5c022cb097",
+  "raw_logits_rehashed_in_this_static_gate": false,
+  "numerical_reference_reuse_only": true,
+  "formal_E5_eligible": false
+}

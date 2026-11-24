@@ -1,0 +1,17 @@
+{
+  "status": "DESCRIPTIVE_ONLY",
+  "workers": [
+    {
+      "pid": 1282260,
+      "status": "INCOMPLETE_CENSORED",
+      "completed_steps": 16
+    },
+    {
+      "pid": 1283588,
+      "status": "INCOMPLETE_CENSORED",
+      "completed_steps": 16
+    }
+  ],
+  "errors": [],
+  "scope": "Per-worker initialize-to-complete; excludes earlier arrival/launch/admission wait. Initialization includes first step and hold. Tail combines evaluation, full-state hash and output. Overlapping host Stop/copy envelopes are not causal GPU stall."
+}

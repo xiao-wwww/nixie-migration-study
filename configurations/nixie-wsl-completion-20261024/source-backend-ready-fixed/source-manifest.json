@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "src/common/src/constant.rs": "8bab69828173a6991281e519e3ca1be83e02cf22cd6ed06a5e62ed401a4cfaad",
+    "src/common/src/general.rs": "7086d1e1bcb923c6a9c08cfc9754c7c683e64af5772c1343001845ee42210fd3",
+    "src/common/src/lib.rs": "da6ba2c47dcfa89954eaa6861cbb435e7bac7a7fa29cb585a3a138f77734de48",
+    "src/common/src/rpc.rs": "c682998ddb0cbed34add99f3aeca27b12cb49f3237311a648e792c36e0fb8ec1",
+    "src/common/src/shm_buffer.rs": "8565129eef3ed4dbe80370c713dcf6ce7760e8151780d0c051311ece36c3c019",
+    "src/daemon/src/runtime/daemon.rs": "c18b4568f884f67cd69b75602b3abf972c65cca98af86734f4173bdf92c4ca39",
+    "src/daemon/src/runtime/migration/channel.rs": "8c3bbf17ef06700880b890f5d6bf038f64a5c8d4012d2763d251cb3dcb88471d",
+    "src/daemon/src/runtime/migration/execution.rs": "0d0948df1d705b6bd393cbb19c2ff3c66cb38f6c9e775c8f80eaa8a63f066112",
+    "src/daemon/src/runtime/migration/hostmem_buffer.rs": "a167c751e68a08141d4ab49dd5e0456325a093686497aa84d1f2c8630d79d887",
+    "src/daemon/src/runtime/migration/migration_plan.rs": "98656c5abcb37d0341afd93e4f69144487a617350d84204acef8fcf196916ba4",
+    "src/daemon/src/runtime/migration/mod.rs": "98d3d304763511a2ac78a2a40e6d1eabd0d1654a885433e8be36f35e6acbea8c",
+    "src/daemon/src/runtime/migration/shm_buffer.rs": "b123ffd826bbe0ec0d60127b308f9eca997653c43053c308593bb0ac614f9867",
+    "src/daemon/src/runtime/migration/storage_buffer.rs": "0636e242af53fa5557acded09c5d885988111033e05a90e877ff728a7da4a5e0",
+    "src/daemon/src/runtime/proc_ctl.rs": "ab89449ef91d53b79b716e61d420f6a24ab48fd589f47f0df4fd44d8a96b274a",
+    "src/daemon/src/runtime/schedule/mod.rs": "64abae6ca1065e7afbac878c031b5a146ebc2990f501226f097e10a11403a4c4",
+    "src/daemon/src/runtime/schedule/policy.rs": "f37f93a5dd15f044c22c334cd90cb2b19535b386a2b30f27b966156108f2e72d",
+    "src/daemon/src/runtime/schedule/scheduler.rs": "63ef4875c84c423daa285878fde62ef786d6f2626f3fdf4ddc43c33b1f867b1f",
+    "src/daemon/src/staticly.rs": "fee8cab3dc34765d109c8fd74dea2450da107054f6436361c53918702ee43444",
+    "src/sidecar/src/comm/communication.rs": "f6cae2c66fbb62aecb1a09ed708efac23e59cef4e796ccd56823c78169f0dbb4",
+    "src/sidecar/src/comm/msg.rs": "dd097983ffa8b321344cdef542d4c4fc90d07976d9e2d9dbd83147275301f43b",
+    "src/sidecar/src/intercept.rs": "ee7dfc00c77628da8ca9c762e3c22f64351e64f9bd1db5e60dc87fcae35350f4",
+    "src/sidecar/src/intercept_launch.rs": "3b53ca90663cd23d2de706dfa03a4325eaf10cddf46b0edad2f2de81d81b8920",
+    "src/sidecar/src/intercept_sync.rs": "06bbee5bd239bc3836d22f7a08c5209ed66875d0ccf3d79e56685738f95eed91",
+    "src/sidecar/src/lib.rs": "0f02a429f3363aa36add7a64ac2514a8b77570159cd67129ad8a28f6bbdb33fd",
+    "src/sidecar/src/memory/mod.rs": "7155a84cf5037a883b87bd38feafc0bb229c0896d8035d3e479286660469f9b0",
+    "src/sidecar/src/memory/streaming.rs": "7267520d61ff38e851bbd9cc85e1ecb821dca15ca4bafb26eba22a1ee5437a8b",
+    "src/sidecar/src/schedule/mod.rs": "7a79186ecbeaa99b23cb257072808b9c265f14a948fea7ff2f373b4a6db11538",
+    "src/sidecar/src/utils.rs": "c9aba64927d57e13bad1fb22a51abf746c6bc4656630f2d522895debd0b6001d",
+    "src/daemon/src/runtime/schedule/hybrid.rs": "98d467c68f010c471bc87a579dda676fd9c14aa56ad3268c997be9769b53b20e",
+    "src/daemon/src/runtime/schedule/research.rs": "e2238225f072542f77fcc099b6f740c174b7d3ea6252036ded109fe35817ad46",
+    "src/sidecar/src/intercept_cublas.rs": "9621a4d09c895a6914058ae659d1673c00b8e12d0fed04e8ac9af7260c86f8c0"
+  },
+  "binary_sha256": {
+    "nixie": "8c70d3208b6ef9a85ede9e232e635066659a256c39fa68bbfc1fa52bd6307675",
+    "libnixiesidecar.so": "f3e4d384d6095fe67211ea474d6c0d5cefc9fb061d0fa378604a1bc66d28931f"
+  }
+}

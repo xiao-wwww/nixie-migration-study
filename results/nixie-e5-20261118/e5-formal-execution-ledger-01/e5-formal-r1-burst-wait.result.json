@@ -1,0 +1,17 @@
+{
+  "case_id": "e5-formal-r1-burst-wait",
+  "claim": {
+    "case_id": "e5-formal-r1-burst-wait",
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-formal-execution-ledger-01/e5-formal-r1-burst-wait.claim.json",
+    "sha256": "e2a22331b6501e70ee7a27f4eaa6d3b6fd11aaeac437e55ee7a569e15d1f4d0a"
+  },
+  "completion_path": "/home/biubiu/nixie-experiments/e5-cohort-formal-r1-burst-wait-01/completion.json",
+  "completion_sha256": "aac8a7652342db2679e8f6742ffabb780495b5b81af13d5377cba4e5002f6642",
+  "execution_status": "PASS_EXECUTION_PENDING_INDEPENDENT_COHORT_AUDIT",
+  "independent_formal_acceptance": "PENDING",
+  "input_freeze_sha256": "27897505542765319b4497debe4b68924b68897c57d9b1e88aec4970a6ac46d7",
+  "manifest_sha256": "5da9cf0eb9da24e721ddabd5daeb9c9997b81faa83ea73b3e6bed33ffa1ad79e",
+  "recorded_monotonic_ns": 98577446939,
+  "recorded_unix_ns": 1795075894751334353,
+  "schema": "e5-formal-attempt-result-v1"
+}

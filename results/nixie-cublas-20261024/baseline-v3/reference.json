@@ -1,0 +1,65 @@
+{
+  "previous_phase": "/home/biubiu/nixie-experiments/gap-study-20261023",
+  "baseline": {
+    "argv": [
+      "/home/biubiu/.cargo/bin/cargo",
+      "build",
+      "--release",
+      "--locked",
+      "-j",
+      "2"
+    ],
+    "source_diff_sha256": "c054d78c71b6bafd3de06e2dbf3e22587f6233bcbfad2961a017be20e5e3804d",
+    "untracked_source_sha256": {
+      "src/daemon/src/runtime/schedule/hybrid.rs": "98d467c68f010c471bc87a579dda676fd9c14aa56ad3268c997be9769b53b20e",
+      "src/daemon/src/runtime/schedule/research.rs": "55ec01d06fbe76d503c8fa9d50a00824b13d9029f6a9dfef69877b8570035bb4"
+    },
+    "env": {
+      "CUDARC_CUDA_VERSION": "12080",
+      "RUSTFLAGS": "-L native=/usr/lib/wsl/lib",
+      "LD_LIBRARY_PATH": "/usr/lib/wsl/lib"
+    },
+    "binary_sha256": {
+      "nixie": "ae099ed0e4bf8882e7671745ffd2605912c66a27be8cd947366296068d287474",
+      "libnixiesidecar.so": "7a57646f79ab65fba8c7996fa46d9b2c33c5c43a80139ef697bc3b5daf51f3bd"
+    }
+  },
+  "cublas_files": {
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/include/cublas_api.h": {
+      "bytes": 374363,
+      "sha256": "03826fbfd7a5be82480f0f117943fba819d2c44bddb2573e8215bfc9cabfa805"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/include/cublas.h": {
+      "bytes": 41246,
+      "sha256": "6b494bab2fa4e3b36ec320e3bae782dd6d0ca5cf74f0c4d4ee8e6c309a84fb5c"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/include/cublas_v2.h": {
+      "bytes": 15460,
+      "sha256": "ab131d0798dbf7b96e11fc3ad4b10007e5a5afc03d0cb06f3b8ad1ca90c234ac"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/include/cublasLt.h": {
+      "bytes": 102451,
+      "sha256": "a07f53474d47e4259f18f223264ebe2e383c7903aed20868ed336df378029b08"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/include/nvblas.h": {
+      "bytes": 23341,
+      "sha256": "75708b47eda8522245ccbb03b4800ad3d9b8d9cb781b41d6758cc152e0cf5e97"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/include/cublasXt.h": {
+      "bytes": 37380,
+      "sha256": "096f5dc976064945b5c045eb555ca153a3b104ad4f52f32861d5469504fb2fd0"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublas.so.12": {
+      "bytes": 116388640,
+      "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libnvblas.so.12": {
+      "bytes": 753824,
+      "sha256": "9d244820d32966f0af47afe6c9ee6f34b230fafe87ea0141dc71241a5d2b340c"
+    },
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublasLt.so.12": {
+      "bytes": 751771728,
+      "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+    }
+  }
+}

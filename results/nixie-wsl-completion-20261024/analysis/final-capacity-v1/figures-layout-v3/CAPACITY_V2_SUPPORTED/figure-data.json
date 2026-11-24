@@ -1,0 +1,683 @@
+{
+  "schema": "capacity-figures-v2-explicit-comparison",
+  "comparison_set": "CAPACITY_V2_SUPPORTED",
+  "requests_per_run": null,
+  "cohorts": [
+    {
+      "name": "monitor-20261024-051019-754654-native",
+      "phase": "native",
+      "status": "PASS",
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "performance_allowed": true
+    },
+    {
+      "name": "monitor-20261024-051423-822859-nixie",
+      "phase": "nixie",
+      "status": "PASS",
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "performance_allowed": true
+    }
+  ],
+  "cells": [
+    {
+      "kind": "capacity",
+      "axis": 10240,
+      "policy": "hybrid-tuned",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051529-822661-hybrid-tuned-w10240-s45-n2",
+          "seed": 45,
+          "makespan_s": 35.187932035,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051529-822661-hybrid-tuned-w10240-s45-n2/independent-capacity-validation.json",
+            "bytes": 1078580,
+            "sha256": "5b9d50c69587d6756202b1d4a2e9573df5b263f239dc5500ea39a0744be1fc71"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051614-194198-hybrid-tuned-w10240-s41-n2",
+          "seed": 41,
+          "makespan_s": 35.19313552,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051614-194198-hybrid-tuned-w10240-s41-n2/independent-capacity-validation.json",
+            "bytes": 1052882,
+            "sha256": "cfeb7233430bd713d1ce23f8e22777c14a794629863be0b9e0fd7fb40a65b405"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-052026-332676-hybrid-tuned-w10240-s43-n2",
+          "seed": 43,
+          "makespan_s": 26.472484711,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-052026-332676-hybrid-tuned-w10240-s43-n2/independent-capacity-validation.json",
+            "bytes": 899527,
+            "sha256": "6106ff28c4cf43064fe90abfdb7e413662e865ae6a3159e225112a2166ae4b4f"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051423-822859-nixie"
+      ],
+      "configuration": {
+        "active_limit": 2,
+        "arrival_trace_sha256": null,
+        "backend": "nixie",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": 4294967296,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "hybrid-tuned",
+        "quantum_ms": 250,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "2048m",
+        "steps": 64,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 35.187932035
+      }
+    },
+    {
+      "kind": "capacity",
+      "axis": 10240,
+      "policy": "native-admission",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051019-918310-native-admission-w10240-s45-n2",
+          "seed": 45,
+          "makespan_s": 19.962550777,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051019-918310-native-admission-w10240-s45-n2/independent-capacity-validation.json",
+            "bytes": 10473,
+            "sha256": "b78ad7bd1de0f1ea98cedb8df971431768f75d3e45cc3f23d7f48f26857b156c"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051207-458416-native-admission-w10240-s43-n2",
+          "seed": 43,
+          "makespan_s": 17.075798598,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051207-458416-native-admission-w10240-s43-n2/independent-capacity-validation.json",
+            "bytes": 10466,
+            "sha256": "35fa218a64ec2f63688f7ae504c886a6a3bb7c9d8c1b87e9898823ad19000140"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051253-131821-native-admission-w10240-s41-n2",
+          "seed": 41,
+          "makespan_s": 16.99209735,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051253-131821-native-admission-w10240-s41-n2/independent-capacity-validation.json",
+            "bytes": 10463,
+            "sha256": "06803adb4e7243c8b1d7860eda2df3382bfcad1938fdf6309740169895f64267"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051019-754654-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": null,
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": null,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-admission",
+        "quantum_ms": null,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "128m",
+        "steps": 64,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 17.075798598
+      }
+    },
+    {
+      "kind": "capacity",
+      "axis": 10240,
+      "policy": "native-concurrent",
+      "planned": 3,
+      "points": [],
+      "status_counts": {
+        "NOT_RUN_SAFETY": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051019-754654-native"
+      ],
+      "configuration": null,
+      "unexecuted": 0,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "capacity",
+      "axis": 10240,
+      "policy": "temporal-tuned",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051449-249337-temporal-tuned-w10240-s41-n2",
+          "seed": 41,
+          "makespan_s": 27.359622474,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051449-249337-temporal-tuned-w10240-s41-n2/independent-capacity-validation.json",
+            "bytes": 950688,
+            "sha256": "59059e9bf6e99a1acbbf67ca3c518006abec85ac13de98e4c8a7815bd03a19db"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051725-183669-temporal-tuned-w10240-s45-n2",
+          "seed": 45,
+          "makespan_s": 29.00829758,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051725-183669-temporal-tuned-w10240-s45-n2/independent-capacity-validation.json",
+            "bytes": 951594,
+            "sha256": "3e24653f7bda9aead397a97d3c69d4d2ad19e5baf16141ef4aa3bef5ffcc161e"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051831-207058-temporal-tuned-w10240-s43-n2",
+          "seed": 43,
+          "makespan_s": 27.596548588,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051831-207058-temporal-tuned-w10240-s43-n2/independent-capacity-validation.json",
+            "bytes": 950689,
+            "sha256": "8867882ba01d26544da36b6e83673d5d6722636456a61954e8a36d187662ab8f"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051423-822859-nixie"
+      ],
+      "configuration": {
+        "active_limit": 1,
+        "arrival_trace_sha256": null,
+        "backend": "nixie",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": 4294967296,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "temporal-tuned",
+        "quantum_ms": 250,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "2048m",
+        "steps": 64,
+        "width": 10240,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 27.596548588
+      }
+    },
+    {
+      "kind": "capacity",
+      "axis": 8192,
+      "policy": "hybrid-tuned",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051806-780233-hybrid-tuned-w8192-s45-n2",
+          "seed": 45,
+          "makespan_s": 15.912627758,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051806-780233-hybrid-tuned-w8192-s45-n2/independent-capacity-validation.json",
+            "bytes": 197717,
+            "sha256": "ff3707805dbf1f5245647086c9470d6072fcd97cfd41afa0102c64562107afa5"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051913-139979-hybrid-tuned-w8192-s43-n2",
+          "seed": 43,
+          "makespan_s": 15.413006363,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051913-139979-hybrid-tuned-w8192-s43-n2/independent-capacity-validation.json",
+            "bytes": 197713,
+            "sha256": "51d8f01f80a58479d4b39d47a965442a5a4ecaadffd914bd2567310c59e5598b"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051937-065950-hybrid-tuned-w8192-s41-n2",
+          "seed": 41,
+          "makespan_s": 15.307304221,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051937-065950-hybrid-tuned-w8192-s41-n2/independent-capacity-validation.json",
+            "bytes": 197799,
+            "sha256": "bf1af1cb2071b98332d9b2543d2e97346c34eb9a5cdc861bc4f42a28cb957208"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051423-822859-nixie"
+      ],
+      "configuration": {
+        "active_limit": 2,
+        "arrival_trace_sha256": null,
+        "backend": "nixie",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": 4294967296,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "hybrid-tuned",
+        "quantum_ms": 250,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "2048m",
+        "steps": 64,
+        "width": 8192,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 15.413006363
+      }
+    },
+    {
+      "kind": "capacity",
+      "axis": 8192,
+      "policy": "native-admission",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051127-723020-native-admission-w8192-s41-n2",
+          "seed": 41,
+          "makespan_s": 14.072046532,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051127-723020-native-admission-w8192-s41-n2/independent-capacity-validation.json",
+            "bytes": 10528,
+            "sha256": "d030c878e8efafda7fa5264b31fc437234ae54bf9ff712709968c8910ad64a00"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051232-110944-native-admission-w8192-s43-n2",
+          "seed": 43,
+          "makespan_s": 13.503357865,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051232-110944-native-admission-w8192-s43-n2/independent-capacity-validation.json",
+            "bytes": 10443,
+            "sha256": "b5c043f8caf47a8fddc6ec8df9381902d7d9f927f0d494cd64f2c322d36ecdb5"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051317-357703-native-admission-w8192-s45-n2",
+          "seed": 45,
+          "makespan_s": 12.983518096,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051317-357703-native-admission-w8192-s45-n2/independent-capacity-validation.json",
+            "bytes": 10444,
+            "sha256": "a3d24aa1f21d7b60813888cb1ff4f7b4fef9ee9c2cb37a46e95e16bd99764097"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051019-754654-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": null,
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": null,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-admission",
+        "quantum_ms": null,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "128m",
+        "steps": 64,
+        "width": 8192,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 13.503357865
+      }
+    },
+    {
+      "kind": "capacity",
+      "axis": 8192,
+      "policy": "native-concurrent",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051048-468836-native-concurrent-w8192-s45-n2",
+          "seed": 45,
+          "makespan_s": 12.55075747,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051048-468836-native-concurrent-w8192-s45-n2/independent-capacity-validation.json",
+            "bytes": 10367,
+            "sha256": "f25c7fcb65f76b3cc2c1f3700aae37892a00e8bc41dd18a0e9ee3dadc5608b46"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051107-861932-native-concurrent-w8192-s43-n2",
+          "seed": 43,
+          "makespan_s": 12.874693067,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051107-861932-native-concurrent-w8192-s43-n2/independent-capacity-validation.json",
+            "bytes": 10366,
+            "sha256": "3417d6a69c578aa98bc75385d6f2ffa378ce0607eb5ed92b685015af353e27c8"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051148-740230-native-concurrent-w8192-s41-n2",
+          "seed": 41,
+          "makespan_s": 12.457655854,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051148-740230-native-concurrent-w8192-s41-n2/independent-capacity-validation.json",
+            "bytes": 10451,
+            "sha256": "faf88a324611fdbe805747a22692299395062dd28fe7a9edbf14c0f8e744b40e"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051019-754654-native"
+      ],
+      "configuration": {
+        "active_limit": null,
+        "arrival_trace_sha256": null,
+        "backend": "native",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": null,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "native-concurrent",
+        "quantum_ms": null,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "128m",
+        "steps": 64,
+        "width": 8192,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 12.55075747
+      }
+    },
+    {
+      "kind": "capacity",
+      "axis": 8192,
+      "policy": "temporal-tuned",
+      "planned": 3,
+      "points": [
+        {
+          "run_id": "20261024-051424-470554-temporal-tuned-w8192-s43-n2",
+          "seed": 43,
+          "makespan_s": 16.120319463,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051424-470554-temporal-tuned-w8192-s43-n2/independent-capacity-validation.json",
+            "bytes": 197739,
+            "sha256": "7f8414e3eb074ba30e68f0c127ca5fe3246aba2ebff1b567a1d00379d6931770"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-051700-775424-temporal-tuned-w8192-s45-n2",
+          "seed": 45,
+          "makespan_s": 16.03564353,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051700-775424-temporal-tuned-w8192-s45-n2/independent-capacity-validation.json",
+            "bytes": 197738,
+            "sha256": "ebb152c2321360184dd78e12256b62aca3e57cb111766b577ac7014ff016a3cf"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        },
+        {
+          "run_id": "20261024-052000-732343-temporal-tuned-w8192-s41-n2",
+          "seed": 41,
+          "makespan_s": 15.893083592,
+          "validation": {
+            "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-052000-732343-temporal-tuned-w8192-s41-n2/independent-capacity-validation.json",
+            "bytes": 197823,
+            "sha256": "c783a1cf0802f207f41a983fcf5cc1630d00c0a5f74c2e357515aa25809594b8"
+          },
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+          "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd"
+        }
+      ],
+      "status_counts": {
+        "PASS": 3
+      },
+      "censored_pass": 0,
+      "cohorts": [
+        "monitor-20261024-051423-822859-nixie"
+      ],
+      "configuration": {
+        "active_limit": 1,
+        "arrival_trace_sha256": null,
+        "backend": "nixie",
+        "batch": 128,
+        "build_identity_sha256": "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "data_manifest": {
+          "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+          "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+        },
+        "hostmem_base": "256m",
+        "hostmem_burst_mib": null,
+        "jobs": 2,
+        "llm_worker_sha256": null,
+        "managed_budget_bytes": 4294967296,
+        "model_manifest": null,
+        "monitor_cohort": "PERSISTENT_NVML_V2",
+        "monitor_identity_sha256": "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "policy": "temporal-tuned",
+        "quantum_ms": 250,
+        "requests": null,
+        "runner_sha256": "e6c020fc4866ed5812e9bbd8988135fe7bda746a074187104c97c676e1849c90",
+        "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+        "shmem": "2048m",
+        "steps": 64,
+        "width": 8192,
+        "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+      },
+      "unexecuted": 0,
+      "eligible": 3,
+      "medians": {
+        "makespan_s": 16.03564353
+      }
+    }
+  ],
+  "identity_groups": {
+    "capacity": [
+      [
+        "8c1fe3b2a37c2d0af1374ab3c0774ccec6bae391f130499214188f846817485e",
+        "983ca235e62ea5cf225edf56bc0f1b99ba4959eff08bdb1dca3693fb852626bd",
+        "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+        "NO_FOREGROUND_WORKER"
+      ]
+    ]
+  },
+  "blocked_width": 12288,
+  "blocked_reason": "BLOCKED_MONITOR_PRECONDITION; no interpolation or capacity claim",
+  "capacity_scope": "Two real training jobs; 64 steps each, disjoint final seed pairs 41/42, 43/44, 45/46; all startup/queue/hold/evaluation/hash overhead included.",
+  "mixed_scope": "Fresh-process repeats of fixed arrival/data. Background seeds 20/21 overlap tuning, not a fully held-out training test. Per-run p95 uses None requests; no pooled tail or P99/significance claim.",
+  "budget_scope": "Native free-minus-1GiB admission and Nixie 4096MiB managed VMM budget are not the same physical hard cap.",
+  "cache_scope": "Old cache-control timings excluded. Cache cooperation with serial compute is a separate mechanism control.",
+  "foreground_only_scope": "Foreground-only runs have no training jobs and are a latency reference, not a same-total-workload speedup baseline.",
+  "input_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/design.json",
+      "sha256": "6abf904d63e33f11d9193ba5e8e2e710a6ed3cef09c4245309a5565b79977dab",
+      "bytes": 284784
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/aggregate.json",
+      "sha256": "33e27e45e82b709ba5ac8dc000b57d09f8c31e2167f3559ac5089c3c042fbfea",
+      "bytes": 930372
+    }
+  ]
+}

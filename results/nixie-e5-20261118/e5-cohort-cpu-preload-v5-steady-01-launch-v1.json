@@ -1,0 +1,56 @@
+{
+  "schema": "e5-explicit-launch-v1",
+  "case_name": "e5-cohort-cpu-preload-v5-steady-01",
+  "phase": "cpu_preload",
+  "strategy": "wait",
+  "arrival": "steady",
+  "repeat": 1,
+  "host_guard_dir": "host-guard-cohort-03",
+  "bindings": {
+    "controller": {
+      "file": "e5_cohort_case_v5.py",
+      "sha256": "137b2db5c83aff96f3c083a3a36530cd6b596f07b75cd37f59ebe8d0c5d0e2a3"
+    },
+    "input_freeze": {
+      "file": "cohort-preload-inputs-v5-steady.json",
+      "sha256": "b91a50f73dc4dfc6518f94bf093d6757b793f60edfd02b129069e6a20aecd131"
+    },
+    "profile": {
+      "file": "e5-candidate-profile-steady-v1.json",
+      "sha256": "2e7e606880717e9242853366d43d9e73ff8777a7c56540be0eea274b240bc3a8"
+    },
+    "build_manifest": {
+      "file": "build-e5-01/build-manifest.json",
+      "sha256": "41553f7e2b881f6b3292a830d7d3d941a09e38116ecfd65b885716238c15eb8e"
+    },
+    "source_manifest": {
+      "file": "build-e5-01/source-manifest.json",
+      "sha256": "409100042433da1fb007eded520d25d49bec8791f72ffe0c64384806ed57dc00"
+    },
+    "runner": {
+      "file": "run_final_cohort_v1.ps1",
+      "sha256": "4b81782b4e59cd86cd5f13ababbe90b9b149feea240d318f85371191879876c9"
+    },
+    "worker": {
+      "file": "e5_app_worker_v3.py",
+      "sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72"
+    },
+    "role_checker": {
+      "file": "e5_role_audit_v3.py",
+      "sha256": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594"
+    },
+    "native_checker": {
+      "file": "e5_native_audit_v3.py",
+      "sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb"
+    },
+    "formal_admission": {
+      "file": "e5_formal_admission_v1.py",
+      "sha256": "76dd698b2d9362919789ffd96d056f4b6372415b3d063b4f296d330223e3140d"
+    },
+    "restore_scheduler": {
+      "file": "e5_restore_schedule_v1.py",
+      "sha256": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee"
+    }
+  },
+  "creator_sha256": "cad6dd430c0901742d2886dd8478f9d65a244118a94aa4cd683c840262d6e6ae"
+}

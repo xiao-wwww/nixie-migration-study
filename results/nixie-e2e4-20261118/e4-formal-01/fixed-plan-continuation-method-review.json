@@ -1,0 +1,120 @@
+{
+  "schema": "nixie-e4-fixed-plan-continuation-method-review-v1",
+  "status": "CONTINUATION_OF_INDEPENDENT_UNEXECUTED_CELLS_SUPPORTED_WITH_RETAINED_INCOMPLETE_STATUS",
+  "scope": "Read-only evaluation of fixed-plan continuation and CPU-only aggregation fixture. No continuation runner file was available during this review, so this is not a code-execution certification.",
+  "original_manifest_sha256": "19bde4febbde457e3718b042f8f24076a4561c8ad4f57be54be01c500634b031",
+  "original_planned_cases": 135,
+  "original_planned_triplets": 45,
+  "known_stopping_case": "b1024-memory-r2-control",
+  "original_stop_counts": {
+    "PASS": 99,
+    "NOT_COVERED": 1,
+    "UNEXECUTED": 35
+  },
+  "stopping_evidence": {
+    "completion_sha256": "6c6ec3e204e7db423b8e2590ff9890649be2799abdf3920bad6e7625ee27d9bc",
+    "validation_sha256": "e5feff765ddae0b99fa623ca31987c43cc8bc1dacd99942353e557081a6a4e59",
+    "workload_status": "PASS",
+    "resource_status": "PASS",
+    "real_exit_codes": {
+      "B": 0,
+      "A": 0
+    },
+    "cleanup_status": "PASS",
+    "validation_status": "NOT_COVERED",
+    "errors": [],
+    "missing": [
+      {
+        "code": "V2_SLOW_PREFLIGHT_ENTERED_FINAL_FAST_POLL_WINDOW",
+        "detail": "restore",
+        "context": "restore"
+      },
+      {
+        "code": "V2_SLOW_RESOURCE_QUERY_OVERLAPS_FAST_DISPATCH_WINDOW",
+        "detail": [
+          {
+            "phase": "before_restore",
+            "source": "persistent_resource_monitor",
+            "start_ns": 2566787298565,
+            "end_ns": 2566788169947
+          }
+        ],
+        "context": "restore"
+      }
+    ]
+  },
+  "dependent_cells_to_remain_unexecuted": [
+    "b1024-memory-r2-local",
+    "b1024-memory-r2-global"
+  ],
+  "independent_remaining_cells_in_original_order": [
+    "b1024-intermittent-r2-control",
+    "b1024-intermittent-r2-local",
+    "b1024-intermittent-r2-global",
+    "b1024-compute-r2-control",
+    "b1024-compute-r2-local",
+    "b1024-compute-r2-global",
+    "b1024-intermittent-r3-control",
+    "b1024-intermittent-r3-global",
+    "b1024-intermittent-r3-local",
+    "b1024-compute-r3-control",
+    "b1024-compute-r3-global",
+    "b1024-compute-r3-local",
+    "b1024-memory-r3-control",
+    "b1024-memory-r3-global",
+    "b1024-memory-r3-local",
+    "b1024-compute-r4-control",
+    "b1024-compute-r4-local",
+    "b1024-compute-r4-global",
+    "b1024-memory-r4-control",
+    "b1024-memory-r4-local",
+    "b1024-memory-r4-global",
+    "b1024-intermittent-r4-control",
+    "b1024-intermittent-r4-local",
+    "b1024-intermittent-r4-global",
+    "b1024-memory-r5-control",
+    "b1024-memory-r5-global",
+    "b1024-memory-r5-local",
+    "b1024-intermittent-r5-control",
+    "b1024-intermittent-r5-global",
+    "b1024-intermittent-r5-local",
+    "b1024-compute-r5-control",
+    "b1024-compute-r5-global",
+    "b1024-compute-r5-local"
+  ],
+  "required_implementation_boundaries": [
+    "Snapshot the original stop/progress and preserve the original 135-case manifest and all attempted roots.",
+    "Record a continuation plan with exact 33 remaining cell IDs and two dependency exclusions before running.",
+    "No rerun, overwrite, replacement sampling, reference from another seed/repeat, or threshold relaxation.",
+    "Keep original frozen worker/controller/checker/build, per-case arguments, seed, resource floor, timing policy and relative ordering.",
+    "Require fresh guards and the original per-case calibration/E3 gates for each new case.",
+    "A known timing-only NOT_COVERED does not authorize ignoring future missing protocol evidence, numerical errors, ownership issues, resource failures or cleanup failures.",
+    "Retain the pause/restart interval and new orchestrator identity as provenance; run-order/thermal limitations remain."
+  ],
+  "checker_behavior": {
+    "absent_root": "UNEXECUTED; do not create an evidence-looking empty run root for skipped dependencies",
+    "known_invalid_control": "Re-audit retains NOT_COVERED; its own metric values remain available but cannot enter a qualified triplet",
+    "invalid_reference": "Global/local audit would reject a reference whose validation is not PASS, so skipping those dependencies is required",
+    "overall_status": "INCOMPLETE while any formal case is NOT_COVERED/UNEXECUTED or any timing pair is unqualified; not PASS by finishing remaining slots"
+  },
+  "cpu_fixture": "mixed-denominator-aggregation-cpu-check.json",
+  "conditional_projection_only": {
+    "if_remaining_33_all_pass": {
+      "PASS": 132,
+      "NOT_COVERED": 1,
+      "UNEXECUTED": 2
+    },
+    "strict_pairs_if_no_further_phase_mismatch": 41,
+    "strict_pair_denominator": 45,
+    "phase_mismatched_complete_triplets_already_known": 3,
+    "actual_final_audit_required": true
+  },
+  "report_language": "继续执行原先预定、未尝试且不依赖失效参照的条件；不补跑失败槽位。最终保留完整135条件和45配对分母，并报告严格时序合格的条件子集；E4整体仍为部分覆盖。",
+  "not_supported": [
+    "Calling all135 formal conditions passed",
+    "Counting execution PASS as timing qualification",
+    "Discarding the known timing miss or its two skipped dependencies",
+    "Using successful later runs to estimate unconditional reliability or to replace the failed control",
+    "Choosing continuation or aggregates based on favorable performance direction"
+  ]
+}

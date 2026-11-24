@@ -1,0 +1,93 @@
+{
+  "design": {
+    "series_id": "20261024-034853-113918-native-cache-aware-series",
+    "repeats": 3,
+    "width": 10240,
+    "steps": 32,
+    "jobs": 2,
+    "seeds": [
+      20,
+      21
+    ],
+    "calibration": {
+      "references": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030302-667235-solo-w10240-s20-n1",
+          "seed": 20,
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "metadata_sha256": "c547d1bf699866776228646bed5606029d1b506c0f983f60876de5046e8f8999",
+          "result_sha256": "95f082b6525a66395b3fddbf196c86028a5f3cc9a3783c208020457b8589113d",
+          "validation_files": [
+            "independent-capacity-validation.json"
+          ],
+          "data_manifest": {
+            "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+            "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+          },
+          "validation_sha256": "e08ad6b74ca5f2d23acf72383b9dffa0a25587941a379de8d26aed611ab1e730",
+          "physical_peak_increment_bytes": 2938109952,
+          "allocator_peak_reserved_bytes": 2778726400
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030313-102404-solo-w10240-s21-n1",
+          "seed": 21,
+          "worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+          "metadata_sha256": "0b3d190de7d28629890e2a4de4dbe61215ee143c9b7e0c48e2c9e4ab7d33e668",
+          "result_sha256": "4970ad0ddb53b0740e58d673e1b822dbe7a372a1c9e2eeed508ba6c725566c78",
+          "validation_files": [
+            "independent-capacity-validation.json"
+          ],
+          "data_manifest": {
+            "path": "/home/biubiu/nixie-experiments/gap-study-20261023/apps/data-manifest.json",
+            "sha256": "d639edf58b32d5b7e37e24fd1fe32fec299baec2be73d7c6b8df6110fb9cffe8"
+          },
+          "validation_sha256": "0ff1ccd9a85980dccdb789037b6082498e2fac546d472d2e9af4677d705f328c",
+          "physical_peak_increment_bytes": 2939158528,
+          "allocator_peak_reserved_bytes": 2778726400
+        }
+      ],
+      "original_worker_sha256": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+      "stage_peak_reserved_bytes": {
+        "1": 35651584,
+        "2": 455081984,
+        "3": 455081984,
+        "4": 2778726400
+      },
+      "physical_peak_increment_bytes": 2939158528,
+      "context_overhead_bytes": 160432128,
+      "margin_bytes": 268435456,
+      "scope": "Measured solo sampled physical/allocator stage peaks plus 256MiB margin; not continuous peak proof"
+    },
+    "scope": "Fresh processes repeat identical seed/workload; runtime variability only, not independent seed sampling.",
+    "stop_rule": "Stop after first source non-PASS or independent validation non-PASS; retain every attempted row."
+  },
+  "attempted": 3,
+  "planned": 3,
+  "rows": [
+    {
+      "repeat": 1,
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/cache-capacity-runs/20261024-034853-118745-native-cache-aware-w10240-s20-n2",
+      "run_id": "20261024-034853-118745-native-cache-aware-w10240-s20-n2",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "arrival_to_all_done_s": 19.772658056
+    },
+    {
+      "repeat": 2,
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/cache-capacity-runs/20261024-034921-094872-native-cache-aware-w10240-s20-n2",
+      "run_id": "20261024-034921-094872-native-cache-aware-w10240-s20-n2",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "arrival_to_all_done_s": 16.748659947
+    },
+    {
+      "repeat": 3,
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/cache-capacity-runs/20261024-034945-050197-native-cache-aware-w10240-s20-n2",
+      "run_id": "20261024-034945-050197-native-cache-aware-w10240-s20-n2",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "arrival_to_all_done_s": 16.940429126
+    }
+  ],
+  "status": "PASS"
+}

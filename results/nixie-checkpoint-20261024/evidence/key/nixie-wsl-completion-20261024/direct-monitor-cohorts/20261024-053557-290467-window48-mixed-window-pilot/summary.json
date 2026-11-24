@@ -1,0 +1,92 @@
+[
+  {
+    "arrival": "burst",
+    "interval_ms": 4000,
+    "repeat": 0,
+    "policy": "native-llm-solo",
+    "width": 10240,
+    "seed": 20,
+    "requests": 48,
+    "comparison_set": "MIXED_WINDOW48_V1",
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-053557-526514-native-llm-solo-w10240-s20-n0",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "validation_filename": "independent-mixed-validation.json",
+    "validation_sha256": "6018354d7a5c363242f2ae079f789ddc68c28cb56775f89a2fdb8addabbb3cad",
+    "monitor_identity": {
+      "cohort": "PERSISTENT_NVML_V2",
+      "provider": "ctypes_nvml_persistent_isolated",
+      "helper_sha256": "287e31b951051beeb75158e8d64c821449b54cecf38da8abf78fb8accec977bc",
+      "helper_v1_dependency_sha256": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+      "timeout_seconds": 3.0,
+      "gpu_floor_bytes": 1073741824,
+      "ram_floor_bytes": 1610612736,
+      "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+      "original_launcher_sha256": "47a4ebf58450b7491059cec847924873549cb0edb3954f632f74d7b225f7702b",
+      "integration_sha256": "e1595d087b69c7ad521062fb4a4465ea52ff8acd02d41e4acf4462a32db7d70e",
+      "observation_sampler": "Unchanged nvidia-smi/status descriptive sampler. Only fresh sequenced direct-NVML response admits work.",
+      "interpretation": "New monitor cohort, never pooled with earlier timings. Preinitialized read-only NVML process; each request freshly queries memory with original 3s deadline and floors. Unknown poisons session; no retry or stale fallback."
+    },
+    "numerical_reference_candidates": [
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030302-667235-solo-w10240-s20-n1",
+        "demand": 2938109952
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030313-102404-solo-w10240-s21-n1",
+        "demand": 2939158528
+      }
+    ],
+    "makespan_s": 44.466535465,
+    "errors": [],
+    "missing_evidence": []
+  },
+  {
+    "arrival": "burst",
+    "interval_ms": 4000,
+    "repeat": 0,
+    "policy": "hybrid",
+    "width": 10240,
+    "seed": 20,
+    "requests": 48,
+    "comparison_set": "MIXED_WINDOW48_V1",
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-053707-124986-hybrid-w10240-s20-n2",
+    "status": "PASS",
+    "validation_status": "INCONCLUSIVE",
+    "validation_filename": "independent-mixed-validation.json",
+    "validation_sha256": "679fd44451e888ab43e6c5f318e063a4633b7c3590c686ced95b02b84340acc4",
+    "monitor_identity": {
+      "cohort": "PERSISTENT_NVML_V2",
+      "provider": "ctypes_nvml_persistent_isolated",
+      "helper_sha256": "287e31b951051beeb75158e8d64c821449b54cecf38da8abf78fb8accec977bc",
+      "helper_v1_dependency_sha256": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+      "timeout_seconds": 3.0,
+      "gpu_floor_bytes": 1073741824,
+      "ram_floor_bytes": 1610612736,
+      "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+      "original_launcher_sha256": "47a4ebf58450b7491059cec847924873549cb0edb3954f632f74d7b225f7702b",
+      "integration_sha256": "e1595d087b69c7ad521062fb4a4465ea52ff8acd02d41e4acf4462a32db7d70e",
+      "observation_sampler": "Unchanged nvidia-smi/status descriptive sampler. Only fresh sequenced direct-NVML response admits work.",
+      "interpretation": "New monitor cohort, never pooled with earlier timings. Preinitialized read-only NVML process; each request freshly queries memory with original 3s deadline and floors. Unknown poisons session; no retry or stale fallback."
+    },
+    "numerical_reference_candidates": [
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030302-667235-solo-w10240-s20-n1",
+        "demand": 2938109952
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-030313-102404-solo-w10240-s21-n1",
+        "demand": 2939158528
+      }
+    ],
+    "makespan_s": 60.494451973,
+    "errors": [],
+    "missing_evidence": [
+      "no observed foreground plus two complete training states lifetime overlap"
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "active_window_status": "INCONCLUSIVE",
+    "active_window_sha256": "b0ac95727709b3fb4ec8139b9e801ac7eadef51b9a40afa90b7f17c306be5075"
+  }
+]

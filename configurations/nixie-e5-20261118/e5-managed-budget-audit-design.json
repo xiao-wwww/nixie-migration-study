@@ -1,0 +1,42 @@
+{
+  "schema": "e5-managed-budget-independent-contract-v1",
+  "status": "PROSPECTIVE_NO_FORMAL_CAP_ACCEPTED",
+  "calibration_cap_mib": 1024,
+  "calibration_cap_role": "Provisional path/footprint calibration only; not the formal cap or a demonstrated pressure condition",
+  "formal_gate": "max(P_AB, P_AC, P_AB_restore) + declared_margin <= managed_cap < qualified_same_scope_ABC_requirement; C full-training deficit >0 and <= actual complete B reclaimable bytes",
+  "separate_meanings": {
+    "role_quota": "Safety ceiling authorizing allocations. The sum of quotas does not prove observed demand or coexistence failure",
+    "torch_allocated": "Framework live tensor allocation diagnostic; not interchangeable with the managed VMM table",
+    "torch_reserved": "Framework allocator retention diagnostic; not interchangeable with logical tensor payload or native physical free",
+    "managed_actual": "Generation-qualified real VMM handles including minimum-allocation rounding and allocator-retained pages. Table and credit must agree; B whole-process copy uses this actual handle set",
+    "model_live_bytes": "Complete model, buffers, gradients and optimizer tensors covered by the managed ranges. This is separately reported and does not silently replace managed_actual",
+    "physical_gpu": "Independent NVML headroom including context/library/unmanaged effects. A managed-cap experiment is not proof of physical8GiB OOM"
+  },
+  "P_AB_P_AC_P_AB_restore": {
+    "definition": "Frozen same-accounting pair-stage capacity requirements including actual temporary peaks and the same A request lifecycle",
+    "allowed_evidence": [
+      "Observed pair residency timeline with identity/generation/phase/timepoint provenance and a justified maximum over the complete relevant stage",
+      "A conservative upper bound assembled from compatible per-role peak requirements, explicitly labelled a bound rather than an observed simultaneous peak"
+    ],
+    "not_allowed": "Do not rename a sum of unrelated standalone maxima as an observed simultaneous peak. Do not mix a different A prompt/KV lifetime, warmup stage or validation footprint across compared states"
+  },
+  "ABC_requirement": {
+    "preferred": "Actual same-accounting state demands of all three complete roles under a permissive calibration that establishes their compatible lifecycle phases",
+    "counterfactual_allowed": "At a qualified A+C full-training timepoint, add B's exact sealed complete managed state that remains logically live in SHM. Explicitly label the value as a counterfactual keep-B-resident requirement; require the same A lifecycle and identify all per-role observation times/generations",
+    "coherence": "If per-role observations are not globally simultaneous, provide a conservative stable lower bound valid throughout the shared observation interval. A serialized sequence of dynamic probes alone is not proof of one exact simultaneous sum",
+    "full_C": "C model-only initialization may fit while its complete Adam/gradient state or later training peak does not. The positive deficit must refer to the frozen full-training requirement, with model-ready and first-full-Adam-ready distinguished",
+    "disallowed": ["Sum of role quotas", "Sum of unrelated standalone peaks presented as simultaneous or irreducible live state", "Different A workload/lifecycle than the actual switch case", "Synthetic padding added to force the inequality", "A physical-memory exhaustion claim inferred from the managed cap"]
+  },
+  "B_reclaimable": {
+    "proof": "Exact sealed whole B generation list at step1, all onGPU immediately before eviction, all same handles in SHM after successful positive-byte copy/Copied publication; no B GPU residue and no A or C migration",
+    "coverage": "Every GPU parameter, gradient and Adam moment storage interval is contained in the actual managed allocation set; retained/non-tensor managed pages remain included",
+    "deficit": "Use the compatible current A, complete B and full C requirements at the declared stage. Require a strictly positive deficit, and actual reclaimed B bytes sufficient to fill it"
+  },
+  "independent_headroom": {
+    "SHM": "Configured pool must strictly exceed whole B payload plus256MiB reserve, with actual free capacity sufficient at eviction; successful path remains SHM-only",
+    "restore": "C has actually exited and all its state/credit is absent. Fresh controller guard and actual core check require physicalGPUfree > Bpayload +1GiB",
+    "C_admission": "Actual core physicalGPUfree > Cquota +1GiB; quota protects allocation safety but is not demand evidence",
+    "host": "Windows/WSL floors and fresh nonce/persistent monitor remain independent. Include simultaneous CPU assets, verification buffers and SHM commitments"
+  },
+  "freeze_rule": "Only after feasible measured/bounded requirements and correct lifecycle accounting are established may a formal cap be frozen. The provisional1024MiB or candidate704-768MiB values are not acceptance. If no interval exists, revise and re-calibrate the workload in a new design before any formal case; never tune a formal cap after a miss"
+}

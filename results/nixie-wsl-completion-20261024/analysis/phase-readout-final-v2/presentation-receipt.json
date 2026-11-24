@@ -1,0 +1,37 @@
+{
+  "status": "PRESENTATION_ONLY",
+  "source_index_sha256": "0c42fa743e11931e58e1bcece8598cf114e886e56bfc647e8b6ad128907b9121",
+  "renderer_sha256": "cbed055d68b2cd526fbe7b389b049a2b29bad25b08eb20b6094d077020cbd6db",
+  "input_lifecycle_sha256": {
+    "mixed-052829-lifetime-audit.json": "594124b2acaf68574a95826f13dfa883c40a53d9b522c27d449f065d0f0fb622",
+    "mixed-053707-lifetime-audit.json": "bf420f8852c2a929e3fca3c0720648f502acc2204cdb34dc1ea288d1149fb56e",
+    "mixed-054643-lifetime-audit.json": "a0941a797cd01ee87a7eeb17250d6ea5012ddb9945dad768c630120a9cc6d164"
+  },
+  "figures": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final-v2/capacity-phases-final.png",
+      "sha256": "2c2470519e3c041c6a1163a4f26a95299d103dfa8e30da6c12a68fb85b80429e"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final-v2/capacity-phases-final.pdf",
+      "sha256": "2041d00fe6f988fce9f3647f7940e7c39180fcb62492f71f15c8c4618f588ba0"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final-v2/foreground-phases-final.png",
+      "sha256": "e564905557180ad7c528728a8349b6568bea83580cfb719356eac02d5598e96c"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final-v2/foreground-phases-final.pdf",
+      "sha256": "dd8190d4221885166b379215dd6217f9f9701d4c0d52f3e224b6a4bd5d70af2c"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final-v2/mixed-lifetimes-attribution-final.png",
+      "sha256": "b9bb96dd358922a715f4a8d1509aeeafaab70243d9fb72e057e1e161229f18c2"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final-v2/mixed-lifetimes-attribution-final.pdf",
+      "sha256": "6c4d9b4abed7e45b3876a94fcd5d3335d4b230ce2464b41625398b8334135919"
+    }
+  ],
+  "scope": "Frozen batch data unchanged. Only layout/readability and explicit unavailable-evidence annotations. Diagnostic timing excluded from all performance means."
+}

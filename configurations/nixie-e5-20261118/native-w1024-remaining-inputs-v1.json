@@ -1,0 +1,43 @@
+{
+  "schema": "e5-native-w1024-remaining-external-inputs-v1",
+  "created_at": "2026-11-18T16:13:23.2578712+08:00",
+  "scope": "Fresh B/C references for third pre-formal W1024 candidate; original guards and optimizer work retained",
+  "files": {
+    "e5_app_worker_v3.py": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "e5_native_case_v3.py": "a617dbcdd8d562d2391155a373cfbb2a2cf9edf3fc1a4f7325138cf0a340e377",
+    "e5_native_audit_v3.py": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+    "watch_memory_bounded.ps1": "8924be9a27e039ff920a43fcca49be333dcba48d36cfe3114e2110481917d0ff",
+    "run_native_w1024_remaining_v1.ps1": "5ceebc57cbaa463dd35a74ef9ff110d693cfb268b17e27c69759e4c9d4bd52fd"
+  },
+  "cases": [
+    {
+      "role": "B",
+      "repeat": 2,
+      "width": 1024,
+      "arrival": "steady",
+      "root": "e5-native-b-w1024-r2-01"
+    },
+    {
+      "role": "C",
+      "repeat": 2,
+      "width": 1024,
+      "arrival": "steady",
+      "root": "e5-native-c-w1024-r2-01"
+    },
+    {
+      "role": "B",
+      "repeat": 3,
+      "width": 1024,
+      "arrival": "steady",
+      "root": "e5-native-b-w1024-r3-01"
+    },
+    {
+      "role": "C",
+      "repeat": 3,
+      "width": 1024,
+      "arrival": "steady",
+      "root": "e5-native-c-w1024-r3-01"
+    }
+  ],
+  "old_references_preserved": true
+}

@@ -1,0 +1,449 @@
+{
+  "schema": "e3-pilot02-independent-readback-v1",
+  "status": "PASS_PILOT_ONLY",
+  "completed_cases": 4,
+  "planned_cases": 4,
+  "formal_roundtrips": 0,
+  "E4_eligible": false,
+  "checker_sha256": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+  "cases": [
+    {
+      "case_id": "b16-s20-control",
+      "status": "PASS",
+      "saved_status": "PASS",
+      "safety": "PASS",
+      "strata": [
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        },
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        },
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        },
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "A_requests": 3796,
+      "local_direction_events": [],
+      "exit_barrier": {
+        "status": "PASS",
+        "roles": {
+          "B": {
+            "ownership": {
+              "pid": 595,
+              "status": "owned-live",
+              "identity": {
+                "pid": 595,
+                "role": "B",
+                "child_pid": 562,
+                "starttime_ticks": 517,
+                "pgid": 562
+              }
+            },
+            "finish_ready_sha256": "af9fcbdad80afab1a2464f9612e7d27fa5d2c3310226b51c459cb83eece4bc61",
+            "finish_ready_ns": 9528199830
+          },
+          "A": {
+            "ownership": {
+              "pid": 1431,
+              "status": "owned-live",
+              "identity": {
+                "pid": 1431,
+                "role": "A",
+                "child_pid": 1398,
+                "starttime_ticks": 724,
+                "pgid": 1398
+              }
+            },
+            "finish_ready_sha256": "c2dd2d60edab8129b4c2bf00a25018b10ea1a354a9a4e29b47ab3dba22d0a4e6",
+            "finish_ready_ns": 9590719075
+          }
+        },
+        "certified_ns": 9794196811
+      },
+      "input_hashes_verified": 27
+    },
+    {
+      "case_id": "b16-s20-local",
+      "status": "PASS",
+      "saved_status": "PASS",
+      "safety": "PASS",
+      "strata": [
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        },
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        },
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        },
+        {
+          "size_mib": 16,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "A_requests": 3489,
+      "local_direction_events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle",
+          "observed_pause": "idle",
+          "pause_intent_covered": true,
+          "direction": "D2H",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        },
+        {
+          "round_id": 0,
+          "planned_pause": "idle",
+          "observed_pause": "idle",
+          "pause_intent_covered": true,
+          "direction": "H2D",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight",
+          "observed_pause": "inflight",
+          "pause_intent_covered": true,
+          "direction": "D2H",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight",
+          "observed_pause": "inflight",
+          "pause_intent_covered": true,
+          "direction": "H2D",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        }
+      ],
+      "exit_barrier": {
+        "status": "PASS",
+        "roles": {
+          "B": {
+            "ownership": {
+              "pid": 556,
+              "status": "owned-live",
+              "identity": {
+                "pid": 556,
+                "role": "B",
+                "child_pid": 523,
+                "starttime_ticks": 3227,
+                "pgid": 523
+              }
+            },
+            "finish_ready_sha256": "3885c0eb76f47e5c3c0d186bd8d4c43735f99719460d47cbbfca545918c22c09",
+            "finish_ready_ns": 36447114053
+          },
+          "A": {
+            "ownership": {
+              "pid": 1392,
+              "status": "owned-live",
+              "identity": {
+                "pid": 1392,
+                "role": "A",
+                "child_pid": 1359,
+                "starttime_ticks": 3428,
+                "pgid": 1359
+              }
+            },
+            "finish_ready_sha256": "0955abe0bd6f2463efa8db16d30454fb814a7184e3c693a4473481d31c11a5cb",
+            "finish_ready_ns": 36520976547
+          }
+        },
+        "certified_ns": 36660675279
+      },
+      "input_hashes_verified": 29
+    },
+    {
+      "case_id": "b256-s20-control",
+      "status": "PASS",
+      "saved_status": "PASS",
+      "safety": "PASS",
+      "strata": [
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        },
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        },
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        },
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": null,
+          "A_progress_required": false
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "A_requests": 6939,
+      "local_direction_events": [],
+      "exit_barrier": {
+        "status": "PASS",
+        "roles": {
+          "B": {
+            "ownership": {
+              "pid": 570,
+              "status": "owned-live",
+              "identity": {
+                "pid": 570,
+                "role": "B",
+                "child_pid": 537,
+                "starttime_ticks": 5910,
+                "pgid": 537
+              }
+            },
+            "finish_ready_sha256": "9e070b97e492d95417626d14bf352000fc6e4f89441caea2f3804bc63eaaa239",
+            "finish_ready_ns": 65522727812
+          },
+          "A": {
+            "ownership": {
+              "pid": 1472,
+              "status": "owned-live",
+              "identity": {
+                "pid": 1472,
+                "role": "A",
+                "child_pid": 1439,
+                "starttime_ticks": 6133,
+                "pgid": 1439
+              }
+            },
+            "finish_ready_sha256": "788d43340eb4a7325b9cf84ca1ed9b954e63379e7af5b54ed1297f6239c11aee",
+            "finish_ready_ns": 65551357035
+          }
+        },
+        "certified_ns": 65711875367
+      },
+      "input_hashes_verified": 27
+    },
+    {
+      "case_id": "b256-s20-local",
+      "status": "PASS",
+      "saved_status": "PASS",
+      "safety": "PASS",
+      "strata": [
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        },
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "idle",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        },
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "D2H",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        },
+        {
+          "size_mib": 256,
+          "seed": 20,
+          "planned_pause": "inflight",
+          "direction": "H2D",
+          "planned_events": 1,
+          "actual_pause_matched_events": 1,
+          "qualified_A_progress_events": 1,
+          "A_progress_required": true
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "A_requests": 5385,
+      "local_direction_events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle",
+          "observed_pause": "idle",
+          "pause_intent_covered": true,
+          "direction": "D2H",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        },
+        {
+          "round_id": 0,
+          "planned_pause": "idle",
+          "observed_pause": "idle",
+          "pause_intent_covered": true,
+          "direction": "H2D",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight",
+          "observed_pause": "inflight",
+          "pause_intent_covered": true,
+          "direction": "D2H",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight",
+          "observed_pause": "inflight",
+          "pause_intent_covered": true,
+          "direction": "H2D",
+          "positive_copy_host_progress": true,
+          "qualified_progress": true,
+          "coverage_missing": []
+        }
+      ],
+      "exit_barrier": {
+        "status": "PASS",
+        "roles": {
+          "B": {
+            "ownership": {
+              "pid": 565,
+              "status": "owned-live",
+              "identity": {
+                "pid": 565,
+                "role": "B",
+                "child_pid": 532,
+                "starttime_ticks": 8850,
+                "pgid": 532
+              }
+            },
+            "finish_ready_sha256": "8d7f0af11742d398b74ee12b1ae43af361a2f40e39610874edb37addbf35de02",
+            "finish_ready_ns": 95318680386
+          },
+          "A": {
+            "ownership": {
+              "pid": 1467,
+              "status": "owned-live",
+              "identity": {
+                "pid": 1467,
+                "role": "A",
+                "child_pid": 1434,
+                "starttime_ticks": 9085,
+                "pgid": 1434
+              }
+            },
+            "finish_ready_sha256": "be4aa647c5ad34b4946ce97ad6de52d41d91d0410d89b38b6d24e1a78a4387ed",
+            "finish_ready_ns": 95323292173
+          }
+        },
+        "certified_ns": 95502814875
+      },
+      "input_hashes_verified": 29
+    }
+  ]
+}

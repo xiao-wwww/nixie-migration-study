@@ -1,0 +1,48 @@
+{
+  "schema": "capacity-validator-freeze-v1",
+  "observed_utc": "2026-10-23T19:06:48.8831942Z",
+  "cpu_tests": {
+    "count": 10,
+    "status": "PASS",
+    "command": "python3 -m unittest discover -s scripts -p test_validate_capacity.py -v",
+    "gpu_execution": false
+  },
+  "files": [
+    {
+      "name": "validate_capacity.py",
+      "sha256": "fd38653a3ff764bbeda63afd09c105a97caf561fe46d8f987e4a31c34365c220",
+      "bytes": 22366
+    },
+    {
+      "name": "test_validate_capacity.py",
+      "sha256": "c6d64c8888d44739edf420696649a9682db9e46d3a3fbfc0ebc885dfac253e95",
+      "bytes": 3836
+    },
+    {
+      "name": "capacity_math.py",
+      "sha256": "41cc1250dd6389f1c4186a425ae7569542ae23451814daa50df62f87d5702a59",
+      "bytes": 2574
+    },
+    {
+      "name": "validate_shutdown_cancellation.py",
+      "sha256": "bead6abe2be754c45d15729c2b854bac24b88a1111f3136aca916327272672f8",
+      "bytes": 9916
+    },
+    {
+      "name": "validate_hybrid.py",
+      "sha256": "117ccc24bd5065e0c6879f1d6391addca8bf338f65ba8b6c373fd62ea8e9117a",
+      "bytes": 25559
+    },
+    {
+      "name": "validate_cublas_trace.py",
+      "sha256": "52a11a86c924f0c1f2f49b75f489dcb4706ec4b73ce73481ed6f957e21bd1578",
+      "bytes": 12355
+    },
+    {
+      "name": "validate_app_storage.py",
+      "sha256": "ea2801deb6e43fb76a6d23a7d26917a1f2d78acb324592a6aba1a117a105a290",
+      "bytes": 15967
+    }
+  ],
+  "notes": "Validator frozen after exact shutdown-cancellation integration. Dependency snapshots may later evolve; record hashes again when validating new cohorts."
+}

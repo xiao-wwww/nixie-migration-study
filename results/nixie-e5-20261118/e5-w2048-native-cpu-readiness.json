@@ -1,0 +1,26 @@
+{
+  "schema": "e5-w2048-native-cpu-readiness-v1",
+  "status": "PASS_CPU_STATIC_AND_NARROW_DIFF",
+  "worker": {
+    "file": "e5_app_worker_v2.py",
+    "sha256": "6fcafbb87f8ce5219e09acceed0fc4dc1f8e78d0335ad2d29007437a7ce8a00c"
+  },
+  "native_controller": {
+    "file": "e5_native_case_v2.py",
+    "sha256": "6ea811d740cb51e58cba7a4432e0a2171e7117a3aa2becd4211d3f61007ceab2"
+  },
+  "checks": [
+    "Exact worker byte change only adds2048 to width guard.",
+    "Native AST differs only width choices/defaultworker and explicit script_files.",
+    "Explicit --width2048 required; CLI old default4096 intentionally retained.",
+    "Independent source agent narrow diff found no blocker."
+  ],
+  "original_frozen_sha256": {
+    "e5_app_worker.py": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "e5_native_case.py": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0",
+    "e5_cohort_case_v3.py": "1aa360c7fde1f4eede16f3404e1bfe637dab7c0a7b84565eb5dfb906363c38df"
+  },
+  "gpu_started_by_preparation": false,
+  "native_reference_results_not_fabricated": true,
+  "scope": "Preparation only; root owns actual Native runs and independent result approvals."
+}

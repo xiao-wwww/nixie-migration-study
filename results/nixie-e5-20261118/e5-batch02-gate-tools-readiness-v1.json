@@ -1,0 +1,38 @@
+{
+  "schema": "e5-batch02-gate-tools-readiness-v1",
+  "status": "PASS_TARGETED_CPU_CHECKS_AWAITING_SIX_ACTUAL_PILOTS",
+  "components": {
+    "e5_preformal_raw_audit_v4.py": "ed0fedb6445d84f175407a556a8b7607ab41e7625e2b53d49c2f88b3519b4244",
+    "e5_batch02_gate_inputs_v1.py": "97ddeb897b2857d24ecacd1147bd9662d28a5fe09faf29f05a7b2bce34f6e6b7",
+    "test_e5_preformal_raw_audit_v4.py": "7951827c0c05ebbae822e119493cd9fc9fe25106c2f4ef8a8df092b5d7d5fdde",
+    "test_e5_batch02_gate_inputs_v1.py": "85b1dbb773724799f2c98709bda94cd96e8cce224c26e641b07ba157faa9ca58",
+    "e5_formal_manifest_builder_v2f.py": "011270ec4f19797548b248217afaf8d9e8fcc666ff574bc508a5ad123ad2c107"
+  },
+  "tests": {
+    "raw_boundary_tests": 12,
+    "raw_elapsed_seconds": 0.035,
+    "leaf_boundary_tests": 5,
+    "leaf_elapsed_seconds": 0.036
+  },
+  "batch_id": "batch02",
+  "pilot_plan_sha256": "229ed60f953196751b32ee9ac964a9142c2dd10557993b7a7b87c3205ae50a15",
+  "strict_original_batch02_count": 6,
+  "formal_count": 18,
+  "formal_launch_authorized": false,
+  "full_raw_replay_performed": false,
+  "leaf_created": false,
+  "identity_policy": "Logical six IDs remain compatible with frozen runtime admission; batch02 unique execution IDs, all roots -02, and exact prospective plan SHA are independently joined. No previous-batch attempt can substitute.",
+  "usage": [
+    "python -B e5_batch02_gate_inputs_v1.py prepare-spec --output FRESH_SPEC.json",
+    "python -B e5_preformal_raw_audit_v4.py FRESH_SPEC.json --output-dir FRESH_RAW_DIRECTORY",
+    "python -B e5_batch02_gate_inputs_v1.py freeze-leaf --spec FRESH_SPEC.json --receipt FRESH_RAW_DIRECTORY/raw-validation-receipt.json --output FRESH_LEAF.json",
+    "Fill explicit component/leaf bindings, then use e5_formal_manifest_builder_v2f.py --bindings BINDINGS.json --output FRESH_FORMAL_MANIFEST.json --kind formal --final"
+  ],
+  "conditions": [
+    "Run full raw replay only with GPU idle and all six independent whole10/startup7 PASS with scene COVERED.",
+    "All outputs exclusive; previous reports and failed batches retained.",
+    "Leaf helper joins exact reports, CPU raw gate plus independent approval, raw budget, and executes frozen admission1 bounded prior-evidence validator before writing.",
+    "Only the final manifest builder --final and unchanged per-case external freeze/admission/claim flow authorize formal execution.",
+    "Full successful six-pilot integration remains an actual-data gate, not inferred from these small CPU tests."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cohort": "CAPACITY_SCREENING_NATIVE_V1",
+  "widths": [
+    8192,
+    10240,
+    12288
+  ],
+  "seed_pairs": [
+    [
+      41,
+      42
+    ],
+    [
+      43,
+      44
+    ],
+    [
+      45,
+      46
+    ]
+  ],
+  "steps": 64,
+  "batch": 128,
+  "minimum_accuracy": 0.8,
+  "seed": 20261024,
+  "repetitions": "Three independent paired runs per point; exploratory, no statistical significance/P99 claim",
+  "arrival_contract": "Two jobs arrive together; FIFO admission queues second job until first complete. Concurrent variant stages first-step state for capacity proof; all preparation/hold time included.",
+  "no_forced_oom": true,
+  "gpu_floor_mib": 1024,
+  "ram_floor_mib": 1536
+}

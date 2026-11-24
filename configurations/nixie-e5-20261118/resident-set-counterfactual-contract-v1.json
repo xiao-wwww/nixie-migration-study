@@ -1,0 +1,50 @@
+{
+  "schema": "e5-resident-set-counterfactual-contract-v1",
+  "status": "PREDECLARED_METHOD_NOT_AN_EXECUTION_GATE",
+  "formal_eligible": false,
+  "science_values_observed_for_this_contract": false,
+  "scope": "Counterfactual managed-resident pressure for the exact frozen Torch caching, workspace, rounding and cooperative B-checkpoint lifecycle. Not an optimally reclaimed irreducible tensor minimum, a natural three-process execution or physical GPU OOM proof.",
+  "retain_named_storage_lower_bound_separately": true,
+  "eligible_cases": {
+    "phase": "pilot",
+    "repeat": 1,
+    "arrival": ["steady", "burst"],
+    "strategy": ["wait", "global", "local"],
+    "denominator": 6,
+    "same_final_controller_worker_core_and_pattern_profile_required": true,
+    "hard_failures_or_missing_evidence_cannot_be_waived": true,
+    "all_original_earlier_attempts_preserved": true
+  },
+  "common_interval": {
+    "start_not_before": ["C first complete Adam/gradient step state", "completed whole-B GPU-to-SHM arrival operation"],
+    "end_not_after": ["A release_begin before any deletion/free", "C release_begin before any deletion/free", "B restore command start"],
+    "positive_duration_required": true,
+    "candidate_boundaries": "All A/C credit-mutation timestamps, all relevant allocation_map timestamps and common-window endpoints; deterministic complete enumeration with carried last complete per-role state.",
+    "pending_bytes_each_selected_role": 0,
+    "all_selected_A_C_generations": "Complete current recorded credit inventory, exact per-role pointer/idx/generation/byte map, already committed and published, on GPU under the frozen complete managed-allocation scope, with no A/C migration.",
+    "retention_rule": "Every selected A/C generation remains unfreed until its own role release_begin, not merely until the end of the candidate interval. An earlier explicit free wins. A validated process-ownership retirement may terminate a no-free lifetime later, without fabricating a free event or physical reclamation time.",
+    "B_rule": "Exact sealed whole-B allocation generations and bytes remain unchanged, off GPU in SHM, with zero pending credit and no permitted B compute/allocation/free until restore.",
+    "identity_key": ["session", "role", "pid", "starttime_ticks", "idx", "generation"],
+    "duplicate_counting_forbidden": true,
+    "unqualified_interval_reporting": "Retain every rejected candidate with its exact reason; no legal interval yields MISSING, never zero demand or PASS."
+  },
+  "aggregation": {
+    "per_migration_case": "Enumerate all legal intervals; compute exact complete A+C current committed-generation bytes plus fixed sealed B bytes. Select the maximum proven demand deterministically, retaining all interval records and tied maxima.",
+    "across_migration_pilots": "Use the minimum of the four independently proven per-case maxima: global/local times steady/burst. Each must individually exceed the selected cap with positive deficit no larger than its measured successful whole-B reclaim.",
+    "pair_upper": "Use the maximum conservative full-lifecycle pair requirement across all six pilots, including wait B's post-arrival tail. The per-role committed+pending maxima are upper bounds, not asserted simultaneous observations.",
+    "wait_scope": "Wait can certify complete pair upper bounds and controls, but B has exited before C; reconstructing ABC from wait alone is not a validated joint full-resident interval."
+  },
+  "predeclared_budget_selection": {
+    "source": "Root decision before reading the current W1024 global result",
+    "pair_margin_bytes": 25165824,
+    "role_margin_bytes": 12582912,
+    "quota_alignment_bytes": 2097152,
+    "managed_cap_alignment_bytes": 8388608,
+    "quota_formula": "Q_role = ceil_to_2MiB(max_new_core_observed(committed+pending)_role + 12MiB)",
+    "cap_formula": "cap = ceil_to_8MiB(max(pair_upper + 24MiB, Q_A + max(Q_B,Q_C)))",
+    "margins_may_be_lowered_to_fit": false,
+    "native_peaks_may_replace_managed_measurements": false,
+    "selection_lifecycle": "Global/local calibration selects a new candidate profile using this rule; the exact final profile is then validated by all six fixed pilots. If final-pilot observations violate the frozen selection margins/profile, preserve failure and do not silently resize or replace a cell."
+  },
+  "formal_admission": "A future reviewed raw adapter must independently reconstruct interval sets and lifetimes, verify exact report/input/code hashes, and check all six hard and pending-scene gates. This contract alone is not approval."
+}

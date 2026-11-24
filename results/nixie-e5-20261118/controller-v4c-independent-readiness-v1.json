@@ -1,0 +1,40 @@
+{
+  "schema": "e5-controller-v4c-independent-readiness-v1",
+  "status": "PASS_STATIC_REVIEW_ONLY",
+  "files_sha256": {
+    "e5_cohort_case_v4b.py": "d01168218313ef69a53d4f27d00eb066537cfbd5f4688103f1c21e9072356a13",
+    "e5_cohort_case_v4c.py": "6e21a2f3b805a36fe4366690bafa36fbc535a56eb6c0c7eb24989afc2b2f393a",
+    "e5_app_worker_v3.py": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "e5_role_audit_v3.py": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594",
+    "e5_native_audit_v3.py": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+    "native-A-worker-equivalence-gate-v2.json": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0",
+    "calibration-profile-v3-w1024-shm384.json": "aa2608571fd636090a28023bf796eaf47f27e531de9872b23404e8f471492bbc"
+  },
+  "proofs": {
+    "full_main_experiment_try_finally_AST_equal_to_v4b": true,
+    "all_top_level_functions_except_two_reference_validators_and_main_equal": true,
+    "all_nested_main_functions_except_assert_inputs_equal": true,
+    "direct_IO_sha_functions_equal": true,
+    "native_BC_reference_requires1024": true,
+    "current_profile_selected_reference_approval_hashes_and_PASS_checked": true,
+    "current_A_equivalence_gate_hash_checked": true
+  },
+  "allowed_differences": [
+    "W1024 whitelist",
+    "worker3 exact identity",
+    "role/native checker3 exact paths and approval schema",
+    "A equivalence gate2 exact worker pair and guard byte proof",
+    "BC additional strict width1024 validation",
+    "descriptive module docstring"
+  ],
+  "unchanged": [
+    "Windows4GiB actual daemon-start and1GiB runtime floors",
+    "WSL1.5GiB andGPU1GiB floors",
+    "SHM strict payload+256MiB bound in frozen core",
+    "restore physical free strict payload+1GiB core bound",
+    "C exit and numerical validation before c_released/restoreB",
+    "all actual experiment and cleanup try/finally",
+    "two-file O_DIRECT hash implementation and no cached fallback"
+  ],
+  "scope": "No GPU/WSL/process launch. No frozen file edited. This supports CPU-preload/calibration entry only; not managed inventory fit, global completion or formal eligibility."
+}

@@ -1,0 +1,296 @@
+{
+  "schema": "e5-native-reference-set-w1024-independent-summary-v1",
+  "status": "PASS",
+  "expected_references": 12,
+  "approved_references": 12,
+  "reused_A": 6,
+  "new_width1024_BC": 6,
+  "approved_raw_files_rehashed": 1347,
+  "errors": [],
+  "references": [
+    {
+      "root": "e5-native-a-w4096-r1-steady-01",
+      "role": "A",
+      "repeat": 1,
+      "seed": 20,
+      "arrival": "steady",
+      "source_training_width": 4096,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33",
+      "checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+      "numerical_profile_sha256": "1e6981a8630da27c0b764cbadcf45fa4494195ed5e48aa083745bfb22f374c49",
+      "approved_raw_files_rehashed": 176,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "REUSED_A_NUMERICAL_ONLY_EXACT_EQUIVALENCE",
+      "execution_input_binding": {
+        "equivalence_gate_sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r1-burst-01",
+      "role": "A",
+      "repeat": 1,
+      "seed": 20,
+      "arrival": "burst",
+      "source_training_width": 4096,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850",
+      "checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+      "numerical_profile_sha256": "1e6981a8630da27c0b764cbadcf45fa4494195ed5e48aa083745bfb22f374c49",
+      "approved_raw_files_rehashed": 176,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "REUSED_A_NUMERICAL_ONLY_EXACT_EQUIVALENCE",
+      "execution_input_binding": {
+        "equivalence_gate_sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r2-steady-01",
+      "role": "A",
+      "repeat": 2,
+      "seed": 21,
+      "arrival": "steady",
+      "source_training_width": 4096,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "5ed7d695ec07ff3f715d881a753aee6c38de0999473c113acdd806fc558ad49e",
+      "checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+      "numerical_profile_sha256": "841cb5e9fafd358f984d670a5cce266df9d170d905d380371b412c3ae4a75758",
+      "approved_raw_files_rehashed": 176,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "REUSED_A_NUMERICAL_ONLY_EXACT_EQUIVALENCE",
+      "execution_input_binding": {
+        "equivalence_gate_sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r2-burst-01",
+      "role": "A",
+      "repeat": 2,
+      "seed": 21,
+      "arrival": "burst",
+      "source_training_width": 4096,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "0def9a4908cf0354e3412c79e0f8484fb7f87a01846d01dc250a94b4b3a0ab49",
+      "checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+      "numerical_profile_sha256": "841cb5e9fafd358f984d670a5cce266df9d170d905d380371b412c3ae4a75758",
+      "approved_raw_files_rehashed": 176,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "REUSED_A_NUMERICAL_ONLY_EXACT_EQUIVALENCE",
+      "execution_input_binding": {
+        "equivalence_gate_sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r3-steady-01",
+      "role": "A",
+      "repeat": 3,
+      "seed": 22,
+      "arrival": "steady",
+      "source_training_width": 4096,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "fae63bf7008a898a469bc80ef39083ae9ed557a391131a38bc08a1d2a52213d5",
+      "checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+      "numerical_profile_sha256": "1620b2c8832fc719e45f5e724683a802c9a53ef46dc82539fd84c1b47de8d20f",
+      "approved_raw_files_rehashed": 176,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "REUSED_A_NUMERICAL_ONLY_EXACT_EQUIVALENCE",
+      "execution_input_binding": {
+        "equivalence_gate_sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r3-burst-01",
+      "role": "A",
+      "repeat": 3,
+      "seed": 22,
+      "arrival": "burst",
+      "source_training_width": 4096,
+      "audit_file": "independent-native-audit-v1.json",
+      "audit_sha256": "c52f6600e07502a3acf2df6e69fa34554bac1d95a131e6fa79f774f8fb4e3d80",
+      "checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+      "numerical_profile_sha256": "1620b2c8832fc719e45f5e724683a802c9a53ef46dc82539fd84c1b47de8d20f",
+      "approved_raw_files_rehashed": 176,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "REUSED_A_NUMERICAL_ONLY_EXACT_EQUIVALENCE",
+      "execution_input_binding": {
+        "equivalence_gate_sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+      }
+    },
+    {
+      "root": "e5-native-b-w1024-r1-01",
+      "role": "B",
+      "repeat": 1,
+      "seed": 20,
+      "arrival": "steady",
+      "source_training_width": 1024,
+      "audit_file": "independent-native-audit-v3.json",
+      "audit_sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1",
+      "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "numerical_profile_sha256": "14863b9fc2dd16fa8c7d6b37ef25093a44a639841d9ae40cbfa40945e9189a0d",
+      "approved_raw_files_rehashed": 52,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "NEW_W1024_TRAINING_REFERENCE",
+      "execution_input_binding": {
+        "manifest": "native-w1024-r1-inputs-v1.json",
+        "manifest_sha256": "2449d5dcd45db7d6c7bb5871046548402b4fa361120b3414dab908fd398f2409",
+        "progress": "native-w1024-r1-progress-v1.json",
+        "approval_sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+      }
+    },
+    {
+      "root": "e5-native-c-w1024-r1-01",
+      "role": "C",
+      "repeat": 1,
+      "seed": 120,
+      "arrival": "steady",
+      "source_training_width": 1024,
+      "audit_file": "independent-native-audit-v3.json",
+      "audit_sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66",
+      "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "numerical_profile_sha256": "4df3ec8b19e0dafb903a004972501aa5856892461e6f59deae0080c37e139dc5",
+      "approved_raw_files_rehashed": 45,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "NEW_W1024_TRAINING_REFERENCE",
+      "execution_input_binding": {
+        "manifest": "native-w1024-r1-inputs-v1.json",
+        "manifest_sha256": "2449d5dcd45db7d6c7bb5871046548402b4fa361120b3414dab908fd398f2409",
+        "progress": "native-w1024-r1-progress-v1.json",
+        "approval_sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+      }
+    },
+    {
+      "root": "e5-native-b-w1024-r2-01",
+      "role": "B",
+      "repeat": 2,
+      "seed": 21,
+      "arrival": "steady",
+      "source_training_width": 1024,
+      "audit_file": "independent-native-audit-v3.json",
+      "audit_sha256": "739512b6c76f9f43f0941e52dbb9c92f5dfff0f5ebe9d1bad3adf859e3aef7e4",
+      "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "numerical_profile_sha256": "24d1151761a84e79f2731b33d0601689cced987dde10bbe487dadbbf7f4f4cda",
+      "approved_raw_files_rehashed": 52,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "NEW_W1024_TRAINING_REFERENCE",
+      "execution_input_binding": {
+        "manifest": "native-w1024-remaining-inputs-v1.json",
+        "manifest_sha256": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+        "progress": "native-w1024-remaining-progress-v1.json",
+        "approval_sha256": "739512b6c76f9f43f0941e52dbb9c92f5dfff0f5ebe9d1bad3adf859e3aef7e4"
+      }
+    },
+    {
+      "root": "e5-native-c-w1024-r2-01",
+      "role": "C",
+      "repeat": 2,
+      "seed": 121,
+      "arrival": "steady",
+      "source_training_width": 1024,
+      "audit_file": "independent-native-audit-v3.json",
+      "audit_sha256": "85fb83bbf67da281126b006597ba2582d319285d15f7ecf69260b3d449e3ad11",
+      "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "numerical_profile_sha256": "3f069067def7f233517ee655fb8158a801aafafd7c26010b148c1b529c4a030b",
+      "approved_raw_files_rehashed": 45,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "NEW_W1024_TRAINING_REFERENCE",
+      "execution_input_binding": {
+        "manifest": "native-w1024-remaining-inputs-v1.json",
+        "manifest_sha256": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+        "progress": "native-w1024-remaining-progress-v1.json",
+        "approval_sha256": "85fb83bbf67da281126b006597ba2582d319285d15f7ecf69260b3d449e3ad11"
+      }
+    },
+    {
+      "root": "e5-native-b-w1024-r3-01",
+      "role": "B",
+      "repeat": 3,
+      "seed": 22,
+      "arrival": "steady",
+      "source_training_width": 1024,
+      "audit_file": "independent-native-audit-v3.json",
+      "audit_sha256": "4eb8c13e22356f58b9665c00115cf2b6ce1449b01fb9f47118202b2cdbde59d2",
+      "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "numerical_profile_sha256": "dfb21908ae92a54b0028aa22ed88a5a726b11d84a0159885b9c0b86d82f0da4b",
+      "approved_raw_files_rehashed": 52,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "NEW_W1024_TRAINING_REFERENCE",
+      "execution_input_binding": {
+        "manifest": "native-w1024-remaining-inputs-v1.json",
+        "manifest_sha256": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+        "progress": "native-w1024-remaining-progress-v1.json",
+        "approval_sha256": "4eb8c13e22356f58b9665c00115cf2b6ce1449b01fb9f47118202b2cdbde59d2"
+      }
+    },
+    {
+      "root": "e5-native-c-w1024-r3-01",
+      "role": "C",
+      "repeat": 3,
+      "seed": 122,
+      "arrival": "steady",
+      "source_training_width": 1024,
+      "audit_file": "independent-native-audit-v3.json",
+      "audit_sha256": "87ce02ef92ccaa6807659c6698eb6936fe4ced553dd0665956608818016bc7d0",
+      "checker_sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "numerical_profile_sha256": "a1d3f6263ce8138926afceadaf4e2472d8c5a720f3af704a8a51c5d701f6d21b",
+      "approved_raw_files_rehashed": 45,
+      "approved_raw_inputs_unchanged": true,
+      "reference_eligible": true,
+      "classification": "NEW_W1024_TRAINING_REFERENCE",
+      "execution_input_binding": {
+        "manifest": "native-w1024-remaining-inputs-v1.json",
+        "manifest_sha256": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+        "progress": "native-w1024-remaining-progress-v1.json",
+        "approval_sha256": "87ce02ef92ccaa6807659c6698eb6936fe4ced553dd0665956608818016bc7d0"
+      }
+    }
+  ],
+  "external_inputs_sha256": {
+    "native-A-worker-equivalence-gate-v2.json": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0",
+    "native-w1024-r1-inputs-v1.json": "2449d5dcd45db7d6c7bb5871046548402b4fa361120b3414dab908fd398f2409",
+    "native-w1024-r1-progress-v1.json": "9d813a52068d3efe849d5cc4e3279caf8c56d37a2b5f71decb2dd11c4e1d2f01",
+    "native-w1024-remaining-inputs-v1.json": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+    "native-w1024-remaining-progress-v1.json": "18bed338481079cce3a7616909bfca8ae9771847b06fe5f0e25b9ca61af2dd65",
+    "native-reference-summary-v1.json": "0ea3b47f63a7bcc62ac73d7b0d4827337481ab45494ef9a81bce832de9cd471c",
+    "native-reference-summary-w2048-v1.json": "80198b80689328c492e8c9ce384509514f90bfa184c4f738d08607f6a52effe6"
+  },
+  "execution_histories": [
+    {
+      "manifest": "native-w1024-r1-inputs-v1.json",
+      "manifest_sha256": "2449d5dcd45db7d6c7bb5871046548402b4fa361120b3414dab908fd398f2409",
+      "progress": "native-w1024-r1-progress-v1.json",
+      "progress_sha256": "9d813a52068d3efe849d5cc4e3279caf8c56d37a2b5f71decb2dd11c4e1d2f01",
+      "original_status": "PASS_BOTH_R1_REFERENCES",
+      "planned": 2
+    },
+    {
+      "manifest": "native-w1024-remaining-inputs-v1.json",
+      "manifest_sha256": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+      "progress": "native-w1024-remaining-progress-v1.json",
+      "progress_sha256": "18bed338481079cce3a7616909bfca8ae9771847b06fe5f0e25b9ca61af2dd65",
+      "original_status": "PASS_FOUR_REMAINING_REFERENCES",
+      "planned": 4
+    }
+  ],
+  "prelaunch_resource_stop_records": [],
+  "original_W4096_summary_preserved": true,
+  "original_W4096_reference_set_not_replaced": true,
+  "formal_E5_eligible": false,
+  "checker_sha256": "305975ac4247fdfeef316ef8afc61cff9e44b56a0d8053f470acb6989b945f18",
+  "limits": [
+    "A reuse authorizes numerical truth only, not prior timing or memory as current feasibility.",
+    "B/C W4096 approvals are not used as W1024 numerical references.",
+    "Complete state tensor digests are approved reference values; tensor payload bytes were not saved.",
+    "Resource stops before launch remain separate records; continuation executes only never-launched roots."
+  ]
+}

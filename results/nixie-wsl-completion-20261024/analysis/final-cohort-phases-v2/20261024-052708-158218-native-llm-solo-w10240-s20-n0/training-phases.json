@@ -1,0 +1,6 @@
+{
+  "status": "DESCRIPTIVE_ONLY",
+  "workers": [],
+  "errors": [],
+  "scope": "Per-worker initialize-to-complete; excludes earlier arrival/launch/admission wait. Initialization includes first step and hold. Tail combines evaluation, full-state hash and output. Overlapping host Stop/copy envelopes are not causal GPU stall."
+}

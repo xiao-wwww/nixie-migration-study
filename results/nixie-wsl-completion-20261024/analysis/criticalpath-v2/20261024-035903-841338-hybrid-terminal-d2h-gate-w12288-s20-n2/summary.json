@@ -1,0 +1,28 @@
+{
+  "run_id": "20261024-035903-841338-hybrid-terminal-d2h-gate-w12288-s20-n2",
+  "source_status": "PASS",
+  "analysis_status": "DESCRIPTIVE_ONLY",
+  "all_stop_cycles": 63,
+  "primary_steady_training_cycles": 17,
+  "phases": {
+    "initialization_or_first_step_or_hold": 36,
+    "steady_training": 17,
+    "post_training_evaluation_or_exit": 10
+  },
+  "outcomes": {
+    "progress_observed": 53,
+    "enabled_without_progress_right_censored": 10
+  },
+  "primary_control_union_ns": 49412209624,
+  "primary_stop_to_progress_observed_union_ns": 50090924091,
+  "copy_attempts": 2462,
+  "incomplete_copy_attempts": 0,
+  "unsubmitted_transfer_cancellations": 0,
+  "copied_bytes": 307090161664,
+  "process_exit_capacity_token_bytes": 0,
+  "explicit_lease_drain_attempts": 207,
+  "legacy_unmeasured_lease_drain_attempts": 0,
+  "completed_requests": 0,
+  "censored_requests": 0,
+  "declared_requests": null
+}

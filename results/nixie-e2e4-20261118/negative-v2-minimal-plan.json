@@ -1,0 +1,18 @@
+{
+  "status":"PREPARED_NOT_GPU_EXECUTED_BY_PREPARER",
+  "entry":"e3_negative_case_v2.py",
+  "entry_sha256":"382ba1dd8cfc038410257eac340d762987e9b485c3b8bde3696edebf4db6a9cb",
+  "argv_required":["--fault","--root","--repo","--build-manifest","--host-guard-dir"],
+  "argv_optional":["--source-manifest"],
+  "case_order":["default-off","wrong-generation","held-replay"],
+  "fixed_configuration":{"victim_mib":16,"mode":"control","seed":20,"rounds":1,"max_active":2,"shmem_mib":768,"managed_mib":4096},
+  "default_off":"Daemon opt-in flag absent; workers retain sealed certification. Valid command must be rejected as disabled before bounded protocol starts.",
+  "wrong_generation":"Change one whole-inventory generation only. Same-operation failure must report actual whole-process inventory mismatch before stopping or copying.",
+  "held_replay":"First valid control eviction holds B; replay the exact sequence-1 request. Reject stale sequence with no resume or migration, then terminate owned processes. Never release the normal worker barrier.",
+  "prestop_lifecycle":"Main controller receives rejection, lets B verify its full state/output, stops A's request loop, certifies both finish-ready live identities with all allocations retained, releases once, enables resource-only exit sampling, and requires both actual exit codes zero.",
+  "execution_status":"COMPLETED_AFTER_EXPECTED_REJECTION or EXPECTED_HELD_TERMINATION or FAIL",
+  "negative_status":"negative-validation.json status PASS/FAIL independently checks exact command cause, raw events, post-rejection state or held quarantine, and cleanup. positive_E3_completed is always false.",
+  "ownership":"Fresh owned daemon and run root per case. Unknown process checks remain strict until the certified joint release. No monkeypatch, invented inventory, core modification, or concurrent GPU execution.",
+  "preparation_checks":"AST parse and nine CPU-only audit-function fixtures passed; this is not proof of live GPU negative cases.",
+  "legacy":"e3_negative_case.py is preserved as prior preparation; use only v2 for the new joint exit protocol."
+}

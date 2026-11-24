@@ -1,0 +1,337 @@
+{
+  "schema": "e4-batch-v1",
+  "phase": "calibration",
+  "measurement_policy": "fixed_arrivals_host_sync_completion_postwindow_verification_v1",
+  "planned_runs": 27,
+  "cases": [
+    {
+      "case_id": "b16-compute-r1-control",
+      "root": "../resume-e4-calibration-01-b16-compute-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-compute-r1-global",
+      "root": "../resume-e4-calibration-01-b16-compute-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": "b16-compute-r1-control"
+    },
+    {
+      "case_id": "b16-compute-r1-local",
+      "root": "../resume-e4-calibration-01-b16-compute-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": "b16-compute-r1-control"
+    },
+    {
+      "case_id": "b16-memory-r1-control",
+      "root": "../resume-e4-calibration-01-b16-memory-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-memory-r1-global",
+      "root": "../resume-e4-calibration-01-b16-memory-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": "b16-memory-r1-control"
+    },
+    {
+      "case_id": "b16-memory-r1-local",
+      "root": "../resume-e4-calibration-01-b16-memory-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": "b16-memory-r1-control"
+    },
+    {
+      "case_id": "b16-intermittent-r1-control",
+      "root": "../resume-e4-calibration-01-b16-intermittent-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-intermittent-r1-global",
+      "root": "../resume-e4-calibration-01-b16-intermittent-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": "b16-intermittent-r1-control"
+    },
+    {
+      "case_id": "b16-intermittent-r1-local",
+      "root": "../resume-e4-calibration-01-b16-intermittent-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": "b16-intermittent-r1-control"
+    },
+    {
+      "case_id": "b256-compute-r1-control",
+      "root": "../resume-e4-calibration-01-b256-compute-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-compute-r1-global",
+      "root": "../resume-e4-calibration-01-b256-compute-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": "b256-compute-r1-control"
+    },
+    {
+      "case_id": "b256-compute-r1-local",
+      "root": "../resume-e4-calibration-01-b256-compute-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": "b256-compute-r1-control"
+    },
+    {
+      "case_id": "b256-memory-r1-control",
+      "root": "../resume-e4-calibration-01-b256-memory-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-memory-r1-global",
+      "root": "../resume-e4-calibration-01-b256-memory-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": "b256-memory-r1-control"
+    },
+    {
+      "case_id": "b256-memory-r1-local",
+      "root": "../resume-e4-calibration-01-b256-memory-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": "b256-memory-r1-control"
+    },
+    {
+      "case_id": "b256-intermittent-r1-control",
+      "root": "../resume-e4-calibration-01-b256-intermittent-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-intermittent-r1-global",
+      "root": "../resume-e4-calibration-01-b256-intermittent-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": "b256-intermittent-r1-control"
+    },
+    {
+      "case_id": "b256-intermittent-r1-local",
+      "root": "../resume-e4-calibration-01-b256-intermittent-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": "b256-intermittent-r1-control"
+    },
+    {
+      "case_id": "b1024-compute-r1-control",
+      "root": "../resume-e4-calibration-01-b1024-compute-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b1024-compute-r1-global",
+      "root": "../resume-e4-calibration-01-b1024-compute-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": "b1024-compute-r1-control"
+    },
+    {
+      "case_id": "b1024-compute-r1-local",
+      "root": "../resume-e4-calibration-01-b1024-compute-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "compute",
+      "reference_case_id": "b1024-compute-r1-control"
+    },
+    {
+      "case_id": "b1024-memory-r1-control",
+      "root": "../resume-e4-calibration-01-b1024-memory-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b1024-memory-r1-global",
+      "root": "../resume-e4-calibration-01-b1024-memory-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": "b1024-memory-r1-control"
+    },
+    {
+      "case_id": "b1024-memory-r1-local",
+      "root": "../resume-e4-calibration-01-b1024-memory-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "memory",
+      "reference_case_id": "b1024-memory-r1-control"
+    },
+    {
+      "case_id": "b1024-intermittent-r1-control",
+      "root": "../resume-e4-calibration-01-b1024-intermittent-r1-control",
+      "phase": "calibration",
+      "mode": "control",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b1024-intermittent-r1-global",
+      "root": "../resume-e4-calibration-01-b1024-intermittent-r1-global",
+      "phase": "calibration",
+      "mode": "global",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": "b1024-intermittent-r1-control"
+    },
+    {
+      "case_id": "b1024-intermittent-r1-local",
+      "root": "../resume-e4-calibration-01-b1024-intermittent-r1-local",
+      "phase": "calibration",
+      "mode": "local",
+      "size_mib": 1024,
+      "seed": 20,
+      "repeat": 1,
+      "a_kind": "intermittent",
+      "reference_case_id": "b1024-intermittent-r1-control"
+    }
+  ],
+  "frozen_files": {
+    "e4_case.py": "49cde039d2fbf04cab903711859ed9d50ed44401548cd0d5bca910e475e66e45",
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_independent_checker.py": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "build-bounded-01/build-manifest.json": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+    "core-bounded-source-review/source-manifest.json": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+    "run_e4_batch.ps1": "e8cacb5cfac5f477f1e805a417a7e4808a4d58bad7a7b249717016f10c24d175"
+  },
+  "configuration": {
+    "grid": 128,
+    "threads": 128,
+    "iterations": 128,
+    "memory_passes": 16,
+    "shmem": "1536m"
+  },
+  "prerequisites": {
+    "e3": {
+      "path": "../e3-formal-01/independent-batch-audit.json",
+      "sha256": "b32632463198eb93207b2b925fd1995ecd7f03f272d128ad8daf5d66fe117bbb"
+    },
+    "size_calibrations": {}
+  },
+  "eligible_sizes_mib": [
+    16,
+    256,
+    1024
+  ],
+  "original_formal_denominator": 135,
+  "calibration_batch": "",
+  "order_rule": "Within each paired block control is first; global/local alternate by repeat. The control comparison retains this order limitation; global/local ordering is alternated, not fully randomized.",
+  "stop_rule": "Stop on any numerical/protocol/identity/resource/cleanup failure. Retain scene-only misses, never replace formal results. A size without a valid calibration is not run; its original cells remain UNEXECUTED."
+}

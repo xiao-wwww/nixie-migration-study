@@ -1,0 +1,70 @@
+{
+  "schema": "e5-native-remaining-external-freeze-v1",
+  "created_at": "2026-11-18T13:41:53.3343061+08:00",
+  "candidate_width": 4096,
+  "not_formal": true,
+  "files": {
+    "e5_app_worker.py": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "e5_native_case.py": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0",
+    "e5_native_audit.py": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+    "run_remaining_native_v1.ps1": "ef346fcbbba6b7b17f86c68adc0662ab81fe9dd856964ced72f1aeddcf716d72",
+    "watch_memory_bounded.ps1": "8924be9a27e039ff920a43fcca49be333dcba48d36cfe3114e2110481917d0ff"
+  },
+  "cases": [
+    {
+      "role": "A",
+      "repeat": 1,
+      "arrival": "burst",
+      "root": "e5-native-a-w4096-r1-burst-01"
+    },
+    {
+      "role": "B",
+      "repeat": 2,
+      "arrival": "steady",
+      "root": "e5-native-b-w4096-r2-01"
+    },
+    {
+      "role": "C",
+      "repeat": 2,
+      "arrival": "steady",
+      "root": "e5-native-c-w4096-r2-01"
+    },
+    {
+      "role": "B",
+      "repeat": 3,
+      "arrival": "steady",
+      "root": "e5-native-b-w4096-r3-01"
+    },
+    {
+      "role": "C",
+      "repeat": 3,
+      "arrival": "steady",
+      "root": "e5-native-c-w4096-r3-01"
+    },
+    {
+      "role": "A",
+      "repeat": 2,
+      "arrival": "steady",
+      "root": "e5-native-a-w4096-r2-steady-01"
+    },
+    {
+      "role": "A",
+      "repeat": 2,
+      "arrival": "burst",
+      "root": "e5-native-a-w4096-r2-burst-01"
+    },
+    {
+      "role": "A",
+      "repeat": 3,
+      "arrival": "steady",
+      "root": "e5-native-a-w4096-r3-steady-01"
+    },
+    {
+      "role": "A",
+      "repeat": 3,
+      "arrival": "burst",
+      "root": "e5-native-a-w4096-r3-burst-01"
+    }
+  ],
+  "notes": "Nine fixed references extend first three. No post hoc retry/replacement; stop on execution or audit failure."
+}

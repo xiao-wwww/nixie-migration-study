@@ -1,0 +1,67 @@
+{
+  "schema": "e5-cohort-v5-cpu-readiness-v1",
+  "status": "PASS_CPU_READY_PENDING_FINAL_PEER_SIGNOFF",
+  "utc": "2026-11-18T09:16:11.473414+00:00",
+  "script_sha256": {
+    "e5_cohort_case_v5.py": "137b2db5c83aff96f3c083a3a36530cd6b596f07b75cd37f59ebe8d0c5d0e2a3",
+    "e5_formal_admission_v1.py": "76dd698b2d9362919789ffd96d056f4b6372415b3d063b4f296d330223e3140d",
+    "e5_restore_schedule_v1.py": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee",
+    "e5_app_worker_v3.py": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "e5_role_audit_v3.py": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594",
+    "e5_native_audit_v3.py": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb"
+  },
+  "tests": {
+    "status": "PASS",
+    "count": 39,
+    "controller_admission_integration": 17,
+    "source_restore_helper": 22,
+    "test_sha256": "5affc08cd006fdef1323c5056ed6559dba0c2871dd2f06a5a63de2b0750cff7f"
+  },
+  "all_v4c_top_level_helpers_unchanged": [
+    "load",
+    "file_identity",
+    "direct_sha256",
+    "sha",
+    "canonical_sha",
+    "save",
+    "process_identity",
+    "native_approval_path",
+    "validate_native_identity",
+    "proc_memory_diagnostics",
+    "complete_trace_prefix",
+    "covered_compute_prefix",
+    "required_symbol_bindings",
+    "validate_startup_order"
+  ],
+  "unchanged_nested_runtime_helpers": [
+    "startup_event",
+    "marker",
+    "discover",
+    "safe_start",
+    "live_children",
+    "wait_for",
+    "background",
+    "detailed_inventory",
+    "check_cpu",
+    "check_gpu_identity",
+    "compute_proof",
+    "finish_ready",
+    "release",
+    "numerical"
+  ],
+  "prior_frozen_files_unchanged": {
+    "e5_cohort_case_v4c.py": "6e21a2f3b805a36fe4366690bafa36fbc535a56eb6c0c7eb24989afc2b2f393a",
+    "e5_app_worker_v3.py": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "e5_calibration_analysis_v3.py": "31ccecb5a2bdd47d47224f4549465be1a593e3e25b7795d8f4c0ec8fdf4ec970"
+  },
+  "gpu_executed": false,
+  "formal_launch_authorized": false,
+  "entry_scope": {
+    "cpu_preload": "No future formal gate required; all existing preloading/resource/ownership gates remain",
+    "calibration": "Explicit existing calibration semantics or new fixed-arrival restore policy",
+    "pilot": "Exact frozen candidate profile and new restore/scene policy required",
+    "formal": "Original18 manifest plus one externally frozen exact6-pilot raw validation gate, same code/profile bytes and unique immutable claim required"
+  },
+  "actual_restore_spawn_barrier": "launch_lock covers final stop/failure/freshness check plus actual Popen creation; cleanup sets stop and crosses the same lock before worker signals; communication is outside lock",
+  "sample_authority": "Main-thread-only queries; complete immutable PASS samples and publication timestamps under lock; selected-marker dispatcher validates latest captured row and actual launch deadline without querying resources"
+}

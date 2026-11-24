@@ -1,0 +1,74 @@
+{
+  "required_cases": [
+    [
+      20,
+      2,
+      false
+    ],
+    [
+      21,
+      2,
+      false
+    ],
+    [
+      22,
+      2,
+      false
+    ],
+    [
+      20,
+      1,
+      false
+    ],
+    [
+      20,
+      2,
+      true
+    ]
+  ],
+  "maximum_cases": [
+    [
+      20,
+      2,
+      false
+    ],
+    [
+      21,
+      2,
+      false
+    ],
+    [
+      22,
+      2,
+      false
+    ],
+    [
+      20,
+      1,
+      false
+    ],
+    [
+      20,
+      2,
+      true
+    ],
+    [
+      21,
+      2,
+      false
+    ],
+    [
+      22,
+      2,
+      false
+    ],
+    [
+      20,
+      2,
+      false
+    ]
+  ],
+  "extension_rule": "Only extend beyond five if no OS-confirmed driver-shutdown cancellation has been exercised",
+  "legacy_complete_exceptions_disabled": true,
+  "checks": "Full numeric equivalence, call+terminal-cancellation semantics, independent protocol and storage ranges"
+}

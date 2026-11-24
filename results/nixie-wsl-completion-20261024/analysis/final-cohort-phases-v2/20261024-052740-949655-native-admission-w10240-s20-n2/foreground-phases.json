@@ -1,0 +1,4903 @@
+{
+  "status": "DESCRIPTIVE_ONLY",
+  "errors": [],
+  "requests": [
+    {
+      "request_id": 0,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 31.42279,
+        "tpot_ms": 8.693927,
+        "queue_ms": 8.548377,
+        "e2e_ms": 162.033652
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294782993441466,
+          "end_ns": 294783001989843,
+          "duration_ns": 8548377,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294783001989843,
+          "end_ns": 294783024864256,
+          "duration_ns": 22874413,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294783024864256,
+          "end_ns": 294783047384934,
+          "duration_ns": 22520678,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294783047384934,
+          "end_ns": 294783053995822,
+          "duration_ns": 6610888,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294783053995822,
+          "end_ns": 294783061458178,
+          "duration_ns": 7462356,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294783061458178,
+          "end_ns": 294783068612859,
+          "duration_ns": 7154681,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294783068612859,
+          "end_ns": 294783075308517,
+          "duration_ns": 6695658,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294783075308517,
+          "end_ns": 294783082652193,
+          "duration_ns": 7343676,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294783082652193,
+          "end_ns": 294783089649875,
+          "duration_ns": 6997682,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294783089649875,
+          "end_ns": 294783106121473,
+          "duration_ns": 16471598,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294783106121473,
+          "end_ns": 294783113162373,
+          "duration_ns": 7040900,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294783113162373,
+          "end_ns": 294783119918638,
+          "duration_ns": 6756265,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294783119918638,
+          "end_ns": 294783127489486,
+          "duration_ns": 7570848,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294783127489486,
+          "end_ns": 294783134357850,
+          "duration_ns": 6868364,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294783134357850,
+          "end_ns": 294783141626763,
+          "duration_ns": 7268913,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294783141626763,
+          "end_ns": 294783148598290,
+          "duration_ns": 6971527,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294783148598290,
+          "end_ns": 294783155273161,
+          "duration_ns": 6674871,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294783155273161,
+          "end_ns": 294783155475118,
+          "duration_ns": 201957,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294782993441466,
+        "end_ns": 294783024864256,
+        "duration_ns": 31422790,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 5
+    },
+    {
+      "request_id": 1,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 179.443651,
+        "tpot_ms": 7.2793594,
+        "queue_ms": 162.110649,
+        "e2e_ms": 288.865452
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294782993441466,
+          "end_ns": 294783155552115,
+          "duration_ns": 162110649,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294783155552115,
+          "end_ns": 294783172885117,
+          "duration_ns": 17333002,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294783172885117,
+          "end_ns": 294783178979732,
+          "duration_ns": 6094615,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294783178979732,
+          "end_ns": 294783184926435,
+          "duration_ns": 5946703,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294783184926435,
+          "end_ns": 294783190888976,
+          "duration_ns": 5962541,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294783190888976,
+          "end_ns": 294783196738227,
+          "duration_ns": 5849251,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294783196738227,
+          "end_ns": 294783203213856,
+          "duration_ns": 6475629,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294783203213856,
+          "end_ns": 294783209191824,
+          "duration_ns": 5977968,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294783209191824,
+          "end_ns": 294783215237653,
+          "duration_ns": 6045829,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294783215237653,
+          "end_ns": 294783239525943,
+          "duration_ns": 24288290,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294783239525943,
+          "end_ns": 294783245511575,
+          "duration_ns": 5985632,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294783245511575,
+          "end_ns": 294783251742722,
+          "duration_ns": 6231147,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294783251742722,
+          "end_ns": 294783257786707,
+          "duration_ns": 6043985,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294783257786707,
+          "end_ns": 294783263741915,
+          "duration_ns": 5955208,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294783263741915,
+          "end_ns": 294783269879516,
+          "duration_ns": 6137601,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294783269879516,
+          "end_ns": 294783275649437,
+          "duration_ns": 5769921,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294783275649437,
+          "end_ns": 294783282075508,
+          "duration_ns": 6426071,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294783282075508,
+          "end_ns": 294783282306918,
+          "duration_ns": 231410,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294782993441466,
+        "end_ns": 294783172885117,
+        "duration_ns": 179443651,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 6
+    },
+    {
+      "request_id": 2,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 295.452598,
+        "tpot_ms": 8.0733692,
+        "queue_ms": 288.956773,
+        "e2e_ms": 416.77006
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294782993441466,
+          "end_ns": 294783282398239,
+          "duration_ns": 288956773,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294783282398239,
+          "end_ns": 294783288894064,
+          "duration_ns": 6495825,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294783288894064,
+          "end_ns": 294783309228728,
+          "duration_ns": 20334664,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294783309228728,
+          "end_ns": 294783315564891,
+          "duration_ns": 6336163,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294783315564891,
+          "end_ns": 294783321557505,
+          "duration_ns": 5992614,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294783321557505,
+          "end_ns": 294783328037602,
+          "duration_ns": 6480097,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294783328037602,
+          "end_ns": 294783334202010,
+          "duration_ns": 6164408,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294783334202010,
+          "end_ns": 294783340492412,
+          "duration_ns": 6290402,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294783340492412,
+          "end_ns": 294783346890223,
+          "duration_ns": 6397811,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294783346890223,
+          "end_ns": 294783352666826,
+          "duration_ns": 5776603,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294783352666826,
+          "end_ns": 294783371665245,
+          "duration_ns": 18998419,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294783371665245,
+          "end_ns": 294783378554616,
+          "duration_ns": 6889371,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294783378554616,
+          "end_ns": 294783384917776,
+          "duration_ns": 6363160,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294783384917776,
+          "end_ns": 294783391229325,
+          "duration_ns": 6311549,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294783391229325,
+          "end_ns": 294783397451636,
+          "duration_ns": 6222311,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294783397451636,
+          "end_ns": 294783403864604,
+          "duration_ns": 6412968,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294783403864604,
+          "end_ns": 294783409994602,
+          "duration_ns": 6129998,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294783409994602,
+          "end_ns": 294783410211526,
+          "duration_ns": 216924,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294782993441466,
+        "end_ns": 294783288894064,
+        "duration_ns": 295452598,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 7
+    },
+    {
+      "request_id": 3,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 422.898645,
+        "tpot_ms": 7.711648333333334,
+        "queue_ms": 416.84934,
+        "e2e_ms": 538.809018
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294782993441466,
+          "end_ns": 294783410290806,
+          "duration_ns": 416849340,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294783410290806,
+          "end_ns": 294783416340111,
+          "duration_ns": 6049305,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294783416340111,
+          "end_ns": 294783435684402,
+          "duration_ns": 19344291,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294783435684402,
+          "end_ns": 294783442018511,
+          "duration_ns": 6334109,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294783442018511,
+          "end_ns": 294783447998613,
+          "duration_ns": 5980102,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294783447998613,
+          "end_ns": 294783454246509,
+          "duration_ns": 6247896,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294783454246509,
+          "end_ns": 294783460033400,
+          "duration_ns": 5786891,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294783460033400,
+          "end_ns": 294783466211502,
+          "duration_ns": 6178102,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294783466211502,
+          "end_ns": 294783472302711,
+          "duration_ns": 6091209,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294783472302711,
+          "end_ns": 294783478273727,
+          "duration_ns": 5971016,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294783478273727,
+          "end_ns": 294783495498368,
+          "duration_ns": 17224641,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294783495498368,
+          "end_ns": 294783501671512,
+          "duration_ns": 6173144,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294783501671512,
+          "end_ns": 294783508075454,
+          "duration_ns": 6403942,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294783508075454,
+          "end_ns": 294783514053803,
+          "duration_ns": 5978349,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294783514053803,
+          "end_ns": 294783520126459,
+          "duration_ns": 6072656,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294783520126459,
+          "end_ns": 294783526161850,
+          "duration_ns": 6035391,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294783526161850,
+          "end_ns": 294783532014836,
+          "duration_ns": 5852986,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294783532014836,
+          "end_ns": 294783532250484,
+          "duration_ns": 235648,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294782993441466,
+        "end_ns": 294783416340111,
+        "duration_ns": 422898645,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 8
+    },
+    {
+      "request_id": 4,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 15.655677,
+        "tpot_ms": 35.69393126666667,
+        "queue_ms": 0.453562,
+        "e2e_ms": 551.410921
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294786993441466,
+          "end_ns": 294786993895028,
+          "duration_ns": 453562,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294786993895028,
+          "end_ns": 294787009097143,
+          "duration_ns": 15202115,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294787009097143,
+          "end_ns": 294787100707086,
+          "duration_ns": 91609943,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294787100707086,
+          "end_ns": 294787148179940,
+          "duration_ns": 47472854,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294787148179940,
+          "end_ns": 294787195778207,
+          "duration_ns": 47598267,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294787195778207,
+          "end_ns": 294787243765455,
+          "duration_ns": 47987248,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294787243765455,
+          "end_ns": 294787278958124,
+          "duration_ns": 35192669,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294787278958124,
+          "end_ns": 294787297186166,
+          "duration_ns": 18228042,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294787297186166,
+          "end_ns": 294787329521248,
+          "duration_ns": 32335082,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294787329521248,
+          "end_ns": 294787349424115,
+          "duration_ns": 19902867,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294787349424115,
+          "end_ns": 294787382107686,
+          "duration_ns": 32683571,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294787382107686,
+          "end_ns": 294787401027817,
+          "duration_ns": 18920131,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294787401027817,
+          "end_ns": 294787431527810,
+          "duration_ns": 30499993,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294787431527810,
+          "end_ns": 294787452549274,
+          "duration_ns": 21021464,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294787452549274,
+          "end_ns": 294787483288391,
+          "duration_ns": 30739117,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294787483288391,
+          "end_ns": 294787509321888,
+          "duration_ns": 26033497,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294787509321888,
+          "end_ns": 294787544506112,
+          "duration_ns": 35184224,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294787544506112,
+          "end_ns": 294787544852387,
+          "duration_ns": 346275,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294786993441466,
+        "end_ns": 294787009097143,
+        "duration_ns": 15655677,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 9
+    },
+    {
+      "request_id": 5,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 593.064114,
+        "tpot_ms": 32.221783333333335,
+        "queue_ms": 551.502454,
+        "e2e_ms": 1076.666194
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294786993441466,
+          "end_ns": 294787544943920,
+          "duration_ns": 551502454,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294787544943920,
+          "end_ns": 294787586505580,
+          "duration_ns": 41561660,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294787586505580,
+          "end_ns": 294787611045217,
+          "duration_ns": 24539637,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294787611045217,
+          "end_ns": 294787643427082,
+          "duration_ns": 32381865,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294787643427082,
+          "end_ns": 294787680136328,
+          "duration_ns": 36709246,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294787680136328,
+          "end_ns": 294787689329983,
+          "duration_ns": 9193655,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294787689329983,
+          "end_ns": 294787712864466,
+          "duration_ns": 23534483,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294787712864466,
+          "end_ns": 294787739565405,
+          "duration_ns": 26700939,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294787739565405,
+          "end_ns": 294787774321064,
+          "duration_ns": 34755659,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294787774321064,
+          "end_ns": 294787784764298,
+          "duration_ns": 10443234,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294787784764298,
+          "end_ns": 294787819209306,
+          "duration_ns": 34445008,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294787819209306,
+          "end_ns": 294787854888937,
+          "duration_ns": 35679631,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294787854888937,
+          "end_ns": 294787872377669,
+          "duration_ns": 17488732,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294787872377669,
+          "end_ns": 294787921377105,
+          "duration_ns": 48999436,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294787921377105,
+          "end_ns": 294788016334207,
+          "duration_ns": 94957102,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294788016334207,
+          "end_ns": 294788049477366,
+          "duration_ns": 33143159,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294788049477366,
+          "end_ns": 294788069832330,
+          "duration_ns": 20354964,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294788069832330,
+          "end_ns": 294788070107660,
+          "duration_ns": 275330,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294786993441466,
+        "end_ns": 294787586505580,
+        "duration_ns": 593064114,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 10
+    },
+    {
+      "request_id": 6,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 1111.459069,
+        "tpot_ms": 38.0191752,
+        "queue_ms": 1076.744914,
+        "e2e_ms": 1682.046048
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294786993441466,
+          "end_ns": 294788070186380,
+          "duration_ns": 1076744914,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294788070186380,
+          "end_ns": 294788104900535,
+          "duration_ns": 34714155,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294788104900535,
+          "end_ns": 294788121903314,
+          "duration_ns": 17002779,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294788121903314,
+          "end_ns": 294788169503334,
+          "duration_ns": 47600020,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294788169503334,
+          "end_ns": 294788241926506,
+          "duration_ns": 72423172,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294788241926506,
+          "end_ns": 294788269050726,
+          "duration_ns": 27124220,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294788269050726,
+          "end_ns": 294788308245183,
+          "duration_ns": 39194457,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294788308245183,
+          "end_ns": 294788320948071,
+          "duration_ns": 12702888,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294788320948071,
+          "end_ns": 294788357244428,
+          "duration_ns": 36296357,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294788357244428,
+          "end_ns": 294788372978022,
+          "duration_ns": 15733594,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294788372978022,
+          "end_ns": 294788419482024,
+          "duration_ns": 46504002,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294788419482024,
+          "end_ns": 294788529016231,
+          "duration_ns": 109534207,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294788529016231,
+          "end_ns": 294788557093485,
+          "duration_ns": 28077254,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294788557093485,
+          "end_ns": 294788589762797,
+          "duration_ns": 32669312,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294788589762797,
+          "end_ns": 294788615026563,
+          "duration_ns": 25263766,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294788615026563,
+          "end_ns": 294788644885442,
+          "duration_ns": 29858879,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294788644885442,
+          "end_ns": 294788675188163,
+          "duration_ns": 30302721,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294788675188163,
+          "end_ns": 294788675487514,
+          "duration_ns": 299351,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294786993441466,
+        "end_ns": 294788104900535,
+        "duration_ns": 1111459069,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 11
+    },
+    {
+      "request_id": 7,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 1697.261986,
+        "tpot_ms": 13.6812178,
+        "queue_ms": 1682.138793,
+        "e2e_ms": 1902.702938
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294786993441466,
+          "end_ns": 294788675580259,
+          "duration_ns": 1682138793,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294788675580259,
+          "end_ns": 294788690703452,
+          "duration_ns": 15123193,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294788690703452,
+          "end_ns": 294788721710317,
+          "duration_ns": 31006865,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294788721710317,
+          "end_ns": 294788757185111,
+          "duration_ns": 35474794,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294788757185111,
+          "end_ns": 294788780458234,
+          "duration_ns": 23273123,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294788780458234,
+          "end_ns": 294788803305492,
+          "duration_ns": 22847258,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294788803305492,
+          "end_ns": 294788822225199,
+          "duration_ns": 18919707,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294788822225199,
+          "end_ns": 294788828836998,
+          "duration_ns": 6611799,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294788828836998,
+          "end_ns": 294788834915008,
+          "duration_ns": 6078010,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294788834915008,
+          "end_ns": 294788841186481,
+          "duration_ns": 6271473,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294788841186481,
+          "end_ns": 294788846987639,
+          "duration_ns": 5801158,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294788846987639,
+          "end_ns": 294788853611218,
+          "duration_ns": 6623579,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294788853611218,
+          "end_ns": 294788859842110,
+          "duration_ns": 6230892,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294788859842110,
+          "end_ns": 294788865938272,
+          "duration_ns": 6096162,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294788865938272,
+          "end_ns": 294788872120457,
+          "duration_ns": 6182185,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294788872120457,
+          "end_ns": 294788889418062,
+          "duration_ns": 17297605,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294788889418062,
+          "end_ns": 294788895921719,
+          "duration_ns": 6503657,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294788895921719,
+          "end_ns": 294788896144404,
+          "duration_ns": 222685,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294786993441466,
+        "end_ns": 294788690703452,
+        "duration_ns": 1697261986,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 12
+    },
+    {
+      "request_id": 8,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 9.300247,
+        "tpot_ms": 9.666318333333333,
+        "queue_ms": 1.340169,
+        "e2e_ms": 154.540108
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294790993441466,
+          "end_ns": 294790994781635,
+          "duration_ns": 1340169,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294790994781635,
+          "end_ns": 294791002741713,
+          "duration_ns": 7960078,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294791002741713,
+          "end_ns": 294791011488418,
+          "duration_ns": 8746705,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294791011488418,
+          "end_ns": 294791019267253,
+          "duration_ns": 7778835,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294791019267253,
+          "end_ns": 294791026287329,
+          "duration_ns": 7020076,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294791026287329,
+          "end_ns": 294791034089286,
+          "duration_ns": 7801957,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294791034089286,
+          "end_ns": 294791052631470,
+          "duration_ns": 18542184,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294791052631470,
+          "end_ns": 294791061284319,
+          "duration_ns": 8652849,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294791061284319,
+          "end_ns": 294791069212530,
+          "duration_ns": 7928211,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294791069212530,
+          "end_ns": 294791076937068,
+          "duration_ns": 7724538,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294791076937068,
+          "end_ns": 294791084299053,
+          "duration_ns": 7361985,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294791084299053,
+          "end_ns": 294791090037842,
+          "duration_ns": 5738789,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294791090037842,
+          "end_ns": 294791096128778,
+          "duration_ns": 6090936,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294791096128778,
+          "end_ns": 294791102096193,
+          "duration_ns": 5967415,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294791102096193,
+          "end_ns": 294791108014221,
+          "duration_ns": 5918028,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294791108014221,
+          "end_ns": 294791123559109,
+          "duration_ns": 15544888,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294791123559109,
+          "end_ns": 294791147736488,
+          "duration_ns": 24177379,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294791147736488,
+          "end_ns": 294791147981574,
+          "duration_ns": 245086,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294790993441466,
+        "end_ns": 294791002741713,
+        "duration_ns": 9300247,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 13
+    },
+    {
+      "request_id": 9,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 162.658226,
+        "tpot_ms": 9.691528533333333,
+        "queue_ms": 154.638413,
+        "e2e_ms": 308.26518
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294790993441466,
+          "end_ns": 294791148079879,
+          "duration_ns": 154638413,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294791148079879,
+          "end_ns": 294791156099692,
+          "duration_ns": 8019813,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294791156099692,
+          "end_ns": 294791164536396,
+          "duration_ns": 8436704,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294791164536396,
+          "end_ns": 294791172814509,
+          "duration_ns": 8278113,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294791172814509,
+          "end_ns": 294791189211881,
+          "duration_ns": 16397372,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294791189211881,
+          "end_ns": 294791197700909,
+          "duration_ns": 8489028,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294791197700909,
+          "end_ns": 294791205568512,
+          "duration_ns": 7867603,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294791205568512,
+          "end_ns": 294791214151927,
+          "duration_ns": 8583415,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294791214151927,
+          "end_ns": 294791221425374,
+          "duration_ns": 7273447,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294791221425374,
+          "end_ns": 294791229368932,
+          "duration_ns": 7943558,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294791229368932,
+          "end_ns": 294791236968519,
+          "duration_ns": 7599587,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294791236968519,
+          "end_ns": 294791263467284,
+          "duration_ns": 26498765,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294791263467284,
+          "end_ns": 294791271943068,
+          "duration_ns": 8475784,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294791271943068,
+          "end_ns": 294791279571315,
+          "duration_ns": 7628247,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294791279571315,
+          "end_ns": 294791286901463,
+          "duration_ns": 7330148,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294791286901463,
+          "end_ns": 294791294498355,
+          "duration_ns": 7596892,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294791294498355,
+          "end_ns": 294791301472620,
+          "duration_ns": 6974265,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294791301472620,
+          "end_ns": 294791301706646,
+          "duration_ns": 234026,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294790993441466,
+        "end_ns": 294791156099692,
+        "duration_ns": 162658226,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 14
+    },
+    {
+      "request_id": 10,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 316.087392,
+        "tpot_ms": 9.317247333333333,
+        "queue_ms": 308.340524,
+        "e2e_ms": 456.062607
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294790993441466,
+          "end_ns": 294791301781990,
+          "duration_ns": 308340524,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294791301781990,
+          "end_ns": 294791309528858,
+          "duration_ns": 7746868,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294791309528858,
+          "end_ns": 294791316938868,
+          "duration_ns": 7410010,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294791316938868,
+          "end_ns": 294791333870760,
+          "duration_ns": 16931892,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294791333870760,
+          "end_ns": 294791341698663,
+          "duration_ns": 7827903,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294791341698663,
+          "end_ns": 294791349588896,
+          "duration_ns": 7890233,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294791349588896,
+          "end_ns": 294791357306703,
+          "duration_ns": 7717807,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294791357306703,
+          "end_ns": 294791366031529,
+          "duration_ns": 8724826,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294791366031529,
+          "end_ns": 294791373932311,
+          "duration_ns": 7900782,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294791373932311,
+          "end_ns": 294791391460664,
+          "duration_ns": 17528353,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294791391460664,
+          "end_ns": 294791398723702,
+          "duration_ns": 7263038,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294791398723702,
+          "end_ns": 294791409120046,
+          "duration_ns": 10396344,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294791409120046,
+          "end_ns": 294791417189761,
+          "duration_ns": 8069715,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294791417189761,
+          "end_ns": 294791425463546,
+          "duration_ns": 8273785,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294791425463546,
+          "end_ns": 294791433572989,
+          "duration_ns": 8109443,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294791433572989,
+          "end_ns": 294791441210764,
+          "duration_ns": 7637775,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294791441210764,
+          "end_ns": 294791449287568,
+          "duration_ns": 8076804,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294791449287568,
+          "end_ns": 294791449504073,
+          "duration_ns": 216505,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294790993441466,
+        "end_ns": 294791309528858,
+        "duration_ns": 316087392,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 15
+    },
+    {
+      "request_id": 11,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 464.138801,
+        "tpot_ms": 9.429849533333334,
+        "queue_ms": 456.145805,
+        "e2e_ms": 605.819177
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294790993441466,
+          "end_ns": 294791449587271,
+          "duration_ns": 456145805,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294791449587271,
+          "end_ns": 294791457580267,
+          "duration_ns": 7992996,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294791457580267,
+          "end_ns": 294791473371492,
+          "duration_ns": 15791225,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294791473371492,
+          "end_ns": 294791481217517,
+          "duration_ns": 7846025,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294791481217517,
+          "end_ns": 294791489404016,
+          "duration_ns": 8186499,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294791489404016,
+          "end_ns": 294791497416307,
+          "duration_ns": 8012291,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294791497416307,
+          "end_ns": 294791505198718,
+          "duration_ns": 7782411,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294791505198718,
+          "end_ns": 294791513260416,
+          "duration_ns": 8061698,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294791513260416,
+          "end_ns": 294791527869751,
+          "duration_ns": 14609335,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294791527869751,
+          "end_ns": 294791535376933,
+          "duration_ns": 7507182,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294791535376933,
+          "end_ns": 294791543575114,
+          "duration_ns": 8198181,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294791543575114,
+          "end_ns": 294791550658684,
+          "duration_ns": 7083570,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294791550658684,
+          "end_ns": 294791557902308,
+          "duration_ns": 7243624,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294791557902308,
+          "end_ns": 294791564965721,
+          "duration_ns": 7063413,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294791564965721,
+          "end_ns": 294791584036646,
+          "duration_ns": 19070925,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294791584036646,
+          "end_ns": 294791591778545,
+          "duration_ns": 7741899,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294791591778545,
+          "end_ns": 294791599028010,
+          "duration_ns": 7249465,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294791599028010,
+          "end_ns": 294791599260643,
+          "duration_ns": 232633,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294790993441466,
+        "end_ns": 294791457580267,
+        "duration_ns": 464138801,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 16
+    },
+    {
+      "request_id": 12,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 34.891711,
+        "tpot_ms": 35.76261733333333,
+        "queue_ms": 0.639522,
+        "e2e_ms": 571.777018
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294794993441466,
+          "end_ns": 294794994080988,
+          "duration_ns": 639522,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294794994080988,
+          "end_ns": 294795028333177,
+          "duration_ns": 34252189,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294795028333177,
+          "end_ns": 294795052340217,
+          "duration_ns": 24007040,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294795052340217,
+          "end_ns": 294795101100990,
+          "duration_ns": 48760773,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294795101100990,
+          "end_ns": 294795136822136,
+          "duration_ns": 35721146,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294795136822136,
+          "end_ns": 294795156114353,
+          "duration_ns": 19292217,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294795156114353,
+          "end_ns": 294795247512890,
+          "duration_ns": 91398537,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294795247512890,
+          "end_ns": 294795283267330,
+          "duration_ns": 35754440,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294795283267330,
+          "end_ns": 294795301436297,
+          "duration_ns": 18168967,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294795301436297,
+          "end_ns": 294795351583653,
+          "duration_ns": 50147356,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294795351583653,
+          "end_ns": 294795405934923,
+          "duration_ns": 54351270,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294795405934923,
+          "end_ns": 294795439898129,
+          "duration_ns": 33963206,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294795439898129,
+          "end_ns": 294795460974977,
+          "duration_ns": 21076848,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294795460974977,
+          "end_ns": 294795494530608,
+          "duration_ns": 33555631,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294795494530608,
+          "end_ns": 294795512863964,
+          "duration_ns": 18333356,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294795512863964,
+          "end_ns": 294795548331925,
+          "duration_ns": 35467961,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294795548331925,
+          "end_ns": 294795564772437,
+          "duration_ns": 16440512,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294795564772437,
+          "end_ns": 294795565218484,
+          "duration_ns": 446047,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294794993441466,
+        "end_ns": 294795028333177,
+        "duration_ns": 34891711,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 17
+    },
+    {
+      "request_id": 13,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 607.505499,
+        "tpot_ms": 30.500956333333335,
+        "queue_ms": 571.982985,
+        "e2e_ms": 1065.663923
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294794993441466,
+          "end_ns": 294795565424451,
+          "duration_ns": 571982985,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294795565424451,
+          "end_ns": 294795600946965,
+          "duration_ns": 35522514,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294795600946965,
+          "end_ns": 294795619929420,
+          "duration_ns": 18982455,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294795619929420,
+          "end_ns": 294795655806881,
+          "duration_ns": 35877461,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294795655806881,
+          "end_ns": 294795676548601,
+          "duration_ns": 20741720,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294795676548601,
+          "end_ns": 294795712373680,
+          "duration_ns": 35825079,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294795712373680,
+          "end_ns": 294795750844007,
+          "duration_ns": 38470327,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294795750844007,
+          "end_ns": 294795852053898,
+          "duration_ns": 101209891,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294795852053898,
+          "end_ns": 294795875699885,
+          "duration_ns": 23645987,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294795875699885,
+          "end_ns": 294795897331629,
+          "duration_ns": 21631744,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294795897331629,
+          "end_ns": 294795928058715,
+          "duration_ns": 30727086,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294795928058715,
+          "end_ns": 294795951269134,
+          "duration_ns": 23210419,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294795951269134,
+          "end_ns": 294795975637978,
+          "duration_ns": 24368844,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294795975637978,
+          "end_ns": 294795997141732,
+          "duration_ns": 21503754,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294795997141732,
+          "end_ns": 294796024592885,
+          "duration_ns": 27451153,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294796024592885,
+          "end_ns": 294796035873099,
+          "duration_ns": 11280214,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294796035873099,
+          "end_ns": 294796058461310,
+          "duration_ns": 22588211,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294796058461310,
+          "end_ns": 294796059105389,
+          "duration_ns": 644079,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294794993441466,
+        "end_ns": 294795600946965,
+        "duration_ns": 607505499,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 18
+    },
+    {
+      "request_id": 14,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 1075.511807,
+        "tpot_ms": 10.285152066666667,
+        "queue_ms": 1066.021214,
+        "e2e_ms": 1230.09897
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294794993441466,
+          "end_ns": 294796059462680,
+          "duration_ns": 1066021214,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294796059462680,
+          "end_ns": 294796068953273,
+          "duration_ns": 9490593,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294796068953273,
+          "end_ns": 294796077358898,
+          "duration_ns": 8405625,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294796077358898,
+          "end_ns": 294796085939012,
+          "duration_ns": 8580114,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294796085939012,
+          "end_ns": 294796093667496,
+          "duration_ns": 7728484,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294796093667496,
+          "end_ns": 294796102872432,
+          "duration_ns": 9204936,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294796102872432,
+          "end_ns": 294796110883758,
+          "duration_ns": 8011326,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294796110883758,
+          "end_ns": 294796119742735,
+          "duration_ns": 8858977,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294796119742735,
+          "end_ns": 294796139232196,
+          "duration_ns": 19489461,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294796139232196,
+          "end_ns": 294796147727760,
+          "duration_ns": 8495564,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294796147727760,
+          "end_ns": 294796156590384,
+          "duration_ns": 8862624,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294796156590384,
+          "end_ns": 294796165424074,
+          "duration_ns": 8833690,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294796165424074,
+          "end_ns": 294796173869414,
+          "duration_ns": 8445340,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294796173869414,
+          "end_ns": 294796182279107,
+          "duration_ns": 8409693,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294796182279107,
+          "end_ns": 294796189797637,
+          "duration_ns": 7518530,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294796189797637,
+          "end_ns": 294796214446888,
+          "duration_ns": 24649251,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294796214446888,
+          "end_ns": 294796223230554,
+          "duration_ns": 8783666,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294796223230554,
+          "end_ns": 294796223540436,
+          "duration_ns": 309882,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294794993441466,
+        "end_ns": 294796068953273,
+        "duration_ns": 1075511807,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 19
+    },
+    {
+      "request_id": 15,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 1239.540771,
+        "tpot_ms": 11.171698333333334,
+        "queue_ms": 1230.282404,
+        "e2e_ms": 1407.357359
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294794993441466,
+          "end_ns": 294796223723870,
+          "duration_ns": 1230282404,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294796223723870,
+          "end_ns": 294796232982237,
+          "duration_ns": 9258367,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294796232982237,
+          "end_ns": 294796242251274,
+          "duration_ns": 9269037,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294796242251274,
+          "end_ns": 294796253373241,
+          "duration_ns": 11121967,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294796253373241,
+          "end_ns": 294796261969846,
+          "duration_ns": 8596605,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294796261969846,
+          "end_ns": 294796269988435,
+          "duration_ns": 8018589,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294796269988435,
+          "end_ns": 294796296296631,
+          "duration_ns": 26308196,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294796296296631,
+          "end_ns": 294796305618828,
+          "duration_ns": 9322197,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294796305618828,
+          "end_ns": 294796313674156,
+          "duration_ns": 8055328,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294796313674156,
+          "end_ns": 294796322510310,
+          "duration_ns": 8836154,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294796322510310,
+          "end_ns": 294796331071808,
+          "duration_ns": 8561498,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294796331071808,
+          "end_ns": 294796340033909,
+          "duration_ns": 8962101,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294796340033909,
+          "end_ns": 294796348238858,
+          "duration_ns": 8204949,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294796348238858,
+          "end_ns": 294796374453599,
+          "duration_ns": 26214741,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294796374453599,
+          "end_ns": 294796383544752,
+          "duration_ns": 9091153,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294796383544752,
+          "end_ns": 294796391932113,
+          "duration_ns": 8387361,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294796391932113,
+          "end_ns": 294796400557712,
+          "duration_ns": 8625599,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294796400557712,
+          "end_ns": 294796400798825,
+          "duration_ns": 241113,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294794993441466,
+        "end_ns": 294796232982237,
+        "duration_ns": 1239540771,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 20
+    },
+    {
+      "request_id": 16,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 15.60488,
+        "tpot_ms": 8.485437266666667,
+        "queue_ms": 0.444339,
+        "e2e_ms": 143.133854
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294798993441466,
+          "end_ns": 294798993885805,
+          "duration_ns": 444339,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294798993885805,
+          "end_ns": 294799009046346,
+          "duration_ns": 15160541,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294799009046346,
+          "end_ns": 294799015404961,
+          "duration_ns": 6358615,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294799015404961,
+          "end_ns": 294799021198925,
+          "duration_ns": 5793964,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294799021198925,
+          "end_ns": 294799026986989,
+          "duration_ns": 5788064,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294799026986989,
+          "end_ns": 294799050567387,
+          "duration_ns": 23580398,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294799050567387,
+          "end_ns": 294799056575774,
+          "duration_ns": 6008387,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294799056575774,
+          "end_ns": 294799062508599,
+          "duration_ns": 5932825,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294799062508599,
+          "end_ns": 294799068247200,
+          "duration_ns": 5738601,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294799068247200,
+          "end_ns": 294799074209250,
+          "duration_ns": 5962050,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294799074209250,
+          "end_ns": 294799080023172,
+          "duration_ns": 5813922,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294799080023172,
+          "end_ns": 294799085986815,
+          "duration_ns": 5963643,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294799085986815,
+          "end_ns": 294799091732809,
+          "duration_ns": 5745994,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294799091732809,
+          "end_ns": 294799097546290,
+          "duration_ns": 5813481,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294799097546290,
+          "end_ns": 294799124396761,
+          "duration_ns": 26850471,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294799124396761,
+          "end_ns": 294799130602269,
+          "duration_ns": 6205508,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294799130602269,
+          "end_ns": 294799136327905,
+          "duration_ns": 5725636,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294799136327905,
+          "end_ns": 294799136575320,
+          "duration_ns": 247415,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294798993441466,
+        "end_ns": 294799009046346,
+        "duration_ns": 15604880,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 21
+    },
+    {
+      "request_id": 17,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 149.671215,
+        "tpot_ms": 7.5171182,
+        "queue_ms": 143.33398,
+        "e2e_ms": 262.694529
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294798993441466,
+          "end_ns": 294799136775446,
+          "duration_ns": 143333980,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294799136775446,
+          "end_ns": 294799143112681,
+          "duration_ns": 6337235,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294799143112681,
+          "end_ns": 294799148828499,
+          "duration_ns": 5715818,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294799148828499,
+          "end_ns": 294799154574693,
+          "duration_ns": 5746194,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294799154574693,
+          "end_ns": 294799160395508,
+          "duration_ns": 5820815,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294799160395508,
+          "end_ns": 294799166201154,
+          "duration_ns": 5805646,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294799166201154,
+          "end_ns": 294799184053191,
+          "duration_ns": 17852037,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294799184053191,
+          "end_ns": 294799190139785,
+          "duration_ns": 6086594,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294799190139785,
+          "end_ns": 294799195810648,
+          "duration_ns": 5670863,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294799195810648,
+          "end_ns": 294799201744786,
+          "duration_ns": 5934138,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294799201744786,
+          "end_ns": 294799207738335,
+          "duration_ns": 5993549,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294799207738335,
+          "end_ns": 294799213759887,
+          "duration_ns": 6021552,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294799213759887,
+          "end_ns": 294799219842855,
+          "duration_ns": 6082968,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294799219842855,
+          "end_ns": 294799225798212,
+          "duration_ns": 5955357,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294799225798212,
+          "end_ns": 294799231734424,
+          "duration_ns": 5936212,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294799231734424,
+          "end_ns": 294799249647956,
+          "duration_ns": 17913532,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294799249647956,
+          "end_ns": 294799255869454,
+          "duration_ns": 6221498,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294799255869454,
+          "end_ns": 294799256135995,
+          "duration_ns": 266541,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294798993441466,
+        "end_ns": 294799143112681,
+        "duration_ns": 149671215,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 22
+    },
+    {
+      "request_id": 18,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 268.899685,
+        "tpot_ms": 7.0436928666666665,
+        "queue_ms": 262.777194,
+        "e2e_ms": 374.823522
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294798993441466,
+          "end_ns": 294799256218660,
+          "duration_ns": 262777194,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294799256218660,
+          "end_ns": 294799262341151,
+          "duration_ns": 6122491,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294799262341151,
+          "end_ns": 294799268178137,
+          "duration_ns": 5836986,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294799268178137,
+          "end_ns": 294799273887442,
+          "duration_ns": 5709305,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294799273887442,
+          "end_ns": 294799279709409,
+          "duration_ns": 5821967,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294799279709409,
+          "end_ns": 294799286020956,
+          "duration_ns": 6311547,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294799286020956,
+          "end_ns": 294799292032349,
+          "duration_ns": 6011393,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294799292032349,
+          "end_ns": 294799309197415,
+          "duration_ns": 17165066,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294799309197415,
+          "end_ns": 294799315401570,
+          "duration_ns": 6204155,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294799315401570,
+          "end_ns": 294799321229027,
+          "duration_ns": 5827457,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294799321229027,
+          "end_ns": 294799327060091,
+          "duration_ns": 5831064,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294799327060091,
+          "end_ns": 294799332962990,
+          "duration_ns": 5902899,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294799332962990,
+          "end_ns": 294799338618925,
+          "duration_ns": 5655935,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294799338618925,
+          "end_ns": 294799344395367,
+          "duration_ns": 5776442,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294799344395367,
+          "end_ns": 294799350215741,
+          "duration_ns": 5820374,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294799350215741,
+          "end_ns": 294799355911391,
+          "duration_ns": 5695650,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294799355911391,
+          "end_ns": 294799367996544,
+          "duration_ns": 12085153,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294799367996544,
+          "end_ns": 294799368264988,
+          "duration_ns": 268444,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294798993441466,
+        "end_ns": 294799262341151,
+        "duration_ns": 268899685,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 23
+    },
+    {
+      "request_id": 19,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 380.993994,
+        "tpot_ms": 6.518809466666666,
+        "queue_ms": 374.941243,
+        "e2e_ms": 478.974268
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294798993441466,
+          "end_ns": 294799368382709,
+          "duration_ns": 374941243,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294799368382709,
+          "end_ns": 294799374435460,
+          "duration_ns": 6052751,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294799374435460,
+          "end_ns": 294799380582708,
+          "duration_ns": 6147248,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294799380582708,
+          "end_ns": 294799386283037,
+          "duration_ns": 5700329,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294799386283037,
+          "end_ns": 294799391972354,
+          "duration_ns": 5689317,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294799391972354,
+          "end_ns": 294799397891594,
+          "duration_ns": 5919240,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294799397891594,
+          "end_ns": 294799403587444,
+          "duration_ns": 5695850,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294799403587444,
+          "end_ns": 294799409313662,
+          "duration_ns": 5726218,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294799409313662,
+          "end_ns": 294799426767500,
+          "duration_ns": 17453838,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294799426767500,
+          "end_ns": 294799432631957,
+          "duration_ns": 5864457,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294799432631957,
+          "end_ns": 294799438251504,
+          "duration_ns": 5619547,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294799438251504,
+          "end_ns": 294799443991146,
+          "duration_ns": 5739642,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294799443991146,
+          "end_ns": 294799449567391,
+          "duration_ns": 5576245,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294799449567391,
+          "end_ns": 294799455275335,
+          "duration_ns": 5707944,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294799455275335,
+          "end_ns": 294799460893639,
+          "duration_ns": 5618304,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294799460893639,
+          "end_ns": 294799466431161,
+          "duration_ns": 5537522,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294799466431161,
+          "end_ns": 294799472217602,
+          "duration_ns": 5786441,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294799472217602,
+          "end_ns": 294799472415734,
+          "duration_ns": 198132,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294798993441466,
+        "end_ns": 294799374435460,
+        "duration_ns": 380993994,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 24
+    },
+    {
+      "request_id": 20,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 22.000554,
+        "tpot_ms": 8.660756266666667,
+        "queue_ms": 1.028785,
+        "e2e_ms": 152.184175
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294802993441466,
+          "end_ns": 294802994470251,
+          "duration_ns": 1028785,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294802994470251,
+          "end_ns": 294803015442020,
+          "duration_ns": 20971769,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294803015442020,
+          "end_ns": 294803024073639,
+          "duration_ns": 8631619,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294803024073639,
+          "end_ns": 294803031846066,
+          "duration_ns": 7772427,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294803031846066,
+          "end_ns": 294803039612602,
+          "duration_ns": 7766536,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294803039612602,
+          "end_ns": 294803047004039,
+          "duration_ns": 7391437,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294803047004039,
+          "end_ns": 294803054646063,
+          "duration_ns": 7642024,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294803054646063,
+          "end_ns": 294803062155510,
+          "duration_ns": 7509447,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294803062155510,
+          "end_ns": 294803069688922,
+          "duration_ns": 7533412,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294803069688922,
+          "end_ns": 294803077154497,
+          "duration_ns": 7465575,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294803077154497,
+          "end_ns": 294803084433795,
+          "duration_ns": 7279298,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294803084433795,
+          "end_ns": 294803093786748,
+          "duration_ns": 9352953,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294803093786748,
+          "end_ns": 294803110027760,
+          "duration_ns": 16241012,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294803110027760,
+          "end_ns": 294803121212097,
+          "duration_ns": 11184337,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294803121212097,
+          "end_ns": 294803130285158,
+          "duration_ns": 9073061,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294803130285158,
+          "end_ns": 294803138020656,
+          "duration_ns": 7735498,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294803138020656,
+          "end_ns": 294803145353364,
+          "duration_ns": 7332708,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294803145353364,
+          "end_ns": 294803145625641,
+          "duration_ns": 272277,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294802993441466,
+        "end_ns": 294803015442020,
+        "duration_ns": 22000554,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 25
+    },
+    {
+      "request_id": 21,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 160.061187,
+        "tpot_ms": 8.828451466666667,
+        "queue_ms": 152.274624,
+        "e2e_ms": 292.758814
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294802993441466,
+          "end_ns": 294803145716090,
+          "duration_ns": 152274624,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294803145716090,
+          "end_ns": 294803153502653,
+          "duration_ns": 7786563,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294803153502653,
+          "end_ns": 294803161210821,
+          "duration_ns": 7708168,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294803161210821,
+          "end_ns": 294803178121501,
+          "duration_ns": 16910680,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294803178121501,
+          "end_ns": 294803186012669,
+          "duration_ns": 7891168,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294803186012669,
+          "end_ns": 294803193533838,
+          "duration_ns": 7521169,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294803193533838,
+          "end_ns": 294803200947937,
+          "duration_ns": 7414099,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294803200947937,
+          "end_ns": 294803208494453,
+          "duration_ns": 7546516,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294803208494453,
+          "end_ns": 294803216209694,
+          "duration_ns": 7715241,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294803216209694,
+          "end_ns": 294803223224248,
+          "duration_ns": 7014554,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294803223224248,
+          "end_ns": 294803242774438,
+          "duration_ns": 19550190,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294803242774438,
+          "end_ns": 294803250220186,
+          "duration_ns": 7445748,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294803250220186,
+          "end_ns": 294803257167947,
+          "duration_ns": 6947761,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294803257167947,
+          "end_ns": 294803264803569,
+          "duration_ns": 7635622,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294803264803569,
+          "end_ns": 294803271573477,
+          "duration_ns": 6769908,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294803271573477,
+          "end_ns": 294803278911364,
+          "duration_ns": 7337887,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294803278911364,
+          "end_ns": 294803285929425,
+          "duration_ns": 7018061,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294803285929425,
+          "end_ns": 294803286200280,
+          "duration_ns": 270855,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294802993441466,
+        "end_ns": 294803153502653,
+        "duration_ns": 160061187,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 26
+    },
+    {
+      "request_id": 22,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 300.281155,
+        "tpot_ms": 9.945373333333333,
+        "queue_ms": 292.84268,
+        "e2e_ms": 449.7165
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294802993441466,
+          "end_ns": 294803286284146,
+          "duration_ns": 292842680,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294803286284146,
+          "end_ns": 294803293722621,
+          "duration_ns": 7438475,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294803293722621,
+          "end_ns": 294803318798250,
+          "duration_ns": 25075629,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294803318798250,
+          "end_ns": 294803326182233,
+          "duration_ns": 7383983,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294803326182233,
+          "end_ns": 294803334189618,
+          "duration_ns": 8007385,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294803334189618,
+          "end_ns": 294803341352579,
+          "duration_ns": 7162961,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294803341352579,
+          "end_ns": 294803348136835,
+          "duration_ns": 6784256,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294803348136835,
+          "end_ns": 294803355356351,
+          "duration_ns": 7219516,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294803355356351,
+          "end_ns": 294803362128524,
+          "duration_ns": 6772173,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294803362128524,
+          "end_ns": 294803369549877,
+          "duration_ns": 7421353,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294803369549877,
+          "end_ns": 294803393186031,
+          "duration_ns": 23636154,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294803393186031,
+          "end_ns": 294803401788195,
+          "duration_ns": 8602164,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294803401788195,
+          "end_ns": 294803409685626,
+          "duration_ns": 7897431,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294803409685626,
+          "end_ns": 294803418905762,
+          "duration_ns": 9220136,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294803418905762,
+          "end_ns": 294803426842796,
+          "duration_ns": 7937034,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294803426842796,
+          "end_ns": 294803435172071,
+          "duration_ns": 8329275,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294803435172071,
+          "end_ns": 294803442903221,
+          "duration_ns": 7731150,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294803442903221,
+          "end_ns": 294803443157966,
+          "duration_ns": 254745,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294802993441466,
+        "end_ns": 294803293722621,
+        "duration_ns": 300281155,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 27
+    },
+    {
+      "request_id": 23,
+      "pid": 1221881,
+      "metrics": {
+        "ttft_ms": 457.368583,
+        "tpot_ms": 9.0323148,
+        "queue_ms": 449.801739,
+        "e2e_ms": 593.105655
+      },
+      "phases": [
+        {
+          "phase": "queue",
+          "start_ns": 294802993441466,
+          "end_ns": 294803443243205,
+          "duration_ns": 449801739,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "service_to_first_token",
+          "start_ns": 294803443243205,
+          "end_ns": 294803450810049,
+          "duration_ns": 7566844,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_1",
+          "start_ns": 294803450810049,
+          "end_ns": 294803468655732,
+          "duration_ns": 17845683,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_2",
+          "start_ns": 294803468655732,
+          "end_ns": 294803476539336,
+          "duration_ns": 7883604,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_3",
+          "start_ns": 294803476539336,
+          "end_ns": 294803483557197,
+          "duration_ns": 7017861,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_4",
+          "start_ns": 294803483557197,
+          "end_ns": 294803490853617,
+          "duration_ns": 7296420,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_5",
+          "start_ns": 294803490853617,
+          "end_ns": 294803497643182,
+          "duration_ns": 6789565,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_6",
+          "start_ns": 294803497643182,
+          "end_ns": 294803505139875,
+          "duration_ns": 7496693,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_7",
+          "start_ns": 294803505139875,
+          "end_ns": 294803512564363,
+          "duration_ns": 7424488,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_8",
+          "start_ns": 294803512564363,
+          "end_ns": 294803519884558,
+          "duration_ns": 7320195,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_9",
+          "start_ns": 294803519884558,
+          "end_ns": 294803543718132,
+          "duration_ns": 23833574,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_10",
+          "start_ns": 294803543718132,
+          "end_ns": 294803551232137,
+          "duration_ns": 7514005,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_11",
+          "start_ns": 294803551232137,
+          "end_ns": 294803558648921,
+          "duration_ns": 7416784,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_12",
+          "start_ns": 294803558648921,
+          "end_ns": 294803565529877,
+          "duration_ns": 6880956,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_13",
+          "start_ns": 294803565529877,
+          "end_ns": 294803572631985,
+          "duration_ns": 7102108,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_14",
+          "start_ns": 294803572631985,
+          "end_ns": 294803579562743,
+          "duration_ns": 6930758,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "decode_gap_15",
+          "start_ns": 294803579562743,
+          "end_ns": 294803586294771,
+          "duration_ns": 6732028,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "final_token_to_done",
+          "start_ns": 294803586294771,
+          "end_ns": 294803586547121,
+          "duration_ns": 252350,
+          "targeted_stop_control_exposure_union_ns": 0,
+          "absent_from_atomic_active_set_union_ns": null,
+          "own_copy_envelope_exposure_union_ns": 0,
+          "other_pid_copy_envelope_exposure_union_ns": 0
+        }
+      ],
+      "ttft_phase": {
+        "phase": "arrival_to_first_token",
+        "start_ns": 294802993441466,
+        "end_ns": 294803450810049,
+        "duration_ns": 457368583,
+        "targeted_stop_control_exposure_union_ns": 0,
+        "absent_from_atomic_active_set_union_ns": null,
+        "own_copy_envelope_exposure_union_ns": 0,
+        "other_pid_copy_envelope_exposure_union_ns": 0
+      },
+      "active_set_observed": false,
+      "source_line": 28
+    }
+  ],
+  "scope": "Per-request phases are disjoint; exposure columns may overlap and must not be added. Atomic-group absence and RPC-envelope intersection are observations, not GPU blocked time, SM concurrency, or causal slowdown."
+}

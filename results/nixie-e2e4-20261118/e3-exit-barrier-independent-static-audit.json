@@ -1,0 +1,22 @@
+{
+  "schema": "e3-exit-barrier-independent-static-audit-v1",
+  "status": "PASS_STATIC_REVIEW",
+  "files": {
+    "e3e4_worker_v2.py": "6fb4d18947b512a0feb15d10d344f8d34b0dee6380895d29d88fe04a6294435b",
+    "e3_local_case_v2.py": "87e3d1236c118d62caa02aef83c007cb6011541cdbdb2d4a8f7387df49c6f1f6",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9"
+  },
+  "limits": [
+    "No WSL/GPU run by this auditor.",
+    "Prior pilot01 FAIL remains; v2 is a separate new cohort.",
+    "No core or workload arithmetic, migration scene, or frozen checker change."
+  ],
+  "checks": [
+    "finish-ready is written atomically after verified work and before allocation free/unload.",
+    "Both role/seed/PID/starttime/allocations and result counts are checked against frozen design while owned-live wrappers remain running.",
+    "Controller performs final strict live inventory before publishing unique release.",
+    "Resource-only sampling is restricted to post-certified-release wrapper-exit phase; host/WSL/GPU floors remain enforced.",
+    "Real exit0, bounded empty-registration drain and owned-only cleanup remain mandatory.",
+    "Any foreign active identity remains rejected; no unknown process is killed."
+  ]
+}

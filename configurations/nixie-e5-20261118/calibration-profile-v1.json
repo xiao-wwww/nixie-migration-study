@@ -1,0 +1,39 @@
+{
+  "schema": "e5-cohort-profile-v1",
+  "status": "EXPLORATORY_CANDIDATE_NOT_FORMAL_PRESSURE_PROOF",
+  "training": {
+    "width": 4096,
+    "batch": 128,
+    "steps": 64,
+    "B_warmup_steps": 1,
+    "hash_chunk_mib": 8,
+    "evaluation_samples": 2048
+  },
+  "managed_mib": 1024,
+  "quota_mib": {
+    "A": 192,
+    "B": 768,
+    "C": 768
+  },
+  "shmem_mib": 1024,
+  "c_arrival_offset_ns": 50000000,
+  "native_references": {
+    "1": {
+      "A": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-steady-01",
+        "audit_sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33"
+      },
+      "B": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w4096-r1-01",
+        "audit_sha256": "c80a3613e3be22d1ba29e7df7f49597b515d6a22133669b49c3fbe37a6f2d410"
+      },
+      "C": {
+        "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w4096-r1-01",
+        "audit_sha256": "745b7fe0161608236a8d0a63ed429cbc90c208a5c0f97503aad6940a56af4efc"
+      }
+    }
+  },
+  "decision": "Root-proposed first managed calibration candidate. No restore-not-before offset. The first C marker is fixed at epoch+50ms; emit lateness retained; no adaptive shift.",
+  "pressure_claim": "Actual AB/AC/AB-restore peak and conservative ABC residency remain unmeasured. Quota sums are not measurements.",
+  "driver_version": "621.14"
+}

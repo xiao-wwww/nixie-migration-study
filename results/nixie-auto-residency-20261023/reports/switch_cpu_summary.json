@@ -1,0 +1,89 @@
+{
+  "measurement": "CPU CLOCK_MONOTONIC, not device kernel timeline",
+  "analysis_cohort": "three dedicated switch-trace-cap224 dual-task runs",
+  "cohort_run_ids": [
+    "20261023-031253-325255-switch-trace-cap224-r1",
+    "20261023-031322-454573-switch-trace-cap224-r2",
+    "20261023-031351-224184-switch-trace-cap224-r3"
+  ],
+  "switch_count": 81,
+  "all_instrumented_switch_count": 3067,
+  "parse_issues": [],
+  "migration_workload_switches": {
+    "switch_cpu_ms": {
+      "N": 15,
+      "median": 24.930805,
+      "p95": 27.019763,
+      "max": 27.019763
+    },
+    "disable_rpc_ms": {
+      "N": 15,
+      "median": 0.0,
+      "p95": 1.079708,
+      "max": 1.079708
+    },
+    "migration_task_ms": {
+      "N": 15,
+      "median": 23.84355,
+      "p95": 24.770194,
+      "max": 24.770194
+    },
+    "enable_rpc_ms": {
+      "N": 15,
+      "median": 0.298819,
+      "p95": 0.391415,
+      "max": 0.391415
+    }
+  },
+  "workload_launch_wait_by_kind": {
+    "Kernel": {
+      "blocked_ms": {
+        "N": 15,
+        "median": 2132.743215,
+        "p95": 8123.402969,
+        "max": 8123.402969
+      },
+      "wait_before_switch_start_ms": {
+        "N": 15,
+        "median": 2107.226657,
+        "p95": 8099.268544,
+        "max": 8099.268544
+      },
+      "switch_start_to_cpu_resume_ms": {
+        "N": 15,
+        "median": 24.854803,
+        "p95": 26.938561,
+        "max": 26.938561
+      }
+    },
+    "Malloc": {
+      "blocked_ms": {
+        "N": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "wait_before_switch_start_ms": {
+        "N": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "switch_start_to_cpu_resume_ms": {
+        "N": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      }
+    }
+  },
+  "matched_launch_waits": 81,
+  "total_launch_waits": 81,
+  "limitations": [
+    "Switch start follows queue selection, not initial request arrival.",
+    "Disable RPC and migration preparation may overlap; do not add phase durations.",
+    "Migration task time includes execution and synchronization, not isolated DMA.",
+    "Launch resume is a host permission wakeup, not the first device kernel.",
+    "Mixed request p95 uses only 20 requests per run; 3 repeats are pilot data."
+  ]
+}

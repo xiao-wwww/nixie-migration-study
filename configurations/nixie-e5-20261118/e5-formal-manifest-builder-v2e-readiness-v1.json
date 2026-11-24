@@ -1,0 +1,27 @@
+{
+  "schema": "e5-formal-builder-offline-readiness-v1",
+  "status": "PASS_CPU_PREPARATION_ONLY",
+  "created_utc": "2026-11-19T06:32:12.7965312+00:00",
+  "builder": {
+    "file": "e5_formal_manifest_builder_v2e.py",
+    "sha256": "9f7885149361e72b799f05b7180e9d3418bca6ac56e0daed1c2f4180bdd98774"
+  },
+  "test": {
+    "file": "test_e5_formal_manifest_builder_v2e.py",
+    "sha256": "4648ebe436e7530bc47a7786cef93568167e2b2ff37cd28bc49e7c7c7df3c9fb",
+    "tests": 20,
+    "failures": 0
+  },
+  "predecessor": "e5_formal_manifest_builder_v2d.py",
+  "correction": "The runtime CPU preload gate has controller_sha256 and is the exact gate SHA checked by immutable admission1. It is verified separately from a newly required cpu_preload_independent_audit bound to whole10, which must certify the same CPU gate, profile and input freeze.",
+  "runtime_changed": false,
+  "prior_files_changed": false,
+  "formal_launch_authorized": false,
+  "actual_final6_gate_created": false,
+  "additive_to_audit_amendment": {
+    "file": "e5-final6-audit-amendment-v1.json",
+    "sha256": "e80b1ee32398a369985060ae041802966aec65e2fbb830fd805cf22ea648fa47"
+  },
+  "scope": "Offline builder preparation only. This does not waive the actual Windows memory admission failure in the second original pilot and does not permit continuing the failed batch or generating a final PASS gate.",
+  "preservation": "The original 6-cell denominator remains, with executed failures and unexecuted remaining cases retained. Any future batch needs a separately frozen prospective plan and distinct roots; no substitution into original failed batch."
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "20261024-050624-980341-direct-monitor-gate-w12288-s41-n2",
+  "source_status": "FAIL",
+  "analysis_status": "DESCRIPTIVE_ONLY",
+  "all_stop_cycles": 54,
+  "primary_steady_training_cycles": 18,
+  "phases": {
+    "initialization_or_first_step_or_hold": 36,
+    "steady_training": 18
+  },
+  "outcomes": {
+    "progress_observed": 54
+  },
+  "primary_control_union_ns": 130128938460,
+  "primary_stop_to_progress_observed_union_ns": 130663925281,
+  "copy_attempts": 1645,
+  "incomplete_copy_attempts": 0,
+  "unsubmitted_transfer_cancellations": 9,
+  "copied_bytes": 205218906112,
+  "process_exit_capacity_token_bytes": 805306368,
+  "explicit_lease_drain_attempts": 180,
+  "legacy_unmeasured_lease_drain_attempts": 0,
+  "completed_requests": 0,
+  "censored_requests": 0,
+  "declared_requests": null
+}

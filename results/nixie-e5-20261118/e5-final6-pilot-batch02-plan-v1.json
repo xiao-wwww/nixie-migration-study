@@ -1,0 +1,631 @@
+{
+  "schema": "e5-final6-pilot-plan-v1",
+  "phase": "pilot",
+  "status": "FROZEN_PILOT_EXECUTION_PLAN",
+  "formal_launch_authorized": false,
+  "formal_eligible": false,
+  "planned_cases": 6,
+  "formal_cases_completed": 0,
+  "execution_ledger_root": null,
+  "builder": {
+    "file": "e5_formal_manifest_builder_v2.py",
+    "sha256": "3a9986dc1240f88f704f0bf9438a636a63ce8c843c275d4445c2c3bf41c96037"
+  },
+  "fixed_workload": {
+    "A_requests": 48,
+    "A_tokens_per_request": 16,
+    "B_total_steps": 64,
+    "C_total_steps": 64,
+    "A_B_seeds": [
+      20
+    ],
+    "C_seeds": [
+      120
+    ]
+  },
+  "order_policy": {
+    "name": "deterministic_balanced_triplets_v1",
+    "randomized": false,
+    "triplet_order": [
+      "r1-steady",
+      "r1-burst"
+    ],
+    "limitations": "Preserves original deterministic order; not randomized or a guarantee against temporal/carryover effects."
+  },
+  "scientific_parameters_source": "Exact two pre-frozen profile bytes; this builder selects no values.",
+  "measurement_policy": {
+    "cohort": "correctness_instrumented_v1",
+    "C_release_requires_exit0_registry_drain_and_numerical_PASS": true,
+    "migration_restore_policy": {
+      "schema": "e5-next-fixed-A-arrival-v1",
+      "selection": "earliest_scheduled_strictly_after_selection_ns",
+      "tie_break": "minimum_request_id",
+      "selection_after": [
+        "C_exit0_registry_drained",
+        "C_independent_numerical_PASS",
+        "c_released_terminal"
+      ],
+      "dispatch": "once_on_selected_original_marker",
+      "no_future": "immediate_restore_force_scene_NOT_COVERED",
+      "resource_max_age_ns": 3000000000,
+      "strict_restore_gpu_extra_bytes": 1073741824,
+      "no_followup_selection": true
+    },
+    "formal_pending_scene_policy": {
+      "required_pending_windows": {
+        "wait": [
+          "wait_to_C_admission"
+        ],
+        "global": [
+          "arrival",
+          "restore_b"
+        ],
+        "local": [
+          "arrival",
+          "restore_b"
+        ]
+      },
+      "max_C_emission_lateness_ns": 10000000
+    },
+    "all_added_B_hold_reported": true,
+    "pure_uninstrumented_service_performance_claim": false
+  },
+  "external_bindings": {
+    "components": {
+      "whole_case_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_cohort_audit_v10.py",
+        "sha256": "cf40e49094f97ba9a19126dfe2a50de721f7e4db04f39dc2223799eae06dd676"
+      },
+      "startup_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_startup_audit_v7.py",
+        "sha256": "f2e55f3d44044ba4bb974b36d7ab0a4d6a67d48c5d6e865d137cc5e02a6dcc2e"
+      },
+      "protocol_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_protocol_audit_v3.py",
+        "sha256": "548b69e4015a3d624eb5490a4bb31cdf5c92345c54537fe1b181c567dc5db1fa"
+      },
+      "restore_scene_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_restore_schedule_audit_v2.py",
+        "sha256": "6c8c3e649f5e3e250d6a13921afffd3c6bdcc4f7b155d6dbb5ea7d64caf25034"
+      },
+      "budget_analyzer": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_calibration_analysis_v3b.py",
+        "sha256": "437912c43ded501d96b91334ca2269d77ad3fe9dc3418be52d36cb504eb4da60"
+      },
+      "resident_pressure_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_resident_pressure_audit_v2.py",
+        "sha256": "e2f558e0488fe455bc75bb7b4ca9fc727ff74d25a831c7ecfb4ea5973c93f904"
+      },
+      "formal_metadata_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_formal_metadata_audit_v2.py",
+        "sha256": "c263b5ca9a2c6eba23dca0b1a40df667c8f8a0db7cf31648b3171b9161a17b16"
+      },
+      "budget_arithmetic": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_budget_gate_v1.py",
+        "sha256": "c1d0bef10d560b1124754a17efc697c6577a1ab832f86f743fdf4d6fb030ea4b"
+      },
+      "formal_controller": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_cohort_case_v5.py",
+        "sha256": "137b2db5c83aff96f3c083a3a36530cd6b596f07b75cd37f59ebe8d0c5d0e2a3"
+      },
+      "worker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_app_worker_v3.py",
+        "sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72"
+      },
+      "role_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_role_audit_v3.py",
+        "sha256": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594"
+      },
+      "native_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_native_audit_v3.py",
+        "sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb"
+      },
+      "formal_admission": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_formal_admission_v1.py",
+        "sha256": "76dd698b2d9362919789ffd96d056f4b6372415b3d063b4f296d330223e3140d"
+      },
+      "restore_scheduler": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_restore_schedule_v1.py",
+        "sha256": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee"
+      },
+      "core_source_manifest": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/build-e5-01/source-manifest.json",
+        "sha256": "409100042433da1fb007eded520d25d49bec8791f72ffe0c64384806ed57dc00"
+      },
+      "core_build_manifest": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/build-e5-01/build-manifest.json",
+        "sha256": "41553f7e2b881f6b3292a830d7d3d941a09e38116ecfd65b885716238c15eb8e"
+      },
+      "input_freezer": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/freeze_cohort_inputs_v6.py",
+        "sha256": "7a3521ae68f64ca939c0c1e5b007ade385d99cf18d75889016a11854c4c24863"
+      },
+      "nixie_binary": {
+        "path": "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01/target/release/nixie",
+        "sha256": "a61c497574e57a4dc86d786e9c40b95f16ba8bd90dfc1f424f3c963230e884a1",
+        "identity_authority": "Frozen build-manifest binary_sha256; this plan creation did not access WSL or rehash runtime binaries."
+      },
+      "sidecar_library": {
+        "path": "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+        "sha256": "080c7696b2a1d87d87afd76b33c4be9b9e19dc2424e431da770308c40f195ecb",
+        "identity_authority": "Frozen build-manifest binary_sha256; this plan creation did not access WSL or rehash runtime binaries."
+      }
+    },
+    "profiles": {
+      "steady": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-candidate-profile-steady-v1.json",
+        "sha256": "2e7e606880717e9242853366d43d9e73ff8777a7c56540be0eea274b240bc3a8"
+      },
+      "burst": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-candidate-profile-burst-v1.json",
+        "sha256": "f6ad0afb28dcb66a3cc93869b383d760e0cd15e139b9bbf9d2b81cf258e93f03"
+      }
+    },
+    "preformal_gates": {
+      "path": null,
+      "sha256": null,
+      "status": "NOT_YET_GENERATED_REQUIRES_ALL_SIX_ACTUAL_PILOTS"
+    },
+    "raw_validation_checker_sha256": null
+  },
+  "provenance_dag": {
+    "preformal_leaf": "All6 actual pilots/raw replay first; leaf and receipt contain no formal manifest SHA.",
+    "planned_manifest": "Binds exact leaf raw SHA and fixed cases; contains no future case freeze/claim/result SHA.",
+    "case_input_freeze": "Created afterward; binds formal_manifest_sha256/formal_gates_sha256/formal_case_id/formal_raw_adapter_sha256.",
+    "permanent_claim": "External O_EXCL claim before any launch; never deleted, including failed attempts.",
+    "result_receipt": "Separate immutable receipt afterward; no update to the frozen planned manifest."
+  },
+  "outcome_policy": {
+    "denominator": 6,
+    "replacements_allowed": false,
+    "automatic_retries_allowed": false,
+    "adaptive_parameters_allowed": false,
+    "attempted_results_immutable": true,
+    "unique_attempt_per_case": true,
+    "hard_failure_action": "Stop remaining pilot batch on any execution, numerical, protocol, resource, ownership, cleanup, audit, or unknown-classification failure; retain failed attempt and all remaining UNEXECUTED cells.",
+    "scene_missing_action": "Stop remaining pilot batch on any required-scene NOT_COVERED; retain it and remaining UNEXECUTED cells in original denominator. No replacement/reselection/retry. All six actual PASS required before formal freeze.",
+    "join_rule": "Left join receipts to every original planned cell; absent receipts remain UNEXECUTED.",
+    "initial_outcomes": {
+      "e5-pilot-batch02-r1-steady-wait": "UNEXECUTED",
+      "e5-pilot-batch02-r1-steady-global": "UNEXECUTED",
+      "e5-pilot-batch02-r1-steady-local": "UNEXECUTED",
+      "e5-pilot-batch02-r1-burst-local": "UNEXECUTED",
+      "e5-pilot-batch02-r1-burst-global": "UNEXECUTED",
+      "e5-pilot-batch02-r1-burst-wait": "UNEXECUTED"
+    },
+    "stop_on_any_non_PASS": true,
+    "batch_id": "batch02",
+    "prior_batch_replacements_allowed": false
+  },
+  "case_root_rule": "All declared root/mirror/claim/result paths must be absent at unique admission. No renamed or replacement attempts.",
+  "unresolved_gates": [
+    "PER_ARRIVAL_CPU_PRELOAD_PASS_REQUIRED_BEFORE_ITS_PILOTS",
+    "FINAL_RAW_ADAPTER_PENDING_FOR_LATER_AGGREGATE_ONLY",
+    "ALL_SIX_ACTUAL_PILOT_RESULTS_PENDING",
+    "FORMAL_LEAF_AND_MANIFEST_NOT_AUTHORIZED"
+  ],
+  "cases": [
+    {
+      "case_id": "e5-pilot-r1-steady-wait",
+      "ordinal": 1,
+      "triplet_id": "r1-steady",
+      "triplet_ordinal": 1,
+      "strategy_position": 1,
+      "repeat": 1,
+      "arrival": "steady",
+      "strategy": "wait",
+      "root": "/home/biubiu/nixie-experiments/e5-cohort-pilot-r1-steady-wait-02",
+      "mirror_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-steady-wait-02",
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "steady",
+      "profile_sha256": "2e7e606880717e9242853366d43d9e73ff8777a7c56540be0eea274b240bc3a8",
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-steady",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-steady-01",
+          "audit_file": "independent-native-audit-v1.json",
+          "sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33"
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+        }
+      },
+      "batch_id": "batch02",
+      "execution_case_id": "e5-pilot-batch02-r1-steady-wait",
+      "launch_binding": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-steady-wait-02-launch-v1.json",
+        "sha256": "a65d95b2373b0ded1d670b26c82b813151c98709e35f1c4a7ee0be00d159b091"
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-steady-global",
+      "ordinal": 2,
+      "triplet_id": "r1-steady",
+      "triplet_ordinal": 1,
+      "strategy_position": 2,
+      "repeat": 1,
+      "arrival": "steady",
+      "strategy": "global",
+      "root": "/home/biubiu/nixie-experiments/e5-cohort-pilot-r1-steady-global-02",
+      "mirror_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-steady-global-02",
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "steady",
+      "profile_sha256": "2e7e606880717e9242853366d43d9e73ff8777a7c56540be0eea274b240bc3a8",
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-steady",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-steady-01",
+          "audit_file": "independent-native-audit-v1.json",
+          "sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33"
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+        }
+      },
+      "batch_id": "batch02",
+      "execution_case_id": "e5-pilot-batch02-r1-steady-global",
+      "launch_binding": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-steady-global-02-launch-v1.json",
+        "sha256": "bf278764bd71c8b86d3702efb4f7fbe70f148c8cf00d772e04a123b74eeb2985"
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-steady-local",
+      "ordinal": 3,
+      "triplet_id": "r1-steady",
+      "triplet_ordinal": 1,
+      "strategy_position": 3,
+      "repeat": 1,
+      "arrival": "steady",
+      "strategy": "local",
+      "root": "/home/biubiu/nixie-experiments/e5-cohort-pilot-r1-steady-local-02",
+      "mirror_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-steady-local-02",
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "steady",
+      "profile_sha256": "2e7e606880717e9242853366d43d9e73ff8777a7c56540be0eea274b240bc3a8",
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-steady",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-steady-01",
+          "audit_file": "independent-native-audit-v1.json",
+          "sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33"
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+        }
+      },
+      "batch_id": "batch02",
+      "execution_case_id": "e5-pilot-batch02-r1-steady-local",
+      "launch_binding": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-steady-local-02-launch-v1.json",
+        "sha256": "5ac778f5fcfef4b82c8927b1042563a293cc08151851217be5853e927256844e"
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-local",
+      "ordinal": 4,
+      "triplet_id": "r1-burst",
+      "triplet_ordinal": 2,
+      "strategy_position": 1,
+      "repeat": 1,
+      "arrival": "burst",
+      "strategy": "local",
+      "root": "/home/biubiu/nixie-experiments/e5-cohort-pilot-r1-burst-local-02",
+      "mirror_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-burst-local-02",
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "burst",
+      "profile_sha256": "f6ad0afb28dcb66a3cc93869b383d760e0cd15e139b9bbf9d2b81cf258e93f03",
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-burst",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-burst-01",
+          "audit_file": "independent-native-audit-v1.json",
+          "sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850"
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+        }
+      },
+      "batch_id": "batch02",
+      "execution_case_id": "e5-pilot-batch02-r1-burst-local",
+      "launch_binding": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-burst-local-02-launch-v1.json",
+        "sha256": "8245209ebb5de2ef5a94ae9631f1a62b21c29971b5c13daf08f798b57447aa7e"
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-global",
+      "ordinal": 5,
+      "triplet_id": "r1-burst",
+      "triplet_ordinal": 2,
+      "strategy_position": 2,
+      "repeat": 1,
+      "arrival": "burst",
+      "strategy": "global",
+      "root": "/home/biubiu/nixie-experiments/e5-cohort-pilot-r1-burst-global-02",
+      "mirror_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-burst-global-02",
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "burst",
+      "profile_sha256": "f6ad0afb28dcb66a3cc93869b383d760e0cd15e139b9bbf9d2b81cf258e93f03",
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-burst",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-burst-01",
+          "audit_file": "independent-native-audit-v1.json",
+          "sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850"
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+        }
+      },
+      "batch_id": "batch02",
+      "execution_case_id": "e5-pilot-batch02-r1-burst-global",
+      "launch_binding": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-burst-global-02-launch-v1.json",
+        "sha256": "fd4554518cc160bba4267e91f1475d3b55cc2675e7ccbb3f9a6896c5d7cf0b74"
+      }
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-wait",
+      "ordinal": 6,
+      "triplet_id": "r1-burst",
+      "triplet_ordinal": 2,
+      "strategy_position": 3,
+      "repeat": 1,
+      "arrival": "burst",
+      "strategy": "wait",
+      "root": "/home/biubiu/nixie-experiments/e5-cohort-pilot-r1-burst-wait-02",
+      "mirror_root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-burst-wait-02",
+      "seeds": {
+        "A": 20,
+        "B": 20,
+        "C": 120
+      },
+      "profile_id": "burst",
+      "profile_sha256": "f6ad0afb28dcb66a3cc93869b383d760e0cd15e139b9bbf9d2b81cf258e93f03",
+      "input_freeze_sha256": null,
+      "input_freeze_binding": "external_execution_receipt",
+      "reference_audits": {
+        "A": {
+          "reference_id": "A-r1-burst",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-a-w4096-r1-burst-01",
+          "audit_file": "independent-native-audit-v1.json",
+          "sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850"
+        },
+        "B": {
+          "reference_id": "B-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-b-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+        },
+        "C": {
+          "reference_id": "C-r1",
+          "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-native-c-w1024-r1-01",
+          "audit_file": "independent-native-audit-v3.json",
+          "sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+        }
+      },
+      "batch_id": "batch02",
+      "execution_case_id": "e5-pilot-batch02-r1-burst-wait",
+      "launch_binding": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-pilot-r1-burst-wait-02-launch-v1.json",
+        "sha256": "5ed2445d0ed3206571c9328c0d1a9e3406758c4e6d2617fb0bff002159804d92"
+      }
+    }
+  ],
+  "created_utc": "2026-11-19T06:44:43.175183+00:00",
+  "pilot_launch_authorized": true,
+  "plan_freeze": {
+    "method": "Exclusive prospective batch02 plan with all six fresh roots; unchanged order, scientific profiles, core and six runtime scripts.",
+    "template": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-final6-pilot-plan-v1.template.json",
+      "sha256": "ba20765426c3cec39632cf43fa3ab0ca405f9971936171e3389119c78b5e88e5"
+    },
+    "runtime_freeze": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-v5-freeze.json",
+      "sha256": "15eb4ba3430ee4cfecefdba248ad7a815c59086b3837b081639d8d0245df868b"
+    },
+    "prior_template_unchanged": true,
+    "case_matrix_exactly_preserved": true,
+    "formal_execution_ledger_used": false,
+    "parent_plan": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-final6-pilot-plan-frozen-v1.json",
+      "sha256": "ea11b01c18142690288a1c3560a90f4a012e99db4f2f689b01c4251f770352e4"
+    },
+    "prior_batch_outcome": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-final6-batch01-outcome-v1.json",
+      "sha256": "b6cf9aaaa581c248f219762b892398e721567231493c780606493ebb3f46bdaa"
+    },
+    "audit_amendment": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-final6-audit-amendment-v1.json",
+      "sha256": "e80b1ee32398a369985060ae041802966aec65e2fbb830fd805cf22ea648fa47"
+    }
+  },
+  "runtime_identity": {
+    "script_sha256": {
+      "controller": "137b2db5c83aff96f3c083a3a36530cd6b596f07b75cd37f59ebe8d0c5d0e2a3",
+      "worker": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+      "role_checker": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594",
+      "native_checker": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+      "formal_admission": "76dd698b2d9362919789ffd96d056f4b6372415b3d063b4f296d330223e3140d",
+      "restore_scheduler": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee"
+    },
+    "script_bindings": {
+      "controller": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_cohort_case_v5.py",
+        "sha256": "137b2db5c83aff96f3c083a3a36530cd6b596f07b75cd37f59ebe8d0c5d0e2a3"
+      },
+      "worker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_app_worker_v3.py",
+        "sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72"
+      },
+      "role_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_role_audit_v3.py",
+        "sha256": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594"
+      },
+      "native_checker": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_native_audit_v3.py",
+        "sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb"
+      },
+      "formal_admission": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_formal_admission_v1.py",
+        "sha256": "76dd698b2d9362919789ffd96d056f4b6372415b3d063b4f296d330223e3140d"
+      },
+      "restore_scheduler": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5_restore_schedule_v1.py",
+        "sha256": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee"
+      }
+    },
+    "source_root": "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01",
+    "source_manifest_sha256": "409100042433da1fb007eded520d25d49bec8791f72ffe0c64384806ed57dc00",
+    "build_manifest_sha256": "41553f7e2b881f6b3292a830d7d3d941a09e38116ecfd65b885716238c15eb8e",
+    "binary_sha256": {
+      "nixie": "a61c497574e57a4dc86d786e9c40b95f16ba8bd90dfc1f424f3c963230e884a1",
+      "libnixiesidecar.so": "080c7696b2a1d87d87afd76b33c4be9b9e19dc2424e431da770308c40f195ecb"
+    }
+  },
+  "whole_checker_dependency_sha256": {
+    "e5_protocol_audit_v3.py": "548b69e4015a3d624eb5490a4bb31cdf5c92345c54537fe1b181c567dc5db1fa",
+    "e5_role_audit_v3.py": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594",
+    "e5_native_audit_v3.py": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+    "e5_restore_schedule_audit_v2.py": "6c8c3e649f5e3e250d6a13921afffd3c6bdcc4f7b155d6dbb5ea7d64caf25034",
+    "e5_formal_metadata_audit_v2.py": "c263b5ca9a2c6eba23dca0b1a40df667c8f8a0db7cf31648b3171b9161a17b16"
+  },
+  "final_raw_adapter_pending": {
+    "status": "BATCH02_ADAPTER_IN_PREPARATION",
+    "path": null,
+    "sha256": null,
+    "scope": "Does not block fixing this pilot matrix or executing pilots after their existing runtime/preload/resource gates. It does block generation of the final six-pilot leaf gate and all formal execution.",
+    "future_binding": "Bind a reviewed new adapter and this exact batch02 plan SHA in later evidence; no future SHA is invented.",
+    "full_raw_replay_required": true,
+    "original_six_pilot_denominator": 6
+  },
+  "pilot_admission_requirements": {
+    "same_arrival_final_controller_CPU_preload_PASS": true,
+    "same_profile_and_runtime_bytes": true,
+    "per_case_external_input_freeze_required": true,
+    "fresh_exact_root_and_mirror_required": true,
+    "all_original_resource_floors_and_ownership_guards_unchanged": true,
+    "executed_profile_creation_time_eligibility_flags_unchanged": true,
+    "case_input_freeze_hashes_bound_in_separate_execution_receipts": true
+  },
+  "verification_at_plan_freeze": {
+    "scope": "Lightweight Windows metadata/source SHA reads only; no WSL/GPU/process launch or result acceptance.",
+    "runtime_six_script_hashes_equal_frozen_record": true,
+    "whole_checker_dependency_hashes_equal_actual_files": true,
+    "profile_bytes_match_original_frozen_SHAs": true,
+    "binary_identity_source": "Frozen build manifest; actual load and source/binary checks remain per-case and independent-audit requirements.",
+    "CPU_preload_results": "Previously passed exact controller/profile CPU gates are separately bound in new launch files; no workload run is reused.",
+    "all_six_new_launch_cells_bound": true,
+    "all_six_mirrors_absent": true,
+    "all_six_runtime_and_profile_hashes_equal_original": true
+  },
+  "batch_id": "batch02",
+  "prior_batch_preservation": {
+    "plan": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-final6-pilot-plan-frozen-v1.json",
+      "sha256": "ea11b01c18142690288a1c3560a90f4a012e99db4f2f689b01c4251f770352e4"
+    },
+    "outcome": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-final6-batch01-outcome-v1.json",
+      "sha256": "b6cf9aaaa581c248f219762b892398e721567231493c780606493ebb3f46bdaa"
+    },
+    "planned": 6,
+    "passed": 1,
+    "failed": 1,
+    "unexecuted": 4,
+    "reuse_any_prior_case_as_new_batch_result": false
+  },
+  "identity_policy": {
+    "case_id": "Stable logical cell required by frozen runtime admission.",
+    "execution_case_id": "Unique batch02 execution identity; always bound together with batch_id and exact root.",
+    "new_batch_id": "batch02",
+    "all_six_exact_roots_required": true,
+    "mixing_batches_forbidden": true
+  },
+  "resource_context": {
+    "change": "User closed currently unused applications before this prospective batch.",
+    "reported_Windows_available_bytes": 7075844096,
+    "all_original_resource_floors_unchanged": true,
+    "per_case_fresh_guards_still_required": true
+  },
+  "creator": {
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/freeze_final6_batch02_plan_v1.py",
+    "sha256": "f8e06e6d86cb2ba2c5d30c19369b1f187a75bd108af982b98a6194a7aa6f41bc"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "e4-trigger20ms-v2",
+  "target_lateness_ns": 10000000,
+  "request_lateness_limit_ns": 20000000,
+  "preflight_lead_ns": 350000000,
+  "fast_poll_guard_ns": 150000000,
+  "resource_max_age_ns": 3000000000,
+  "intermittent_pair_policy": "same_arrival_emission_phase_in_both_actions",
+  "intermittent_pairing": "Per direction all three modes must occupy the same actual daemon request phase bin: [0,10ms) or [10,20ms]."
+}

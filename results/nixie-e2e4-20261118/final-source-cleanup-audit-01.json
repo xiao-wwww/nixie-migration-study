@@ -1,0 +1,2184 @@
+{
+  "schema": "final-source-cleanup-audit-v1",
+  "started_utc": "2026-11-18T04:54:19.829121+00:00",
+  "build_manifest": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/build-bounded-01/build-manifest.json",
+  "build_manifest_sha256": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+  "auditor_sha256": "27a599185bd6768ef25dc430492ac563413d41a12e7408773b00124d99812a87",
+  "isolated_source_root": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+  "original_source_root": "/home/biubiu/Nixie",
+  "errors": [],
+  "file_comparisons": [
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/common/src/rpc.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "bdfff4fd61e0a3c61d71042069c29f228533b02bfeaa3bddc8d2a772bb7762e6",
+      "actual_sha256": "bdfff4fd61e0a3c61d71042069c29f228533b02bfeaa3bddc8d2a772bb7762e6",
+      "actual_bytes": 5315,
+      "expected_bytes": 5315,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/sidecar/src/comm/msg.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "8a4729f2a0ccdf963ad265054cc6c37fe8dfc10b6badd8a035f83be1641ac9f9",
+      "actual_sha256": "8a4729f2a0ccdf963ad265054cc6c37fe8dfc10b6badd8a035f83be1641ac9f9",
+      "actual_bytes": 570,
+      "expected_bytes": 570,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/sidecar/src/comm/controller.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "b7606ad602da8d3c366dd3a2bcc7686a3af2b701baa667b0310c85f32dfd5183",
+      "actual_sha256": "b7606ad602da8d3c366dd3a2bcc7686a3af2b701baa667b0310c85f32dfd5183",
+      "actual_bytes": 4875,
+      "expected_bytes": 4875,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/sidecar/src/comm/communication.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "e0b801c056beb2f90f73ca763024ea2820f325c0631bcbeea6e15ab0422cb278",
+      "actual_sha256": "e0b801c056beb2f90f73ca763024ea2820f325c0631bcbeea6e15ab0422cb278",
+      "actual_bytes": 2315,
+      "expected_bytes": 2315,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/sidecar/src/schedule/mod.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "7942f94f020c657f981b010148c13d412cea73cc44e0e13d3f6327e13c142fda",
+      "actual_sha256": "7942f94f020c657f981b010148c13d412cea73cc44e0e13d3f6327e13c142fda",
+      "actual_bytes": 34072,
+      "expected_bytes": 34072,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/sidecar/src/schedule/bounded.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "5ea12cdf78fe650f819cba50e161e991dec6d47153fd134628bcd91a277a2fd3",
+      "actual_sha256": "5ea12cdf78fe650f819cba50e161e991dec6d47153fd134628bcd91a277a2fd3",
+      "actual_bytes": 6308,
+      "expected_bytes": 6308,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/control/mod.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "4fd95ee9289d1836bd89358b3f3f8a3fd1fba6f3b6ae7faa9179e60e3dab8e78",
+      "actual_sha256": "4fd95ee9289d1836bd89358b3f3f8a3fd1fba6f3b6ae7faa9179e60e3dab8e78",
+      "actual_bytes": 5787,
+      "expected_bytes": 5787,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/control/client.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "fd58905003c89858941343df73823075b94fe5d9bce3e3d7aaffdc179940e6e4",
+      "actual_sha256": "fd58905003c89858941343df73823075b94fe5d9bce3e3d7aaffdc179940e6e4",
+      "actual_bytes": 21563,
+      "expected_bytes": 21563,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/main.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "8328d5e5140b01cb73293c0b30a98764a12ee95622dacb601b20ecabfda712c1",
+      "actual_sha256": "8328d5e5140b01cb73293c0b30a98764a12ee95622dacb601b20ecabfda712c1",
+      "actual_bytes": 15557,
+      "expected_bytes": 15557,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/daemon.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "5a62fe8d9f8dbd8b881464964d0165197bc774e7d303f085100d4e3a455ca71b",
+      "actual_sha256": "5a62fe8d9f8dbd8b881464964d0165197bc774e7d303f085100d4e3a455ca71b",
+      "actual_bytes": 16227,
+      "expected_bytes": 16227,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/schedule/control.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "39ed616793653a4141b0a030c724fbe2a6edfecd4e79217ea4371678f29a96f1",
+      "actual_sha256": "39ed616793653a4141b0a030c724fbe2a6edfecd4e79217ea4371678f29a96f1",
+      "actual_bytes": 787,
+      "expected_bytes": 787,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/schedule/hybrid.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "ec88487510187a28cf4a75623974df35a6940e275652110b49ec4502965a9c27",
+      "actual_sha256": "ec88487510187a28cf4a75623974df35a6940e275652110b49ec4502965a9c27",
+      "actual_bytes": 14200,
+      "expected_bytes": 14200,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/schedule/policy.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "9acddc386ae57d253a2f9de6ba54e100ef16c486d52fef7eb97896e02172d241",
+      "actual_sha256": "9acddc386ae57d253a2f9de6ba54e100ef16c486d52fef7eb97896e02172d241",
+      "actual_bytes": 51237,
+      "expected_bytes": 51237,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/schedule/scheduler.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "2bb7a56510f22f0629e235cf94c0900cf1f87d0209f9f5edbaf6db36f0bbe22a",
+      "actual_sha256": "2bb7a56510f22f0629e235cf94c0900cf1f87d0209f9f5edbaf6db36f0bbe22a",
+      "actual_bytes": 69392,
+      "expected_bytes": 69392,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/schedule/scheduler/bounded.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "636100e7e1fb03a9202f6a5796147babc91e1b1cb49b01037ef94862b8bd7936",
+      "actual_sha256": "636100e7e1fb03a9202f6a5796147babc91e1b1cb49b01037ef94862b8bd7936",
+      "actual_bytes": 21911,
+      "expected_bytes": 21911,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/src/daemon/src/runtime/migration/execution.rs",
+      "kind": "isolated_manifest_source",
+      "expected_sha256": "c0cac29dd27b1835257c6fe0f6518b0ceb5749bbe17480701e8e355a34ea438b",
+      "actual_sha256": "c0cac29dd27b1835257c6fe0f6518b0ceb5749bbe17480701e8e355a34ea438b",
+      "actual_bytes": 108151,
+      "expected_bytes": 108151,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/nixie",
+      "kind": "isolated_binary",
+      "expected_sha256": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+      "actual_sha256": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+      "actual_bytes": 152884104,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "kind": "isolated_binary",
+      "expected_sha256": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1",
+      "actual_sha256": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1",
+      "actual_bytes": 59805352,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/Nixie/target/release/nixie",
+      "kind": "original_binary",
+      "expected_sha256": "59fee76e6dd47c14a9229971d261ec99ebb0e7942e64d5d9cdd0fba7f2689508",
+      "actual_sha256": "59fee76e6dd47c14a9229971d261ec99ebb0e7942e64d5d9cdd0fba7f2689508",
+      "actual_bytes": 149566992,
+      "status": "PASS"
+    },
+    {
+      "path": "/home/biubiu/Nixie/target/release/libnixiesidecar.so",
+      "kind": "original_binary",
+      "expected_sha256": "412eadcc9f461be35ec273e8ac37ef0ddd8ac7a3659bd6dbba3e31fd8dfa2a40",
+      "actual_sha256": "412eadcc9f461be35ec273e8ac37ef0ddd8ac7a3659bd6dbba3e31fd8dfa2a40",
+      "actual_bytes": 58905616,
+      "status": "PASS"
+    }
+  ],
+  "original_unstaged_diff": {
+    "argv": [
+      "git",
+      "diff",
+      "--binary"
+    ],
+    "exit_code": 0,
+    "elapsed_ns": 38132161,
+    "stderr": "",
+    "actual_sha256": "de47c3211b250989d58ac3be4e84732523330304c6438375254b819a8a0bd597",
+    "expected_sha256": "de47c3211b250989d58ac3be4e84732523330304c6438375254b819a8a0bd597",
+    "bytes": 287092,
+    "status": "PASS"
+  },
+  "original_current_only": {
+    "head": "eebf5839a869041e8ee2f342775b4b3041ab2fd0",
+    "head_command": {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "elapsed_ns": 3166606,
+      "stderr": ""
+    },
+    "untracked_paths": [
+      "src/daemon/src/runtime/schedule/hybrid.rs",
+      "src/daemon/src/runtime/schedule/research.rs",
+      "src/sidecar/src/intercept_cublas.rs"
+    ],
+    "untracked_command": {
+      "argv": [
+        "git",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "exit_code": 0,
+      "elapsed_ns": 2992542,
+      "stderr": ""
+    },
+    "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "staged_diff_bytes": 0,
+    "staged_command": {
+      "argv": [
+        "git",
+        "diff",
+        "--cached",
+        "--binary"
+      ],
+      "exit_code": 0,
+      "elapsed_ns": 2118295,
+      "stderr": ""
+    },
+    "comparison_status": "NO_BUILD_BASELINE",
+    "scope": "No unchanged assertion for HEAD/index identity, untracked/ignored files, or full original tree bytes. git diff --binary compares tracked unstaged delta against the current index only."
+  },
+  "case_scope": {
+    "known_linux_roots": [
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s20-control",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s20-local",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s21-control",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s21-local",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s22-control",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s22-local",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s20-control",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s20-local",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s21-control",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s21-local",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s22-control",
+      "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s22-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-compute-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-compute-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-compute-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-intermittent-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-intermittent-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-intermittent-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-memory-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-memory-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-memory-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-compute-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-compute-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-compute-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-intermittent-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-intermittent-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-intermittent-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-memory-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-memory-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-memory-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-compute-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-compute-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-compute-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-intermittent-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-intermittent-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-intermittent-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-memory-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-memory-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-memory-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r5-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r1-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r1-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r1-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r2-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r2-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r2-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r3-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r3-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r3-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r4-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r4-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r4-local",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r5-control",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r5-global",
+      "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r5-local"
+    ],
+    "cases": [
+      {
+        "case_id": "b16-s20-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b16-s20-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s20-control"
+        ],
+        "launch_records_sha256": "6a02ef78ad142c1f31094d914cd0fa205a42dca31cfa0f846f3f944a932764f1"
+      },
+      {
+        "case_id": "b16-s20-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b16-s20-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s20-local"
+        ],
+        "launch_records_sha256": "4aef92c2d8733f478e92d0ec42febcc09d79d6702047ab8db2914a47ddb9d6ae"
+      },
+      {
+        "case_id": "b16-s21-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b16-s21-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s21-control"
+        ],
+        "launch_records_sha256": "9ebac2a6ea4795a79016443336f3a551dff9b91ee0b5b0d0e138879398d2e3f9"
+      },
+      {
+        "case_id": "b16-s21-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b16-s21-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s21-local"
+        ],
+        "launch_records_sha256": "d1f44402e364397fd15426de54639e912bc1b29ddb3099e491467a4819a7edad"
+      },
+      {
+        "case_id": "b16-s22-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b16-s22-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s22-control"
+        ],
+        "launch_records_sha256": "3119e0d372ee7d1e49b1f02075ea68b2912ccc1c80d7a11c8b0e1588c20f23aa"
+      },
+      {
+        "case_id": "b16-s22-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b16-s22-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b16-s22-local"
+        ],
+        "launch_records_sha256": "028daca679ecbebc2f225ecbb0073205676675f105ae532af4aa74fed13dad38"
+      },
+      {
+        "case_id": "b256-s20-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b256-s20-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s20-control"
+        ],
+        "launch_records_sha256": "b2d6c8cbeea306bcfa0bfe1945aeb5e9a4ddd7fa72268ebacf601e336070c02e"
+      },
+      {
+        "case_id": "b256-s20-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b256-s20-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s20-local"
+        ],
+        "launch_records_sha256": "205b4bbc962cd4c62f34fa1509ceedd86f795f14aa872903c000fe21bdd5e327"
+      },
+      {
+        "case_id": "b256-s21-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b256-s21-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s21-control"
+        ],
+        "launch_records_sha256": "3e231e01542b8803b479106d027ab7bb619205372a32c1b895990c4f489cc72b"
+      },
+      {
+        "case_id": "b256-s21-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b256-s21-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s21-local"
+        ],
+        "launch_records_sha256": "27c5a900d0b0b576bd116990f3021faefaa36c450a9d3c3b547bc1aa729f8d41"
+      },
+      {
+        "case_id": "b256-s22-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b256-s22-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s22-control"
+        ],
+        "launch_records_sha256": "ed370a399159dd4495ae9262a9b2442cc99ff7afd06de2ed589ee82cfbae1271"
+      },
+      {
+        "case_id": "b256-s22-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-formal-01-b256-s22-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e3-formal-01-b256-s22-local"
+        ],
+        "launch_records_sha256": "cbcd67c55e64d0170fa1d100870e81ccf6878942b80ad974e38cb248a4cf1e55"
+      },
+      {
+        "case_id": "b16-compute-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-compute-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-compute-r1-control"
+        ],
+        "launch_records_sha256": "771288603c19b79dc29a74258c6eddb9f971aad0e6e63dbefa7bba7d0ee446d2"
+      },
+      {
+        "case_id": "b16-compute-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-compute-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-compute-r1-global"
+        ],
+        "launch_records_sha256": "a8f090dedc20c917f1dfb9de4f0c6e61761b564427359af818e48fefd09d5a77"
+      },
+      {
+        "case_id": "b16-compute-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-compute-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-compute-r1-local"
+        ],
+        "launch_records_sha256": "b12cc373415efd554146980aa748e99ebcca30c247338f83f489e591f6f0c5cb"
+      },
+      {
+        "case_id": "b16-memory-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-memory-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-memory-r1-control"
+        ],
+        "launch_records_sha256": "374c33d83a59d696bfecd4880a6d2ff5db72dfe9cff9d914f2a57ff2d9c052f3"
+      },
+      {
+        "case_id": "b16-memory-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-memory-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-memory-r1-global"
+        ],
+        "launch_records_sha256": "0e9b36fa9f0470ba0d1fa5025cf5052c789bd2256b50ce581117d92cccf278be"
+      },
+      {
+        "case_id": "b16-memory-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-memory-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-memory-r1-local"
+        ],
+        "launch_records_sha256": "ba0b863dcef453a218a4420ed8e4521166a80092197ec1b25bd2d759f5b293bc"
+      },
+      {
+        "case_id": "b16-intermittent-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-intermittent-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-intermittent-r1-control"
+        ],
+        "launch_records_sha256": "1bdda7cb59e0d7139fceb819326576839aade2cc89ae9b8ab6e5a8b92103bfec"
+      },
+      {
+        "case_id": "b16-intermittent-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-intermittent-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-intermittent-r1-global"
+        ],
+        "launch_records_sha256": "7f1ef342fcad39cbdd11552fc8418158122a06a7e676ad8e106e5e7aa0468e23"
+      },
+      {
+        "case_id": "b16-intermittent-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b16-intermittent-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b16-intermittent-r1-local"
+        ],
+        "launch_records_sha256": "22cc407b49fef4f7bb545f827aefe124d3a86230af798579fc08ab02aaec3ca2"
+      },
+      {
+        "case_id": "b256-compute-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-compute-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-compute-r1-control"
+        ],
+        "launch_records_sha256": "b0104841e72e24079f97ec0ae8cfcf58a5815d5b8a19663b817e15c596c45678"
+      },
+      {
+        "case_id": "b256-compute-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-compute-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-compute-r1-global"
+        ],
+        "launch_records_sha256": "d26d5ece202f1084d3376850e2d10682c5eb41bad730ba78a1204190d5510e6a"
+      },
+      {
+        "case_id": "b256-compute-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-compute-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-compute-r1-local"
+        ],
+        "launch_records_sha256": "377b7dc15535ce7acb3f8130f744de7506ec77220926c1528952cee15d47f0ea"
+      },
+      {
+        "case_id": "b256-memory-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-memory-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-memory-r1-control"
+        ],
+        "launch_records_sha256": "169eed178f55cb4ab26f35a77282d941290a35529eebb3016291880ca406ff25"
+      },
+      {
+        "case_id": "b256-memory-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-memory-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-memory-r1-global"
+        ],
+        "launch_records_sha256": "8d11865f64f7d3f4f897e900b6d574d2d1468eaed3ec81addaf475a44577bdae"
+      },
+      {
+        "case_id": "b256-memory-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-memory-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-memory-r1-local"
+        ],
+        "launch_records_sha256": "a65d55bddba3b8dfa7c58972141cde730ddcd8972f5237ba6e88b6ac7ea4337a"
+      },
+      {
+        "case_id": "b256-intermittent-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-intermittent-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-intermittent-r1-control"
+        ],
+        "launch_records_sha256": "b87684c98f469abd9686d7313610cbd11845ab7bb401cadcdc761a1432755539"
+      },
+      {
+        "case_id": "b256-intermittent-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-intermittent-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-intermittent-r1-global"
+        ],
+        "launch_records_sha256": "851a686bfe2eca377413582c56d41adb2e73bead5e2bf24f1a269855c339b706"
+      },
+      {
+        "case_id": "b256-intermittent-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b256-intermittent-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b256-intermittent-r1-local"
+        ],
+        "launch_records_sha256": "7eab42a870eff8bbd6db9fe9f769e189d69bec01e5e45a4765e06514de248944"
+      },
+      {
+        "case_id": "b1024-compute-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-compute-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-compute-r1-control"
+        ],
+        "launch_records_sha256": "827c7549b0be239e245cc0debfdc472dcd066e210e0a4701c3a2d1a06b0faec9"
+      },
+      {
+        "case_id": "b1024-compute-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-compute-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-compute-r1-global"
+        ],
+        "launch_records_sha256": "93eb87f654694bf17712f1c1e697415bfa82749212e94a169ccdf5bea4e14929"
+      },
+      {
+        "case_id": "b1024-compute-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-compute-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-compute-r1-local"
+        ],
+        "launch_records_sha256": "8cd0ce1e241d781c13a85af21e08e6d797f975cfd90a66010abcb8f562772997"
+      },
+      {
+        "case_id": "b1024-memory-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-memory-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-memory-r1-control"
+        ],
+        "launch_records_sha256": "45351014ae0480babc674e194517c302c3ee81efb15433e87fd77de862083b2a"
+      },
+      {
+        "case_id": "b1024-memory-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-memory-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-memory-r1-global"
+        ],
+        "launch_records_sha256": "89f058a989b5463a4f3c11e4c9f122f08080a35151ed1dde8e794a13cba757ce"
+      },
+      {
+        "case_id": "b1024-memory-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-memory-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-memory-r1-local"
+        ],
+        "launch_records_sha256": "9e82595b2afd68a0a38dfb76dc65ab4bd23ae172980bbec8d4cc7034ec98d9c0"
+      },
+      {
+        "case_id": "b1024-intermittent-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-intermittent-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-intermittent-r1-control"
+        ],
+        "launch_records_sha256": "2d2ed616521808dc767dda64ae65a7e0849a909518150d2fc76b07316934df31"
+      },
+      {
+        "case_id": "b1024-intermittent-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-intermittent-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-intermittent-r1-global"
+        ],
+        "launch_records_sha256": "f2574a18ed6378def484178ab0420570aa4c062b60869826c9b93f2929c3bcd4"
+      },
+      {
+        "case_id": "b1024-intermittent-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-calibration-02-b1024-intermittent-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-calibration-02-b1024-intermittent-r1-local"
+        ],
+        "launch_records_sha256": "63382f0a4bd98cb17fc6ad3343e133138390df3c539e0ce97ee89706905acc17"
+      },
+      {
+        "case_id": "b16-compute-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r1-control"
+        ],
+        "launch_records_sha256": "ebd996389c4fbe3f595b3fdac786be43708a279875adfd7f7a16c89ee13b2481"
+      },
+      {
+        "case_id": "b16-compute-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r1-global"
+        ],
+        "launch_records_sha256": "154a130d1e2a3a330c84893d306311756da635a2cb008a78c2822a34d3486b14"
+      },
+      {
+        "case_id": "b16-compute-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r1-local"
+        ],
+        "launch_records_sha256": "ef815a78bf867b99e1d3f307a3f57392de475360ff1c3fe122e237ece3b964ba"
+      },
+      {
+        "case_id": "b16-memory-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r1-control"
+        ],
+        "launch_records_sha256": "e9d28f45357b32d06a777d98a2bc7ad50a4ea57b2d6495f3c76df3da5235d193"
+      },
+      {
+        "case_id": "b16-memory-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r1-global"
+        ],
+        "launch_records_sha256": "997b9fb612e9e9dbae616eb266a5178409589c6b89e8639c64414154eac46472"
+      },
+      {
+        "case_id": "b16-memory-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r1-local"
+        ],
+        "launch_records_sha256": "82eeed90274734275abed25afa1ab096bb87106e33beb18305801ded036b2631"
+      },
+      {
+        "case_id": "b16-intermittent-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r1-control"
+        ],
+        "launch_records_sha256": "94f30f38432e07755a9d29b64c8c7d3c998bf84b52a8d087b1e4635288bd999b"
+      },
+      {
+        "case_id": "b16-intermittent-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r1-global"
+        ],
+        "launch_records_sha256": "e393362ce556526ff3475a7be9d6a7c37d88de43ca6f3dbaf09432795b8f38c4"
+      },
+      {
+        "case_id": "b16-intermittent-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r1-local"
+        ],
+        "launch_records_sha256": "8c6d2deeb8806b854b0ca8c8060e0236ead6260735f7db9d2343bd7a8fde9554"
+      },
+      {
+        "case_id": "b16-memory-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r2-control"
+        ],
+        "launch_records_sha256": "6469a22f6e23e49f825542d876ca4e4cd42e5d36cf6bfd2f692a5f76641e7223"
+      },
+      {
+        "case_id": "b16-memory-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r2-local"
+        ],
+        "launch_records_sha256": "72fe5c4dcb02bc924cebae0c358b9540ae0f66a0943c87a15785f6a629a4671c"
+      },
+      {
+        "case_id": "b16-memory-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r2-global"
+        ],
+        "launch_records_sha256": "7e75a904f34a4699e0712d1de57d68997672a664eff258c5efa5d0e208fea759"
+      },
+      {
+        "case_id": "b16-intermittent-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r2-control"
+        ],
+        "launch_records_sha256": "d7b2c3d4f55e36c64b0e3e894744ddcf48904f329efb1bd02c8309718d496c53"
+      },
+      {
+        "case_id": "b16-intermittent-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r2-local"
+        ],
+        "launch_records_sha256": "7e5445b8a3fff8b38e9bc98064b10472c825fce54f5e7ae56fb3d1d36dfa9745"
+      },
+      {
+        "case_id": "b16-intermittent-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r2-global"
+        ],
+        "launch_records_sha256": "0266f29c9f9b33f7df63f23bf5ca14d21b3b82153fcf9e7acf5fe7264615c063"
+      },
+      {
+        "case_id": "b16-compute-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r2-control"
+        ],
+        "launch_records_sha256": "777606855e88ec6766ead11f059a5dc5639d0438f9cd7f0975e0b56f91d77d70"
+      },
+      {
+        "case_id": "b16-compute-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r2-local"
+        ],
+        "launch_records_sha256": "ac2f008cc89300185187a3104397cda1a4c77d6d0dc773b742678ab563648168"
+      },
+      {
+        "case_id": "b16-compute-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r2-global"
+        ],
+        "launch_records_sha256": "35f35040a866557e3132fbec5a6fb6702e945729a5c6a7380c1e855dd6d386fd"
+      },
+      {
+        "case_id": "b16-intermittent-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r3-control"
+        ],
+        "launch_records_sha256": "86b3d53daae8f049c6dc9af08b3cbbd08fd6c05a64ce0e41e114a942eabcfa24"
+      },
+      {
+        "case_id": "b16-intermittent-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r3-global"
+        ],
+        "launch_records_sha256": "79c28b4cd2ee31e9562fa3834928648d2e48d51b16e29a2afa5e5fd1014b756e"
+      },
+      {
+        "case_id": "b16-intermittent-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r3-local"
+        ],
+        "launch_records_sha256": "474157e529dd713203bfe9c42b3d3d8525f4350d34f6fb33dfffb49b91de2a3a"
+      },
+      {
+        "case_id": "b16-compute-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r3-control"
+        ],
+        "launch_records_sha256": "77d862785fd251994f0a6837ce3c450b3ac3846c42143b7b60fbcf340bbe8126"
+      },
+      {
+        "case_id": "b16-compute-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r3-global"
+        ],
+        "launch_records_sha256": "7e5b2c184dfc9e01a89097d42308591804e5c3e278fee6be080c6e9181c32bbd"
+      },
+      {
+        "case_id": "b16-compute-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r3-local"
+        ],
+        "launch_records_sha256": "9a61895cd99ce825258dcd7c70c79644848597a7142f11274f81df6119098790"
+      },
+      {
+        "case_id": "b16-memory-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r3-control"
+        ],
+        "launch_records_sha256": "017d8b98a18aa7205fdfd83e6b7e2c4cb9a9bbca401cde0605c839871bf95d96"
+      },
+      {
+        "case_id": "b16-memory-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r3-global"
+        ],
+        "launch_records_sha256": "86968ef5a464c573e652a7e18e0be883961fabef45b84423fe9dd1c22ae496eb"
+      },
+      {
+        "case_id": "b16-memory-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r3-local"
+        ],
+        "launch_records_sha256": "72adaba9da260014ca98a005f208ddac28ea5b79836e92811c0a8cff71ddb4ef"
+      },
+      {
+        "case_id": "b16-compute-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r4-control"
+        ],
+        "launch_records_sha256": "ac92f055b7b53c7da6668f8077868324c85b4bc55e68523c6b7c04347b867e6a"
+      },
+      {
+        "case_id": "b16-compute-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r4-local"
+        ],
+        "launch_records_sha256": "c9a77742bc4310f8d04f1be69484a8851b2c1d65fc4aeac6906b60aa2e9d8f1d"
+      },
+      {
+        "case_id": "b16-compute-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r4-global"
+        ],
+        "launch_records_sha256": "b04087af3b9c7c926540701927c75847ada1aa99ffbb5dfe1eb9cf964afd84d5"
+      },
+      {
+        "case_id": "b16-memory-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r4-control"
+        ],
+        "launch_records_sha256": "e5871e466ef2117ea204eb2d4eed08b7d2905445752e1a15f5a21114a7cbcaaf"
+      },
+      {
+        "case_id": "b16-memory-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r4-local"
+        ],
+        "launch_records_sha256": "c2ea01791f5f64ccbac9e9ac29206b4275e5d3cbc6e4066218377c134dcc7f6d"
+      },
+      {
+        "case_id": "b16-memory-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r4-global"
+        ],
+        "launch_records_sha256": "9c932b4fd1e44ef48e8e73ce7d414bce16174a89e2ded10d004c5bdd6999f071"
+      },
+      {
+        "case_id": "b16-intermittent-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r4-control"
+        ],
+        "launch_records_sha256": "ab244892598fcbb660f810aac42b0383c3b8becfa584bc3fde538640c6a7dbfd"
+      },
+      {
+        "case_id": "b16-intermittent-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r4-local"
+        ],
+        "launch_records_sha256": "b51c2e155b411bb3b36632b42942d2802e4e9f585294afb2fc4dd3104376ffcc"
+      },
+      {
+        "case_id": "b16-intermittent-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r4-global"
+        ],
+        "launch_records_sha256": "45ea7f0d2e3244676eea7ee84d7c2387c52f26094cbf35aaaa62a906bfde8991"
+      },
+      {
+        "case_id": "b16-memory-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r5-control"
+        ],
+        "launch_records_sha256": "670b24565ff89b029a48c3bd75361a35345736dbccad248cbc7d8a77da9d1e9c"
+      },
+      {
+        "case_id": "b16-memory-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r5-global"
+        ],
+        "launch_records_sha256": "74fa052010be2dea15bd4e463570313b6d99e9355b25840e8f42f2678dccc14e"
+      },
+      {
+        "case_id": "b16-memory-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-memory-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-memory-r5-local"
+        ],
+        "launch_records_sha256": "05ed656303698765779f9cea9e76480e192f41377d4097a983508a7427cbffbc"
+      },
+      {
+        "case_id": "b16-intermittent-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r5-control"
+        ],
+        "launch_records_sha256": "2e0c74ddfb2fef5804f6eec55dc7aafa3ddeeb7ce5cd0512734aadfb8f1dcc79"
+      },
+      {
+        "case_id": "b16-intermittent-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r5-global"
+        ],
+        "launch_records_sha256": "e4f8d042f219cd0dce19d2df745b7bda5bd21d536fc7b70d973a9763222b1bf9"
+      },
+      {
+        "case_id": "b16-intermittent-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-intermittent-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-intermittent-r5-local"
+        ],
+        "launch_records_sha256": "3bd5c87cb3841e218ac2f5ef9c1839af4d7ea03eb2ebe7ab48af2805ce001542"
+      },
+      {
+        "case_id": "b16-compute-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r5-control"
+        ],
+        "launch_records_sha256": "d9f83c0faf5badbb31dca2cb6a7d4f6835f22dade3d4fdb660eb45865a801313"
+      },
+      {
+        "case_id": "b16-compute-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r5-global"
+        ],
+        "launch_records_sha256": "f9472018542aa6953f37669e5f71a1980be3396c0befbd1a12e030e478246326"
+      },
+      {
+        "case_id": "b16-compute-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b16-compute-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b16-compute-r5-local"
+        ],
+        "launch_records_sha256": "d4364a21fc5fbb9b04e11870f08a530e7b163fc4c484b409c6cec7f517b3b459"
+      },
+      {
+        "case_id": "b256-compute-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r1-control"
+        ],
+        "launch_records_sha256": "88438edee947cf8f721171713f74a62fa6c71d761c5efd954182fd00087e1146"
+      },
+      {
+        "case_id": "b256-compute-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r1-global"
+        ],
+        "launch_records_sha256": "049eddea03c8e5eaf2efbbd7071a008ca7ef0ca803f939522f90dc9ac0423d25"
+      },
+      {
+        "case_id": "b256-compute-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r1-local"
+        ],
+        "launch_records_sha256": "4f43fb9b8a61c037c2c47d3eeaae9d06767ca745b338a0923152c074ea7c55fd"
+      },
+      {
+        "case_id": "b256-memory-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r1-control"
+        ],
+        "launch_records_sha256": "8f2ac1b8fb3901273054f215c709c141bda3d7766d81d871cef40f9c8d0acc8f"
+      },
+      {
+        "case_id": "b256-memory-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r1-global"
+        ],
+        "launch_records_sha256": "b54bc189fb7ab8b10ac78e394812c1bfedc0ced9cb9ab2ab44445ce0d6661f8a"
+      },
+      {
+        "case_id": "b256-memory-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r1-local"
+        ],
+        "launch_records_sha256": "fef1e11c701b5720e61fa352d297c780623e43d1ddccbdeb85e8c5196c849e44"
+      },
+      {
+        "case_id": "b256-intermittent-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r1-control"
+        ],
+        "launch_records_sha256": "0fdea767941f81f23129f5e05917a1e976ef105ba542d8501ae8280c58e5cb33"
+      },
+      {
+        "case_id": "b256-intermittent-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r1-global"
+        ],
+        "launch_records_sha256": "253ef1235160d144117bc8e308b47dba1d98dc7a5779a4f29cfa03d30bec45fd"
+      },
+      {
+        "case_id": "b256-intermittent-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r1-local"
+        ],
+        "launch_records_sha256": "a47d0130ca75fba3920434c2de8bfd5720bdbf4e3a698a81073b58700d21ccd7"
+      },
+      {
+        "case_id": "b256-memory-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r2-control"
+        ],
+        "launch_records_sha256": "83e48b9fb39c9c7e12c472103739d4627a7d1642c08d3c154aca4763fd49b73f"
+      },
+      {
+        "case_id": "b256-memory-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r2-local"
+        ],
+        "launch_records_sha256": "6e62b3b9757788c8a3509a85d02dbb67a343c9dad9eb51615c20335893759916"
+      },
+      {
+        "case_id": "b256-memory-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r2-global"
+        ],
+        "launch_records_sha256": "2377d7b31ae6d22b59a6fb283c4797304ac0435b1d157318a6ed607d27ef4218"
+      },
+      {
+        "case_id": "b256-intermittent-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r2-control"
+        ],
+        "launch_records_sha256": "0e37e4eac0c20e1ac149ef62ecfd12d85f353ca6d37c9bde0c4b41d797a28920"
+      },
+      {
+        "case_id": "b256-intermittent-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r2-local"
+        ],
+        "launch_records_sha256": "f249c00498787ab174c66c6ff6aef4d7b4c72c51cd56cf9485778732fd40c606"
+      },
+      {
+        "case_id": "b256-intermittent-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r2-global"
+        ],
+        "launch_records_sha256": "f5c35d95459af7210aba539ba0cb7c86483042c85f7ab3797e7c392dbf33b632"
+      },
+      {
+        "case_id": "b256-compute-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r2-control"
+        ],
+        "launch_records_sha256": "85ee35f4be7acbe0834512cc9d9cd95f9958d2f6c7f78de9fd3125f8dabced53"
+      },
+      {
+        "case_id": "b256-compute-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r2-local"
+        ],
+        "launch_records_sha256": "27025154eb89702e69c80f2fcd961fb0f441801b2d275ef425b1da228c69fd12"
+      },
+      {
+        "case_id": "b256-compute-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r2-global"
+        ],
+        "launch_records_sha256": "320c55401ef9de3a7ad7adfde2b05e15ae9f6807b63e1288b9cace0522d0077c"
+      },
+      {
+        "case_id": "b256-intermittent-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r3-control"
+        ],
+        "launch_records_sha256": "62ab8a7ca3be2fc6e12e0f9ec4c911c1f287dc0d03a927fe1b6f4007e23e1b11"
+      },
+      {
+        "case_id": "b256-intermittent-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r3-global"
+        ],
+        "launch_records_sha256": "4bdbae00dbfd66fe16b64bba98b60d7da5fe62b651fb8e6283f4fd48699631a1"
+      },
+      {
+        "case_id": "b256-intermittent-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r3-local"
+        ],
+        "launch_records_sha256": "811544625c0f7e77fa2cc60858e9722bd25835f961fa3f187b70be40d364465a"
+      },
+      {
+        "case_id": "b256-compute-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r3-control"
+        ],
+        "launch_records_sha256": "bac6b17bd444c72e6a9986600bca98d42634a38893bfcdebc314c7afc65eee15"
+      },
+      {
+        "case_id": "b256-compute-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r3-global"
+        ],
+        "launch_records_sha256": "890e57a1dbd87596b37af8ef2be76f9e6c46fbc595aef9b55429adc86b0a4d50"
+      },
+      {
+        "case_id": "b256-compute-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r3-local"
+        ],
+        "launch_records_sha256": "29edd7e2c52ec471c72dba14246ab553331f95676d06c7447d9b4d63cc941696"
+      },
+      {
+        "case_id": "b256-memory-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r3-control"
+        ],
+        "launch_records_sha256": "f98eafa42334d6cba689e13d5498930a3b6c46d832532ef776d1fc6bd5939113"
+      },
+      {
+        "case_id": "b256-memory-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r3-global"
+        ],
+        "launch_records_sha256": "d0e014a86bea4a30d0435f4b3445dabcd2a2a343a0a0173fd4d7acffd2e818eb"
+      },
+      {
+        "case_id": "b256-memory-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r3-local"
+        ],
+        "launch_records_sha256": "ea191341fb9e26781d05a2d4cb48a62fe73349907e4c4fe462f472d948b7e038"
+      },
+      {
+        "case_id": "b256-compute-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r4-control"
+        ],
+        "launch_records_sha256": "30ae7c6d2df7971fcf6e2a67605977ebf7a90a7f3594c8b28666a63648f30849"
+      },
+      {
+        "case_id": "b256-compute-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r4-local"
+        ],
+        "launch_records_sha256": "fd93d1024d4045beb662f90c44400e441c2e29664ee3693f94ce53df6bd0c33c"
+      },
+      {
+        "case_id": "b256-compute-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r4-global"
+        ],
+        "launch_records_sha256": "cccc2ccbdb7b0863c6e9a28efb41e52a298205ed874f4b9001777d9619f9c1ba"
+      },
+      {
+        "case_id": "b256-memory-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r4-control"
+        ],
+        "launch_records_sha256": "2b30565e795ba2b723882d5279fe84140db7765204793bb3a7844d3a5d341e7b"
+      },
+      {
+        "case_id": "b256-memory-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r4-local"
+        ],
+        "launch_records_sha256": "6fa1c17976b7fe7598f614176ec13ff27b8167d2ad9800dc0056c09fa80ba08f"
+      },
+      {
+        "case_id": "b256-memory-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r4-global"
+        ],
+        "launch_records_sha256": "ba534c12f3d5c8574999e3873956362827c294976d748b79edc2d38449cb8053"
+      },
+      {
+        "case_id": "b256-intermittent-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r4-control"
+        ],
+        "launch_records_sha256": "8471550286554d90404e3343794b9b9435b730afb39f6d9e457a7de7105943c3"
+      },
+      {
+        "case_id": "b256-intermittent-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r4-local"
+        ],
+        "launch_records_sha256": "71a6c17367a1bfa51683221c45508737b530b97f08c62ed748e54725e540a2af"
+      },
+      {
+        "case_id": "b256-intermittent-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r4-global"
+        ],
+        "launch_records_sha256": "63909cc1414e74893166860dfb5a52d4198e504bcedcda898b5f9e6ee7759573"
+      },
+      {
+        "case_id": "b256-memory-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r5-control"
+        ],
+        "launch_records_sha256": "d260c280859a5a25d699edeef566b6fc67c4e90d2cd072e89c5069ef64c56182"
+      },
+      {
+        "case_id": "b256-memory-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r5-global"
+        ],
+        "launch_records_sha256": "ec91143a19b8f7ffedd8687aa9fc0ff88711b66e0e87658e682320407bdc530a"
+      },
+      {
+        "case_id": "b256-memory-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-memory-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-memory-r5-local"
+        ],
+        "launch_records_sha256": "babf280489942eddfb7c88102c33231b18a4316bde2e5e38a828988d7a59438f"
+      },
+      {
+        "case_id": "b256-intermittent-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r5-control"
+        ],
+        "launch_records_sha256": "e842ac73cdb28ac91753a9068e46dd9c2c817f2ed78b8d26ce5a9538156053db"
+      },
+      {
+        "case_id": "b256-intermittent-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r5-global"
+        ],
+        "launch_records_sha256": "54b3e575c5469da3b77936555b1c0de83a547da2d62e54b899e0cf379c1dc629"
+      },
+      {
+        "case_id": "b256-intermittent-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-intermittent-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-intermittent-r5-local"
+        ],
+        "launch_records_sha256": "1e49f322919196be73787a31ec3bc836607ad2a51390a27bb31d746afdb60429"
+      },
+      {
+        "case_id": "b256-compute-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r5-control"
+        ],
+        "launch_records_sha256": "a5937e4e07bdb1eac8d450b11897f4f57b008ebc7f013338c31706a99b8f23b6"
+      },
+      {
+        "case_id": "b256-compute-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r5-global"
+        ],
+        "launch_records_sha256": "291d432596514d61a338bba4a23425f4bb6f3e35a738a0eb2077cbb6feeb1695"
+      },
+      {
+        "case_id": "b256-compute-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b256-compute-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b256-compute-r5-local"
+        ],
+        "launch_records_sha256": "13159b7c1b81dea054f4838a151320f78f1764d732bfece86ae330a88deaa9a1"
+      },
+      {
+        "case_id": "b1024-compute-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r1-control"
+        ],
+        "launch_records_sha256": "65debc5ad9092457ffdb3a06e08e4a7c61efcacbcc8d944260df9a398875deed"
+      },
+      {
+        "case_id": "b1024-compute-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r1-global"
+        ],
+        "launch_records_sha256": "9beb2316dcd80ea264e5bd3137ff6bc704f1cd601156de87778779cd27fdf37a"
+      },
+      {
+        "case_id": "b1024-compute-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r1-local"
+        ],
+        "launch_records_sha256": "dfca9831a6bd7eaae4a2aca9302a46fd51cb92b557448ba99207e7d94cdabd0a"
+      },
+      {
+        "case_id": "b1024-memory-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r1-control"
+        ],
+        "launch_records_sha256": "ba0b27b42011c2d35dadf8c8580e2daaf3233e34f779a70ab2af200ce09350d9"
+      },
+      {
+        "case_id": "b1024-memory-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r1-global"
+        ],
+        "launch_records_sha256": "5bfd28d7203642f15b2bd3f00163b826b0a16a3cc4f8b9eb15f84e532f5da376"
+      },
+      {
+        "case_id": "b1024-memory-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r1-local"
+        ],
+        "launch_records_sha256": "5710257b46accdf071406c1621cba407e8c11d06c4531e121cc15382954a3fb8"
+      },
+      {
+        "case_id": "b1024-intermittent-r1-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r1-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r1-control"
+        ],
+        "launch_records_sha256": "69f36632b210cc40d8855fb9d1468eb9ed8f4729c85cd9821ce69aa58c40c01a"
+      },
+      {
+        "case_id": "b1024-intermittent-r1-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r1-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r1-global"
+        ],
+        "launch_records_sha256": "7d43e6080a301210134c922eab969aefe9f1338bd4ce99a93cf7959340db1f4d"
+      },
+      {
+        "case_id": "b1024-intermittent-r1-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r1-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r1-local"
+        ],
+        "launch_records_sha256": "a54c9e17872054a96b016430a10d9158313727971a584e0f27ce1644d582fdc8"
+      },
+      {
+        "case_id": "b1024-memory-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r2-control"
+        ],
+        "launch_records_sha256": "5def62cb7f5c85586742049bfc72215499591bc1cc88ae9b6f552a87cd40d1e6"
+      },
+      {
+        "case_id": "b1024-memory-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r2-local",
+        "status": "NO_LAUNCH_RECORD"
+      },
+      {
+        "case_id": "b1024-memory-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r2-global",
+        "status": "NO_LAUNCH_RECORD"
+      },
+      {
+        "case_id": "b1024-intermittent-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r2-control"
+        ],
+        "launch_records_sha256": "3352d2658dca2c4aa4c290cfab150b210640854c0496092f870929553f05c577"
+      },
+      {
+        "case_id": "b1024-intermittent-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r2-local"
+        ],
+        "launch_records_sha256": "72e4d14773ee6425ab8ec2386317cb1b10a1fe454449f47fe737917cae655688"
+      },
+      {
+        "case_id": "b1024-intermittent-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r2-global"
+        ],
+        "launch_records_sha256": "081ef61718608392efebf278095be97539dd4bbffbc055da69db279b1f7f169a"
+      },
+      {
+        "case_id": "b1024-compute-r2-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r2-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r2-control"
+        ],
+        "launch_records_sha256": "382d577136a864c41c3d9b7ff6b43a760703a2f6cfdcfd69ee8837038f3242d4"
+      },
+      {
+        "case_id": "b1024-compute-r2-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r2-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r2-local"
+        ],
+        "launch_records_sha256": "10d9c2fd901da8efcfa7d9a556885a485df6ce00080a97061a32edc13acf290b"
+      },
+      {
+        "case_id": "b1024-compute-r2-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r2-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r2-global"
+        ],
+        "launch_records_sha256": "45bdd6ced768349699ecba94eecba6e2aa863d21b83be9e979dd6ec850c1c6aa"
+      },
+      {
+        "case_id": "b1024-intermittent-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r3-control"
+        ],
+        "launch_records_sha256": "547420ec439a9e3a263827ba11f66326f8c7bd27838ec2ff4ff7dcdb2aa3512d"
+      },
+      {
+        "case_id": "b1024-intermittent-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r3-global"
+        ],
+        "launch_records_sha256": "79a82e7923ebbe0b1be06c30796e8410236fcaf841900259ad23b6e49a646e46"
+      },
+      {
+        "case_id": "b1024-intermittent-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r3-local"
+        ],
+        "launch_records_sha256": "5ded2961d17df663ec60bbd84f68dfd5bd7b559b721d29aeda3a890e98a359a9"
+      },
+      {
+        "case_id": "b1024-compute-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r3-control"
+        ],
+        "launch_records_sha256": "6b70227a3dd8e8d9df2345e16e5d1885d4e1c754b60cfacb8b83d19d31d6db85"
+      },
+      {
+        "case_id": "b1024-compute-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r3-global"
+        ],
+        "launch_records_sha256": "8a1bbc7cf46244fdec19a41f290f535570dd20a0e6179b16ad9d733e64dfa04a"
+      },
+      {
+        "case_id": "b1024-compute-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r3-local"
+        ],
+        "launch_records_sha256": "b8439ad60ef8e213842c614045728d946821f1a1bff2a227322e96f62d622f5b"
+      },
+      {
+        "case_id": "b1024-memory-r3-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r3-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r3-control"
+        ],
+        "launch_records_sha256": "06d4261ddb58c311aa3ef8e97aed6707394a38ce6b40fb45dfd0e35b644d0ef9"
+      },
+      {
+        "case_id": "b1024-memory-r3-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r3-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r3-global"
+        ],
+        "launch_records_sha256": "44f5cba012eda31156259d2f7cc2bbfd66244dfdb8f209c7d21b50683d86d8b0"
+      },
+      {
+        "case_id": "b1024-memory-r3-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r3-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r3-local"
+        ],
+        "launch_records_sha256": "b94ad1d3d1083a4692df1dddd9ce053e4fafe6da0b97fc06876c475c11ba617c"
+      },
+      {
+        "case_id": "b1024-compute-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r4-control"
+        ],
+        "launch_records_sha256": "dce90af25ffce8cee76a7711d77448e7a9c3931f11062ec9c7ee02ff677e9559"
+      },
+      {
+        "case_id": "b1024-compute-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r4-local"
+        ],
+        "launch_records_sha256": "7ac850a6e864ee86e4c79a060d62a422be2d8c1df3c6c178e66626123e2ad768"
+      },
+      {
+        "case_id": "b1024-compute-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r4-global"
+        ],
+        "launch_records_sha256": "6b7bcbd37ebe3d744dffe5f3b157598179ba63fed38e5b22b9eb81d6ca4ce72e"
+      },
+      {
+        "case_id": "b1024-memory-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r4-control"
+        ],
+        "launch_records_sha256": "00c43b54c204d8645dbbe91bc84dc9482caacf4a583f096390c492cc3de7dbe6"
+      },
+      {
+        "case_id": "b1024-memory-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r4-local"
+        ],
+        "launch_records_sha256": "b1f1406b2995c548207275b551b85a18f13d805b49be9c1f406fb9c1050eabb2"
+      },
+      {
+        "case_id": "b1024-memory-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r4-global"
+        ],
+        "launch_records_sha256": "18b7de197da2d3990280429049ac52c37b80fe55266d1fc82a63b4b82604a0ea"
+      },
+      {
+        "case_id": "b1024-intermittent-r4-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r4-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r4-control"
+        ],
+        "launch_records_sha256": "6a8881afce14f9ffb8775a5aed9e21662db7c9b088a14ddb1aee8d50130a1e61"
+      },
+      {
+        "case_id": "b1024-intermittent-r4-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r4-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r4-local"
+        ],
+        "launch_records_sha256": "8cac7375b93631104af5612f11114f680bdcc5059a38b2ddf191cc3cb331d203"
+      },
+      {
+        "case_id": "b1024-intermittent-r4-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r4-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r4-global"
+        ],
+        "launch_records_sha256": "3a90c199d960bf41cba2270f7bb4d0826aeb53f0b57cb9baa2251ae71093e5fd"
+      },
+      {
+        "case_id": "b1024-memory-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r5-control"
+        ],
+        "launch_records_sha256": "295027cebbf7e4e3e7f6f7d70f8caf8bb6870386f06a6386a3ddeded371e1019"
+      },
+      {
+        "case_id": "b1024-memory-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r5-global"
+        ],
+        "launch_records_sha256": "50108d9354c487759e4ce082628868bbc5ada1f28c6bac46360260f3694627db"
+      },
+      {
+        "case_id": "b1024-memory-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-memory-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-memory-r5-local"
+        ],
+        "launch_records_sha256": "f17b2590b530b7eeeec1314e79ac7ef72866158e759d0d5a6572899bae9f1325"
+      },
+      {
+        "case_id": "b1024-intermittent-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r5-control"
+        ],
+        "launch_records_sha256": "794a9812a943328e702abfb2d0da31731ef5a8849086e3ca73532cc58230dd7a"
+      },
+      {
+        "case_id": "b1024-intermittent-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r5-global"
+        ],
+        "launch_records_sha256": "be48d95b8f63eb692e6d989e678246759159fcd49413f6225e217331606b45ee"
+      },
+      {
+        "case_id": "b1024-intermittent-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-intermittent-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-intermittent-r5-local"
+        ],
+        "launch_records_sha256": "d697e8c16c40a1b49afd599221cd94b1c03ba6a33b84b7e5f70e9f8992f92be6"
+      },
+      {
+        "case_id": "b1024-compute-r5-control",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r5-control",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r5-control"
+        ],
+        "launch_records_sha256": "a2737fc3790ad8f2bf00912dac4dc90c2a84f060fd7e696290f02acf75f0ecf3"
+      },
+      {
+        "case_id": "b1024-compute-r5-global",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r5-global",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r5-global"
+        ],
+        "launch_records_sha256": "ac3e5eab0c7ce7db6ec95bb16f930bfa35814d6b4ddc4ce505ba751c67a1602f"
+      },
+      {
+        "case_id": "b1024-compute-r5-local",
+        "mirror": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e4-formal-01-b1024-compute-r5-local",
+        "roots": [
+          "/home/biubiu/nixie-experiments/resume-e4-formal-01-b1024-compute-r5-local"
+        ],
+        "launch_records_sha256": "169115893101bf6c7c0edc49c33190a42bdce765584a8884413ca2fdca7cf512"
+      }
+    ],
+    "supplied_batches": [
+      "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/e3-formal-01",
+      "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/e4-calibration-02",
+      "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/e4-formal-01"
+    ]
+  },
+  "process_snapshot": {
+    "status": "PASS",
+    "started_utc": "2026-11-18T04:54:22.656780+00:00",
+    "finished_utc": "2026-11-18T04:54:22.662973+00:00",
+    "excluded_auditor_pid": 296,
+    "auditor_uid": 1000,
+    "scanned_processes": 70,
+    "matches": [],
+    "errors": [],
+    "vanished_during_read": [],
+    "inaccessible_other_uid": [
+      {
+        "pid": 1,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 100,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 101,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 102,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 103,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 104,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 105,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 106,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 107,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 110,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 111,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 112,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 113,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 114,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 115,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 116,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 117,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 118,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 119,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 120,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 121,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 122,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 123,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 124,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 125,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 126,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 127,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 128,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 129,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 130,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 135,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 137,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 138,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 139,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 140,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 141,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 142,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 143,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 144,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 184,
+        "uid": 101,
+        "stage": "maps"
+      },
+      {
+        "pid": 185,
+        "uid": 103,
+        "stage": "maps"
+      },
+      {
+        "pid": 190,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 192,
+        "uid": 102,
+        "stage": "maps"
+      },
+      {
+        "pid": 197,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 198,
+        "uid": 104,
+        "stage": "maps"
+      },
+      {
+        "pid": 2,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 200,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 201,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 213,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 223,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 229,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 265,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 294,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 295,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 297,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 62,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 8,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 87,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 89,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 90,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 91,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 92,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 93,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 94,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 95,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 96,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 97,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 98,
+        "uid": 0,
+        "stage": "maps"
+      },
+      {
+        "pid": 99,
+        "uid": 0,
+        "stage": "maps"
+      }
+    ],
+    "scope": "Exact isolated nixie executable/argv0, mapped isolated sidecar, or exact --root argument from supplied case launch records. No substring/command-string matching; other-user inaccessible maps are outside the complete visibility claim. Point-in-time sequential /proc snapshot, not continuous monitoring."
+  },
+  "status": "PASS",
+  "finished_utc": "2026-11-18T04:54:22.662984+00:00",
+  "scope": "Only manifest-listed isolated source files and two build-declared binaries, original build-declared binaries, original tracked unstaged diff bytes, and a current exact-path process snapshot are checked. No GPU API was used and no process was stopped.",
+  "limitations": [
+    "Build source_files is a bounded list, not a whole isolated tree manifest.",
+    "No build baseline exists here for original untracked/ignored file bytes, Git HEAD/index identity, or every source byte; those are not claimed unchanged.",
+    "Process observations are sequential and point-in-time; other-user inaccessible mappings and later process starts are not excluded.",
+    "This script does not assert CUDA memory, SHM namespace or client registry cleanup; per-case recorded cleanup is independently audited elsewhere."
+  ]
+}

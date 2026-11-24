@@ -1,0 +1,11 @@
+{
+  "schema": "e3-exit-barrier-frozen-v2",
+  "files": {
+    "e3e4_worker_v2.py": "6fb4d18947b512a0feb15d10d344f8d34b0dee6380895d29d88fe04a6294435b",
+    "e3_local_case_v2.py": "87e3d1236c118d62caa02aef83c007cb6011541cdbdb2d4a8f7387df49c6f1f6",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9"
+  },
+  "scope": "Only lifecycle barrier changed; checker/core/workload remain frozen. Both finish-ready files use existing atomic tmp+replace helper.",
+  "gpu_executed": false,
+  "CPU_AST": "PASS"
+}

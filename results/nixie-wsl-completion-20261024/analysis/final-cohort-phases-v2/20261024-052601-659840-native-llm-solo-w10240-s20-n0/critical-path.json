@@ -1,0 +1,665 @@
+{
+  "schema": "nixie-switch-temporal-evidence-v2",
+  "source_status": "PASS",
+  "analysis_status": "DESCRIPTIVE_ONLY",
+  "errors": [],
+  "observed_end_ns": 294705086355462,
+  "cycles": [],
+  "intervals": [],
+  "quiescence": [],
+  "terminal_observations": [],
+  "training_windows": [
+    {
+      "pid": 1204661,
+      "job": "llm",
+      "kind": "llm",
+      "steady_start_ns": null,
+      "start_reason": "no_completed_first_step",
+      "training_end_ns": 294705086355462,
+      "end_evidence": "failure_or_observation_censor",
+      "completed": true,
+      "failure": false,
+      "first_observation_ns": 294681524813823
+    }
+  ],
+  "requests": [
+    {
+      "request_id": 0,
+      "status": "completed",
+      "arrival_ns": 294683790367178,
+      "service_start_ns": 294683799514643,
+      "done_ns": 294683943356561,
+      "observed_end_ns": 294683943356561,
+      "e2e_ns": 152989383,
+      "observed_lower_bound_ns": 152989383,
+      "ttft_ms": 30.577937,
+      "tpot_ms": 8.1471856,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 1
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 5
+        }
+      }
+    },
+    {
+      "request_id": 1,
+      "status": "completed",
+      "arrival_ns": 294683790367178,
+      "service_start_ns": 294683943436390,
+      "done_ns": 294684064094712,
+      "observed_end_ns": 294684064094712,
+      "e2e_ns": 273727534,
+      "observed_lower_bound_ns": 273727534,
+      "ttft_ms": 172.702208,
+      "tpot_ms": 6.71843,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 2
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 6
+        }
+      }
+    },
+    {
+      "request_id": 10,
+      "status": "completed",
+      "arrival_ns": 294691790367178,
+      "service_start_ns": 294692018942360,
+      "done_ns": 294692135288753,
+      "observed_end_ns": 294692135288753,
+      "e2e_ns": 344921575,
+      "observed_lower_bound_ns": 344921575,
+      "ttft_ms": 248.415054,
+      "tpot_ms": 6.417563066666666,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 11
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 15
+        }
+      }
+    },
+    {
+      "request_id": 11,
+      "status": "completed",
+      "arrival_ns": 294691790367178,
+      "service_start_ns": 294692135383501,
+      "done_ns": 294692254742007,
+      "observed_end_ns": 294692254742007,
+      "e2e_ns": 464374829,
+      "observed_lower_bound_ns": 464374829,
+      "ttft_ms": 351.541318,
+      "tpot_ms": 7.509396,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 12
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 16
+        }
+      }
+    },
+    {
+      "request_id": 12,
+      "status": "completed",
+      "arrival_ns": 294695790367178,
+      "service_start_ns": 294695791125104,
+      "done_ns": 294695931251371,
+      "observed_end_ns": 294695931251371,
+      "e2e_ns": 140884193,
+      "observed_lower_bound_ns": 140884193,
+      "ttft_ms": 8.932772,
+      "tpot_ms": 8.7791544,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 13
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 17
+        }
+      }
+    },
+    {
+      "request_id": 13,
+      "status": "completed",
+      "arrival_ns": 294695790367178,
+      "service_start_ns": 294695931336170,
+      "done_ns": 294696055177526,
+      "observed_end_ns": 294696055177526,
+      "e2e_ns": 264810348,
+      "observed_lower_bound_ns": 264810348,
+      "ttft_ms": 148.628782,
+      "tpot_ms": 7.7274814,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 14
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 18
+        }
+      }
+    },
+    {
+      "request_id": 14,
+      "status": "completed",
+      "arrival_ns": 294695790367178,
+      "service_start_ns": 294696055262485,
+      "done_ns": 294696178069402,
+      "observed_end_ns": 294696178069402,
+      "e2e_ns": 387702224,
+      "observed_lower_bound_ns": 387702224,
+      "ttft_ms": 272.534379,
+      "tpot_ms": 7.6615892,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 15
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 19
+        }
+      }
+    },
+    {
+      "request_id": 15,
+      "status": "completed",
+      "arrival_ns": 294695790367178,
+      "service_start_ns": 294696178147930,
+      "done_ns": 294696303494070,
+      "observed_end_ns": 294696303494070,
+      "e2e_ns": 513126892,
+      "observed_lower_bound_ns": 513126892,
+      "ttft_ms": 394.54282,
+      "tpot_ms": 7.8843944,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 16
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 20
+        }
+      }
+    },
+    {
+      "request_id": 16,
+      "status": "completed",
+      "arrival_ns": 294699790367178,
+      "service_start_ns": 294699791721382,
+      "done_ns": 294699921873486,
+      "observed_end_ns": 294699921873486,
+      "e2e_ns": 131506308,
+      "observed_lower_bound_ns": 131506308,
+      "ttft_ms": 12.137266,
+      "tpot_ms": 7.937779066666667,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 17
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 21
+        }
+      }
+    },
+    {
+      "request_id": 17,
+      "status": "completed",
+      "arrival_ns": 294699790367178,
+      "service_start_ns": 294699921985897,
+      "done_ns": 294700041960183,
+      "observed_end_ns": 294700041960183,
+      "e2e_ns": 251593005,
+      "observed_lower_bound_ns": 251593005,
+      "ttft_ms": 138.170794,
+      "tpot_ms": 7.545464066666667,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 18
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 22
+        }
+      }
+    },
+    {
+      "request_id": 18,
+      "status": "completed",
+      "arrival_ns": 294699790367178,
+      "service_start_ns": 294700042030455,
+      "done_ns": 294700152314376,
+      "observed_end_ns": 294700152314376,
+      "e2e_ns": 361947198,
+      "observed_lower_bound_ns": 361947198,
+      "ttft_ms": 257.574452,
+      "tpot_ms": 6.942167066666666,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 19
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 23
+        }
+      }
+    },
+    {
+      "request_id": 19,
+      "status": "completed",
+      "arrival_ns": 294699790367178,
+      "service_start_ns": 294700152407050,
+      "done_ns": 294700298409431,
+      "observed_end_ns": 294700298409431,
+      "e2e_ns": 508042253,
+      "observed_lower_bound_ns": 508042253,
+      "ttft_ms": 368.745926,
+      "tpot_ms": 9.268056066666666,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 20
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 24
+        }
+      }
+    },
+    {
+      "request_id": 2,
+      "status": "completed",
+      "arrival_ns": 294683790367178,
+      "service_start_ns": 294684064206161,
+      "done_ns": 294684176690601,
+      "observed_end_ns": 294684176690601,
+      "e2e_ns": 386323423,
+      "observed_lower_bound_ns": 386323423,
+      "ttft_ms": 280.299655,
+      "tpot_ms": 7.054607666666667,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 3
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 7
+        }
+      }
+    },
+    {
+      "request_id": 20,
+      "status": "completed",
+      "arrival_ns": 294703790367178,
+      "service_start_ns": 294703791857355,
+      "done_ns": 294703906151570,
+      "observed_end_ns": 294703906151570,
+      "e2e_ns": 115784392,
+      "observed_lower_bound_ns": 115784392,
+      "ttft_ms": 11.460396,
+      "tpot_ms": 6.9375752,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 21
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 25
+        }
+      }
+    },
+    {
+      "request_id": 21,
+      "status": "completed",
+      "arrival_ns": 294703790367178,
+      "service_start_ns": 294703906227723,
+      "done_ns": 294704027641206,
+      "observed_end_ns": 294704027641206,
+      "e2e_ns": 237274028,
+      "observed_lower_bound_ns": 237274028,
+      "ttft_ms": 122.426676,
+      "tpot_ms": 7.6346799333333335,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 22
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 26
+        }
+      }
+    },
+    {
+      "request_id": 22,
+      "status": "completed",
+      "arrival_ns": 294703790367178,
+      "service_start_ns": 294704027728990,
+      "done_ns": 294704136303729,
+      "observed_end_ns": 294704136303729,
+      "e2e_ns": 345936551,
+      "observed_lower_bound_ns": 345936551,
+      "ttft_ms": 243.773294,
+      "tpot_ms": 6.790488266666666,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 23
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 27
+        }
+      }
+    },
+    {
+      "request_id": 23,
+      "status": "completed",
+      "arrival_ns": 294703790367178,
+      "service_start_ns": 294704136443521,
+      "done_ns": 294704258508700,
+      "observed_end_ns": 294704258508700,
+      "e2e_ns": 468141522,
+      "observed_lower_bound_ns": 468141522,
+      "ttft_ms": 352.047821,
+      "tpot_ms": 7.722457333333334,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 24
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 28
+        }
+      }
+    },
+    {
+      "request_id": 3,
+      "status": "completed",
+      "arrival_ns": 294683790367178,
+      "service_start_ns": 294684176758979,
+      "done_ns": 294684293817859,
+      "observed_end_ns": 294684293817859,
+      "e2e_ns": 503450681,
+      "observed_lower_bound_ns": 503450681,
+      "ttft_ms": 392.323983,
+      "tpot_ms": 7.395004,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 4
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 8
+        }
+      }
+    },
+    {
+      "request_id": 4,
+      "status": "completed",
+      "arrival_ns": 294687790367178,
+      "service_start_ns": 294687790741790,
+      "done_ns": 294687913354012,
+      "observed_end_ns": 294687913354012,
+      "e2e_ns": 122986834,
+      "observed_lower_bound_ns": 122986834,
+      "ttft_ms": 8.06142,
+      "tpot_ms": 7.6431816,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 5
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 9
+        }
+      }
+    },
+    {
+      "request_id": 5,
+      "status": "completed",
+      "arrival_ns": 294687790367178,
+      "service_start_ns": 294687913536354,
+      "done_ns": 294688055375581,
+      "observed_end_ns": 294688055375581,
+      "e2e_ns": 265008403,
+      "observed_lower_bound_ns": 265008403,
+      "ttft_ms": 130.61839,
+      "tpot_ms": 8.9438552,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 6
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 10
+        }
+      }
+    },
+    {
+      "request_id": 6,
+      "status": "completed",
+      "arrival_ns": 294687790367178,
+      "service_start_ns": 294688055469968,
+      "done_ns": 294688199175917,
+      "observed_end_ns": 294688199175917,
+      "e2e_ns": 408808739,
+      "observed_lower_bound_ns": 408808739,
+      "ttft_ms": 272.184235,
+      "tpot_ms": 9.092095933333333,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 7
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 11
+        }
+      }
+    },
+    {
+      "request_id": 7,
+      "status": "completed",
+      "arrival_ns": 294687790367178,
+      "service_start_ns": 294688199271276,
+      "done_ns": 294688358722778,
+      "observed_end_ns": 294688358722778,
+      "e2e_ns": 568355600,
+      "observed_lower_bound_ns": 568355600,
+      "ttft_ms": 428.338279,
+      "tpot_ms": 9.3178262,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 8
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 12
+        }
+      }
+    },
+    {
+      "request_id": 8,
+      "status": "completed",
+      "arrival_ns": 294691790367178,
+      "service_start_ns": 294691791168581,
+      "done_ns": 294691905181362,
+      "observed_end_ns": 294691905181362,
+      "e2e_ns": 114814184,
+      "observed_lower_bound_ns": 114814184,
+      "ttft_ms": 7.619357,
+      "tpot_ms": 7.132765733333334,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 9
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 13
+        }
+      }
+    },
+    {
+      "request_id": 9,
+      "status": "completed",
+      "arrival_ns": 294691790367178,
+      "service_start_ns": 294691905273324,
+      "done_ns": 294692018870796,
+      "observed_end_ns": 294692018870796,
+      "e2e_ns": 228503618,
+      "observed_lower_bound_ns": 228503618,
+      "ttft_ms": 132.400172,
+      "tpot_ms": 6.392446,
+      "stop_control_exposure_union_ns": 0,
+      "copy_exposure_union_ns": 0,
+      "source": {
+        "arrival": {
+          "_file": "arrivals.jsonl",
+          "_line": 10
+        },
+        "complete": {
+          "_file": "llm.log",
+          "_line": 14
+        }
+      }
+    }
+  ],
+  "summary": {
+    "all_stop_cycles": 0,
+    "primary_steady_training_cycles": 0,
+    "phases": {},
+    "outcomes": {},
+    "primary_control_union_ns": 0,
+    "primary_stop_to_progress_observed_union_ns": 0,
+    "copy_attempts": 0,
+    "incomplete_copy_attempts": 0,
+    "unsubmitted_transfer_cancellations": 0,
+    "copied_bytes": 0,
+    "process_exit_capacity_token_bytes": 0,
+    "explicit_lease_drain_attempts": 0,
+    "legacy_unmeasured_lease_drain_attempts": 0,
+    "completed_requests": 24,
+    "censored_requests": 0,
+    "declared_requests": 24
+  },
+  "limitations": [
+    "This is a host-observed temporal envelope, not a device critical-path DAG or causal slowdown estimate.",
+    "Primary training starts after the first optimizer step and any explicit hold release; initialization, first-step Adam allocation and evaluation/exit remain separate rows.",
+    "No leases-drained event in legacy traces means drain and device enumeration cannot be separated.",
+    "CUDA stage completion brackets include instrumentation/setup overhead; copy RPC envelopes include waiting and are not CUPTI activity.",
+    "Unfinished copy intervals end at observation censoring, not a measured copy completion. Successful and censored envelope unions are reported separately.",
+    "migration_task_end is emitted before checking the task Result and therefore does not encode success.",
+    "HostMem-to-Storage and Storage-to-HostMem direct execution paths have no per-copy events in this build; missing spans remain unattributed.",
+    "Intervals within and across cycles overlap. Only interval unions and exclusive label partitions are additive.",
+    "A successful progress observation does not retire a failed run or replace numerical/protocol validation.",
+    "A completed optimizer step can follow multiple intervening Stop cycles; its recovery envelope cannot be assigned solely to one Stop."
+  ],
+  "run_id": "20261024-052601-659840-native-llm-solo-w10240-s20-n0",
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052601-659840-native-llm-solo-w10240-s20-n0/metadata.json",
+      "bytes": 8622,
+      "sha256": "4630ce9780236d6cad827d3fb0a69e881b04be6ff1833eaf84a40d9103a90045"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052601-659840-native-llm-solo-w10240-s20-n0/results.json",
+      "bytes": 185996,
+      "sha256": "53a151ebae9ba08966745bc2c24c12fa181ab72af17c5ffe8726a2ec8c7cff42"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052601-659840-native-llm-solo-w10240-s20-n0/daemon.trace.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "json_records": 0
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052601-659840-native-llm-solo-w10240-s20-n0/llm.log",
+      "bytes": 104393,
+      "sha256": "ac710ae46d43d96a788ae1df2f180aa1007f67840dda1ae2d054364ab46ad2e3",
+      "json_records": 28
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052601-659840-native-llm-solo-w10240-s20-n0/arrivals.jsonl",
+      "bytes": 3110,
+      "sha256": "56be621cc544699ac5b59d69731585be2eb3ca86b8aa399c03192e9519a3da54",
+      "json_records": 24
+    }
+  ],
+  "daemon_stream": "daemon.trace.log"
+}

@@ -1,0 +1,198 @@
+{
+  "schema": "evidence-directory-index-v1",
+  "root": "/home/biubiu/nixie-experiments/wsl-completion-20261024",
+  "csv": "/home/biubiu/nixie-experiments/wsl-completion-20261024/evidence_index.csv",
+  "csv_sha256": "e63134bb88e1b85cb9586157d87512fef45ef0ad516841a31585d90105d2cf13",
+  "selected_designs": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/design.json",
+      "sha256": "6abf904d63e33f11d9193ba5e8e2e710a6ed3cef09c4245309a5565b79977dab"
+    }
+  ],
+  "directory_count": 263,
+  "family_status_counts": [
+    {
+      "family": "baseline-original",
+      "purpose": "original_baseline_build_probe",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "BUILD_FAIL": 1
+      }
+    },
+    {
+      "family": "cache-capacity-runs",
+      "purpose": "explicit_control",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 3
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "capacity_characterization",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 1
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "explicit_formal",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 16,
+        "FAIL": 2
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "explicit_native",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 39,
+        "NOT_RUN_SAFETY": 9
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "explicit_probe",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "FAIL": 2
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "explicit_tuning",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 8
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "safety_correctness_gate",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 4,
+        "FAIL": 4
+      }
+    },
+    {
+      "family": "capacity-runs",
+      "purpose": "solo_calibration_or_screening",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 11
+      }
+    },
+    {
+      "family": "cupti-layout12-cpu",
+      "purpose": "diagnostic_or_cpu_artifact",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "CPU_LAYOUT_VERIFIED_NO_GPU_ACTION": 1
+      }
+    },
+    {
+      "family": "cupti-layout13-cpu-v2",
+      "purpose": "diagnostic_or_cpu_artifact",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "CPU_LAYOUT_VERIFIED_NO_GPU_ACTION": 1
+      }
+    },
+    {
+      "family": "cupti-runs",
+      "purpose": "profiling_diagnostic",
+      "record_level": "component_result",
+      "status_counts": {
+        "PASS": 26,
+        "MEASURED_CUDA_KERNEL_ACTIVITY": 25
+      }
+    },
+    {
+      "family": "cupti-runs",
+      "purpose": "profiling_diagnostic",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "MEASURED_CUDA_KERNEL_ACTIVITY": 1,
+        "INCOMPLETE_NO_RESULT": 1,
+        "NO_TOP_LEVEL_STATUS": 15
+      }
+    },
+    {
+      "family": "direct-monitor-cohorts",
+      "purpose": "diagnostic_or_cpu_artifact",
+      "record_level": "cohort_completion",
+      "status_counts": {
+        "FAIL": 5,
+        "PASS": 3
+      }
+    },
+    {
+      "family": "mixed-capacity-runs",
+      "purpose": "explicit_mixed",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 25
+      }
+    },
+    {
+      "family": "mixed-capacity-runs",
+      "purpose": "explicit_probe",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 3,
+        "FAIL": 1
+      }
+    },
+    {
+      "family": "mps-driver-baseline",
+      "purpose": "diagnostic_or_cpu_artifact",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "NO_TOP_LEVEL_STATUS": 1
+      }
+    },
+    {
+      "family": "mps-runs",
+      "purpose": "platform_probe",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "FAILED_TO_START_CONTROL": 1
+      }
+    },
+    {
+      "family": "overlap-runs",
+      "purpose": "instrumented_device_diagnostic",
+      "record_level": "component_result",
+      "status_counts": {
+        "UNMEASURED_ZERO_KERNEL_ACTIVITY": 1,
+        "PASS": 24
+      }
+    },
+    {
+      "family": "overlap-runs",
+      "purpose": "instrumented_device_diagnostic",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "INCOMPLETE_NO_RESULT": 2,
+        "NO_TOP_LEVEL_STATUS": 18
+      }
+    },
+    {
+      "family": "real-app-runs",
+      "purpose": "application_correctness_or_exit_diagnostic",
+      "record_level": "run_or_diagnostic_root",
+      "status_counts": {
+        "PASS": 8,
+        "FAIL": 1
+      }
+    }
+  ],
+  "scope": "Directory index only. No pooled PASS count across performance, correctness, expected refusal, diagnostics or profiling. A source PASS is never promoted by this index.",
+  "identity_note": "Missing build/worker hashes remain blank; current global build-manifest is deliberately not substituted into older runs.",
+  "report_selection_note": "Explicit design mapping or fixed filename only, never latest/newest/best PASS. All alternative report statuses remain in CSV.",
+  "incomplete_note": "Run directories without result/results/outcome remain indexed. Parent launch outcomes and nested worker components have separate record_level and root_run_relative_path; directory_count is not independent experiment count."
+}

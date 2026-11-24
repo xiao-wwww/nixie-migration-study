@@ -1,0 +1,1072 @@
+allocation_id,bytes,end,end_ns,error,migration_cycle_id,pid,planned_bytes,planned_destination,sequence,stage,start_ns,status
+,,"{'_file': 'daemon.trace.log', '_line': 14}",288357830945713,,,888836,,,,migration_task_envelope,288357830924874,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 31}",288357928743644,,,888836,,,,migration_task_envelope,288357928723557,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 48}",288358592968922,,,888836,,,,migration_task_envelope,288358592945328,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 65}",288359767038460,,,888836,,,,migration_task_envelope,288359767016980,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 82}",288359778634687,,,888836,,,,migration_task_envelope,288359778615992,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 99}",288359991095197,,,888836,,,,migration_task_envelope,288359991072845,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 116}",288360039130545,,,888836,,,,migration_task_envelope,288360039108123,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 133}",288360053865071,,,888836,,,,migration_task_envelope,288360053851796,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 150}",288360057636267,,,888836,,,,migration_task_envelope,288360057615248,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 167}",288360060445340,,,888836,,,,migration_task_envelope,288360060432826,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 184}",288360064485318,,,888836,,,,migration_task_envelope,288360064467986,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 201}",288360080877621,,,888836,,,,migration_task_envelope,288360080854748,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 218}",288360141589399,,,888836,,,,migration_task_envelope,288360141566846,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 235}",288360175940288,,,888836,,,,migration_task_envelope,288360175923887,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 252}",288360236987284,,,888836,,,,migration_task_envelope,288360236961325,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 269}",288360253396247,,,888836,,,,migration_task_envelope,288360253381901,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 286}",288360322798125,,,888836,,,,migration_task_envelope,288360322747730,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 304}",288362838397517,,,890551,,,,migration_task_envelope,288362838378942,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 321}",288362928685823,,,890551,,,,migration_task_envelope,288362928664192,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 338}",288363587276661,,,890551,,,,migration_task_envelope,288363587252105,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 355}",288364873368856,,,890551,,,,migration_task_envelope,288364873346143,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 372}",288364884104590,,,890551,,,,migration_task_envelope,288364884089221,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 389}",288365109562098,,,890551,,,,migration_task_envelope,288365109512485,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 406}",288365178115107,,,890551,,,,migration_task_envelope,288365178096783,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 423}",288365239067008,,,890551,,,,migration_task_envelope,288365239032754,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 440}",288365244258229,,,890551,,,,migration_task_envelope,288365244217402,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 457}",288365249413943,,,890551,,,,migration_task_envelope,288365249390830,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 474}",288365253817597,,,890551,,,,migration_task_envelope,288365253798761,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 495}",288365282609997,,29,888836,134217728,shm,,copy_gpu_to_shm,288365271454597,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 500}",288365293724129,,29,888836,134217728,shm,,copy_gpu_to_shm,288365282673636,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 505}",288365305198849,,29,888836,134217728,shm,,copy_gpu_to_shm,288365293785504,success
+,,"{'_file': 'daemon.trace.log', '_line': 510}",288365305320066,,,890551,,,,migration_task_envelope,288365271045409,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 527}",288365369499887,,,890551,,,,migration_task_envelope,288365369476163,terminal_observed_outcome_unencoded
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 548}",288365427380972,,31,888836,134217728,shm,,copy_gpu_to_shm,288365409419034,success
+,,"{'_file': 'daemon.trace.log', '_line': 553}",288365427579044,,,890551,,,,migration_task_envelope,288365409319477,terminal_observed_outcome_unencoded
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 574}",288365505686241,,32,888836,134217728,shm,,copy_gpu_to_shm,288365494384738,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 579}",288365517764088,,32,888836,134217728,shm,,copy_gpu_to_shm,288365505752275,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 584}",288365529501892,,32,888836,134217728,shm,,copy_gpu_to_shm,288365517855620,success
+,,"{'_file': 'daemon.trace.log', '_line': 589}",288365529611398,,,890551,,,,migration_task_envelope,288365494256728,terminal_observed_outcome_unencoded
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 610}",288365558017865,,33,888836,134217728,shm,,copy_gpu_to_shm,288365546488603,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 615}",288365569721211,,33,888836,134217728,shm,,copy_gpu_to_shm,288365558085652,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 620}",288365581542047,,33,888836,134217728,shm,,copy_gpu_to_shm,288365569796993,success
+,,"{'_file': 'daemon.trace.log', '_line': 625}",288365581687111,,,890551,,,,migration_task_envelope,288365546379178,terminal_observed_outcome_unencoded
+,,"{'_file': 'daemon.trace.log', '_line': 642}",288365605917658,,,890551,,,,migration_task_envelope,288365605898602,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 661}",288365952690356,,35,890551,134217728,shm,,copy_gpu_to_shm,288365941805362,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 668}",288365967090728,,35,890551,134217728,shm,,copy_gpu_to_shm,288365952747874,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 673}",288365976587350,,35,888836,134217728,gpu,,copy_shm_to_gpu,288365952810801,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 676}",288365983392315,,35,890551,134217728,shm,,copy_gpu_to_shm,288365967148276,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 681}",288365994131124,,35,890551,134217728,shm,,copy_gpu_to_shm,288365983448480,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 686}",288366005524080,,35,890551,134217728,shm,,copy_gpu_to_shm,288365994181098,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 691}",288366022405594,,35,890551,134217728,shm,,copy_gpu_to_shm,288366005580796,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 696}",288366029379185,,35,888836,134217728,gpu,,copy_shm_to_gpu,288365976657872,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 699}",288366036949164,,35,890551,134217728,shm,,copy_gpu_to_shm,288366022465586,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 704}",288366050849780,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366029438486,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 707}",288366056699075,,35,890551,134217728,shm,,copy_gpu_to_shm,288366037006782,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 712}",288366073447729,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366050905194,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 715}",288366077069047,,35,890551,134217728,shm,,copy_gpu_to_shm,288366056757755,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 720}",288366096354927,,35,890551,134217728,shm,,copy_gpu_to_shm,288366077110875,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 724}",288366096858090,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366073493084,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 727}",288366110508918,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366096886132,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 730}",288366124448307,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366110550746,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 733}",288366138385481,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366124480427,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 736}",288366152289794,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366138417912,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 739}",288366166336845,,35,888836,134217728,gpu,,copy_shm_to_gpu,288366152360426,success
+,,"{'_file': 'daemon.trace.log', '_line': 742}",288366166396667,,,888836,,,,migration_task_envelope,288365941722307,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 761}",288366499872999,,36,888836,134217728,shm,,copy_gpu_to_shm,288366488809682,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 768}",288366513013590,,36,888836,134217728,shm,,copy_gpu_to_shm,288366499928683,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 773}",288366525810567,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366499999806,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 776}",288366531596062,,36,888836,134217728,shm,,copy_gpu_to_shm,288366513130630,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 781}",288366550149059,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366525862755,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 784}",288366552823321,,36,888836,134217728,shm,,copy_gpu_to_shm,288366531650865,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 789}",288366568550371,,36,888836,134217728,shm,,copy_gpu_to_shm,288366552866102,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 794}",288366574252659,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366550192641,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 797}",288366585338650,,36,888836,134217728,shm,,copy_gpu_to_shm,288366568603511,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 802}",288366597610983,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366574287084,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 805}",288366602873558,,36,888836,134217728,shm,,copy_gpu_to_shm,288366585380117,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 810}",288366618260029,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366597665426,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 813}",288366624461172,,36,888836,134217728,shm,,copy_gpu_to_shm,288366602918903,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 818}",288366640895728,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366618293481,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 821}",288366643293052,,36,888836,134217728,shm,,copy_gpu_to_shm,288366624507068,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 826}",288366662718384,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366640927388,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 829}",288366662989011,,36,888836,134217728,shm,,copy_gpu_to_shm,288366643333598,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 833}",288366676307345,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366662757737,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 836}",288366690103165,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366676339285,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 839}",288366704172687,,36,890551,134217728,gpu,,copy_shm_to_gpu,288366690139914,success
+,,"{'_file': 'daemon.trace.log', '_line': 842}",288366704228321,,,890551,,,,migration_task_envelope,288366488659219,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 861}",288367078322527,,37,890551,134217728,shm,,copy_gpu_to_shm,288367066973295,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 868}",288367093327785,,37,890551,134217728,shm,,copy_gpu_to_shm,288367078377129,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 873}",288367104288641,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367078450389,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 876}",288367111685286,,37,890551,134217728,shm,,copy_gpu_to_shm,288367093396885,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 881}",288367128248392,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367104339937,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 884}",288367132289608,,37,890551,134217728,shm,,copy_gpu_to_shm,288367111803437,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 889}",288367150779205,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367128366223,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 892}",288367153176399,,37,890551,134217728,shm,,copy_gpu_to_shm,288367132409332,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 897}",288367172594326,,37,890551,134217728,shm,,copy_gpu_to_shm,288367153232303,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 902}",288367173064958,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367150829219,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 905}",288367186225166,,37,890551,134217728,shm,,copy_gpu_to_shm,288367172649359,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 910}",288367198125042,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367173110975,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 913}",288367204317489,,37,890551,134217728,shm,,copy_gpu_to_shm,288367186271563,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 918}",288367220805545,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367198160208,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 921}",288367224894840,,37,890551,134217728,shm,,copy_gpu_to_shm,288367204363485,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 926}",288367242865405,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367220838046,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 929}",288367246793548,,37,890551,134217728,shm,,copy_gpu_to_shm,288367224932150,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 933}",288367256914329,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367242907134,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 936}",288367270472433,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367256943403,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 939}",288367284300202,,37,888836,134217728,gpu,,copy_shm_to_gpu,288367270503371,success
+,,"{'_file': 'daemon.trace.log', '_line': 942}",288367284352991,,,888836,,,,migration_task_envelope,288367066861035,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 961}",288367638076024,,38,888836,134217728,shm,,copy_gpu_to_shm,288367627327888,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 968}",288367651776024,,38,888836,134217728,shm,,copy_gpu_to_shm,288367638127430,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 973}",288367664052316,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367638191670,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 976}",288367669889226,,38,888836,134217728,shm,,copy_gpu_to_shm,288367651818714,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 981}",288367686696962,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367664224008,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 984}",288367691122657,,38,888836,134217728,shm,,copy_gpu_to_shm,288367669943969,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 989}",288367708918113,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367686740663,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 992}",288367712659105,,38,888836,134217728,shm,,copy_gpu_to_shm,288367691226792,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 997}",288367731115331,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367708992272,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1000}",288367736529730,,38,888836,134217728,shm,,copy_gpu_to_shm,288367712710903,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1005}",288367752831336,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367731162148,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1008}",288367756533656,,38,888836,134217728,shm,,copy_gpu_to_shm,288367736579824,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1013}",288367782150863,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367752875989,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1016}",288367782452419,,38,888836,134217728,shm,,copy_gpu_to_shm,288367756587987,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1021}",288367798488137,,38,888836,134217728,shm,,copy_gpu_to_shm,288367782488466,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1026}",288367805970312,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367782186570,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1029}",288367813238914,,38,888836,134217728,shm,,copy_gpu_to_shm,288367798546507,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1033}",288367821212743,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367806004025,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1036}",288367835360762,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367821253449,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1039}",288367849226462,,38,890551,134217728,gpu,,copy_shm_to_gpu,288367835402981,success
+,,"{'_file': 'daemon.trace.log', '_line': 1042}",288367849312534,,,890551,,,,migration_task_envelope,288367627250613,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1061}",288368215596401,,39,890551,134217728,shm,,copy_gpu_to_shm,288368204047944,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1068}",288368229321106,,39,890551,134217728,shm,,copy_gpu_to_shm,288368215643529,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1073}",288368242375114,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368215715803,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1076}",288368247827306,,39,890551,134217728,shm,,copy_gpu_to_shm,288368229367824,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1081}",288368264819276,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368242462397,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1084}",288368268892200,,39,890551,134217728,shm,,copy_gpu_to_shm,288368247940578,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1089}",288368286869558,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368264855343,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1092}",288368290386830,,39,890551,134217728,shm,,copy_gpu_to_shm,288368268930211,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1097}",288368309868699,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368286934299,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1100}",288368310263506,,39,890551,134217728,shm,,copy_gpu_to_shm,288368290428699,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1105}",288368325940524,,39,890551,134217728,shm,,copy_gpu_to_shm,288368310377219,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1110}",288368334402054,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368309928030,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1113}",288368341563809,,39,890551,134217728,shm,,copy_gpu_to_shm,288368325984958,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1118}",288368357662846,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368334438222,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1121}",288368360264672,,39,890551,134217728,shm,,copy_gpu_to_shm,288368341611117,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1126}",288368374413674,,39,890551,134217728,shm,,copy_gpu_to_shm,288368360304076,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1130}",288368379617808,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368357700676,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1133}",288368393064584,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368379656220,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1136}",288368407872170,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368393128784,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1139}",288368439138356,,39,888836,134217728,gpu,,copy_shm_to_gpu,288368407909169,success
+,,"{'_file': 'daemon.trace.log', '_line': 1142}",288368439252350,,,888836,,,,migration_task_envelope,288368203856695,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1161}",288368792956997,,40,888836,134217728,shm,,copy_gpu_to_shm,288368781651256,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1168}",288368808507626,,40,888836,134217728,shm,,copy_gpu_to_shm,288368793012441,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1173}",288368816652212,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368793079567,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1176}",288368823481123,,40,888836,134217728,shm,,copy_gpu_to_shm,288368808567969,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1181}",288368840358228,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368816693549,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1184}",288368846352284,,40,888836,134217728,shm,,copy_gpu_to_shm,288368823531257,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1189}",288368862800013,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368840407089,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1192}",288368866915856,,40,888836,134217728,shm,,copy_gpu_to_shm,288368846394262,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1197}",288368886425658,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368862836852,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1200}",288368886994104,,40,888836,134217728,shm,,copy_gpu_to_shm,288368867001858,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1205}",288368905391379,,40,888836,134217728,shm,,copy_gpu_to_shm,288368887033909,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1210}",288368907124748,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368886460063,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1213}",288368919738020,,40,888836,134217728,shm,,copy_gpu_to_shm,288368905530349,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1218}",288368933840605,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368907183478,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1221}",288368936396175,,40,888836,134217728,shm,,copy_gpu_to_shm,288368919800587,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1226}",288368951137968,,40,888836,134217728,shm,,copy_gpu_to_shm,288368936440448,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1230}",288368956226185,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368933904615,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1233}",288368977266872,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368956273494,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1236}",288368991771293,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368977304172,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1239}",288369006122422,,40,890551,134217728,gpu,,copy_shm_to_gpu,288368991811859,success
+,,"{'_file': 'daemon.trace.log', '_line': 1242}",288369006191361,,,890551,,,,migration_task_envelope,288368781538564,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1261}",288369338060660,,41,890551,134217728,shm,,copy_gpu_to_shm,288369326644689,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1268}",288369354300851,,41,890551,134217728,shm,,copy_gpu_to_shm,288369338119670,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1273}",288369360199036,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369338192426,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1276}",288369370591326,,41,890551,134217728,shm,,copy_gpu_to_shm,288369354348841,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1281}",288369386175137,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369360246786,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1284}",288369388441576,,41,890551,134217728,shm,,copy_gpu_to_shm,288369370634507,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1289}",288369407837041,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369386210053,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1292}",288369408883593,,41,890551,134217728,shm,,copy_gpu_to_shm,288369388486781,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1297}",288369426980094,,41,890551,134217728,shm,,copy_gpu_to_shm,288369408993779,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1302}",288369428812779,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369407870163,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1305}",288369443482435,,41,890551,134217728,shm,,copy_gpu_to_shm,288369427034345,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1310}",288369453710828,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369428849407,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1313}",288369460353668,,41,890551,134217728,shm,,copy_gpu_to_shm,288369443529103,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1318}",288369476780300,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369453749401,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1321}",288369481371985,,41,890551,134217728,shm,,copy_gpu_to_shm,288369460393322,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1326}",288369497302578,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369476832889,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1329}",288369504179308,,41,890551,134217728,shm,,copy_gpu_to_shm,288369481485658,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1333}",288369512767727,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369497355236,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1336}",288369527905541,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369512811068,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1339}",288369542713608,,41,888836,134217728,gpu,,copy_shm_to_gpu,288369527940106,success
+,,"{'_file': 'daemon.trace.log', '_line': 1342}",288369542788609,,,888836,,,,migration_task_envelope,288369326528844,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1361}",288369872409281,,42,888836,134217728,shm,,copy_gpu_to_shm,288369861143895,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1368}",288369886105895,,42,888836,134217728,shm,,copy_gpu_to_shm,288369872449126,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1373}",288369898039653,,42,890551,134217728,gpu,,copy_shm_to_gpu,288369872518887,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1376}",288369904314495,,42,888836,134217728,shm,,copy_gpu_to_shm,288369886154706,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1381}",288369922305088,,42,890551,134217728,gpu,,copy_shm_to_gpu,288369898077645,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1384}",288369928695296,,42,888836,134217728,shm,,copy_gpu_to_shm,288369904366122,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1389}",288369945078314,,42,890551,134217728,gpu,,copy_shm_to_gpu,288369922344842,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1392}",288369949110072,,42,888836,134217728,shm,,copy_gpu_to_shm,288369928739739,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1397}",288369968594924,,42,890551,134217728,gpu,,copy_shm_to_gpu,288369945134389,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1400}",288369968785321,,42,888836,134217728,shm,,copy_gpu_to_shm,288369949156038,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1405}",288369984594383,,42,888836,134217728,shm,,copy_gpu_to_shm,288369968818463,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1410}",288369992354488,,42,890551,134217728,gpu,,copy_shm_to_gpu,288369968629679,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1413}",288370000649829,,42,888836,134217728,shm,,copy_gpu_to_shm,288369984647983,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1418}",288370019898510,,42,888836,134217728,shm,,copy_gpu_to_shm,288370000699562,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1423}",288370020221435,,42,890551,134217728,gpu,,copy_shm_to_gpu,288369992404752,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1426}",288370034375908,,42,888836,134217728,shm,,copy_gpu_to_shm,288370019947812,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1430}",288370039417858,,42,890551,134217728,gpu,,copy_shm_to_gpu,288370020255679,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1433}",288370053746065,,42,890551,134217728,gpu,,copy_shm_to_gpu,288370039451751,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1436}",288370068099470,,42,890551,134217728,gpu,,copy_shm_to_gpu,288370053787022,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1439}",288370082901855,,42,890551,134217728,gpu,,copy_shm_to_gpu,288370068148562,success
+,,"{'_file': 'daemon.trace.log', '_line': 1442}",288370082994539,,,890551,,,,migration_task_envelope,288369861071058,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1461}",288370402040448,,43,890551,134217728,shm,,copy_gpu_to_shm,288370390498926,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1468}",288370416252830,,43,890551,134217728,shm,,copy_gpu_to_shm,288370402093367,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1473}",288370427906614,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370402116651,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1476}",288370432457803,,43,890551,134217728,shm,,copy_gpu_to_shm,288370416328031,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1481}",288370443241568,,43,890551,134217728,shm,,copy_gpu_to_shm,288370432551439,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1486}",288370457073105,,43,890551,134217728,shm,,copy_gpu_to_shm,288370443288697,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1491}",288370469410610,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370427986975,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1494}",288370474689946,,43,890551,134217728,shm,,copy_gpu_to_shm,288370457118099,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1499}",288370485709161,,43,890551,134217728,shm,,copy_gpu_to_shm,288370474813748,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1504}",288370498695414,,43,890551,134217728,shm,,copy_gpu_to_shm,288370485800553,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1510}",288370505274665,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370469454783,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1513}",288370519471676,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370505308529,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1516}",288370533588814,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370519511390,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1519}",288370547986053,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370533624641,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1522}",288370562172963,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370548063588,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1525}",288370576664542,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370562216434,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1526}",288370668398388,,43,890551,134217728,hostmem,,copy_shm_to_hostmem,288370498755797,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1530}",288370680146636,,43,890551,134217728,shm,,copy_gpu_to_shm,288370668508514,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1537}",288370693915602,,43,890551,134217728,shm,,copy_gpu_to_shm,288370680228500,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1541}",288370699697263,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370680273945,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1544}",288370713927151,,43,888836,134217728,gpu,,copy_shm_to_gpu,288370699731487,success
+,,"{'_file': 'daemon.trace.log', '_line': 1547}",288370713973818,,,888836,,,,migration_task_envelope,288370390425418,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1569}",288371030341604,,44,888836,134217728,shm,,copy_gpu_to_shm,288371018925258,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1576}",288371044359297,,44,888836,134217728,shm,,copy_gpu_to_shm,288371030389874,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1581}",288371056817255,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371030451702,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1584}",288371063043460,,44,888836,134217728,shm,,copy_gpu_to_shm,288371044441060,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1589}",288371078931474,,44,890551,134217728,shm,,copy_hostmem_to_shm,288371018919277,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1593}",288371079809788,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371056866337,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1596}",288371083967667,,44,888836,134217728,shm,,copy_gpu_to_shm,288371063192299,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1601}",288371102103044,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371079863308,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1604}",288371104852014,,44,888836,134217728,shm,,copy_gpu_to_shm,288371084050051,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1609}",288371120649709,,44,888836,134217728,shm,,copy_gpu_to_shm,288371104908800,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1614}",288371128666258,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371102157877,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1617}",288371136914280,,44,888836,134217728,shm,,copy_gpu_to_shm,288371120757792,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1622}",288371153588818,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371128717183,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1625}",288371157337942,,44,888836,134217728,shm,,copy_gpu_to_shm,288371136965456,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1630}",288371176876715,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371153635495,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1633}",288371177019243,,44,888836,134217728,shm,,copy_gpu_to_shm,288371157413243,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1638}",288371191285239,,44,888836,134217728,shm,,copy_gpu_to_shm,288371177063516,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1642}",288371196267021,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371176913164,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1645}",288371210231362,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371196298600,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1648}",288371224856993,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371210265426,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1652}",288371241942921,,44,890551,134217728,gpu,,copy_shm_to_gpu,288371224912417,success
+,,"{'_file': 'daemon.trace.log', '_line': 1655}",288371242001521,,,890551,,,,migration_task_envelope,288371018792550,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1674}",288371560263687,,45,890551,134217728,shm,,copy_gpu_to_shm,288371548777809,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1681}",288371573954636,,45,890551,134217728,shm,,copy_gpu_to_shm,288371560306688,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1686}",288371586005562,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371560384844,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1689}",288371593661555,,45,890551,134217728,shm,,copy_gpu_to_shm,288371574185569,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1694}",288371610879370,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371586088858,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1697}",288371617493462,,45,890551,134217728,shm,,copy_gpu_to_shm,288371593703493,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1702}",288371634779866,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371610935966,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1705}",288371638624188,,45,890551,134217728,shm,,copy_gpu_to_shm,288371617540650,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1710}",288371657541969,,45,890551,134217728,shm,,copy_gpu_to_shm,288371638668421,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1715}",288371659779541,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371634815222,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1718}",288371671272983,,45,890551,134217728,shm,,copy_gpu_to_shm,288371657592494,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1723}",288371683811190,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371659808846,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1726}",288371691655988,,45,890551,134217728,shm,,copy_gpu_to_shm,288371671378781,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1731}",288371707673073,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371683914223,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1734}",288371712606047,,45,890551,134217728,shm,,copy_gpu_to_shm,288371691710831,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1739}",288371730648387,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371707771768,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1742}",288371737170957,,45,890551,134217728,shm,,copy_gpu_to_shm,288371712715762,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1746}",288371745082959,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371730684825,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1749}",288371759332384,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371745115450,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1752}",288371773582149,,45,888836,134217728,gpu,,copy_shm_to_gpu,288371759364284,success
+,,"{'_file': 'daemon.trace.log', '_line': 1755}",288371773704196,,,888836,,,,migration_task_envelope,288371548682210,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1774}",288372094054595,,46,888836,134217728,shm,,copy_gpu_to_shm,288372082455786,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1781}",288372107469775,,46,888836,134217728,shm,,copy_gpu_to_shm,288372094107905,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1786}",288372119797702,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372094172265,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1789}",288372125984883,,46,888836,134217728,shm,,copy_gpu_to_shm,288372107520219,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1794}",288372142860548,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372119851272,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1797}",288372148669328,,46,888836,134217728,shm,,copy_gpu_to_shm,288372126030018,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1802}",288372165504620,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372142899481,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1805}",288372169308444,,46,888836,134217728,shm,,copy_gpu_to_shm,288372148740992,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1810}",288372188805412,,46,888836,134217728,shm,,copy_gpu_to_shm,288372169404905,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1815}",288372188878326,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372165539946,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1818}",288372202433623,,46,888836,134217728,shm,,copy_gpu_to_shm,288372188859082,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1823}",288372214600096,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372188905457,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1826}",288372221146670,,46,888836,134217728,shm,,copy_gpu_to_shm,288372202485230,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1831}",288372237876522,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372214661932,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1834}",288372242107769,,46,888836,134217728,shm,,copy_gpu_to_shm,288372221240817,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1839}",288372261230942,,46,888836,134217728,shm,,copy_gpu_to_shm,288372242155248,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1843}",288372261582633,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372237912319,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1846}",288372275624078,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372261609032,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1849}",288372290166592,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372275670776,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1852}",288372304809084,,46,890551,134217728,gpu,,copy_shm_to_gpu,288372290221776,success
+,,"{'_file': 'daemon.trace.log', '_line': 1855}",288372304929459,,,890551,,,,migration_task_envelope,288372082293772,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1874}",288372628521509,,47,890551,134217728,shm,,copy_gpu_to_shm,288372616998101,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1881}",288372641521975,,47,890551,134217728,shm,,copy_gpu_to_shm,288372628571964,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1886}",288372656332320,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372628645441,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1889}",288372660233829,,47,890551,134217728,shm,,copy_gpu_to_shm,288372641614789,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1894}",288372679698785,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372656367796,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1897}",288372680176841,,47,890551,134217728,shm,,copy_gpu_to_shm,288372660286278,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1902}",288372693491475,,47,890551,134217728,shm,,copy_gpu_to_shm,288372680227806,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1907}",288372705863101,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372679764608,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1910}",288372712765662,,47,890551,134217728,shm,,copy_gpu_to_shm,288372693612231,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1915}",288372732434730,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372705903677,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1918}",288372732538535,,47,890551,134217728,shm,,copy_gpu_to_shm,288372712817099,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1923}",288372746312467,,47,890551,134217728,shm,,copy_gpu_to_shm,288372732577488,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1928}",288372759065117,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372732478111,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1931}",288372765724601,,47,890551,134217728,shm,,copy_gpu_to_shm,288372746356610,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1936}",288372782306827,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372759110813,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1939}",288372786473011,,47,890551,134217728,shm,,copy_gpu_to_shm,288372765769004,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1943}",288372797076024,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372782403869,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1946}",288372812255190,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372797106361,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1949}",288372826830244,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372812319671,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1952}",288372841507619,,47,888836,134217728,gpu,,copy_shm_to_gpu,288372826866061,success
+,,"{'_file': 'daemon.trace.log', '_line': 1955}",288372841580466,,,888836,,,,migration_task_envelope,288372616901359,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1974}",288373160237585,,48,888836,134217728,shm,,copy_gpu_to_shm,288373148801280,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1981}",288373174341867,,48,888836,134217728,shm,,copy_gpu_to_shm,288373160287939,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1986}",288373185874040,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373160351738,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1989}",288373193525954,,48,888836,134217728,shm,,copy_gpu_to_shm,288373174391620,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1994}",288373209721394,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373185930466,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 1997}",288373215678925,,48,888836,134217728,shm,,copy_gpu_to_shm,288373193629378,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2002}",288373230543741,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373209761238,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2005}",288373237664871,,48,888836,134217728,shm,,copy_gpu_to_shm,288373215726614,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2010}",288373254090612,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373230609123,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2013}",288373258829497,,48,888836,134217728,shm,,copy_gpu_to_shm,288373237743448,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2018}",288373277035665,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373254130436,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2021}",288373282970824,,48,888836,134217728,shm,,copy_gpu_to_shm,288373258881895,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2026}",288373298035434,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373277081762,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2029}",288373305124212,,48,888836,134217728,shm,,copy_gpu_to_shm,288373283011831,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2034}",288373321469162,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373298087442,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2037}",288373328480587,,48,888836,134217728,shm,,copy_gpu_to_shm,288373305177342,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2042}",288373343412932,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373321511862,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2045}",288373350380973,,48,888836,134217728,shm,,copy_gpu_to_shm,288373328535199,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2049}",288373358460110,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373343456333,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2052}",288373373155289,,48,890551,134217728,gpu,,copy_shm_to_gpu,288373358492561,success
+,,"{'_file': 'daemon.trace.log', '_line': 2055}",288373373211374,,,890551,,,,migration_task_envelope,288373148718556,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2074}",288373692456755,,49,890551,134217728,shm,,copy_gpu_to_shm,288373681023086,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2081}",288373706307241,,49,890551,134217728,shm,,copy_gpu_to_shm,288373692507339,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2086}",288373718144576,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373692567011,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2089}",288373724873372,,49,890551,134217728,shm,,copy_gpu_to_shm,288373706348258,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2094}",288373741262644,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373718189030,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2097}",288373747001543,,49,890551,134217728,shm,,copy_gpu_to_shm,288373724923185,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2102}",288373761932986,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373741299493,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2105}",288373768824697,,49,890551,134217728,shm,,copy_gpu_to_shm,288373747053260,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2110}",288373785908330,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373761976628,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2113}",288373788565117,,49,890551,134217728,shm,,copy_gpu_to_shm,288373768868960,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2118}",288373803304699,,49,890551,134217728,shm,,copy_gpu_to_shm,288373788618718,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2123}",288373812616683,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373786048443,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2126}",288373820486666,,49,890551,134217728,shm,,copy_gpu_to_shm,288373803357137,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2131}",288373837057078,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373812661497,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2134}",288373841814380,,49,890551,134217728,shm,,copy_gpu_to_shm,288373820536399,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2139}",288373861326170,,49,890551,134217728,shm,,copy_gpu_to_shm,288373841897155,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2143}",288373861401032,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373837099267,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2146}",288373879977392,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373861441758,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2149}",288373895289737,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373880074283,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2152}",288373910030601,,49,888836,134217728,gpu,,copy_shm_to_gpu,288373895338057,success
+,,"{'_file': 'daemon.trace.log', '_line': 2155}",288373910106253,,,888836,,,,migration_task_envelope,288373680918550,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2174}",288374229447170,,50,888836,134217728,shm,,copy_gpu_to_shm,288374217500059,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2181}",288374242875496,,50,888836,134217728,shm,,copy_gpu_to_shm,288374229543200,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2186}",288374255254978,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374229652667,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2189}",288374262245053,,50,888836,134217728,shm,,copy_gpu_to_shm,288374242926521,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2194}",288374278818991,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374255332373,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2197}",288374284710148,,50,888836,134217728,shm,,copy_gpu_to_shm,288374262298123,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2202}",288374299533536,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374278856351,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2205}",288374305655505,,50,888836,134217728,shm,,copy_gpu_to_shm,288374284766213,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2210}",288374322607932,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374299576557,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2213}",288374327012774,,50,888836,134217728,shm,,copy_gpu_to_shm,288374305697594,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2218}",288374346590910,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374322643098,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2221}",288374346658326,,50,888836,134217728,shm,,copy_gpu_to_shm,288374327058801,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2226}",288374361772879,,50,888836,134217728,shm,,copy_gpu_to_shm,288374346697009,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2231}",288374370212121,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374346627709,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2234}",288374377619397,,50,888836,134217728,shm,,copy_gpu_to_shm,288374361835116,success
+19<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2239}",288374392068635,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374370255823,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2242}",288374400388481,,50,888836,134217728,shm,,copy_gpu_to_shm,288374377668269,success
+18<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2246}",288374408473557,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374392180955,success
+17<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2249}",288374423389319,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374408506999,success
+23<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2252}",288374442885952,,50,890551,134217728,gpu,,copy_shm_to_gpu,288374423422270,success
+,,"{'_file': 'daemon.trace.log', '_line': 2255}",288374442946796,,,890551,,,,migration_task_envelope,288374217387360,terminal_observed_outcome_unencoded
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2274}",288374761766889,,51,890551,134217728,shm,,copy_gpu_to_shm,288374750373596,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2281}",288374775215773,,51,890551,134217728,shm,,copy_gpu_to_shm,288374761815911,success
+5<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2286}",288374787542245,,51,888836,134217728,gpu,,copy_shm_to_gpu,288374761887335,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2289}",288374795481508,,51,890551,134217728,shm,,copy_gpu_to_shm,288374775269834,success
+4<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2294}",288374809531788,,51,888836,134217728,gpu,,copy_shm_to_gpu,288374787607827,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2297}",288374817422500,,51,890551,134217728,shm,,copy_gpu_to_shm,288374795549866,success
+3<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2302}",288374834031234,,51,888836,134217728,gpu,,copy_shm_to_gpu,288374809623771,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2305}",288374837353798,,51,890551,134217728,shm,,copy_gpu_to_shm,288374817548686,success
+12<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2310}",288374857095448,,51,888836,134217728,gpu,,copy_shm_to_gpu,288374834108378,success
+10<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2313}",288374857453790,,51,890551,134217728,shm,,copy_gpu_to_shm,288374837413620,success
+11<1>,134217728,"{'_file': 'daemon.trace.log', '_line': 2319}",288374876969641,,51,888836,134217728,gpu,,copy_shm_to_gpu,288374857169988,success
+,,"{'_file': 'daemon.trace.log', '_line': 2321}",288374976074271,,,888836,,,,migration_task_envelope,288374750299457,terminal_observed_outcome_unencoded
+19<1>,,,288379688673354,,51,890551,134217728,shm,,copy_gpu_to_shm,288374857510716,right_censored_no_terminal
+,,,288357829810365,,,888836,,,1,lease_drain,288357829793674,success
+,,,288357829876619,,,888836,,,1,context_sync_bracket,288357829863414,success
+,,,288357829863414,,,888836,,,1,context_setup_bracket,288357829810365,success
+,,,288357829885055,,,888836,,,1,context_finalize_bracket,288357829876619,success
+,,,288357830398973,,,888836,,,2,lease_drain,288357830389295,success
+,,,288357830431584,,,888836,,,2,context_sync_bracket,288357830426053,success
+,,,288357830426053,,,888836,,,2,context_setup_bracket,288357830398973,success
+,,,288357830436453,,,888836,,,2,context_finalize_bracket,288357830431584,success
+,,,288357831197372,,,888836,,,3,lease_drain,288357831193074,success
+,,,288357831211839,,,888836,,,3,context_sync_bracket,288357831207941,success
+,,,288357831207941,,,888836,,,3,context_setup_bracket,288357831197372,success
+,,,288357831216247,,,888836,,,3,context_finalize_bracket,288357831211839,success
+,,,288357927635989,,,888836,,,4,lease_drain,288357927616833,success
+,,,288357927734173,,,888836,,,4,context_sync_bracket,288357927712052,success
+,,,288357927712052,,,888836,,,4,context_setup_bracket,288357927635989,success
+,,,288357927753079,,,888836,,,4,context_finalize_bracket,288357927734173,success
+,,,288357928256792,,,888836,,,5,lease_drain,288357928239049,success
+,,,288357928269035,,,888836,,,5,context_sync_bracket,288357928265619,success
+,,,288357928265619,,,888836,,,5,context_setup_bracket,288357928256792,success
+,,,288357928272542,,,888836,,,5,context_finalize_bracket,288357928269035,success
+,,,288357928975689,,,888836,,,6,lease_drain,288357928971752,success
+,,,288357928988163,,,888836,,,6,context_sync_bracket,288357928984596,success
+,,,288357928984596,,,888836,,,6,context_setup_bracket,288357928975689,success
+,,,288357928991649,,,888836,,,6,context_finalize_bracket,288357928988163,success
+,,,288358591492824,,,888836,,,7,lease_drain,288358591481684,success
+,,,288358591535835,,,888836,,,7,context_sync_bracket,288358591521198,success
+,,,288358591521198,,,888836,,,7,context_setup_bracket,288358591492824,success
+,,,288358591545784,,,888836,,,7,context_finalize_bracket,288358591535835,success
+,,,288358592477770,,,888836,,,8,lease_drain,288358592469334,success
+,,,288358592499771,,,888836,,,8,context_sync_bracket,288358592495824,success
+,,,288358592495824,,,888836,,,8,context_setup_bracket,288358592477770,success
+,,,288358592503488,,,888836,,,8,context_finalize_bracket,288358592499771,success
+,,,288358593218047,,,888836,,,9,lease_drain,288358593213859,success
+,,,288358593231141,,,888836,,,9,context_sync_bracket,288358593227424,success
+,,,288358593227424,,,888836,,,9,context_setup_bracket,288358593218047,success
+,,,288358593234828,,,888836,,,9,context_finalize_bracket,288358593231141,success
+,,,288359766227571,,,888836,,,10,lease_drain,288359766222912,success
+,,,288359766249813,,,888836,,,10,context_sync_bracket,288359766238882,success
+,,,288359766238882,,,888836,,,10,context_setup_bracket,288359766227571,success
+,,,288359766253820,,,888836,,,10,context_finalize_bracket,288359766249813,success
+,,,288359766640756,,,888836,,,11,lease_drain,288359766636758,success
+,,,288359766653510,,,888836,,,11,context_sync_bracket,288359766649863,success
+,,,288359766649863,,,888836,,,11,context_setup_bracket,288359766640756,success
+,,,288359766656926,,,888836,,,11,context_finalize_bracket,288359766653510,success
+,,,288359767257060,,,888836,,,12,lease_drain,288359767252863,success
+,,,288359767271558,,,888836,,,12,context_sync_bracket,288359767267330,success
+,,,288359767267330,,,888836,,,12,context_setup_bracket,288359767257060,success
+,,,288359767275826,,,888836,,,12,context_finalize_bracket,288359767271558,success
+,,,288359777876707,,,888836,,,13,lease_drain,288359777872529,success
+,,,288359777890092,,,888836,,,13,context_sync_bracket,288359777885994,success
+,,,288359777885994,,,888836,,,13,context_setup_bracket,288359777876707,success
+,,,288359777893568,,,888836,,,13,context_finalize_bracket,288359777890092,success
+,,,288359778242021,,,888836,,,14,lease_drain,288359778238064,success
+,,,288359778254384,,,888836,,,14,context_sync_bracket,288359778250918,success
+,,,288359778250918,,,888836,,,14,context_setup_bracket,288359778242021,success
+,,,288359778257841,,,888836,,,14,context_finalize_bracket,288359778254384,success
+,,,288359778874055,,,888836,,,15,lease_drain,288359778870038,success
+,,,288359778891949,,,888836,,,15,context_sync_bracket,288359778888312,success
+,,,288359778888312,,,888836,,,15,context_setup_bracket,288359778874055,success
+,,,288359778895365,,,888836,,,15,context_finalize_bracket,288359778891949,success
+,,,288359990261325,,,888836,,,16,lease_drain,288359990256506,success
+,,,288359990277505,,,888836,,,16,context_sync_bracket,288359990271855,success
+,,,288359990271855,,,888836,,,16,context_setup_bracket,288359990261325,success
+,,,288359990281102,,,888836,,,16,context_finalize_bracket,288359990277505,success
+,,,288359990661165,,,888836,,,17,lease_drain,288359990656997,success
+,,,288359990674279,,,888836,,,17,context_sync_bracket,288359990670462,success
+,,,288359990670462,,,888836,,,17,context_setup_bracket,288359990661165,success
+,,,288359990677866,,,888836,,,17,context_finalize_bracket,288359990674279,success
+,,,288359991337018,,,888836,,,18,lease_drain,288359991332921,success
+,,,288359991356174,,,888836,,,18,context_sync_bracket,288359991352297,success
+,,,288359991352297,,,888836,,,18,context_setup_bracket,288359991337018,success
+,,,288359991359741,,,888836,,,18,context_finalize_bracket,288359991356174,success
+,,,288360035615019,,,888836,,,19,lease_drain,288360035605301,success
+,,,288360037896663,,,888836,,,19,context_sync_bracket,288360035652439,success
+,,,288360035652439,,,888836,,,19,context_setup_bracket,288360035615019,success
+,,,288360037924815,,,888836,,,19,context_finalize_bracket,288360037896663,success
+,,,288360038679139,,,888836,,,20,lease_drain,288360038669691,success
+,,,288360038709215,,,888836,,,20,context_sync_bracket,288360038700669,success
+,,,288360038700669,,,888836,,,20,context_setup_bracket,288360038679139,success
+,,,288360038717761,,,888836,,,20,context_finalize_bracket,288360038709215,success
+,,,288360039367156,,,888836,,,21,lease_drain,288360039363128,success
+,,,288360039379960,,,888836,,,21,context_sync_bracket,288360039376203,success
+,,,288360039376203,,,888836,,,21,context_setup_bracket,288360039367156,success
+,,,288360039388366,,,888836,,,21,context_finalize_bracket,288360039379960,success
+,,,288360043139326,,,888836,,,22,lease_drain,288360043135299,success
+,,,288360053015499,,,888836,,,22,context_sync_bracket,288360043147902,success
+,,,288360043147902,,,888836,,,22,context_setup_bracket,288360043139326,success
+,,,288360053027883,,,888836,,,22,context_finalize_bracket,288360053015499,success
+,,,288360053459319,,,888836,,,23,lease_drain,288360053455111,success
+,,,288360053478455,,,888836,,,23,context_sync_bracket,288360053474477,success
+,,,288360053474477,,,888836,,,23,context_setup_bracket,288360053459319,success
+,,,288360053482122,,,888836,,,23,context_finalize_bracket,288360053478455,success
+,,,288360054097605,,,888836,,,24,lease_drain,288360054093427,success
+,,,288360054113294,,,888836,,,24,context_sync_bracket,288360054106932,success
+,,,288360054106932,,,888836,,,24,context_setup_bracket,288360054097605,success
+,,,288360054118384,,,888836,,,24,context_finalize_bracket,288360054113294,success
+,,,288360055550359,,,888836,,,25,lease_drain,288360055540650,success
+,,,288360056577894,,,888836,,,25,context_sync_bracket,288360055571849,success
+,,,288360055571849,,,888836,,,25,context_setup_bracket,288360055550359,success
+,,,288360056587672,,,888836,,,25,context_finalize_bracket,288360056577894,success
+,,,288360057239684,,,888836,,,26,lease_drain,288360057235576,success
+,,,288360057252708,,,888836,,,26,context_sync_bracket,288360057248931,success
+,,,288360057248931,,,888836,,,26,context_setup_bracket,288360057239684,success
+,,,288360057256265,,,888836,,,26,context_finalize_bracket,288360057252708,success
+,,,288360057858543,,,888836,,,27,lease_drain,288360057854686,success
+,,,288360057877318,,,888836,,,27,context_sync_bracket,288360057873832,success
+,,,288360057873832,,,888836,,,27,context_setup_bracket,288360057858543,success
+,,,288360057880855,,,888836,,,27,context_finalize_bracket,288360057877318,success
+,,,288360058842236,,,888836,,,28,lease_drain,288360058838078,success
+,,,288360059687760,,,888836,,,28,context_sync_bracket,288360058851223,success
+,,,288360058851223,,,888836,,,28,context_setup_bracket,288360058842236,success
+,,,288360059694272,,,888836,,,28,context_finalize_bracket,288360059687760,success
+,,,288360060040832,,,888836,,,29,lease_drain,288360060033629,success
+,,,288360060058595,,,888836,,,29,context_sync_bracket,288360060049979,success
+,,,288360060049979,,,888836,,,29,context_setup_bracket,288360060040832,success
+,,,288360060062242,,,888836,,,29,context_finalize_bracket,288360060058595,success
+,,,288360060759829,,,888836,,,30,lease_drain,288360060750341,success
+,,,288360060789855,,,888836,,,30,context_sync_bracket,288360060781149,success
+,,,288360060781149,,,888836,,,30,context_setup_bracket,288360060759829,success
+,,,288360060798502,,,888836,,,30,context_finalize_bracket,288360060789855,success
+,,,288360062140876,,,888836,,,31,lease_drain,288360062136588,success
+,,,288360063258420,,,888836,,,31,context_sync_bracket,288360062152799,success
+,,,288360062152799,,,888836,,,31,context_setup_bracket,288360062140876,success
+,,,288360063272606,,,888836,,,31,context_finalize_bracket,288360063258420,success
+,,,288360064098404,,,888836,,,32,lease_drain,288360064082124,success
+,,,288360064127339,,,888836,,,32,context_sync_bracket,288360064123541,success
+,,,288360064123541,,,888836,,,32,context_setup_bracket,288360064098404,success
+,,,288360064130875,,,888836,,,32,context_finalize_bracket,288360064127339,success
+,,,288360064709088,,,888836,,,33,lease_drain,288360064704990,success
+,,,288360064721802,,,888836,,,33,context_sync_bracket,288360064718125,success
+,,,288360064718125,,,888836,,,33,context_setup_bracket,288360064709088,success
+,,,288360064725309,,,888836,,,33,context_finalize_bracket,288360064721802,success
+,,,288360067754865,,,888836,,,34,lease_drain,288360067744887,success
+,,,288360077962800,,,888836,,,34,context_sync_bracket,288360067776305,success
+,,,288360067776305,,,888836,,,34,context_setup_bracket,288360067754865,success
+,,,288360077995221,,,888836,,,34,context_finalize_bracket,288360077962800,success
+,,,288360079598785,,,888836,,,35,lease_drain,288360079594196,success
+,,,288360079623170,,,888836,,,35,context_sync_bracket,288360079617430,success
+,,,288360079617430,,,888836,,,35,context_setup_bracket,288360079598785,success
+,,,288360079626787,,,888836,,,35,context_finalize_bracket,288360079623170,success
+,,,288360081127540,,,888836,,,36,lease_drain,288360081120296,success
+,,,288360081161363,,,888836,,,36,context_sync_bracket,288360081152216,success
+,,,288360081152216,,,888836,,,36,context_setup_bracket,288360081127540,success
+,,,288360081170200,,,888836,,,36,context_finalize_bracket,288360081161363,success
+,,,288360140551023,,,888836,,,37,lease_drain,288360140539822,success
+,,,288360140576471,,,888836,,,37,context_sync_bracket,288360140571031,success
+,,,288360140571031,,,888836,,,37,context_setup_bracket,288360140551023,success
+,,,288360140580378,,,888836,,,37,context_finalize_bracket,288360140576471,success
+,,,288360141066790,,,888836,,,38,lease_drain,288360141056881,success
+,,,288360141114850,,,888836,,,38,context_sync_bracket,288360141105713,success
+,,,288360141105713,,,888836,,,38,context_setup_bracket,288360141066790,success
+,,,288360141123656,,,888836,,,38,context_finalize_bracket,288360141114850,success
+,,,288360141823776,,,888836,,,39,lease_drain,288360141819598,success
+,,,288360141837001,,,888836,,,39,context_sync_bracket,288360141833234,success
+,,,288360141833234,,,888836,,,39,context_setup_bracket,288360141823776,success
+,,,288360141840578,,,888836,,,39,context_finalize_bracket,288360141837001,success
+,,,288360175032457,,,888836,,,40,lease_drain,288360175015856,success
+,,,288360175087080,,,888836,,,40,context_sync_bracket,288360175060570,success
+,,,288360175060570,,,888836,,,40,context_setup_bracket,288360175032457,success
+,,,288360175096838,,,888836,,,40,context_finalize_bracket,288360175087080,success
+,,,288360175522273,,,888836,,,41,lease_drain,288360175517985,success
+,,,288360175536540,,,888836,,,41,context_sync_bracket,288360175532472,success
+,,,288360175532472,,,888836,,,41,context_setup_bracket,288360175522273,success
+,,,288360175540166,,,888836,,,41,context_finalize_bracket,288360175536540,success
+,,,288360176236231,,,888836,,,42,lease_drain,288360176228716,success
+,,,288360176249886,,,888836,,,42,context_sync_bracket,288360176246039,success
+,,,288360176246039,,,888836,,,42,context_setup_bracket,288360176236231,success
+,,,288360176253483,,,888836,,,42,context_finalize_bracket,288360176249886,success
+,,,288360223924765,,,888836,,,43,lease_drain,288360223912602,success
+,,,288360236076999,,,888836,,,43,context_sync_bracket,288360223953699,success
+,,,288360223953699,,,888836,,,43,context_setup_bracket,288360223924765,success
+,,,288360236091666,,,888836,,,43,context_finalize_bracket,288360236076999,success
+,,,288360236513737,,,888836,,,44,lease_drain,288360236509469,success
+,,,288360236532071,,,888836,,,44,context_sync_bracket,288360236526902,success
+,,,288360236526902,,,888836,,,44,context_setup_bracket,288360236513737,success
+,,,288360236535818,,,888836,,,44,context_finalize_bracket,288360236532071,success
+,,,288360237219640,,,888836,,,45,lease_drain,288360237215362,success
+,,,288360237241140,,,888836,,,45,context_sync_bracket,288360237236832,success
+,,,288360237236832,,,888836,,,45,context_setup_bracket,288360237219640,success
+,,,288360237244947,,,888836,,,45,context_finalize_bracket,288360237241140,success
+,,,288360241515694,,,888836,,,46,lease_drain,288360241505364,success
+,,,288360252518483,,,888836,,,46,context_sync_bracket,288360241535711,success
+,,,288360241535711,,,888836,,,46,context_setup_bracket,288360241515694,success
+,,,288360252536396,,,888836,,,46,context_finalize_bracket,288360252518483,success
+,,,288360252981851,,,888836,,,47,lease_drain,288360252977213,success
+,,,288360253006357,,,888836,,,47,context_sync_bracket,288360253000997,success
+,,,288360253000997,,,888836,,,47,context_setup_bracket,288360252981851,success
+,,,288360253009934,,,888836,,,47,context_finalize_bracket,288360253006357,success
+,,,288360253637147,,,888836,,,48,lease_drain,288360253632909,success
+,,,288360253650602,,,888836,,,48,context_sync_bracket,288360253646614,success
+,,,288360253646614,,,888836,,,48,context_setup_bracket,288360253637147,success
+,,,288360253654108,,,888836,,,48,context_finalize_bracket,288360253650602,success
+,,,288360295023960,,,888836,,,49,lease_drain,288360295019622,success
+,,,288360312072872,,,888836,,,49,context_sync_bracket,288360295041693,success
+,,,288360295041693,,,888836,,,49,context_setup_bracket,288360295023960,success
+,,,288360312091307,,,888836,,,49,context_finalize_bracket,288360312072872,success
+,,,288360312572879,,,888836,,,50,lease_drain,288360312568140,success
+,,,288360312596063,,,888836,,,50,context_sync_bracket,288360312590051,success
+,,,288360312590051,,,888836,,,50,context_setup_bracket,288360312572879,success
+,,,288360312599790,,,888836,,,50,context_finalize_bracket,288360312596063,success
+,,,288360323335504,,,888836,,,51,lease_drain,288360323318472,success
+,,,288360323367544,,,888836,,,51,context_sync_bracket,288360323358066,success
+,,,288360323358066,,,888836,,,51,context_setup_bracket,288360323335504,success
+,,,288360323388202,,,888836,,,51,context_finalize_bracket,288360323367544,success
+,,,288362836835370,,,890551,,,1,lease_drain,288362836829719,success
+,,,288362836855688,,,890551,,,1,context_sync_bracket,288362836848004,success
+,,,288362836848004,,,890551,,,1,context_setup_bracket,288362836835370,success
+,,,288362836860126,,,890551,,,1,context_finalize_bracket,288362836855688,success
+,,,288362837528058,,,888836,,,52,lease_drain,288362837517748,success
+,,,288362837562773,,,888836,,,52,context_sync_bracket,288362837553425,success
+,,,288362837553425,,,888836,,,52,context_setup_bracket,288362837528058,success
+,,,288362837566540,,,888836,,,52,context_finalize_bracket,288362837562773,success
+,,,288362837800498,,,890551,,,2,lease_drain,288362837796190,success
+,,,288362837819734,,,890551,,,2,context_sync_bracket,288362837816178,success
+,,,288362837816178,,,890551,,,2,context_setup_bracket,288362837800498,success
+,,,288362837823361,,,890551,,,2,context_finalize_bracket,288362837819734,success
+,,,288362838802837,,,890551,,,3,lease_drain,288362838792998,success
+,,,288362838833845,,,890551,,,3,context_sync_bracket,288362838825609,success
+,,,288362838825609,,,890551,,,3,context_setup_bracket,288362838802837,success
+,,,288362838842872,,,890551,,,3,context_finalize_bracket,288362838833845,success
+,,,288362926682342,,,890551,,,4,lease_drain,288362926677613,success
+,,,288362926709433,,,890551,,,4,context_sync_bracket,288362926703251,success
+,,,288362926703251,,,890551,,,4,context_setup_bracket,288362926682342,success
+,,,288362926713160,,,890551,,,4,context_finalize_bracket,288362926709433,success
+,,,288362927573995,,,888836,,,53,lease_drain,288362927562413,success
+,,,288362927605183,,,888836,,,53,context_sync_bracket,288362927592860,success
+,,,288362927592860,,,888836,,,53,context_setup_bracket,288362927573995,success
+,,,288362927614591,,,888836,,,53,context_finalize_bracket,288362927605183,success
+,,,288362927861624,,,890551,,,5,lease_drain,288362927857396,success
+,,,288362927874868,,,890551,,,5,context_sync_bracket,288362927871021,success
+,,,288362927871021,,,890551,,,5,context_setup_bracket,288362927861624,success
+,,,288362927878355,,,890551,,,5,context_finalize_bracket,288362927874868,success
+,,,288362928985840,,,890551,,,6,lease_drain,288362928977284,success
+,,,288362928999476,,,890551,,,6,context_sync_bracket,288362928995378,success
+,,,288362928995378,,,890551,,,6,context_setup_bracket,288362928985840,success
+,,,288362929002982,,,890551,,,6,context_finalize_bracket,288362928999476,success
+,,,288363585614963,,,890551,,,7,lease_drain,288363585609402,success
+,,,288363585640641,,,890551,,,7,context_sync_bracket,288363585630331,success
+,,,288363585630331,,,890551,,,7,context_setup_bracket,288363585614963,success
+,,,288363585644949,,,890551,,,7,context_finalize_bracket,288363585640641,success
+,,,288363586215583,,,888836,,,54,lease_drain,288363586201486,success
+,,,288363586247483,,,888836,,,54,context_sync_bracket,288363586237905,success
+,,,288363586237905,,,888836,,,54,context_setup_bracket,288363586215583,success
+,,,288363586251781,,,888836,,,54,context_finalize_bracket,288363586247483,success
+,,,288363586565288,,,890551,,,8,lease_drain,288363586560489,success
+,,,288363586589513,,,890551,,,8,context_sync_bracket,288363586583422,success
+,,,288363586583422,,,890551,,,8,context_setup_bracket,288363586565288,success
+,,,288363586593541,,,890551,,,8,context_finalize_bracket,288363586589513,success
+,,,288363587720573,,,890551,,,9,lease_drain,288363587709983,success
+,,,288363587754427,,,890551,,,9,context_sync_bracket,288363587744909,success
+,,,288363587744909,,,890551,,,9,context_setup_bracket,288363587720573,success
+,,,288363587763944,,,890551,,,9,context_finalize_bracket,288363587754427,success
+,,,288364871857163,,,890551,,,10,lease_drain,288364871851623,success
+,,,288364871912467,,,890551,,,10,context_sync_bracket,288364871886097,success
+,,,288364871886097,,,890551,,,10,context_setup_bracket,288364871857163,success
+,,,288364871919259,,,890551,,,10,context_finalize_bracket,288364871912467,success
+,,,288364872534242,,,888836,,,55,lease_drain,288364872524354,success
+,,,288364872559850,,,888836,,,55,context_sync_bracket,288364872551915,success
+,,,288364872551915,,,888836,,,55,context_setup_bracket,288364872534242,success
+,,,288364872563687,,,888836,,,55,context_finalize_bracket,288364872559850,success
+,,,288364872802746,,,890551,,,11,lease_drain,288364872794129,success
+,,,288364872829486,,,890551,,,11,context_sync_bracket,288364872823074,success
+,,,288364872823074,,,890551,,,11,context_setup_bracket,288364872802746,success
+,,,288364872833683,,,890551,,,11,context_finalize_bracket,288364872829486,success
+,,,288364873696060,,,890551,,,12,lease_drain,288364873691742,success
+,,,288364873709235,,,890551,,,12,context_sync_bracket,288364873705398,success
+,,,288364873705398,,,890551,,,12,context_setup_bracket,288364873696060,success
+,,,288364873712811,,,890551,,,12,context_finalize_bracket,288364873709235,success
+,,,288364882822968,,,890551,,,13,lease_drain,288364882818620,success
+,,,288364882837285,,,890551,,,13,context_sync_bracket,288364882833257,success
+,,,288364882833257,,,890551,,,13,context_setup_bracket,288364882822968,success
+,,,288364882840851,,,890551,,,13,context_finalize_bracket,288364882837285,success
+,,,288364883305199,,,888836,,,56,lease_drain,288364883295722,success
+,,,288364883327531,,,888836,,,56,context_sync_bracket,288364883320859,success
+,,,288364883320859,,,888836,,,56,context_setup_bracket,288364883305199,success
+,,,288364883331669,,,888836,,,56,context_finalize_bracket,288364883327531,success
+,,,288364883579125,,,890551,,,14,lease_drain,288364883574897,success
+,,,288364883592520,,,890551,,,14,context_sync_bracket,288364883588533,success
+,,,288364883588533,,,890551,,,14,context_setup_bracket,288364883579125,success
+,,,288364883596257,,,890551,,,14,context_finalize_bracket,288364883592520,success
+,,,288364884490944,,,890551,,,15,lease_drain,288364884483350,success
+,,,288364884509890,,,890551,,,15,context_sync_bracket,288364884506023,success
+,,,288364884506023,,,890551,,,15,context_setup_bracket,288364884490944,success
+,,,288364884513527,,,890551,,,15,context_finalize_bracket,288364884509890,success
+,,,288365107569113,,,890551,,,16,lease_drain,288365107546330,success
+,,,288365107611923,,,890551,,,16,context_sync_bracket,288365107600602,success
+,,,288365107600602,,,890551,,,16,context_setup_bracket,288365107569113,success
+,,,288365107621160,,,890551,,,16,context_finalize_bracket,288365107611923,success
+,,,288365108425087,,,888836,,,57,lease_drain,288365108404488,success
+,,,288365108484528,,,888836,,,57,context_sync_bracket,288365108458239,success
+,,,288365108458239,,,888836,,,57,context_setup_bracket,288365108425087,success
+,,,288365108494487,,,888836,,,57,context_finalize_bracket,288365108484528,success
+,,,288365108860232,,,890551,,,17,lease_drain,288365108842138,success
+,,,288365108894236,,,890551,,,17,context_sync_bracket,288365108884107,success
+,,,288365108884107,,,890551,,,17,context_setup_bracket,288365108860232,success
+,,,288365108903574,,,890551,,,17,context_finalize_bracket,288365108894236,success
+,,,288365110176360,,,890551,,,18,lease_drain,288365110171911,success
+,,,288365110196858,,,890551,,,18,context_sync_bracket,288365110192800,success
+,,,288365110192800,,,890551,,,18,context_setup_bracket,288365110176360,success
+,,,288365110200605,,,890551,,,18,context_finalize_bracket,288365110196858,success
+,,,288365173573053,,,890551,,,19,lease_drain,288365173561922,success
+,,,288365175877593,,,890551,,,19,context_sync_bracket,288365173616634,success
+,,,288365173616634,,,890551,,,19,context_setup_bracket,288365173573053,success
+,,,288365175885497,,,890551,,,19,context_finalize_bracket,288365175877593,success
+,,,288365177158183,,,888836,,,58,lease_drain,288365177131964,success
+,,,288365177207816,,,888836,,,58,context_sync_bracket,288365177193289,success
+,,,288365177193289,,,888836,,,58,context_setup_bracket,288365177158183,success
+,,,288365177217304,,,888836,,,58,context_finalize_bracket,288365177207816,success
+,,,288365177524109,,,890551,,,20,lease_drain,288365177514451,success
+,,,288365177538576,,,890551,,,20,context_sync_bracket,288365177534288,success
+,,,288365177534288,,,890551,,,20,context_setup_bracket,288365177524109,success
+,,,288365177542313,,,890551,,,20,context_finalize_bracket,288365177538576,success
+,,,288365178493556,,,890551,,,21,lease_drain,288365178489078,success
+,,,288365178507192,,,890551,,,21,context_sync_bracket,288365178503254,success
+,,,288365178503254,,,890551,,,21,context_setup_bracket,288365178493556,success
+,,,288365178516369,,,890551,,,21,context_finalize_bracket,288365178507192,success
+,,,288365226199539,,,890551,,,22,lease_drain,288365226184952,success
+,,,288365237176344,,,890551,,,22,context_sync_bracket,288365226223564,success
+,,,288365226223564,,,890551,,,22,context_setup_bracket,288365226199539,success
+,,,288365237209727,,,890551,,,22,context_finalize_bracket,288365237176344,success
+,,,288365238009400,,,888836,,,59,lease_drain,288365237987810,success
+,,,288365238055737,,,888836,,,59,context_sync_bracket,288365238040629,success
+,,,288365238040629,,,888836,,,59,context_setup_bracket,288365238009400,success
+,,,288365238061919,,,888836,,,59,context_finalize_bracket,288365238055737,success
+,,,288365238378417,,,890551,,,23,lease_drain,288365238372546,success
+,,,288365238418091,,,890551,,,23,context_sync_bracket,288365238410187,success
+,,,288365238410187,,,890551,,,23,context_setup_bracket,288365238378417,success
+,,,288365238421828,,,890551,,,23,context_finalize_bracket,288365238418091,success
+,,,288365239551086,,,890551,,,24,lease_drain,288365239539584,success
+,,,288365239595118,,,890551,,,24,context_sync_bracket,288365239582344,success
+,,,288365239582344,,,890551,,,24,context_setup_bracket,288365239551086,success
+,,,288365239604496,,,890551,,,24,context_finalize_bracket,288365239595118,success
+,,,288365242351560,,,890551,,,25,lease_drain,288365242345218,success
+,,,288365242495851,,,890551,,,25,context_sync_bracket,288365242365937,success
+,,,288365242365937,,,890551,,,25,context_setup_bracket,288365242351560,success
+,,,288365242501982,,,890551,,,25,context_finalize_bracket,288365242495851,success
+,,,288365243109500,,,888836,,,60,lease_drain,288365243072270,success
+,,,288365243159283,,,888836,,,60,context_sync_bracket,288365243145457,success
+,,,288365243145457,,,888836,,,60,context_setup_bracket,288365243109500,success
+,,,288365243172077,,,888836,,,60,context_finalize_bracket,288365243159283,success
+,,,288365243517738,,,890551,,,26,lease_drain,288365243512388,success
+,,,288365243536012,,,890551,,,26,context_sync_bracket,288365243530402,success
+,,,288365243530402,,,890551,,,26,context_setup_bracket,288365243517738,success
+,,,288365243539820,,,890551,,,26,context_finalize_bracket,288365243536012,success
+,,,288365245044132,,,890551,,,27,lease_drain,288365245033081,success
+,,,288365245068818,,,890551,,,27,context_sync_bracket,288365245062436,success
+,,,288365245062436,,,890551,,,27,context_setup_bracket,288365245044132,success
+,,,288365245072585,,,890551,,,27,context_finalize_bracket,288365245068818,success
+,,,288365246755370,,,890551,,,28,lease_drain,288365246744579,success
+,,,288365247347399,,,890551,,,28,context_sync_bracket,288365246791758,success
+,,,288365246791758,,,890551,,,28,context_setup_bracket,288365246755370,success
+,,,288365247359171,,,890551,,,28,context_finalize_bracket,288365247347399,success
+,,,288365248291176,,,888836,,,61,lease_drain,288365248280666,success
+,,,288365248314991,,,888836,,,61,context_sync_bracket,288365248308458,success
+,,,288365248308458,,,888836,,,61,context_setup_bracket,288365248291176,success
+,,,288365248320561,,,888836,,,61,context_finalize_bracket,288365248314991,success
+,,,288365248606209,,,890551,,,29,lease_drain,288365248596962,success
+,,,288365248631887,,,890551,,,29,context_sync_bracket,288365248620295,success
+,,,288365248620295,,,890551,,,29,context_setup_bracket,288365248606209,success
+,,,288365248635774,,,890551,,,29,context_finalize_bracket,288365248631887,success
+,,,288365249747177,,,890551,,,30,lease_drain,288365249742709,success
+,,,288365249763318,,,890551,,,30,context_sync_bracket,288365249757697,success
+,,,288365249757697,,,890551,,,30,context_setup_bracket,288365249747177,success
+,,,288365249767826,,,890551,,,30,context_finalize_bracket,288365249763318,success
+,,,288365251483748,,,890551,,,31,lease_drain,288365251478318,success
+,,,288365252295594,,,890551,,,31,context_sync_bracket,288365251494909,success
+,,,288365251494909,,,890551,,,31,context_setup_bracket,288365251483748,success
+,,,288365252321733,,,890551,,,31,context_finalize_bracket,288365252295594,success
+,,,288365252863789,,,888836,,,62,lease_drain,288365252852688,success
+,,,288365252891040,,,888836,,,62,context_sync_bracket,288365252883706,success
+,,,288365252883706,,,888836,,,62,context_setup_bracket,288365252863789,success
+,,,288365252903824,,,888836,,,62,context_finalize_bracket,288365252891040,success
+,,,288365253241878,,,890551,,,32,lease_drain,288365253236598,success
+,,,288365253258148,,,890551,,,32,context_sync_bracket,288365253253369,success
+,,,288365253253369,,,890551,,,32,context_setup_bracket,288365253241878,success
+,,,288365253263718,,,890551,,,32,context_finalize_bracket,288365253258148,success
+,,,288365254249406,,,890551,,,33,lease_drain,288365254238546,success
+,,,288365254283520,,,890551,,,33,context_sync_bracket,288365254273762,success
+,,,288365254273762,,,890551,,,33,context_setup_bracket,288365254249406,success
+,,,288365254296294,,,890551,,,33,context_finalize_bracket,288365254283520,success
+,,,288365258815445,,,890551,,,34,lease_drain,288365258810726,success
+,,,288365269428809,,,890551,,,34,context_sync_bracket,288365258826386,success
+,,,288365258826386,,,890551,,,34,context_setup_bracket,288365258815445,success
+,,,288365269462642,,,890551,,,34,context_finalize_bracket,288365269428809,success
+,,,288365270109343,,,888836,,,63,lease_drain,288365270097931,success
+,,,288365270141232,,,888836,,,63,context_sync_bracket,288365270132155,success
+,,,288365270132155,,,888836,,,63,context_setup_bracket,288365270109343,success
+,,,288365270145430,,,888836,,,63,context_finalize_bracket,288365270141232,success
+,,,288365270431628,,,890551,,,35,lease_drain,288365270426859,success
+,,,288365270454091,,,890551,,,35,context_sync_bracket,288365270447578,success
+,,,288365270447578,,,890551,,,35,context_setup_bracket,288365270431628,success
+,,,288365270457868,,,890551,,,35,context_finalize_bracket,288365270454091,success
+,,,288365305770610,,,890551,,,36,lease_drain,288365305754600,success
+,,,288365305812449,,,890551,,,36,context_sync_bracket,288365305800376,success
+,,,288365305800376,,,890551,,,36,context_setup_bracket,288365305770610,success
+,,,288365305816657,,,890551,,,36,context_finalize_bracket,288365305812449,success
+,,,288365367541815,,,890551,,,37,lease_drain,288365367535763,success
+,,,288365367564808,,,890551,,,37,context_sync_bracket,288365367557634,success
+,,,288365367557634,,,890551,,,37,context_setup_bracket,288365367541815,success
+,,,288365367568665,,,890551,,,37,context_finalize_bracket,288365367564808,success
+,,,288365368582653,,,888836,,,64,lease_drain,288365368563176,success
+,,,288365368614943,,,888836,,,64,context_sync_bracket,288365368605375,success
+,,,288365368605375,,,888836,,,64,context_setup_bracket,288365368582653,success
+,,,288365368618981,,,888836,,,64,context_finalize_bracket,288365368614943,success
+,,,288365368898660,,,890551,,,38,lease_drain,288365368888952,success
+,,,288365368925170,,,890551,,,38,context_sync_bracket,288365368918628,success
+,,,288365368918628,,,890551,,,38,context_setup_bracket,288365368898660,success
+,,,288365368929949,,,890551,,,38,context_finalize_bracket,288365368925170,success
+,,,288365369852519,,,890551,,,39,lease_drain,288365369848020,success
+,,,288365369868489,,,890551,,,39,context_sync_bracket,288365369863429,success
+,,,288365369863429,,,890551,,,39,context_setup_bracket,288365369852519,success
+,,,288365369872236,,,890551,,,39,context_finalize_bracket,288365369868489,success
+,,,288365407844082,,,890551,,,40,lease_drain,288365407836618,success
+,,,288365407876292,,,890551,,,40,context_sync_bracket,288365407860472,success
+,,,288365407860472,,,890551,,,40,context_setup_bracket,288365407844082,success
+,,,288365407880109,,,890551,,,40,context_finalize_bracket,288365407876292,success
+,,,288365408427340,,,888836,,,65,lease_drain,288365408415668,success
+,,,288365408496980,,,888836,,,65,context_sync_bracket,288365408489175,success
+,,,288365408489175,,,888836,,,65,context_setup_bracket,288365408427340,success
+,,,288365408500677,,,888836,,,65,context_finalize_bracket,288365408496980,success
+,,,288365408758766,,,890551,,,41,lease_drain,288365408749438,success
+,,,288365408776519,,,890551,,,41,context_sync_bracket,288365408771069,success
+,,,288365408771069,,,890551,,,41,context_setup_bracket,288365408758766,success
+,,,288365408780086,,,890551,,,41,context_finalize_bracket,288365408776519,success
+,,,288365428360514,,,890551,,,42,lease_drain,288365428342450,success
+,,,288365428405358,,,890551,,,42,context_sync_bracket,288365428391672,success
+,,,288365428391672,,,890551,,,42,context_setup_bracket,288365428360514,success
+,,,288365428409515,,,890551,,,42,context_finalize_bracket,288365428405358,success
+,,,288365482909068,,,890551,,,43,lease_drain,288365482895392,success
+,,,288365492170777,,,890551,,,43,context_sync_bracket,288365482933754,success
+,,,288365482933754,,,890551,,,43,context_setup_bracket,288365482909068,success
+,,,288365492203709,,,890551,,,43,context_finalize_bracket,288365492170777,success
+,,,288365493045853,,,888836,,,66,lease_drain,288365493018251,success
+,,,288365493103741,,,888836,,,66,context_sync_bracket,288365493085076,success
+,,,288365493085076,,,888836,,,66,context_setup_bracket,288365493045853,success
+,,,288365493109281,,,888836,,,66,context_finalize_bracket,288365493103741,success
+,,,288365493428285,,,890551,,,44,lease_drain,288365493422013,success
+,,,288365493454414,,,890551,,,44,context_sync_bracket,288365493446339,success
+,,,288365493446339,,,890551,,,44,context_setup_bracket,288365493428285,success
+,,,288365493458281,,,890551,,,44,context_finalize_bracket,288365493454414,success
+,,,288365530137915,,,890551,,,45,lease_drain,288365530121113,success
+,,,288365530188549,,,890551,,,45,context_sync_bracket,288365530176627,success
+,,,288365530176627,,,890551,,,45,context_setup_bracket,288365530137915,success
+,,,288365530192557,,,890551,,,45,context_finalize_bracket,288365530188549,success
+,,,288365534247779,,,890551,,,46,lease_drain,288365534243300,success
+,,,288365544383428,,,890551,,,46,context_sync_bracket,288365534259410,success
+,,,288365534259410,,,890551,,,46,context_setup_bracket,288365534247779,success
+,,,288365544414225,,,890551,,,46,context_finalize_bracket,288365544383428,success
+,,,288365545212552,,,888836,,,67,lease_drain,288365545199888,success
+,,,288365545243400,,,888836,,,67,context_sync_bracket,288365545233481,success
+,,,288365545233481,,,888836,,,67,context_setup_bracket,288365545212552,success
+,,,288365545256554,,,888836,,,67,context_finalize_bracket,288365545243400,success
+,,,288365545568449,,,890551,,,47,lease_drain,288365545560774,success
+,,,288365545622450,,,890551,,,47,context_sync_bracket,288365545611680,success
+,,,288365545611680,,,890551,,,47,context_setup_bracket,288365545568449,success
+,,,288365545626588,,,890551,,,47,context_finalize_bracket,288365545622450,success
+,,,288365582188761,,,890551,,,48,lease_drain,288365582171328,success
+,,,288365582242381,,,890551,,,48,context_sync_bracket,288365582229647,success
+,,,288365582229647,,,890551,,,48,context_setup_bracket,288365582188761,success
+,,,288365582247521,,,890551,,,48,context_finalize_bracket,288365582242381,success
+,,,288365587327103,,,890551,,,49,lease_drain,288365587321823,success
+,,,288365604022147,,,890551,,,49,context_sync_bracket,288365587346489,success
+,,,288365587346489,,,890551,,,49,context_setup_bracket,288365587327103,success
+,,,288365604060749,,,890551,,,49,context_finalize_bracket,288365604022147,success
+,,,288365604835682,,,888836,,,68,lease_drain,288365604824040,success
+,,,288365604868263,,,888836,,,68,context_sync_bracket,288365604858605,success
+,,,288365604858605,,,888836,,,68,context_setup_bracket,288365604835682,success
+,,,288365604872320,,,888836,,,68,context_finalize_bracket,288365604868263,success
+,,,288365605144020,,,890551,,,50,lease_drain,288365605137989,success
+,,,288365605168666,,,890551,,,50,context_sync_bracket,288365605160571,success
+,,,288365605160571,,,890551,,,50,context_setup_bracket,288365605144020,success
+,,,288365605172594,,,890551,,,50,context_finalize_bracket,288365605168666,success
+,,,288365606401177,,,890551,,,51,lease_drain,288365606385006,success
+,,,288365606456490,,,890551,,,51,context_sync_bracket,288365606439759,success
+,,,288365606439759,,,890551,,,51,context_setup_bracket,288365606401177,success
+,,,288365606480696,,,890551,,,51,context_finalize_bracket,288365606456490,success
+,,,288365930650844,,,888836,,,69,lease_drain,288365930626328,success
+,,,288365930708122,,,888836,,,69,context_sync_bracket,288365930691671,success
+,,,288365930691671,,,888836,,,69,context_setup_bracket,288365930650844,success
+,,,288365930717790,,,888836,,,69,context_finalize_bracket,288365930708122,success
+,,,288365931178478,,,890551,,,52,lease_drain,288365931154042,success
+,,,288365941207161,,,890551,,,52,context_sync_bracket,288365931207863,success
+,,,288365931207863,,,890551,,,52,context_setup_bracket,288365931178478,success
+,,,288365941224343,,,890551,,,52,context_finalize_bracket,288365941207161,success
+,,,288366166827754,,,888836,,,70,lease_drain,288366166807827,success
+,,,288366166846790,,,888836,,,70,context_sync_bracket,288366166840438,success
+,,,288366166840438,,,888836,,,70,context_setup_bracket,288366166827754,success
+,,,288366166850447,,,888836,,,70,context_finalize_bracket,288366166846790,success
+,,,288366472866447,,,888836,,,71,lease_drain,288366472847972,success
+,,,288366487607137,,,888836,,,71,context_sync_bracket,288366472891704,success
+,,,288366472891704,,,888836,,,71,context_setup_bracket,288366472866447,success
+,,,288366487620953,,,888836,,,71,context_finalize_bracket,288366487607137,success
+,,,288366488107704,,,890551,,,53,lease_drain,288366488087526,success
+,,,288366488161605,,,890551,,,53,context_sync_bracket,288366488146737,success
+,,,288366488146737,,,890551,,,53,context_setup_bracket,288366488107704,success
+,,,288366488170832,,,890551,,,53,context_finalize_bracket,288366488161605,success
+,,,288366704806756,,,890551,,,54,lease_drain,288366704793421,success
+,,,288366704835520,,,890551,,,54,context_sync_bracket,288366704828597,success
+,,,288366704828597,,,890551,,,54,context_setup_bracket,288366704806756,success
+,,,288366704839196,,,890551,,,54,context_finalize_bracket,288366704835520,success
+,,,288367009838585,,,888836,,,72,lease_drain,288367009812426,success
+,,,288367009861878,,,888836,,,72,context_sync_bracket,288367009855466,success
+,,,288367009855466,,,888836,,,72,context_setup_bracket,288367009838585,success
+,,,288367009865736,,,888836,,,72,context_finalize_bracket,288367009861878,success
+,,,288367010189378,,,890551,,,55,lease_drain,288367010181243,success
+,,,288367066082396,,,890551,,,55,context_sync_bracket,288367010215497,success
+,,,288367010215497,,,890551,,,55,context_setup_bracket,288367010189378,success
+,,,288367066121689,,,890551,,,55,context_finalize_bracket,288367066082396,success
+,,,288367284960059,,,888836,,,73,lease_drain,288367284947395,success
+,,,288367284978854,,,888836,,,73,context_sync_bracket,288367284972422,success
+,,,288367284972422,,,888836,,,73,context_setup_bracket,288367284960059,success
+,,,288367284982591,,,888836,,,73,context_finalize_bracket,288367284978854,success
+,,,288367590805848,,,888836,,,74,lease_drain,288367590794828,success
+,,,288367626377045,,,888836,,,74,context_sync_bracket,288367590821327,success
+,,,288367590821327,,,888836,,,74,context_setup_bracket,288367590805848,success
+,,,288367626390911,,,888836,,,74,context_finalize_bracket,288367626377045,success
+,,,288367626709478,,,890551,,,56,lease_drain,288367626687788,success
+,,,288367626739825,,,890551,,,56,context_sync_bracket,288367626732562,success
+,,,288367626732562,,,890551,,,56,context_setup_bracket,288367626709478,success
+,,,288367626743703,,,890551,,,56,context_finalize_bracket,288367626739825,success
+,,,288367849761817,,,890551,,,57,lease_drain,288367849747270,success
+,,,288367849783908,,,890551,,,57,context_sync_bracket,288367849776304,success
+,,,288367849776304,,,890551,,,57,context_setup_bracket,288367849761817,success
+,,,288367849787916,,,890551,,,57,context_finalize_bracket,288367849783908,success
+,,,288368156858480,,,888836,,,75,lease_drain,288368156846608,success
+,,,288368156901261,,,888836,,,75,context_sync_bracket,288368156891612,success
+,,,288368156891612,,,888836,,,75,context_setup_bracket,288368156858480,success
+,,,288368156905308,,,888836,,,75,context_finalize_bracket,288368156901261,success
+,,,288368157201202,,,890551,,,58,lease_drain,288368157191775,success
+,,,288368203093535,,,890551,,,58,context_sync_bracket,288368157212794,success
+,,,288368157212794,,,890551,,,58,context_setup_bracket,288368157201202,success
+,,,288368203128641,,,890551,,,58,context_finalize_bracket,288368203093535,success
+,,,288368440021159,,,888836,,,76,lease_drain,288368439987195,success
+,,,288368440054702,,,888836,,,76,context_sync_bracket,288368440044342,success
+,,,288368440044342,,,888836,,,76,context_setup_bracket,288368440021159,success
+,,,288368440058479,,,888836,,,76,context_finalize_bracket,288368440054702,success
+,,,288368745942101,,,888836,,,77,lease_drain,288368745922865,success
+,,,288368780668694,,,888836,,,77,context_sync_bracket,288368745967960,success
+,,,288368745967960,,,888836,,,77,context_setup_bracket,288368745942101,success
+,,,288368780683291,,,888836,,,77,context_finalize_bracket,288368780668694,success
+,,,288368781044007,,,890551,,,59,lease_drain,288368781033147,success
+,,,288368781068774,,,890551,,,59,context_sync_bracket,288368781060749,success
+,,,288368781060749,,,890551,,,59,context_setup_bracket,288368781044007,success
+,,,288368781072711,,,890551,,,59,context_finalize_bracket,288368781068774,success
+,,,288369006690498,,,890551,,,60,lease_drain,288369006666392,success
+,,,288369006743076,,,890551,,,60,context_sync_bracket,288369006730663,success
+,,,288369006730663,,,890551,,,60,context_setup_bracket,288369006690498,success
+,,,288369006752263,,,890551,,,60,context_finalize_bracket,288369006743076,success
+,,,288369313150996,,,888836,,,78,lease_drain,288369313128654,success
+,,,288369313185921,,,888836,,,78,context_sync_bracket,288369313174850,success
+,,,288369313174850,,,888836,,,78,context_setup_bracket,288369313150996,success
+,,,288369313189979,,,888836,,,78,context_finalize_bracket,288369313185921,success
+,,,288369313552588,,,890551,,,61,lease_drain,288369313542620,success
+,,,288369325876901,,,890551,,,61,context_sync_bracket,288369313569139,success
+,,,288369313569139,,,890551,,,61,context_setup_bracket,288369313552588,success
+,,,288369325890537,,,890551,,,61,context_finalize_bracket,288369325876901,success
+,,,288369543227061,,,888836,,,79,lease_drain,288369543213015,success
+,,,288369543250465,,,888836,,,79,context_sync_bracket,288369543241809,success
+,,,288369543241809,,,888836,,,79,context_setup_bracket,288369543227061,success
+,,,288369543260003,,,888836,,,79,context_finalize_bracket,288369543250465,success
+,,,288369849515007,,,888836,,,80,lease_drain,288369849495230,success
+,,,288369859544066,,,888836,,,80,context_sync_bracket,288369849544002,success
+,,,288369849544002,,,888836,,,80,context_setup_bracket,288369849515007,success
+,,,288369859556750,,,888836,,,80,context_finalize_bracket,288369859544066,success
+,,,288369860168477,,,890551,,,62,lease_drain,288369860133762,success
+,,,288369860229391,,,890551,,,62,context_sync_bracket,288369860216016,success
+,,,288369860216016,,,890551,,,62,context_setup_bracket,288369860168477,success
+,,,288369860238578,,,890551,,,62,context_finalize_bracket,288369860229391,success
+,,,288370083372147,,,890551,,,63,lease_drain,288370083359133,success
+,,,288370083392926,,,890551,,,63,context_sync_bracket,288370083385703,success
+,,,288370083385703,,,890551,,,63,context_setup_bracket,288370083372147,success
+,,,288370083396703,,,890551,,,63,context_finalize_bracket,288370083392926,success
+,,,288370389588239,,,888836,,,81,lease_drain,288370389565787,success
+,,,288370389632432,,,888836,,,81,context_sync_bracket,288370389619107,success
+,,,288370389619107,,,888836,,,81,context_setup_bracket,288370389588239,success
+,,,288370389641058,,,888836,,,81,context_finalize_bracket,288370389632432,success
+,,,288370389952269,,,890551,,,64,lease_drain,288370389941669,success
+,,,288370389969121,,,890551,,,64,context_sync_bracket,288370389963460,success
+,,,288370389963460,,,890551,,,64,context_setup_bracket,288370389952269,success
+,,,288370389980552,,,890551,,,64,context_finalize_bracket,288370389969121,success
+,,,288370714410214,,,888836,,,82,lease_drain,288370714388183,success
+,,,288370714470918,,,888836,,,82,context_sync_bracket,288370714458715,success
+,,,288370714458715,,,888836,,,82,context_setup_bracket,288370714410214,success
+,,,288370714479895,,,888836,,,82,context_finalize_bracket,288370714470918,success
+,,,288371017900506,,,888836,,,83,lease_drain,288371017886480,success
+,,,288371017919702,,,888836,,,83,context_sync_bracket,288371017913641,success
+,,,288371017913641,,,888836,,,83,context_setup_bracket,288371017900506,success
+,,,288371017923860,,,888836,,,83,context_finalize_bracket,288371017919702,success
+,,,288371018233442,,,890551,,,65,lease_drain,288371018220879,success
+,,,288371018261295,,,890551,,,65,context_sync_bracket,288371018253119,success
+,,,288371018253119,,,890551,,,65,context_setup_bracket,288371018233442,success
+,,,288371018264911,,,890551,,,65,context_finalize_bracket,288371018261295,success
+,,,288371242599740,,,890551,,,66,lease_drain,288371242586465,success
+,,,288371242620639,,,890551,,,66,context_sync_bracket,288371242613075,success
+,,,288371242613075,,,890551,,,66,context_setup_bracket,288371242599740,success
+,,,288371242624446,,,890551,,,66,context_finalize_bracket,288371242620639,success
+,,,288371547496228,,,888836,,,84,lease_drain,288371547473065,success
+,,,288371547541994,,,888836,,,84,context_sync_bracket,288371547528619,success
+,,,288371547528619,,,888836,,,84,context_setup_bracket,288371547496228,success
+,,,288371547568494,,,888836,,,84,context_finalize_bracket,288371547541994,success
+,,,288371547956971,,,890551,,,67,lease_drain,288371547925853,success
+,,,288371547991857,,,890551,,,67,context_sync_bracket,288371547980776,success
+,,,288371547980776,,,890551,,,67,context_setup_bracket,288371547956971,success
+,,,288371548000643,,,890551,,,67,context_finalize_bracket,288371547991857,success
+,,,288371774571360,,,888836,,,85,lease_drain,288371774557444,success
+,,,288371774592169,,,888836,,,85,context_sync_bracket,288371774584856,success
+,,,288371774584856,,,888836,,,85,context_setup_bracket,288371774571360,success
+,,,288371774596287,,,888836,,,85,context_finalize_bracket,288371774592169,success
+,,,288372081522888,,,888836,,,86,lease_drain,288372081510265,success
+,,,288372081542605,,,888836,,,86,context_sync_bracket,288372081536764,success
+,,,288372081536764,,,888836,,,86,context_setup_bracket,288372081522888,success
+,,,288372081546482,,,888836,,,86,context_finalize_bracket,288372081542605,success
+,,,288372081838216,,,890551,,,68,lease_drain,288372081827807,success
+,,,288372081867000,,,890551,,,68,context_sync_bracket,288372081857793,success
+,,,288372081857793,,,890551,,,68,context_setup_bracket,288372081838216,success
+,,,288372081870707,,,890551,,,68,context_finalize_bracket,288372081867000,success
+,,,288372305391134,,,890551,,,69,lease_drain,288372305373481,success
+,,,288372305427953,,,890551,,,69,context_sync_bracket,288372305409348,success
+,,,288372305409348,,,890551,,,69,context_setup_bracket,288372305391134,success
+,,,288372305432441,,,890551,,,69,context_finalize_bracket,288372305427953,success
+,,,288372611193797,,,888836,,,87,lease_drain,288372611150737,success
+,,,288372611289156,,,888836,,,87,context_sync_bracket,288372611261534,success
+,,,288372611261534,,,888836,,,87,context_setup_bracket,288372611193797,success
+,,,288372611293965,,,888836,,,87,context_finalize_bracket,288372611289156,success
+,,,288372613001594,,,890551,,,70,lease_drain,288372611811013,success
+,,,288372613106731,,,890551,,,70,context_sync_bracket,288372613053521,success
+,,,288372613053521,,,890551,,,70,context_setup_bracket,288372613001594,success
+,,,288372613117191,,,890551,,,70,context_finalize_bracket,288372613106731,success
+,,,288372842308890,,,888836,,,88,lease_drain,288372842286028,success
+,,,288372842347883,,,888836,,,88,context_sync_bracket,288372842335941,success
+,,,288372842335941,,,888836,,,88,context_setup_bracket,288372842308890,success
+,,,288372842357371,,,888836,,,88,context_finalize_bracket,288372842347883,success
+,,,288373147447104,,,888836,,,89,lease_drain,288373147430903,success
+,,,288373147466720,,,888836,,,89,context_sync_bracket,288373147460689,success
+,,,288373147460689,,,888836,,,89,context_setup_bracket,288373147447104,success
+,,,288373147476819,,,888836,,,89,context_finalize_bracket,288373147466720,success
+,,,288373148182261,,,890551,,,71,lease_drain,288373148170369,success
+,,,288373148214040,,,890551,,,71,context_sync_bracket,288373148204813,success
+,,,288373148204813,,,890551,,,71,context_setup_bracket,288373148182261,success
+,,,288373148223909,,,890551,,,71,context_finalize_bracket,288373148214040,success
+,,,288373373621600,,,890551,,,72,lease_drain,288373373605500,success
+,,,288373373641598,,,890551,,,72,context_sync_bracket,288373373634264,success
+,,,288373373634264,,,890551,,,72,context_setup_bracket,288373373621600,success
+,,,288373373645485,,,890551,,,72,context_finalize_bracket,288373373641598,success
+,,,288373679967809,,,888836,,,90,lease_drain,288373679952400,success
+,,,288373679996793,,,888836,,,90,context_sync_bracket,288373679987346,success
+,,,288373679987346,,,888836,,,90,context_setup_bracket,288373679967809,success
+,,,288373680046026,,,888836,,,90,context_finalize_bracket,288373679996793,success
+,,,288373680444291,,,890551,,,73,lease_drain,288373680433711,success
+,,,288373680462285,,,890551,,,73,context_sync_bracket,288373680456294,success
+,,,288373680456294,,,890551,,,73,context_setup_bracket,288373680444291,success
+,,,288373680466022,,,890551,,,73,context_finalize_bracket,288373680462285,success
+,,,288373910703702,,,888836,,,91,lease_drain,288373910690077,success
+,,,288373910726134,,,888836,,,91,context_sync_bracket,288373910718099,success
+,,,288373910718099,,,888836,,,91,context_setup_bracket,288373910703702,success
+,,,288373910730031,,,888836,,,91,context_finalize_bracket,288373910726134,success
+,,,288374216545250,,,888836,,,92,lease_drain,288374216532166,success
+,,,288374216565067,,,888836,,,92,context_sync_bracket,288374216559186,success
+,,,288374216559186,,,888836,,,92,context_setup_bracket,288374216545250,success
+,,,288374216569315,,,888836,,,92,context_finalize_bracket,288374216565067,success
+,,,288374216878797,,,890551,,,74,lease_drain,288374216866764,success
+,,,288374216922098,,,890551,,,74,context_sync_bracket,288374216912009,success
+,,,288374216912009,,,890551,,,74,context_setup_bracket,288374216878797,success
+,,,288374216925965,,,890551,,,74,context_finalize_bracket,288374216922098,success
+,,,288374443504991,,,890551,,,75,lease_drain,288374443493349,success
+,,,288374443525740,,,890551,,,75,context_sync_bracket,288374443518056,success
+,,,288374443518056,,,890551,,,75,context_setup_bracket,288374443504991,success
+,,,288374443529487,,,890551,,,75,context_finalize_bracket,288374443525740,success
+,,,288374749126169,,,888836,,,93,lease_drain,288374749101533,success
+,,,288374749177685,,,888836,,,93,context_sync_bracket,288374749161996,success
+,,,288374749161996,,,888836,,,93,context_setup_bracket,288374749126169,success
+,,,288374749186853,,,888836,,,93,context_finalize_bracket,288374749177685,success
+,,,288374749511631,,,890551,,,76,lease_drain,288374749501091,success
+,,,288374749536708,,,890551,,,76,context_sync_bracket,288374749529404,success
+,,,288374749529404,,,890551,,,76,context_setup_bracket,288374749511631,success
+,,,288374749540345,,,890551,,,76,context_finalize_bracket,288374749536708,success

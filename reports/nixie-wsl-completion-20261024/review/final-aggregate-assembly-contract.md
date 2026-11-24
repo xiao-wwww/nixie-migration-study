@@ -1,0 +1,21 @@
+# 最终分组、图与证据索引合同
+
+最终输入已固定，输出位于analysis/final-capacity-v1：design.json、aggregate.json、cohort-denominators.json。共有16个显式组，容量/混合/cache原始目录128个；evidence_index.csv/json含263个不同层级证据目录。目录数不是独立试验数，不给正确性、性能、profiling、预定拒绝一个混合PASS率。
+
+分组来自固定summary以及每个监控phase的design/summary/completion，不从成功run反向挑选。旧Native36、调参8、旧正式18实际6attempt、旧Native mixed12、cache3、V1/V2高点probe、新V2容量两phase、新24请求混合两phase、48请求pilot、同优先级诊断、48请求两个未执行正式phase与三job均分开。旧正式resume包含原5行前缀，核对后只计6个唯一attempt，未误计11次。预先声明的额外复验未执行，单列planned1/attempted0。
+
+调参第五轮显式选择v2报告并保留原FAIL、correction filename与SHA，禁止按时间或PASS自动选择。每个正式phase只有completion PASS、attempted/planned/order/summary匹配、源结果及明确选择的独立报告通过，才允许汇总性能。完整phase失败时，partial source/report PASS也全部排除；原条目和分母保留。pilot与diagnostic在assembler和aggregate两层都被强制为非性能probe，即使输入缺失allow_performance或错误写True，也不能成为性能点。
+
+所有指定source/validation receipt在aggregate读取时重新核SHA。任一证据漂移禁止该phase所有点；control-only拒绝独立保留attempt，不伪造run。新monitor身份必须来自每run且匹配phase，不能从全局current配置补填。每cell按monitor/build/runner/sampler/worker、data/model、steps/batch/jobs、managed/active/pool/quantum及arrival配置隔离。绘图再拒绝配置混池或未解决证据错误。
+
+MIXED_REQUEST24_V1与MIXED_WINDOW48_V1明确分组。48请求Nixie还要求active-request-state-window.json的状态和摘要SHA一致，aggregate再核冻结receipt。pilot失败后，依据其all_prospective_phase_orders保留Native12+Nixie12共24点BLOCKED_WINDOW_PRECONDITION、attempted0。后来的同优先级Hybrid一次窗口PASS、Temporal RAM安全取消都是独立诊断，不解封这些点。三job保持BLOCKED_MONITOR_PRECONDITION、GPU0执行。
+
+最终四张英文PNG/PDF推荐路径为analysis/final-capacity-v1/figures-layout-v4：容量完整21个计时点及3安全拒绝；24请求uniform/burst仅Native12点，Nixie source PASS明确标excluded source PASS并说明未过独立/phase coverage门；48请求只显示24个阻塞分母，无虚构曲线。每点均展示全部3个配对seed或fresh-process重复及中位数。高W12288显示BLOCKED，不插值；旧cache3耗时不混入64step正式图。
+
+混合后台seed20/21复用调参，不称fully held-out或盲测。每run24/48请求p95不池化为稳定尾部或P99；foreground-only没有后台任务，只是前台延迟参考。Native free-minus-1GiB与Nixie4GiB managed预算不是同一物理hard cap。sum solo peaks构成准入压力proxy，不等于实际同时live state或NVML物理占用。
+
+聚合链45项CPU反例PASS；渲染变更只涉及布局/说明，数据取值逻辑未改，绘图12项CPU检查PASS，根final-cpu-validation.json记录最后统一套件。独立审查见final-aggregation-independent-review.md和-v5.md；最终核心freeze v8。四张PNG已目视检查，同图导出PDF；三组figure-data改前后逐字节一致，见final-capacity-figure-qa-v4.json，旧布局保留以解释修订。
+
+索引选择显式设计报告或固定惯例文件，不选择latest/best PASS；所有验证版本列在CSV。未找到旧build/worker身份时留空，禁止替换成最新全局build。索引保存run、嵌套组件、phase completion及独立wrapper refusal不同record_level；未进入正式设计的额外关口/诊断仍存在目录索引和unassigned_diagnostic_run_ids，不删除失败记录。
+
+原始结果、实验worker、运行配置及原验证报告没有因本CPU聚合工作被改写。最终总manifest、ZIP校验、普通daemon状态与旧seal复核由根封存流程处理。

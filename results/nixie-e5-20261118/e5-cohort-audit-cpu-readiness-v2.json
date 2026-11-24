@@ -1,0 +1,11 @@
+{
+  "schema": "e5-whole-case-audit-cpu-readiness-v2",
+  "status": "PASS_CPU_FIXTURES",
+  "tests": 17,
+  "checker_sha256": "8412a6d357360558e11350a94d0e0ce1be639b998ba9cf1bb298cf996522a838",
+  "test_sha256": "f29de83dc577942aea863f83ff50f9ca0873a78b56b3617d5510e0799323416c",
+  "actual_A_prefix_report_sha256": "bd1e66a617eecf60c3d867eab1b77d2824e5a9a532fb28d008a87d8b23b7ae98",
+  "new_full_cohort_runtime_validation": "NOT_YET_EXECUTED",
+  "formal_raw_budget_adapter": "NOT_YET_FROZEN",
+  "scope": "Pure CPU; published v1 and all experiment inputs unchanged"
+}

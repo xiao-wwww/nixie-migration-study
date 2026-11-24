@@ -1,0 +1,16 @@
+{
+  "width": 10240,
+  "steps": 32,
+  "seeds": [
+    20,
+    21
+  ],
+  "phase": "RAW_CAPTURE_ONLY",
+  "purpose": "Validate frozen dead-owner cancellation build; independent gates required before escalation",
+  "resources": {
+    "managed_mib": 4096,
+    "shmem_mib": 2048,
+    "hostmem_base_mib": 256,
+    "hostmem_burst_mib": 0
+  }
+}

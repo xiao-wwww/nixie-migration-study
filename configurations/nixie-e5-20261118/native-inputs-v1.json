@@ -1,0 +1,41 @@
+{
+  "schema": "e5-native-external-input-freeze-v1",
+  "created_at": "2026-11-18T13:30:44.4290444+08:00",
+  "files": {
+    "e5_app_worker.py": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "e5_native_case.py": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0",
+    "e5_worker_contract.json": "067796d0ec74e17f581aae40fa8ad73a61e647c41d2dcbf919f5264c43df14ec",
+    "e5-worker-cpu-readiness.json": "a359df375fac7c7314f8d6f8fa61fc081fe24e201db91b50821d0eed0bb3f0f2",
+    "watch_memory_bounded.ps1": "8924be9a27e039ff920a43fcca49be333dcba48d36cfe3114e2110481917d0ff",
+    "environment-preflight.json": "8a051fd8a35d2eebc69185204148e5d8c53a93b8c124866565810887929aa294"
+  },
+  "script_sha256": {
+    "worker": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "controller": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0"
+  },
+  "initial_native_cases": [
+    {
+      "role": "B",
+      "repeat": 1,
+      "width": 4096,
+      "arrival": "steady",
+      "root": "e5-native-b-w4096-r1-01"
+    },
+    {
+      "role": "C",
+      "repeat": 1,
+      "width": 4096,
+      "arrival": "steady",
+      "root": "e5-native-c-w4096-r1-01"
+    },
+    {
+      "role": "A",
+      "repeat": 1,
+      "width": 4096,
+      "arrival": "steady",
+      "root": "e5-native-a-w4096-r1-steady-01"
+    }
+  ],
+  "gate": "Execution is not reference eligibility; independent raw audit with these external worker/controller SHA values is required",
+  "old_files_read_only": true
+}

@@ -1,0 +1,27 @@
+{
+  "utc": "20261023-195650",
+  "command": [
+    "/usr/bin/python3",
+    "-m",
+    "unittest",
+    "test_validate_terminal_d2h",
+    "test_backend_order_gate",
+    "test_validate_backend_order",
+    "test_real_app_protocol_adapter",
+    "test_validate_capacity",
+    "-v"
+  ],
+  "exit_code": 0,
+  "gpu_actions": false,
+  "files": {
+    "validate_terminal_d2h.py": "890f6b146840203d4ba2a35295341a214eec1d9a05e7c47c393dfa05fdfbde4a",
+    "test_validate_terminal_d2h.py": "cbd61ddb827fb481abf851e8cf428eb4e2304590d3ae87eef8f2398ca26b01b8",
+    "backend_order_gate.py": "34dea0e7bfc92f8fb12530c00a942aaeacf482243f8e59eb2f5872d16501788a",
+    "test_backend_order_gate.py": "c18e8793bdbb5cf5719c5168512c1369ae96cf988f5ea35fe65190b4815dcf43",
+    "validate_backend_order.py": "6876d6a1f21e761835f468e9ab31ad9e9c4435185a832c8b9d88733ce30fa8ae",
+    "test_validate_backend_order.py": "4cb21b8a5efab2a9bcfae7b2810a5f70c7a23d47cb21fd02bb1784fd8aaddcf0",
+    "validate_capacity.py": "b4e76cacb1c6da42e73f0dbd0b0ec4159db6f7c930968c6dec3f1c414f53f961",
+    "validate_mixed_capacity.py": "67c73b778b4cb9c910a6cdc4f76780012afb78dcec34a48ef7445d27b430a5d4"
+  },
+  "log": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/review/terminal-backend-freeze-20261023-195650.log"
+}

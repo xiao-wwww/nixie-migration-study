@@ -1,0 +1,27 @@
+{
+  "run_id": "20261024-050624-980341-direct-monitor-gate-w12288-s41-n2",
+  "source_status": "FAIL",
+  "source_errors": [
+    "ProbeError('combined_query_stale {\"gpu_free_bytes\": 2603401216, \"mem_available_bytes\": 3339386880, \"monitor\": {\"calls\": [{\"nvml_result\": 0, \"stage\": \"nvmlDeviceGetMemoryInfo\"}], \"device_count\": 1, \"errors\": [], \"free_bytes\": 2603401216, \"gpu_floor_bytes\": 1073741824, \"gpu_index\": 0, \"gpu_uuid\": \"GPU-0f63e836-56e0-8291-5916-408b84e513b7\", \"kind\": \"memory\", \"library_path\": \"/usr/lib/wsl/lib/libnvidia-ml.so.1\", \"memory_query_end_ns\": 293642317437900, \"memory_query_start_ns\": 293642317177220, \"nonce\": \"281e92aac1b2ec441c073495800ec0ac\", \"parent_duration_ns\": 825192, \"parent_end_ns\": 293642317577630, \"parent_start_ns\": 293642316752438, \"probe_pid\": 1044629, \"query_end_ns\": 293642317477805, \"query_start_ns\": 293642317112098, \"ram_floor_bytes\": 1610612736, \"ram_query_end_ns\": 293642316956750, \"ram_query_start_ns\": 293642316752438, \"schema\": \"persistent-nvml-memory-v2\", \"seq\": 385, \"session\": \"43ade2a819529384d89bbf0bdc3c4bef\", \"startup_query_end_ns\": 293503012052609, \"startup_query_start_ns\": 293502960587457, \"status\": \"OK\", \"timeout_seconds\": 3.0, \"total_bytes\": 8546942976, \"used_bytes\": 5943541760}, \"swap_free_bytes\": 1358741504}')"
+  ],
+  "exit_codes": {
+    "train0": -15,
+    "train1": -15
+  },
+  "backend_gate_status": "PASS_ORDERED_EVIDENCE",
+  "terminal_status": "PASS_OS_DEAD_NO_COPY",
+  "scheduler_cancel_guard_count": 0,
+  "scheduler_guard_events": [],
+  "scheduler_new_guard_gpu_coverage": "NOT_TRIGGERED",
+  "migration_os_dead_cancellations_by_pid": {
+    "1044805": 9
+  },
+  "first_os_death_observation_ns": {
+    "1044805": 293656983586273,
+    "1047027": 293659757362228
+  },
+  "forbidden_events_after_observed_death": [],
+  "malformed_json_lines": [],
+  "source_trace_sha256": "312d9bf10a46011a57ff1d93263bd4adfcdbd610c54a82468e6d8ddfa55813f0",
+  "interpretation": "A backend/terminal ordering PASS does not make the interrupted application run PASS. Zero new scheduler cancellation events means its branch remains CPU-tested only. Absence claims concern this trace after explicit OS-death observations, not unknown earlier actual death times."
+}

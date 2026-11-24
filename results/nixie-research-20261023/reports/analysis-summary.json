@@ -1,0 +1,178 @@
+{
+  "timestamp_ns": 1792693054844657309,
+  "root": "/home/biubiu/nixie-experiments/research-20261023",
+  "runs": 53,
+  "task_rows": 62,
+  "matched_successful_migration_operations": 1136,
+  "migration_exclusions": {
+    "20261023-015740-930860-native-A": {
+      "unmatched_starts": 0
+    },
+    "20261023-015752-826080-nixie-A": {
+      "unmatched_starts": 0
+    },
+    "20261023-015804-441617-nixie-B": {
+      "unmatched_starts": 0
+    },
+    "20261023-015815-891644-nixie-AB": {
+      "unmatched_starts": 0
+    },
+    "20261023-015929-267108-P-128-native-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-015938-509595-P-128-nixie-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-015945-891015-P-128-nixie-dual": {
+      "unmatched_starts": 0
+    },
+    "20261023-015953-731948-P-256-native-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020000-675800-P-256-nixie-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020007-680379-P-256-nixie-dual": {
+      "unmatched_starts": 0
+    },
+    "20261023-020015-575520-P-512-native-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020022-608109-P-512-nixie-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020029-581335-P-512-nixie-dual": {
+      "unmatched_starts": 0
+    },
+    "20261023-020037-453855-P-768-native-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020044-607905-P-768-nixie-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020805-135472-postbuild-correctness-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020815-047915-postbuild-correctness-dual": {
+      "unmatched_starts": 0
+    },
+    "20261023-020824-233183-postbuild-P768-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020831-570793-postbuild-P768-dual": {
+      "unmatched_starts": 0
+    },
+    "20261023-020839-550071-sampler-pilot-r1-off": {
+      "unmatched_starts": 0
+    },
+    "20261023-020844-539969-sampler-pilot-r1-1s": {
+      "unmatched_starts": 0
+    },
+    "20261023-020849-568935-sampler-pilot-r1-250ms": {
+      "unmatched_starts": 0
+    },
+    "20261023-020855-179616-sampler-pilot-r2-off": {
+      "unmatched_starts": 0
+    },
+    "20261023-020859-814678-sampler-pilot-r2-1s": {
+      "unmatched_starts": 0
+    },
+    "20261023-020904-969869-sampler-pilot-r2-250ms": {
+      "unmatched_starts": 0
+    },
+    "20261023-020910-515194-sampler-pilot-r3-off": {
+      "unmatched_starts": 0
+    },
+    "20261023-020915-367686-sampler-pilot-r3-1s": {
+      "unmatched_starts": 0
+    },
+    "20261023-020920-427559-sampler-pilot-r3-250ms": {
+      "unmatched_starts": 0
+    },
+    "20261023-020926-678759-cap192-smoke": {
+      "unmatched_starts": 0
+    },
+    "20261023-020931-857615-cap192-WSS128-single": {
+      "unmatched_starts": 0
+    },
+    "20261023-020938-924609-cap192-WSS128-dual": {
+      "unmatched_starts": 0
+    },
+    "20261023-020947-254474-cap96-smoke": {
+      "unmatched_starts": 0
+    },
+    "20261023-020952-427918-cap96-WSS128-budget-rejection": {
+      "unmatched_starts": 0
+    },
+    "20261023-020955-968665-shm256m-smoke": {
+      "unmatched_starts": 0
+    },
+    "20261023-021001-383272-shm256m-WSS128-smoke": {
+      "unmatched_starts": 0
+    },
+    "20261023-021006-854124-shm512m-smoke": {
+      "unmatched_starts": 0
+    },
+    "20261023-021012-694626-shm512m-WSS128-smoke": {
+      "unmatched_starts": 0
+    },
+    "20261023-021108-996334-default-GPU-source-rejection-r1": {
+      "unmatched_starts": 0
+    },
+    "20261023-021117-904729-diagnostic-migration-single-r1": {
+      "unmatched_starts": 0
+    },
+    "20261023-021129-716533-diagnostic-migration-single-r2": {
+      "unmatched_starts": 0
+    },
+    "20261023-021140-919488-diagnostic-migration-single-r3": {
+      "unmatched_starts": 0
+    },
+    "20261023-021152-176810-diagnostic-migration-dual-r1": {
+      "unmatched_starts": 0
+    },
+    "20261023-021204-674186-diagnostic-migration-many-small-r1": {
+      "unmatched_starts": 0
+    },
+    "20261023-021216-520440-diagnostic-migration-many-small-r2": {
+      "unmatched_starts": 0
+    },
+    "20261023-021227-914905-diagnostic-migration-many-small-r3": {
+      "unmatched_starts": 0
+    },
+    "20261023-021356-169854-diagnostic-full-residency-few-large-r1": {
+      "unmatched_starts": 0
+    },
+    "20261023-021408-552748-diagnostic-full-residency-few-large-r2": {
+      "unmatched_starts": 0
+    },
+    "20261023-021420-022523-diagnostic-full-residency-few-large-r3": {
+      "unmatched_starts": 0
+    },
+    "20261023-021431-660781-diagnostic-full-residency-many-small-r1": {
+      "unmatched_starts": 0
+    },
+    "20261023-021443-635484-diagnostic-full-residency-many-small-r2": {
+      "unmatched_starts": 0
+    },
+    "20261023-021455-753647-diagnostic-full-residency-many-small-r3": {
+      "unmatched_starts": 0
+    },
+    "20261023-021708-964693-diagnostic-bounds-rejections": {
+      "unmatched_starts": 0
+    },
+    "20261023-021718-030486-final-default-dual-smoke": {
+      "unmatched_starts": 0
+    }
+  },
+  "input_read_issues": [],
+  "writes_run_files": false,
+  "limitations": [
+    "This aggregation does not decide Gates.",
+    "Missing CSV values mean unavailable or unverified.",
+    "Diagnostic runs and unmodified-policy baseline runs carry distinct run_class values.",
+    "Global OSR is undefined without an explicit global residency budget.",
+    "Legacy human-readable migration reports are not exact successful-copy measurements.",
+    "Wall timestamps never replace monotonic timestamps for derived interval measurements."
+  ]
+}

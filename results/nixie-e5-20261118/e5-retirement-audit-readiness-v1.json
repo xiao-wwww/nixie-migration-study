@@ -1,0 +1,25 @@
+{
+  "schema": "e5-protocol-retirement-and-whole-classification-readiness-v1",
+  "status": "PASS",
+  "scripts_sha256": {
+    "e5_protocol_audit_v3.py": "548b69e4015a3d624eb5490a4bb31cdf5c92345c54537fe1b181c567dc5db1fa",
+    "e5_cohort_audit_v7.py": "19a767d78c6ca5a4b6642095f231b24ddc32d185d8b53c4e4cfff05489b8e0f2",
+    "e5-process-exit-retirement-raw-negative-tests-v1.json": "e4f38145763c08cde7504a86ca5dba368cc0619ddca511bbccbf6ee90c8b5084",
+    "cal05-process-exit-ownership-review-v1.json": "2e6875d3788cc7d20e539fbb184528db85bba9112e2152fcc9bfa94a24402689"
+  },
+  "protocol_cpu_tests": 14,
+  "actual_raw_exit_negative_tests": 10,
+  "whole_cpu_tests": 24,
+  "actual_cal05_protocol_v3": "PASS",
+  "actual_cal05_whole_v7": "PASS",
+  "actual_probe04_whole_v7": "FAIL_WITH_MISSING_RETAINED",
+  "old_protocol_v2_and_whole_v5_FAIL_preserved": true,
+  "core_worker_controller_unchanged": true,
+  "terminal_sidecar_ledgers_zeroed": false,
+  "formal_eligible": false,
+  "limits": [
+    "Role exit0/daemon ownership retirement is distinct from explicit free; retained34MiB includes unspecified segments, with one A2MiB segment overlapping model storages.",
+    "No exact physical GPU-page reclamation time or hardware DMA-overlap conclusion.",
+    "Calibration scene remains OBSERVED_ONLY because no final scene policy was frozen; cap512MiB is not pressure proof."
+  ]
+}

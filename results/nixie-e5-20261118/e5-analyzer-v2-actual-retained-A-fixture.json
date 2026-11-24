@@ -1,0 +1,66 @@
+{
+  "schema": "e5-analyzer-v2-actual-retained-A-fixture-v1",
+  "status": "PASS_CPU_REAL_EVIDENCE_FIXTURE",
+  "case": "artifacts\\nixie-e5-20261118\\e5-cohort-cal-wait-steady-r1-05",
+  "protocol_sha256": "81763708ab887e7894be546b63868e5df364209317ea1119bb25c842356d0d3b",
+  "analyzer_sha256": "b53eb7e83e2e7a186f8a79aa7b3495797c99533aed557640432481f7231b3f0a",
+  "shared_window_ns": [
+    36572710233,
+    37210539984
+  ],
+  "A_persistent_handle_lower_bytes": 60817408,
+  "process_retired_named_handle": {
+    "idx": 4,
+    "generation": 1,
+    "base": 34391195648,
+    "bytes": 2097152,
+    "lifetime": {
+      "bytes": 2097152,
+      "commit_ns": 25872998170,
+      "free_ns": null,
+      "commit": {
+        "_file": "A.log",
+        "_line": 26,
+        "monotonic_ns": 25872998170,
+        "role": "A",
+        "phase": "commit"
+      },
+      "allocation_pointer": 34391195648,
+      "ownership_retirement_ns": 85988674398,
+      "ownership_retirement_kind": "verified_process_exit_nonexportable_ownership",
+      "ownership_retirement_verified": true,
+      "ownership_retirement": {
+        "status": "PROCESS_EXIT_OWNERSHIP_RETIRED",
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "role": "A",
+        "identity": {
+          "pid": 530,
+          "starttime_ticks": 1546
+        },
+        "exit_code": 0,
+        "worker_result_sha256": "80bbd152e1ffc8b60a00d8f9b852c37e7781566c41a09b76a6d2cd60f1f21ca1",
+        "child_exit_observed_ns": 79018631758,
+        "child_reaped_observed_ns": 79018635250,
+        "daemon_guard_action": "finish",
+        "daemon_guard_completed_ns": 85988674398,
+        "raw_exit_receipt": "exits/A.json",
+        "raw_registry_drain": "exits/A-registry-drain.json",
+        "guard_scope": "Known-generation real exit0 and raw bounded registry drain; frozen core role_exit/Finish also require absent /proc and all daemon SHM/host/storage buffers, with empty permit ownership.",
+        "vmm_scope": "Frozen build-e5-01 sidecar VMM handles use requestedHandleTypes=NONE, no export/import path. No per-handle explicit free or exact physical release-time claim."
+      },
+      "physical_release_ns": null
+    },
+    "map_event": {
+      "_file": "A.log",
+      "_line": 27,
+      "monotonic_ns": 25873010683,
+      "role": null,
+      "phase": null
+    },
+    "retained_until_ns": 85988674398,
+    "lifetime_termination_kind": "verified_process_ownership_retirement"
+  },
+  "counterfactual_ABC_claim": false,
+  "formal_eligible": false,
+  "scope": "Actual wait-case lifecycle regression only; no B eviction/reclaimability or formal pressure inferred."
+}

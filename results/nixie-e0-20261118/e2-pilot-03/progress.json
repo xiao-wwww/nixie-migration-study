@@ -1,0 +1,44 @@
+{
+  "planned": 3,
+  "formal_repetitions": 0,
+  "attempted": 3,
+  "passed": 3,
+  "rows": [
+    {
+      "condition": "a-c",
+      "root_name": "resume-20261118-e2pilot-a-c-03",
+      "status": "PASS",
+      "windows_before_wsl_bytes": 8005758976,
+      "started_at": "2026-11-18T09:37:51.8369916+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-11-18T09:38:05.5597809+08:00",
+      "completion_status": "PASS",
+      "cleanup_status": "PASS",
+      "scene_status": "NO_MIGRATION_CONTROL_OBSERVED"
+    },
+    {
+      "condition": "roomy",
+      "root_name": "resume-20261118-e2pilot-roomy-03",
+      "status": "PASS",
+      "windows_before_wsl_bytes": 5700792320,
+      "started_at": "2026-11-18T09:38:20.7217076+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-11-18T09:38:34.2590211+08:00",
+      "completion_status": "PASS",
+      "cleanup_status": "PASS",
+      "scene_status": "NO_MIGRATION_CONTROL_OBSERVED"
+    },
+    {
+      "condition": "pressure",
+      "root_name": "resume-20261118-e2pilot-pressure-03",
+      "status": "PASS",
+      "windows_before_wsl_bytes": 5634834432,
+      "started_at": "2026-11-18T09:38:49.4142735+08:00",
+      "exit_code": 0,
+      "finished_at": "2026-11-18T09:39:03.3677414+08:00",
+      "completion_status": "PASS",
+      "cleanup_status": "PASS",
+      "scene_status": "NOT_COVERED"
+    }
+  ]
+}

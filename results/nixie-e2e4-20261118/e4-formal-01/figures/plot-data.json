@@ -1,0 +1,876 @@
+{
+  "source": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/e4-formal-01/paired-screening-summary.json",
+  "source_sha256": "b47a360ea66e673669ec0a5aba3c0c0cbb3850382d01e0661bb916a32fd8a211",
+  "groups": [
+    {
+      "size_mib": 16,
+      "a_kind": "compute",
+      "planned": 5,
+      "qualified": 5,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 1.8344945499999996,
+            "global": 2.58300085,
+            "local": 1.8421424499999999
+          },
+          "local_minus_global_p95_ms": -0.7408584,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.38909,
+              "restore": 3.546371
+            },
+            "local": {
+              "evict": 3.185943,
+              "restore": 3.599323
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 1.884269799999999,
+            "global": 1.9212371999999995,
+            "local": 1.8387206999999997
+          },
+          "local_minus_global_p95_ms": -0.08251649999999988,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.415765,
+              "restore": 3.499991
+            },
+            "local": {
+              "evict": 3.309564,
+              "restore": 3.407308
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 3.5654636499999968,
+            "global": 3.1133746999999983,
+            "local": 1.7780198999999997
+          },
+          "local_minus_global_p95_ms": -1.3353547999999986,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.482672,
+              "restore": 3.727643
+            },
+            "local": {
+              "evict": 3.767898,
+              "restore": 3.611832
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 2.2906363499999998,
+            "global": 1.9074910499999993,
+            "local": 1.9390754999999995
+          },
+          "local_minus_global_p95_ms": 0.03158445000000021,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.213712,
+              "restore": 3.360656
+            },
+            "local": {
+              "evict": 3.575351,
+              "restore": 3.219107
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 3.839340749999997,
+            "global": 4.400104799999999,
+            "local": 2.7156871000000002
+          },
+          "local_minus_global_p95_ms": -1.6844176999999991,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.329303,
+              "restore": 3.790969
+            },
+            "local": {
+              "evict": 2.975428,
+              "restore": 3.516002
+            }
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "memory",
+      "planned": 5,
+      "qualified": 5,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 8.3277784,
+            "global": 9.094086,
+            "local": 11.2771551
+          },
+          "local_minus_global_p95_ms": 2.183069099999999,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.339208,
+              "restore": 3.674189
+            },
+            "local": {
+              "evict": 3.253709,
+              "restore": 3.512647
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 8.0451837,
+            "global": 7.90945945,
+            "local": 10.254007049999997
+          },
+          "local_minus_global_p95_ms": 2.3445475999999967,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.157326,
+              "restore": 3.611804
+            },
+            "local": {
+              "evict": 3.190842,
+              "restore": 3.78426
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 8.22271015,
+            "global": 10.787510049999996,
+            "local": 10.0620054
+          },
+          "local_minus_global_p95_ms": -0.725504649999996,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.185648,
+              "restore": 3.636926
+            },
+            "local": {
+              "evict": 3.558488,
+              "restore": 4.239053
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 8.521249849999991,
+            "global": 9.7484288,
+            "local": 9.476943249999998
+          },
+          "local_minus_global_p95_ms": -0.2714855500000013,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 4.267685,
+              "restore": 3.496652
+            },
+            "local": {
+              "evict": 3.326369,
+              "restore": 3.617254
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 9.141266849999997,
+            "global": 14.059346799999945,
+            "local": 9.709386149999998
+          },
+          "local_minus_global_p95_ms": -4.349960649999947,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.519177,
+              "restore": 4.237687
+            },
+            "local": {
+              "evict": 3.519695,
+              "restore": 3.456546
+            }
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "planned": 5,
+      "qualified": 3,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 2.0930429999999998,
+            "global": 1.9366383,
+            "local": 2.0688881999999995
+          },
+          "local_minus_global_p95_ms": 0.13224989999999948,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.319522,
+              "restore": 3.527453
+            },
+            "local": {
+              "evict": 3.207683,
+              "restore": 3.603902
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 1.9361890999999998,
+            "global": 3.022173499999994,
+            "local": 3.4928169499999986
+          },
+          "local_minus_global_p95_ms": 0.47064345000000474,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.341662,
+              "restore": 3.485279
+            },
+            "local": {
+              "evict": 3.477228,
+              "restore": 3.31774
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 2.0629428999999995,
+            "global": 3.56492589999999,
+            "local": 1.8995655499999997
+          },
+          "local_minus_global_p95_ms": -1.6653603499999905,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 3.570701,
+              "restore": 3.568027
+            },
+            "local": {
+              "evict": 3.206155,
+              "restore": 3.369086
+            }
+          }
+        }
+      ],
+      "excluded": [
+        {
+          "repeat": 2,
+          "case_status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_status": "TIMING_PHASE_NOT_MATCHED"
+        },
+        {
+          "repeat": 5,
+          "case_status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_status": "TIMING_PHASE_NOT_MATCHED"
+        }
+      ]
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "compute",
+      "planned": 5,
+      "qualified": 5,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 1.9725183499999992,
+            "global": 2.9717849499999978,
+            "local": 3.4230857999999986
+          },
+          "local_minus_global_p95_ms": 0.45130085000000086,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 22.398532,
+              "restore": 28.250713
+            },
+            "local": {
+              "evict": 21.741952,
+              "restore": 26.887032
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 3.5036277499999975,
+            "global": 3.5209269499999643,
+            "local": 4.2379223
+          },
+          "local_minus_global_p95_ms": 0.7169953500000359,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.83469,
+              "restore": 27.87641
+            },
+            "local": {
+              "evict": 21.923114,
+              "restore": 28.616279
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 3.761387749999999,
+            "global": 2.2546030499999996,
+            "local": 2.2946725999999997
+          },
+          "local_minus_global_p95_ms": 0.04006955000000012,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.460266,
+              "restore": 27.795637
+            },
+            "local": {
+              "evict": 21.953098,
+              "restore": 27.118742
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 3.7210181499999986,
+            "global": 5.489454549999999,
+            "local": 2.2208699999999992
+          },
+          "local_minus_global_p95_ms": -3.2685845499999995,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.992405,
+              "restore": 28.558308
+            },
+            "local": {
+              "evict": 21.53957,
+              "restore": 27.450386
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 3.1434197999999993,
+            "global": 2.029200199999998,
+            "local": 1.8223931499999997
+          },
+          "local_minus_global_p95_ms": -0.2068070499999981,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.810631,
+              "restore": 27.407501
+            },
+            "local": {
+              "evict": 22.141725,
+              "restore": 27.310758
+            }
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "memory",
+      "planned": 5,
+      "qualified": 5,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 7.9827192,
+            "global": 19.574490499999996,
+            "local": 10.59855525
+          },
+          "local_minus_global_p95_ms": -8.975935249999996,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 23.259467,
+              "restore": 27.936964
+            },
+            "local": {
+              "evict": 22.143338,
+              "restore": 28.598267
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 10.733203899999994,
+            "global": 17.042846499999964,
+            "local": 8.5765712
+          },
+          "local_minus_global_p95_ms": -8.466275299999964,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.566257,
+              "restore": 27.926496
+            },
+            "local": {
+              "evict": 22.155592,
+              "restore": 28.176346
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 10.169369199999997,
+            "global": 19.009280649999994,
+            "local": 9.216928849999999
+          },
+          "local_minus_global_p95_ms": -9.792351799999995,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 25.577188,
+              "restore": 27.742393
+            },
+            "local": {
+              "evict": 22.031085,
+              "restore": 27.768988
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 9.907503049999997,
+            "global": 16.921066949999947,
+            "local": 8.442205699999999
+          },
+          "local_minus_global_p95_ms": -8.478861249999948,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.748473,
+              "restore": 27.732818
+            },
+            "local": {
+              "evict": 21.576469,
+              "restore": 27.546896
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 8.280788049999998,
+            "global": 17.359111849999955,
+            "local": 10.9910926
+          },
+          "local_minus_global_p95_ms": -6.368019249999955,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.94148,
+              "restore": 28.541088
+            },
+            "local": {
+              "evict": 21.998582,
+              "restore": 28.157391
+            }
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "planned": 5,
+      "qualified": 4,
+      "points": [
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 2.7304362499999995,
+            "global": 1.9633196499999994,
+            "local": 2.4209338999999974
+          },
+          "local_minus_global_p95_ms": 0.457614249999998,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.963753,
+              "restore": 27.504253
+            },
+            "local": {
+              "evict": 21.540459,
+              "restore": 27.727969
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 2.7700161499999516,
+            "global": 22.053116849999995,
+            "local": 2.2261244999999996
+          },
+          "local_minus_global_p95_ms": -19.826992349999994,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 22.077997,
+              "restore": 28.457971
+            },
+            "local": {
+              "evict": 22.327315,
+              "restore": 28.094226
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 3.4671433999999977,
+            "global": 1.997428249999999,
+            "local": 1.9185321999999994
+          },
+          "local_minus_global_p95_ms": -0.07889604999999955,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 22.798069,
+              "restore": 27.875634
+            },
+            "local": {
+              "evict": 25.466597,
+              "restore": 27.666594
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 6.828083749998536,
+            "global": 2.7812110499999982,
+            "local": 2.0747472499999997
+          },
+          "local_minus_global_p95_ms": -0.7064637999999985,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 21.716016,
+              "restore": 27.413949
+            },
+            "local": {
+              "evict": 21.757289,
+              "restore": 27.716709
+            }
+          }
+        }
+      ],
+      "excluded": [
+        {
+          "repeat": 1,
+          "case_status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_status": "TIMING_PHASE_NOT_MATCHED"
+        }
+      ]
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "compute",
+      "planned": 5,
+      "qualified": 5,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 2.6985116,
+            "global": 56.11169999999994,
+            "local": 1.8438962999999993
+          },
+          "local_minus_global_p95_ms": -54.267803699999945,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 87.58933,
+              "restore": 110.391531
+            },
+            "local": {
+              "evict": 86.61237,
+              "restore": 110.443314
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 3.149558999999997,
+            "global": 55.93694574999988,
+            "local": 4.100307949999997
+          },
+          "local_minus_global_p95_ms": -51.836637799999885,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 88.642335,
+              "restore": 111.098962
+            },
+            "local": {
+              "evict": 87.646487,
+              "restore": 112.107266
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 3.5524099499999986,
+            "global": 56.41190569999992,
+            "local": 2.0900171999999997
+          },
+          "local_minus_global_p95_ms": -54.32188849999992,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 87.203738,
+              "restore": 111.273493
+            },
+            "local": {
+              "evict": 87.329435,
+              "restore": 111.634968
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 2.02454275,
+            "global": 55.63554014999996,
+            "local": 3.8762541499999967
+          },
+          "local_minus_global_p95_ms": -51.75928599999997,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 85.218512,
+              "restore": 110.332926
+            },
+            "local": {
+              "evict": 86.253525,
+              "restore": 109.946282
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 1.8906145,
+            "global": 55.35948164999995,
+            "local": 1.7708633999999988
+          },
+          "local_minus_global_p95_ms": -53.58861824999995,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 86.752455,
+              "restore": 111.328893
+            },
+            "local": {
+              "evict": 88.602674,
+              "restore": 110.754957
+            }
+          }
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "planned": 5,
+      "qualified": 4,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 6.1045338,
+            "global": 79.3345565,
+            "local": 7.228804899999998
+          },
+          "local_minus_global_p95_ms": -72.1057516,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 91.183649,
+              "restore": 112.480966
+            },
+            "local": {
+              "evict": 89.234,
+              "restore": 107.145059
+            }
+          }
+        },
+        {
+          "repeat": 3,
+          "p95_ms": {
+            "control": 11.331458900000001,
+            "global": 96.07924334999998,
+            "local": 9.73869325
+          },
+          "local_minus_global_p95_ms": -86.34055009999999,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 87.954927,
+              "restore": 111.143407
+            },
+            "local": {
+              "evict": 87.366457,
+              "restore": 111.244492
+            }
+          }
+        },
+        {
+          "repeat": 4,
+          "p95_ms": {
+            "control": 10.483031,
+            "global": 81.43587944999999,
+            "local": 10.7527498
+          },
+          "local_minus_global_p95_ms": -70.68312964999998,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 87.314029,
+              "restore": 112.564678
+            },
+            "local": {
+              "evict": 88.023241,
+              "restore": 111.976998
+            }
+          }
+        },
+        {
+          "repeat": 5,
+          "p95_ms": {
+            "control": 5.65986355,
+            "global": 80.24235254999996,
+            "local": 7.4141037999999995
+          },
+          "local_minus_global_p95_ms": -72.82824874999997,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 87.504965,
+              "restore": 111.540104
+            },
+            "local": {
+              "evict": 86.832944,
+              "restore": 104.452126
+            }
+          }
+        }
+      ],
+      "excluded": [
+        {
+          "repeat": 2,
+          "case_status": {
+            "control": "NOT_COVERED",
+            "global": "UNEXECUTED",
+            "local": "UNEXECUTED"
+          },
+          "paired_status": "NOT_COMPLETE_PAIRED_TRIPLET"
+        }
+      ]
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "planned": 5,
+      "qualified": 2,
+      "points": [
+        {
+          "repeat": 1,
+          "p95_ms": {
+            "control": 2.275921199999997,
+            "global": 18.393816149999992,
+            "local": 3.4309529499999996
+          },
+          "local_minus_global_p95_ms": -14.962863199999992,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 88.52718,
+              "restore": 111.892463
+            },
+            "local": {
+              "evict": 86.586915,
+              "restore": 109.122102
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "p95_ms": {
+            "control": 3.6022368999999976,
+            "global": 20.957402049999992,
+            "local": 5.481999249999995
+          },
+          "local_minus_global_p95_ms": -15.475402799999998,
+          "copy_phase_ms": {
+            "global": {
+              "evict": 86.129099,
+              "restore": 111.579519
+            },
+            "local": {
+              "evict": 87.339604,
+              "restore": 109.632525
+            }
+          }
+        }
+      ],
+      "excluded": [
+        {
+          "repeat": 3,
+          "case_status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_status": "TIMING_PHASE_NOT_MATCHED"
+        },
+        {
+          "repeat": 4,
+          "case_status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_status": "TIMING_PHASE_NOT_MATCHED"
+        },
+        {
+          "repeat": 5,
+          "case_status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_status": "TIMING_PHASE_NOT_MATCHED"
+        }
+      ]
+    }
+  ]
+}

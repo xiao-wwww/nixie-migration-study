@@ -1,0 +1,55 @@
+{
+  "schema": "e5-cohort-controller-v4c-cpu-readiness-v1",
+  "status": "PASS_CPU_READY_FOR_NEW_GUARDED_PRELOAD",
+  "files": {
+    "worker": {
+      "file": "e5_app_worker_v3.py",
+      "sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72"
+    },
+    "native_controller": {
+      "file": "e5_native_case_v3.py",
+      "sha256": "a617dbcdd8d562d2391155a373cfbb2a2cf9edf3fc1a4f7325138cf0a340e377"
+    },
+    "cohort_controller": {
+      "file": "e5_cohort_case_v4c.py",
+      "sha256": "6e21a2f3b805a36fe4366690bafa36fbc535a56eb6c0c7eb24989afc2b2f393a"
+    },
+    "native_checker": {
+      "file": "e5_native_audit_v3.py",
+      "sha256": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb"
+    },
+    "role_checker": {
+      "file": "e5_role_audit_v3.py",
+      "sha256": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594"
+    },
+    "fixtures": {
+      "file": "test_e5_w1024_prepare.py",
+      "sha256": "8872190b2603b5fc0eacb24bc1e358acce3cef4587ca0574fb5f281c48939265"
+    }
+  },
+  "CPU_checks": {
+    "count": 14,
+    "status": "PASS",
+    "scope": "Exact worker/Native deltas; v4b live try/finally and runtime helpers unchanged; PID-stable proc diagnostics; strict oldA equivalence and newBC1024 identity; approval safe basename"
+  },
+  "independent_reviews": {
+    "source": "PASS final v4c main experiment try/finally and17 nested functions except reference-schema admission AST unchanged; O_DIRECT and all guards/cleanup unchanged",
+    "evidence": "PASS worker3/nativeaudit3/role3/oldA gatev2 schema and field compatibility"
+  },
+  "native_A_equivalence_gate": {
+    "file": "native-A-worker-equivalence-gate-v2.json",
+    "sha256": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+  },
+  "candidate_profile_owned_by_root": {
+    "file": "calibration-profile-v3-w1024-shm384.json",
+    "sha256": "aa2608571fd636090a28023bf796eaf47f27e531de9872b23404e8f471492bbc",
+    "scope": "Exploratory ceilings only; no pressure or host feasibility approval from preparation"
+  },
+  "fresh_CPU_probe_required": true,
+  "formal_entry_exists": false,
+  "formal_eligible": false,
+  "SHM_guard": "pool strictly greater than exact measured B whole payload +256MiB;384MiB pool requires B<128MiB",
+  "guard_floors_changed": false,
+  "GPU_started_by_preparation": false,
+  "old_frozen_files_modified": false
+}

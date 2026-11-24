@@ -1,0 +1,519 @@
+[
+  {
+    "cohort": "archived",
+    "folder": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021912-076708-nixie-seed21-pressure100",
+    "terminal_attempts": [
+      {
+        "begin": {
+          "event_type": "quiesce_begin",
+          "source": "sidecar",
+          "pid": 577738,
+          "monotonic_ns": 283496264840349,
+          "sequence": 116,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "train.log:70185"
+        },
+        "failure": {
+          "event_type": "quiesce_end",
+          "source": "sidecar",
+          "pid": 577738,
+          "monotonic_ns": 283496264859965,
+          "sequence": 116,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "train.log:70186"
+        },
+        "cuda_stages": [],
+        "daemon_wait": [],
+        "cancellation": [],
+        "stop_resolution": {
+          "acknowledged_pids": [
+            577738,
+            577742
+          ],
+          "active_pids": [],
+          "all_quiesced": true,
+          "budget_bytes": 104857600,
+          "epoch": 244,
+          "event_type": "hybrid_active_set",
+          "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+          "max_active": 2,
+          "monotonic_ns": 283496332779533,
+          "os_confirmed_dead_pids": [
+            577738
+          ],
+          "reason": "all_live_stopped",
+          "target_pids": [
+            577738,
+            577742
+          ],
+          "timestamp_ns": 1792779577673592131,
+          "_origin": "daemon.trace.log:2674"
+        },
+        "complete_ns": 283495976204391
+      }
+    ]
+  },
+  {
+    "cohort": "archived",
+    "folder": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022033-378748-nixie-seed20-pressure100",
+    "terminal_attempts": [
+      {
+        "begin": {
+          "event_type": "quiesce_begin",
+          "source": "sidecar",
+          "pid": 586076,
+          "monotonic_ns": 283566215711980,
+          "sequence": 68,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29472"
+        },
+        "failure": {
+          "event_type": "quiesce_end",
+          "source": "sidecar",
+          "pid": 586076,
+          "monotonic_ns": 283566215725515,
+          "sequence": 68,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29473"
+        },
+        "cuda_stages": [],
+        "daemon_wait": [],
+        "cancellation": [],
+        "stop_resolution": {
+          "acknowledged_pids": [
+            586073,
+            586076,
+            586079
+          ],
+          "active_pids": [],
+          "all_quiesced": true,
+          "budget_bytes": 104857600,
+          "epoch": 141,
+          "event_type": "hybrid_active_set",
+          "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+          "max_active": 1,
+          "monotonic_ns": 283566227295516,
+          "os_confirmed_dead_pids": [
+            586076
+          ],
+          "reason": "all_live_stopped",
+          "target_pids": [
+            586073,
+            586076,
+            586079
+          ],
+          "timestamp_ns": 1792779647568108225,
+          "_origin": "daemon.trace.log:1454"
+        },
+        "complete_ns": 283565830797315
+      }
+    ]
+  },
+  {
+    "cohort": "diagnostic",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-023816-185626-nixie-seed21-pressure100",
+    "terminal_attempts": []
+  },
+  {
+    "cohort": "diagnostic",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-023854-199833-nixie-seed20-pressure100",
+    "terminal_attempts": []
+  },
+  {
+    "cohort": "diagnostic",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-023932-370704-nixie-seed22-pressure100",
+    "terminal_attempts": [
+      {
+        "begin": {
+          "event_type": "quiesce_begin",
+          "source": "sidecar",
+          "pid": 606050,
+          "monotonic_ns": 284706116133704,
+          "sequence": 69,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29816"
+        },
+        "failure": {
+          "event_type": "quiesce_end",
+          "source": "sidecar",
+          "pid": 606050,
+          "monotonic_ns": 284706116156697,
+          "sequence": 69,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29818"
+        },
+        "cuda_stages": [
+          {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 606050,
+            "tid": 606263,
+            "monotonic_ns": 284706116152479,
+            "sequence": 69,
+            "stage": "device_enumeration",
+            "cuda_result": 4,
+            "cuda_result_name": "CUDA_ERROR_DEINITIALIZED",
+            "context": "0x0",
+            "_origin": "llm.log:29817"
+          }
+        ],
+        "daemon_wait": [],
+        "cancellation": [],
+        "stop_resolution": {
+          "acknowledged_pids": [
+            606048,
+            606050,
+            606051
+          ],
+          "active_pids": [],
+          "all_quiesced": true,
+          "budget_bytes": 104857600,
+          "epoch": 142,
+          "event_type": "hybrid_active_set",
+          "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+          "max_active": 2,
+          "monotonic_ns": 284706228700887,
+          "os_confirmed_dead_pids": [
+            606050
+          ],
+          "reason": "all_live_stopped",
+          "target_pids": [
+            606048,
+            606050,
+            606051
+          ],
+          "timestamp_ns": 1792780787569513285,
+          "_origin": "daemon.trace.log:1464"
+        },
+        "complete_ns": 284705640654721
+      }
+    ]
+  },
+  {
+    "cohort": "fixed_input_failure",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-025014-688896-nixie-seed20-pressure100",
+    "terminal_attempts": [
+      {
+        "begin": {
+          "event_type": "quiesce_begin",
+          "source": "sidecar",
+          "pid": 623535,
+          "monotonic_ns": 285347733818696,
+          "sequence": 67,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29800"
+        },
+        "failure": {
+          "event_type": "quiesce_end",
+          "source": "sidecar",
+          "pid": 623535,
+          "monotonic_ns": 285347733839916,
+          "sequence": 67,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29802"
+        },
+        "cuda_stages": [
+          {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 623535,
+            "tid": 623777,
+            "monotonic_ns": 285347733835307,
+            "sequence": 67,
+            "stage": "device_enumeration",
+            "cuda_result": 4,
+            "cuda_result_name": "CUDA_ERROR_DEINITIALIZED",
+            "context": "0x0",
+            "_origin": "llm.log:29801"
+          }
+        ],
+        "daemon_wait": [
+          {
+            "event_type": "hybrid_schedule_wait_for_exit",
+            "migration_authorized": false,
+            "monotonic_ns": 285347733932601,
+            "original_error": "Unavailable resource: Disable device enumeration failed: CUDA_ERROR_DEINITIALIZED (code 4)",
+            "os_confirmed_dead": false,
+            "pid": 623535,
+            "source": "scheduler",
+            "synchronized": false,
+            "wait_started_ns": null,
+            "_origin": "daemon.trace.log:1469"
+          }
+        ],
+        "cancellation": [
+          {
+            "event_type": "hybrid_schedule_cancelled_os_dead",
+            "migration_authorized": false,
+            "monotonic_ns": 285347745220640,
+            "original_error": "Unavailable resource: Disable device enumeration failed: CUDA_ERROR_DEINITIALIZED (code 4)",
+            "os_confirmed_dead": true,
+            "pid": 623535,
+            "source": "scheduler",
+            "synchronized": false,
+            "wait_started_ns": 285347733932601,
+            "_origin": "daemon.trace.log:1470"
+          }
+        ],
+        "stop_resolution": {
+          "acknowledged_pids": [
+            623535,
+            623564,
+            623565
+          ],
+          "active_pids": [],
+          "all_quiesced": true,
+          "budget_bytes": 104857600,
+          "epoch": 139,
+          "event_type": "hybrid_active_set",
+          "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+          "max_active": 2,
+          "monotonic_ns": 285347745877080,
+          "os_confirmed_dead_pids": [
+            623535
+          ],
+          "quiesced_pids": [
+            623564,
+            623565
+          ],
+          "reason": "all_live_stopped",
+          "target_pids": [
+            623535,
+            623564,
+            623565
+          ],
+          "timestamp_ns": 1792781429086689528,
+          "_origin": "daemon.trace.log:1471"
+        },
+        "complete_ns": 285347341878728
+      }
+    ]
+  },
+  {
+    "cohort": "fixed_regression",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-025149-969448-nixie-seed20-pressure100",
+    "terminal_attempts": []
+  },
+  {
+    "cohort": "fixed_regression",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-025228-619011-nixie-seed21-pressure100",
+    "terminal_attempts": [
+      {
+        "begin": {
+          "event_type": "quiesce_begin",
+          "source": "sidecar",
+          "pid": 633283,
+          "monotonic_ns": 285481082001226,
+          "sequence": 66,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29793"
+        },
+        "failure": {
+          "event_type": "quiesce_end",
+          "source": "sidecar",
+          "pid": 633283,
+          "monotonic_ns": 285481082019070,
+          "sequence": 66,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29795"
+        },
+        "cuda_stages": [
+          {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 633283,
+            "tid": 633514,
+            "monotonic_ns": 285481082015012,
+            "sequence": 66,
+            "stage": "device_enumeration",
+            "cuda_result": 4,
+            "cuda_result_name": "CUDA_ERROR_DEINITIALIZED",
+            "context": "0x0",
+            "_origin": "llm.log:29794"
+          }
+        ],
+        "daemon_wait": [
+          {
+            "event_type": "hybrid_schedule_wait_for_exit",
+            "migration_authorized": false,
+            "monotonic_ns": 285481082122463,
+            "original_error": "Unavailable resource: Disable device enumeration failed: CUDA_ERROR_DEINITIALIZED (code 4)",
+            "os_confirmed_dead": false,
+            "pid": 633283,
+            "source": "scheduler",
+            "synchronized": false,
+            "wait_started_ns": null,
+            "_origin": "daemon.trace.log:1414"
+          }
+        ],
+        "cancellation": [
+          {
+            "event_type": "hybrid_schedule_cancelled_os_dead",
+            "migration_authorized": false,
+            "monotonic_ns": 285481093334228,
+            "original_error": "Unavailable resource: Disable device enumeration failed: CUDA_ERROR_DEINITIALIZED (code 4)",
+            "os_confirmed_dead": true,
+            "pid": 633283,
+            "source": "scheduler",
+            "synchronized": false,
+            "wait_started_ns": 285481082122463,
+            "_origin": "daemon.trace.log:1415"
+          }
+        ],
+        "stop_resolution": {
+          "acknowledged_pids": [
+            633283,
+            633300,
+            633301
+          ],
+          "active_pids": [],
+          "all_quiesced": true,
+          "budget_bytes": 104857600,
+          "epoch": 136,
+          "event_type": "hybrid_active_set",
+          "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+          "max_active": 2,
+          "monotonic_ns": 285481094574132,
+          "os_confirmed_dead_pids": [
+            633283
+          ],
+          "quiesced_pids": [
+            633300,
+            633301
+          ],
+          "reason": "all_live_stopped",
+          "target_pids": [
+            633283,
+            633300,
+            633301
+          ],
+          "timestamp_ns": 1792781562435386580,
+          "_origin": "daemon.trace.log:1416"
+        },
+        "complete_ns": 285480664843968
+      }
+    ]
+  },
+  {
+    "cohort": "fixed_regression",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-025310-121138-nixie-seed22-pressure100",
+    "terminal_attempts": [
+      {
+        "begin": {
+          "event_type": "quiesce_begin",
+          "source": "sidecar",
+          "pid": 637539,
+          "monotonic_ns": 285522817135618,
+          "sequence": 66,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29793"
+        },
+        "failure": {
+          "event_type": "quiesce_end",
+          "source": "sidecar",
+          "pid": 637539,
+          "monotonic_ns": 285522817152730,
+          "sequence": 66,
+          "in_flight": 0,
+          "sync_success": false,
+          "_origin": "llm.log:29795"
+        },
+        "cuda_stages": [
+          {
+            "event_type": "quiesce_cuda_stage",
+            "source": "sidecar",
+            "pid": 637539,
+            "tid": 637752,
+            "monotonic_ns": 285522817148933,
+            "sequence": 66,
+            "stage": "device_enumeration",
+            "cuda_result": 4,
+            "cuda_result_name": "CUDA_ERROR_DEINITIALIZED",
+            "context": "0x0",
+            "_origin": "llm.log:29794"
+          }
+        ],
+        "daemon_wait": [
+          {
+            "event_type": "hybrid_schedule_wait_for_exit",
+            "migration_authorized": false,
+            "monotonic_ns": 285522817269100,
+            "original_error": "Unavailable resource: Disable device enumeration failed: CUDA_ERROR_DEINITIALIZED (code 4)",
+            "os_confirmed_dead": false,
+            "pid": 637539,
+            "source": "scheduler",
+            "synchronized": false,
+            "wait_started_ns": null,
+            "_origin": "daemon.trace.log:1424"
+          }
+        ],
+        "cancellation": [
+          {
+            "event_type": "hybrid_schedule_cancelled_os_dead",
+            "migration_authorized": false,
+            "monotonic_ns": 285522850974448,
+            "original_error": "Unavailable resource: Disable device enumeration failed: CUDA_ERROR_DEINITIALIZED (code 4)",
+            "os_confirmed_dead": true,
+            "pid": 637539,
+            "source": "scheduler",
+            "synchronized": false,
+            "wait_started_ns": 285522817269100,
+            "_origin": "daemon.trace.log:1425"
+          }
+        ],
+        "stop_resolution": {
+          "acknowledged_pids": [
+            637538,
+            637539,
+            637540
+          ],
+          "active_pids": [],
+          "all_quiesced": true,
+          "budget_bytes": 104857600,
+          "epoch": 136,
+          "event_type": "hybrid_active_set",
+          "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+          "max_active": 2,
+          "monotonic_ns": 285522851771171,
+          "os_confirmed_dead_pids": [
+            637539
+          ],
+          "quiesced_pids": [
+            637538,
+            637540
+          ],
+          "reason": "all_live_stopped",
+          "target_pids": [
+            637538,
+            637539,
+            637540
+          ],
+          "timestamp_ns": 1792781604192583699,
+          "_origin": "daemon.trace.log:1426"
+        },
+        "complete_ns": 285522403756771
+      }
+    ]
+  },
+  {
+    "cohort": "fixed_regression",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-025351-204546-nixie-seed20-pressure100",
+    "terminal_attempts": []
+  },
+  {
+    "cohort": "fixed_regression",
+    "folder": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-025431-999564-nixie-seed20-resume-pressure100",
+    "terminal_attempts": []
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "cohort": "CAPACITY_SCREENING_NIXIE_V1",
+  "widths": [
+    8192,
+    10240,
+    12288
+  ],
+  "seeds": [
+    41,
+    43,
+    45
+  ],
+  "steps": 64,
+  "selected": {
+    "1": {
+      "quantum_ms": 250,
+      "minimum_observed_s": 22.00941617,
+      "selected_tuning_run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041131-701896-quantum-tuning-w10240-s20-n2",
+      "selected_tuning_s": 22.00941617,
+      "selected_validation_filename": "independent-capacity-validation.json"
+    },
+    "2": {
+      "quantum_ms": 250,
+      "minimum_observed_s": 24.018263508,
+      "selected_tuning_run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+      "selected_tuning_s": 24.018263508,
+      "selected_validation_filename": "independent-capacity-validation-v2.json"
+    }
+  },
+  "max_active": [
+    1,
+    2
+  ],
+  "minimum_accuracy": 0.8,
+  "repeats": 3,
+  "fixed_priority": "interactive",
+  "random_order_seed": 2026102402,
+  "managed_mib": 4096,
+  "shmem_mib": 2048,
+  "hostmem_burst_mib": 0,
+  "scope": "All instrumented arrival/staging/queue/hash overhead included; no production throughput/significance claim",
+  "order": [
+    [
+      8192,
+      45,
+      2
+    ],
+    [
+      8192,
+      45,
+      1
+    ],
+    [
+      8192,
+      43,
+      1
+    ],
+    [
+      8192,
+      41,
+      1
+    ],
+    [
+      12288,
+      41,
+      1
+    ],
+    [
+      12288,
+      43,
+      2
+    ],
+    [
+      12288,
+      43,
+      1
+    ],
+    [
+      10240,
+      43,
+      1
+    ],
+    [
+      10240,
+      41,
+      1
+    ],
+    [
+      10240,
+      43,
+      2
+    ],
+    [
+      12288,
+      45,
+      2
+    ],
+    [
+      10240,
+      45,
+      1
+    ],
+    [
+      12288,
+      45,
+      1
+    ],
+    [
+      12288,
+      41,
+      2
+    ],
+    [
+      10240,
+      45,
+      2
+    ],
+    [
+      10240,
+      41,
+      2
+    ],
+    [
+      8192,
+      43,
+      2
+    ],
+    [
+      8192,
+      41,
+      2
+    ]
+  ]
+}

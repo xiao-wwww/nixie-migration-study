@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_EVALUATION",
+  "calibration_seed": 17,
+  "evaluation_seeds": [
+    20,
+    21,
+    22
+  ],
+  "slo": {
+    "relative_2x_calibration_p95_ms": 437.71066,
+    "relative_4x_calibration_p95_ms": 875.42132
+  },
+  "calibration_percentile_method": "lower order statistic floor(.95*(n-1))",
+  "requests_per_eval_run": 24,
+  "note": "Pilot only; 12-request SLO calibration and 24 requests/run are insufficient for stable P99"
+}

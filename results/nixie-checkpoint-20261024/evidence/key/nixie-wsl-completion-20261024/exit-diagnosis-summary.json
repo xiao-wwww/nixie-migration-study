@@ -1,0 +1,48 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-023816-185626-nixie-seed21-pressure100",
+    "reported_status": "PASS",
+    "strict_status": "PASS",
+    "failures": [],
+    "exit_codes": {
+      "llm": 0,
+      "train": 0,
+      "pressure": 0
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-023854-199833-nixie-seed20-pressure100",
+    "reported_status": "PASS",
+    "strict_status": "PASS",
+    "failures": [],
+    "exit_codes": {
+      "llm": 0,
+      "train": 0,
+      "pressure": 0
+    }
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/real-app-runs/20261024-023932-370704-nixie-seed22-pressure100",
+    "reported_status": "PASS",
+    "strict_status": "FAIL",
+    "failures": [
+      {
+        "event_type": "quiesce_cuda_stage",
+        "source": "sidecar",
+        "pid": 606050,
+        "tid": 606263,
+        "monotonic_ns": 284706116152479,
+        "sequence": 69,
+        "stage": "device_enumeration",
+        "cuda_result": 4,
+        "cuda_result_name": "CUDA_ERROR_DEINITIALIZED",
+        "context": "0x0"
+      }
+    ],
+    "exit_codes": {
+      "llm": 0,
+      "train": 0,
+      "pressure": 0
+    }
+  }
+]

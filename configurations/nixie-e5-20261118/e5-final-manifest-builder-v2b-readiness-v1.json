@@ -1,0 +1,56 @@
+{
+  "schema": "e5-final-manifest-builder-v2b-readiness-v1",
+  "status": "PASS_CPU_DRAFT_PENDING_REAL_FINAL_GATES",
+  "builder_sha256": "9bf6f7bffbcac25de218e893040c8dd5daa03f0306848dae71c440ae3131dca7",
+  "tests_sha256": "341dd58530356e6e20be1e99d946b6e37877b891340eb4aa1354862862a2f491",
+  "cpu_tests": 13,
+  "cpu_status": "PASS",
+  "outputs": {
+    "e5-final-manifest-bindings-v2b.template.json": {
+      "sha256": "b258512b1a0b6d66f677fecefea62d763e564479a271cc2c8691d03b20d09c84",
+      "status": "DRAFT_EXPLICIT_BINDINGS_REQUIRED"
+    },
+    "e5-formal-manifest-v2b.template.json": {
+      "sha256": "dcbc6691e19255200ad5c5e19838727ee8b0f05b0b6364795bf9c43d4542ffeb",
+      "status": "DRAFT_PENDING_FINAL_BINDINGS"
+    },
+    "e5-final6-pilot-plan-v1.template.json": {
+      "sha256": "ba20765426c3cec39632cf43fa3ab0ca405f9971936171e3389119c78b5e88e5",
+      "status": "DRAFT_PENDING_FINAL_BINDINGS"
+    }
+  },
+  "narrow_changes_from_v2": [
+    "Exact six script hashes in leaf and raw receipt identity",
+    "Correctness and scene refer to the same report path/SHA/checker, bound to final whole checker",
+    "Raw pilot whole_report_sha256 must equal that same report"
+  ],
+  "prior_v2_and_templates_unchanged": true,
+  "fixed_pilot_template_reused_without_rewrite": true,
+  "formal_cases_executed": 0,
+  "pilot_cases_executed_by_builder": 0,
+  "final_authorization_emitted": false,
+  "Linux_runtime_root_freshness": "Not queried or inferred. Final controller must verify immediately before unique admission. No WSL process started.",
+  "unresolved": [
+    "MISSING_COMPONENT:formal_controller",
+    "MISSING_COMPONENT:worker",
+    "MISSING_COMPONENT:formal_admission",
+    "MISSING_COMPONENT:restore_scheduler",
+    "MISSING_COMPONENT:native_checker",
+    "MISSING_COMPONENT:role_checker",
+    "MISSING_COMPONENT:whole_case_checker",
+    "MISSING_COMPONENT:protocol_checker",
+    "MISSING_COMPONENT:startup_checker",
+    "MISSING_COMPONENT:restore_scene_checker",
+    "MISSING_COMPONENT:budget_analyzer",
+    "MISSING_COMPONENT:resident_pressure_checker",
+    "MISSING_COMPONENT:formal_raw_adapter",
+    "MISSING_COMPONENT:raw_validation_checker",
+    "MISSING_COMPONENT:core_source_manifest",
+    "MISSING_COMPONENT:core_build_manifest",
+    "MISSING_COMPONENT:nixie_binary",
+    "MISSING_COMPONENT:sidecar_library",
+    "MISSING_COMPONENT:cuda_forward_library_manifest",
+    "MISSING_SINGLE_FINAL6_LEAF_GATE",
+    "MISSING_RAW_VALIDATION_CHECKER"
+  ]
+}

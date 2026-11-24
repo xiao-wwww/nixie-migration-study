@@ -1,0 +1,32 @@
+{
+  "schema": "e5-wait-restore-audit-correction-readiness-v1",
+  "status": "PASS",
+  "reason": "Controller5 publishes explicit NOT_APPLICABLE_WAIT with zero selections and dispatches; prior audit falsely equated file existence with an executed restore.",
+  "runtime_changed": false,
+  "old_failure_preserved": true,
+  "correction_scope": "Strict same-session, same-policy, exact zero-count wait declaration is allowed; CPU probe still must not publish it; migration selection/resource checks unchanged.",
+  "tests": {
+    "restore_total": 27,
+    "restore_inherited": 15,
+    "restore_wait_new": 12,
+    "whole_inherited": 24,
+    "all_passed": true
+  },
+  "files": {
+    "e5_restore_schedule_audit.py": "36164d4b7f0a6eb0ad8821d41f1945bafd49446b939f8ad48d566850be0778f2",
+    "e5_restore_schedule_audit_v2.py": "6c8c3e649f5e3e250d6a13921afffd3c6bdcc4f7b155d6dbb5ea7d64caf25034",
+    "e5_cohort_audit_v9.py": "b7e9cb08c94915e9f7295befa8b7d0e872aac28e8cb0600294db25e1e368b088",
+    "e5_cohort_audit_v10.py": "cf40e49094f97ba9a19126dfe2a50de721f7e4db04f39dc2223799eae06dd676",
+    "e5_formal_metadata_audit_v2.py": "c263b5ca9a2c6eba23dca0b1a40df667c8f8a0db7cf31648b3171b9161a17b16",
+    "test_e5_restore_schedule_audit_v2.py": "d4139a8ac66cc98d3453388650fcb66fcf76d02fdd64cf5f69a51224d119cc25",
+    "test_e5_cohort_audit_v10.py": "41eed669b6be986f62aec4109a0a15e880c9c2b5156ec95287b779eedc1176c9"
+  },
+  "original_case": "e5-cohort-pilot-r1-steady-wait-01",
+  "reports": {
+    "e5-cohort-pilot-r1-steady-wait-01/independent-cohort-audit-v9.json": "98fa429646eb71cc7766d6f123eeb3e78998047220f6d8266e8eefbfd9348386",
+    "e5-cohort-pilot-r1-steady-wait-01/independent-cohort-audit-v10.json": "cf0e6d03f6c3471690a7a4fc41ab4b3ae663e10c23543d038ea0f06f031bc0d6",
+    "e5-cohort-pilot-r1-steady-wait-01/independent-restore-schedule-audit-v2.json": "eecdc0cd1c9ffc8bc11024de18fb2d0e8dcc5b7ef5c268451f8a2be3def7ac56"
+  },
+  "replay_status": "PASS",
+  "formal_eligible": false
+}

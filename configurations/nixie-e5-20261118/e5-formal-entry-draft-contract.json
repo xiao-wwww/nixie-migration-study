@@ -1,0 +1,74 @@
+{
+  "schema": "e5-formal-entry-draft-contract-v1",
+  "status": "DRAFT_EXECUTION_DISABLED",
+  "formal_launch_authorized": false,
+  "scientific_parameters_selected": false,
+  "controller": "e5_cohort_case_v5_draft.py",
+  "admission_component": "e5_formal_admission_draft.py",
+  "baseline": "Frozen cohort v4b d01168218313ef69a53d4f27d00eb066537cfbd5f4688103f1c21e9072356a13; two exact direct-I/O library paths and receipts inherited unchanged. Formal admission remains disabled pending final raw gates and final code freeze.",
+  "formal_cli_additions": [
+    "--formal-manifest PATH",
+    "--formal-case-id ID",
+    "--formal-gates PATH",
+    "--execution-ledger PATH"
+  ],
+  "manifest": {
+    "schema": "e5-formal-batch-v1",
+    "required_final_status": "FROZEN_FORMAL_INPUTS",
+    "planned_cases": 18,
+    "fixed_order": "Use the existing deterministic balanced 6 triplets, each containing wait/global/local once. No randomized-order claim.",
+    "each_case": "Original case_id, ordinal, repeat, seeds, arrival, strategy, root, mirror_root, profile_sha256, exact role reference_audits including audit_file. All18 roots must be explicit and unique.",
+    "profile_mapping": "external_bindings.profiles[steady|burst] gives explicit path/SHA. Selected profile native_references[repeat] must equal that cell's A/B/C approvals; A must match actual arrival, never substitute steady for burst.",
+    "gate_mapping": "external_bindings.preformal_gates is one explicit path/SHA binding to the aggregate receipt covering both arrival profiles and all6 final pilots.",
+    "ledger": "execution_ledger_root is a fixed explicit absolute path under this artifact directory.",
+    "future_case_freeze_sha256": "Must stay null in the planned manifest; each is written only to the external execution ledger."
+  },
+  "preformal_gates": {
+    "schema": "e5-preformal-gates-v1",
+    "does_not_contain": "formal_manifest_sha256 or a hash of any receipt that will bind this receipt",
+    "identity": "Common final controller/worker/build/source/binary hashes. profiles[steady|burst] each has explicit path/sha256, reference_audits_by_repeat for all3 repeats, and cpu_preload path/SHA/checker/status. An unreviewed older-controller gate cannot substitute for final-controller evidence.",
+    "sections": {
+      "budget": "Qualified final6 raw replay: every cell uses identical selected cap/quotas/SHM/common work. max(all pair committed+pending conservative upper bounds)+margin <= cap. Each of4 migration pilots has same-interval conservative ABC lower > cap and0 < deficit <= its actual complete B bidirectional payload. Publish minimum ABC lower. Wait requires measured full pair upper and hard/applicable scene gates, not an invented ABC/reclaim event.",
+      "correctness_pilots": "Exactly6 entries {repeat:1,arrival:steady|burst,strategy:wait|global|local,path,sha256,checker_sha256,status}; every final-profile cell requires full numeric/protocol/resource/ownership/cleanup hardPASS.",
+      "scene_pilots": "Exactly the same6 unique final-profile identities; global/local actual pending and migration scenePASS, wait its original applicable window gates. Preserve every attempt; no substitution or adaptive arrival.",
+      "cpu_preload": "One explicit matching final-profile CPU-preload binding under each profiles[arrival].cpu_preload.",
+      "startup_order": "Explicit path/SHA and actual daemon-before-CPU sequence with original floors."
+    },
+    "independent_adapter": {
+      "file": null,
+      "sha256": null,
+      "function": "audit_formal_admission(manifest_path,gates_path,case_id,profile_path,input_freeze_path)",
+      "mandatory_result": "status PASS, formal_admission_eligible true, errors/missing empty; verify frozen aggregate gate/raw-validation receipt provenance and exact6 identities without rereading all pilot payloads per formal case.",
+      "current_blocker": "FORMAL_RAW_BUDGET_AND_SCENE_ADAPTER_NOT_YET_FROZEN"
+    },
+    "raw_rehash_policy": "once_before_gate_freeze_and_full_batch_end",
+    "raw_validation_receipt": "Explicit independent PASS receipt/path/SHA/checker for the full raw6-pilot replay before gate freeze. Each formal case verifies only the small external gate/manifest/profile bindings; final batch audit rehashes all raw gate and formal inputs. Existing per-role numerical verification is unchanged."
+  },
+  "hash_DAG": [
+    "Raw calibration/pilot/Native/CPU-preload facts and final implementation identities -> independent leaf gates",
+    "Leaf gates and final profile/18case identities -> planned manifest",
+    "Planned manifest SHA and selected gates SHA -> each case input freeze",
+    "Case input freeze SHA, planned manifest SHA and immutable attempt identity -> append-only execution ledger"
+  ],
+  "unique_attempt_policy": {
+    "claim": "After frozen-input admission and before case root creation or any resource/preload/daemon work: os.open(O_CREAT|O_EXCL|O_WRONLY), write exact original cell/argv/hashes/session, fsync.",
+    "existing_claim": "Refuse, regardless of earlier result or whether GPU was reached. Never delete a failed claim.",
+    "result": "Separate immutable exclusive result receipt; never overwrite claim or result. Missing result remains an incomplete attempted case.",
+    "existing_root_or_mirror": "Still independently refuse.",
+    "reporting": "Left-join all18 original cells; no claim means UNEXECUTED, claim without result means incomplete attempt. Do not shrink denominator or replace failed cells."
+  },
+  "unchanged_experiment_semantics": [
+    "Worker/application counts, numerical validation, fixed external arrivals and original strategy flow",
+    "Daemon-first startup with actual prestart Windows4GiB; unchanged Windows1GiB/WSL1.5GiB/GPU1GiB runtime guards and3s freshness",
+    "Strict actual B whole-map/SHM capacity and restore headroom",
+    "Owned identity checks, individual realexit/drain barriers, cleanup and failed-evidence preservation"
+  ],
+  "unresolved_before_execution": [
+    "Real new-width calibrated managed/host budget and qualified complete pilots",
+    "Frozen independent raw budget and scene adapter",
+    "Actual final profiles, same-arrival references, all18 roots and final preformal gates",
+    "Final v4b hashing baseline and explicit final-controller gate provenance",
+    "Remove draft execution block only in an explicitly reviewed and frozen future implementation"
+  ],
+  "freeze_sequence": "Freeze final implementation without embedding future evidence SHA; run new final-controller CPU probes and fixed6 final-profile pilots; independently replay raw6 and freeze aggregate leaf gate; freeze planned18manifest; then create case freezes and immutable claims. Final batch rehashes all raw inputs."
+}

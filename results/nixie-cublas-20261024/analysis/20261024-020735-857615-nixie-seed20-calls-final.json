@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "schema": "cublas-post-completion-exit-exception-v1",
+  "errors": [],
+  "fields": {
+    "event_type": "event_type",
+    "pid": "pid",
+    "tid": "tid",
+    "call_id": "call_id",
+    "symbol": "symbol",
+    "time": "monotonic_ns",
+    "context": "context",
+    "forward_path": "forward_path",
+    "forward_address": "forward_address",
+    "status": "status"
+  },
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/llm.log",
+      "bytes": 14963392,
+      "sha256": "c767ea8bac2a817ddf39b9cb26b3af3063e1ddbc337cc4fbab5417dbb49ee384"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/train.log",
+      "bytes": 33806731,
+      "sha256": "b0780da3bb6f16207e08a4fb09149dde705c297500fa6173847ced3ee93bbf4a"
+    }
+  ],
+  "completed_calls": 47518,
+  "observed_symbols": {
+    "cublasLtMatmul": 21648,
+    "cublasSgemmStridedBatched": 4620,
+    "cublasSgemm_v2": 21250
+  },
+  "observed_forward_libraries": [
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+  ],
+  "threads_by_pid": {
+    "541557": [
+      541557
+    ],
+    "541570": [
+      541570
+    ]
+  },
+  "contexts_by_pid": {
+    "541557": [
+      "0x5d5a9bdbe520"
+    ],
+    "541570": [
+      "0x59b9fec594d0"
+    ]
+  },
+  "rejected_calls": 0,
+  "allowed_rejection_statuses": [],
+  "successful_quiescence_pairs": 111,
+  "acknowledged_quiescence_overlapping_cublas_calls": 0,
+  "scope": "Observed cuBLAS host-call evidence with an optional narrowly proven terminal exit exception. The failed sync remains false and cannot authorize DMA. Independent whole-group protocol and numerical/state validation are still required.",
+  "strict_report": {
+    "status": "PASS",
+    "schema": "cublas-trace-validator-v1",
+    "errors": [],
+    "fields": {
+      "event_type": "event_type",
+      "pid": "pid",
+      "tid": "tid",
+      "call_id": "call_id",
+      "symbol": "symbol",
+      "time": "monotonic_ns",
+      "context": "context",
+      "forward_path": "forward_path",
+      "forward_address": "forward_address",
+      "status": "status"
+    },
+    "input_files": [
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/llm.log",
+        "bytes": 14963392,
+        "sha256": "c767ea8bac2a817ddf39b9cb26b3af3063e1ddbc337cc4fbab5417dbb49ee384"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/train.log",
+        "bytes": 33806731,
+        "sha256": "b0780da3bb6f16207e08a4fb09149dde705c297500fa6173847ced3ee93bbf4a"
+      }
+    ],
+    "completed_calls": 47518,
+    "observed_symbols": {
+      "cublasLtMatmul": 21648,
+      "cublasSgemmStridedBatched": 4620,
+      "cublasSgemm_v2": 21250
+    },
+    "observed_forward_libraries": [
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+    ],
+    "threads_by_pid": {
+      "541557": [
+        541557
+      ],
+      "541570": [
+        541570
+      ]
+    },
+    "contexts_by_pid": {
+      "541557": [
+        "0x5d5a9bdbe520"
+      ],
+      "541570": [
+        "0x59b9fec594d0"
+      ]
+    },
+    "rejected_calls": 0,
+    "allowed_rejection_statuses": [],
+    "successful_quiescence_pairs": 111,
+    "acknowledged_quiescence_overlapping_cublas_calls": 0,
+    "scope": "Observed cuBLAS host-call bindings/intervals only; GPU execution overlap, complete API coverage, application numerical correctness and whole-group migration authorization require separate evidence."
+  },
+  "completion_exit_proof": {
+    "status": "PASS",
+    "errors": [],
+    "exceptions": [],
+    "approved_strict_errors": []
+  },
+  "exit_codes_by_pid": {
+    "541557": 0,
+    "541570": 0
+  },
+  "exit_code_receipt": {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/results.json",
+    "bytes": 69964,
+    "sha256": "859d23a207fd4b9965f71767f3c2fa41865abc003cd45ae83eb777ec3cd24901"
+  },
+  "additional_input_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/llm.log",
+      "bytes": 14963392,
+      "sha256": "c767ea8bac2a817ddf39b9cb26b3af3063e1ddbc337cc4fbab5417dbb49ee384"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/train.log",
+      "bytes": 33806731,
+      "sha256": "b0780da3bb6f16207e08a4fb09149dde705c297500fa6173847ced3ee93bbf4a"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020735-857615-nixie-seed20/daemon.trace.log",
+      "bytes": 238764,
+      "sha256": "3635bf62db3996594b9f66167af23d60e4cae251046a20459a636bbd4e1a0f43"
+    }
+  ],
+  "classification": "STRICT_PASS"
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp_ns": 1792692291811323622,
+  "argv": [
+    "/home/biubiu/.cargo/bin/cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-j",
+    "2"
+  ],
+  "exit_code": 101,
+  "env": {
+    "CUDARC_CUDA_VERSION": "12080",
+    "RUSTFLAGS": "-L native=/usr/lib/wsl/lib",
+    "LD_LIBRARY_PATH": "/usr/lib/wsl/lib"
+  },
+  "source_diff_sha256": "f37281330ee2668a4681c2812e40ff30d78cb69d8ba776d41c2bf02c7ff6ea6c"
+}

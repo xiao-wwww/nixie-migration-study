@@ -1,0 +1,24 @@
+{
+  "schema": "capacity-validator-alias-revision-v1",
+  "observed_utc": "2026-10-23T19:08:57.0227500Z",
+  "revision": "Explicit native-solo-screening alias; one metadata job and one actual worker required",
+  "cpu_tests": {
+    "count": 11,
+    "status": "PASS",
+    "gpu_execution": false
+  },
+  "files": [
+    {
+      "name": "validate_capacity.py",
+      "sha256": "a633f22d6b0ebc672ab8a0be29330578e5afdaae4d620b91bf91ad9e7fad37bd",
+      "bytes": 22486
+    },
+    {
+      "name": "test_validate_capacity.py",
+      "sha256": "088a58be0ee193bff65a8bd0fc73bf3d6b880210c17d9a9452abc3f5d071d1a0",
+      "bytes": 4972
+    }
+  ],
+  "previous_receipt": "capacity-validator-freeze.json",
+  "notes": "Old INCONCLUSIVE output remains unchanged. Revalidate existing run into a fresh output; no GPU rerun needed."
+}

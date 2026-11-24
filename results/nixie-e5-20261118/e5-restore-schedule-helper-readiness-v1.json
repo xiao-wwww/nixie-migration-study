@@ -1,0 +1,55 @@
+{
+  "schema": "e5-restore-schedule-helper-readiness-v1",
+  "status": "PASS_CPU_ONLY_PENDING_PEER_INTEGRATION_REVIEW",
+  "helper_sha256": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee",
+  "tests_sha256": "d75b3aa161a60b714a281be3e911867e04b4cf318724205e7202b8c3029c71e9",
+  "cpu_test_count": 22,
+  "cpu_test_status": "PASS",
+  "actual_schema_smoke": {
+    "source_case": "e5-cohort-cal-w1024-global-steady-r1-01",
+    "sample_phase": "before_restore_b",
+    "simulated_dispatch_not_actual_new_execution": true,
+    "result": {
+      "schema": "e5-restore-dispatch-sample-v1",
+      "status": "PASS",
+      "errors": [],
+      "sample_number": 246,
+      "sample_canonical_sha256": "9bb5efe2235dd91cf66f90d6707a8e9409167636c1ca0307c60c59136612b56c",
+      "canonical_json": "UTF-8; sort_keys=True; separators=(comma,colon); ensure_ascii=False; allow_nan=False",
+      "dispatch_monotonic_ns": 34108581147,
+      "B_payload_bytes": 79691776,
+      "maximum_receipt_age_ns": 3000000000,
+      "queries_performed": 0,
+      "uses_pending_or_latency": false,
+      "latest_immutable_row_authority": "Controller root-thread publication under lock; not inferred here",
+      "receipt_age_ns": {
+        "sample_completed": 1000000,
+        "windows_conservative": 47049693,
+        "wsl_conservative": 14450416,
+        "gpu_conservative": 14143679
+      },
+      "available_bytes": {
+        "windows": 1761239040,
+        "wsl": 4808437760,
+        "gpu": 6596235264
+      },
+      "minimum_bytes": {
+        "windows": 1073741824,
+        "wsl": 1610612736,
+        "gpu": 1073741824
+      },
+      "strict_gpu_free_greater_than_bytes": 1153433600,
+      "windows_nonce": "f28f684f156e4a2ebc8d535bbee688e7",
+      "nvml_nonce": "8680b44cd5687270af52d7f21a6dbcc4",
+      "nvml_sequence": 246,
+      "monitor_session": "434caf484e42786948ffac77c2261c2e",
+      "gpu_uuid": "GPU-0f63e836-56e0-8291-5916-408b84e513b7",
+      "sample_completed_ns": 34107581147,
+      "valid_through_monotonic_ns": 37061531454,
+      "caller_launch_requirement": "The actual CLI/RPC launch timestamp must not exceed this deadline. This validation does not certify an unobserved future launch."
+    }
+  },
+  "contract_sha256": "6d3f018617e5836c464c2b16f5330802194d7fdfe6a9304d15e9799fdc00d98a",
+  "GPU_executions": 0,
+  "frozen_files_modified": false
+}

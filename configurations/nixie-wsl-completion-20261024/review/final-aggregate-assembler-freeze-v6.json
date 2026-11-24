@@ -1,0 +1,65 @@
+{
+  "version": "v6",
+  "scope": "CPU-only aggregation, explicit comparison and exact active-window receipt checks; original results unchanged",
+  "files": [
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/assemble_final_capacity_design.py",
+      "bytes": 19904,
+      "sha256": "1e83c8069ed3fe4d8ad7bf2dc563798ae70ae0e3cfa8374d4a7db1f1c3cd53e1"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/test_final_capacity_design.py",
+      "bytes": 11712,
+      "sha256": "d7bb204ee458898015b1b861f6591522ffcc89def75186142097547a65f07276"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/aggregate_capacity.py",
+      "bytes": 18766,
+      "sha256": "e3ae69cdf8440cad568b59b704f2c80dea106ae0d2a5a5a6cf9a93de83d56790"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/test_aggregate_capacity.py",
+      "bytes": 9128,
+      "sha256": "5f5850c01bacaff819ad1a25a37f7eb4971a8ec826eb2aaab347c79f6ee6ce4b"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/build_evidence_index.py",
+      "bytes": 11560,
+      "sha256": "51adc1194ffea618f2889e089aaf5d0b5e797014b31f8ba786adf52eed7e8ab3"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/test_evidence_index.py",
+      "bytes": 5204,
+      "sha256": "7adea9f96fbb2f23a3020ce91375d081dd9717e3019382bb923da73ef6ecda22"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/plot_capacity_completion.py",
+      "bytes": 15045,
+      "sha256": "e83576bbdaa58ce168f71fccb5ceadfbd74dc5b35dd89b923b219c0eba883a1e"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/test_capacity_completion_plot.py",
+      "bytes": 5292,
+      "sha256": "16fbed8ea1cf0bac747f75ed7e3faaa41ffe5bc3ade053ca8653fe294034a382"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/plot_capacity_completion_v2.py",
+      "bytes": 17211,
+      "sha256": "d46bad794878a4d87974d0b18f6000f85b51c108b2cf6db493ec8ed0b87da46a"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/test_capacity_completion_plot_v2.py",
+      "bytes": 2100,
+      "sha256": "fc7dc618290e80b8e2336988e87be30fc236634f689a9177a272113b8959c48f"
+    },
+    {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/freeze_final_aggregate.py",
+      "bytes": 4854,
+      "sha256": "8dd06178d5dd8c1b90bd8dc84bd68bc08e98e072057c2809a052844f74945956"
+    }
+  ],
+  "canonical_snapshot": "/home/biubiu/nixie-experiments/wsl-completion-20261024/scripts-snapshot/final-aggregate-v6",
+  "original_plot_v1_preserved": true,
+  "formal_window48_blocked_points": 24,
+  "pilot_and_priority_diagnostic_never_performance": true
+}

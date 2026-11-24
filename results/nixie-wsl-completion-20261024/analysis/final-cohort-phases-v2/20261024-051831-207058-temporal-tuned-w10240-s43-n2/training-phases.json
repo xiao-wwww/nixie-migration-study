@@ -1,0 +1,73 @@
+{
+  "status": "DESCRIPTIVE_ONLY",
+  "workers": [
+    {
+      "pid": 1128809,
+      "job": "train0",
+      "status": "COMPLETE_BOUNDARIES",
+      "observed_duration_ns": 26466820280,
+      "steady_start_reason": "first_step_released",
+      "phases": [
+        {
+          "phase": "initialization_first_step_hold",
+          "start_ns": 294230997021667,
+          "end_ns": 294240748722060,
+          "duration_ns": 9751700393,
+          "targeted_stop_control_exposure_union_ns": 171283980,
+          "own_copy_envelope_exposure_union_ns": 110693592
+        },
+        {
+          "phase": "steady_training",
+          "start_ns": 294240748722060,
+          "end_ns": 294251910177885,
+          "duration_ns": 11161455825,
+          "targeted_stop_control_exposure_union_ns": 5122981849,
+          "own_copy_envelope_exposure_union_ns": 3961848540
+        },
+        {
+          "phase": "evaluation_hash_output_tail",
+          "start_ns": 294251910177885,
+          "end_ns": 294257463841947,
+          "duration_ns": 5553664062,
+          "targeted_stop_control_exposure_union_ns": 2568076655,
+          "own_copy_envelope_exposure_union_ns": 2187952489
+        }
+      ]
+    },
+    {
+      "pid": 1130340,
+      "job": "train1",
+      "status": "COMPLETE_BOUNDARIES",
+      "observed_duration_ns": 19646300828,
+      "steady_start_reason": "first_step_released",
+      "phases": [
+        {
+          "phase": "initialization_first_step_hold",
+          "start_ns": 294237241693773,
+          "end_ns": 294240742455408,
+          "duration_ns": 3500761635,
+          "targeted_stop_control_exposure_union_ns": 147298640,
+          "own_copy_envelope_exposure_union_ns": 0
+        },
+        {
+          "phase": "steady_training",
+          "start_ns": 294240742455408,
+          "end_ns": 294251264959852,
+          "duration_ns": 10522504444,
+          "targeted_stop_control_exposure_union_ns": 4844229656,
+          "own_copy_envelope_exposure_union_ns": 4063536971
+        },
+        {
+          "phase": "evaluation_hash_output_tail",
+          "start_ns": 294251264959852,
+          "end_ns": 294256887994601,
+          "duration_ns": 5623034749,
+          "targeted_stop_control_exposure_union_ns": 2554718877,
+          "own_copy_envelope_exposure_union_ns": 2052870341
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "scope": "Per-worker initialize-to-complete; excludes earlier arrival/launch/admission wait. Initialization includes first step and hold. Tail combines evaluation, full-state hash and output. Overlapping host Stop/copy envelopes are not causal GPU stall."
+}

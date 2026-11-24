@@ -1,0 +1,2803 @@
+{
+  "schema": "e3-frozen-batch-v2-exit-lifecycle",
+  "phase": "formal",
+  "planned_runs": 12,
+  "cases": [
+    {
+      "case_id": "b16-s20-control",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 20,
+      "roundtrips": 100,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 10,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 11,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 12,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 13,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 14,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 15,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 16,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 17,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 18,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 19,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 20,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 21,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 22,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 23,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 24,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 25,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 26,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 27,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 28,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 29,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 30,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 31,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 32,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 33,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 34,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 35,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 36,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 37,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 38,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 39,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 40,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 41,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 42,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 43,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 44,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 45,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 46,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 47,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 48,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 49,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 50,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 51,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 52,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 53,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 54,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 55,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 56,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 57,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 58,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 59,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 60,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 61,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 62,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 63,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 64,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 65,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 66,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 67,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 68,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 69,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 70,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 71,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 72,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 73,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 74,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 75,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 76,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 77,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 78,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 79,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 80,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 81,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 82,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 83,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 84,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 85,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 86,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 87,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 88,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 89,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 90,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 91,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 92,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 93,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 94,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 95,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 96,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 97,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 98,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 99,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b16-s20-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-s20-local",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 20,
+      "roundtrips": 100,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 10,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 11,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 12,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 13,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 14,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 15,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 16,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 17,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 18,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 19,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 20,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 21,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 22,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 23,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 24,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 25,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 26,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 27,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 28,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 29,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 30,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 31,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 32,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 33,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 34,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 35,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 36,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 37,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 38,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 39,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 40,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 41,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 42,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 43,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 44,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 45,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 46,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 47,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 48,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 49,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 50,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 51,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 52,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 53,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 54,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 55,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 56,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 57,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 58,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 59,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 60,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 61,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 62,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 63,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 64,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 65,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 66,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 67,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 68,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 69,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 70,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 71,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 72,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 73,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 74,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 75,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 76,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 77,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 78,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 79,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 80,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 81,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 82,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 83,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 84,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 85,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 86,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 87,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 88,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 89,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 90,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 91,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 92,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 93,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 94,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 95,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 96,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 97,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 98,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 99,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b16-s20-local",
+      "reference_case_id": "b16-s20-control"
+    },
+    {
+      "case_id": "b16-s21-control",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 21,
+      "roundtrips": 100,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 10,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 11,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 12,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 13,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 14,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 15,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 16,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 17,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 18,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 19,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 20,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 21,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 22,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 23,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 24,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 25,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 26,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 27,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 28,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 29,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 30,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 31,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 32,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 33,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 34,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 35,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 36,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 37,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 38,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 39,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 40,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 41,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 42,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 43,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 44,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 45,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 46,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 47,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 48,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 49,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 50,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 51,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 52,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 53,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 54,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 55,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 56,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 57,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 58,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 59,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 60,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 61,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 62,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 63,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 64,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 65,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 66,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 67,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 68,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 69,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 70,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 71,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 72,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 73,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 74,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 75,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 76,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 77,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 78,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 79,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 80,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 81,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 82,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 83,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 84,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 85,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 86,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 87,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 88,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 89,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 90,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 91,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 92,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 93,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 94,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 95,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 96,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 97,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 98,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 99,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b16-s21-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-s21-local",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 21,
+      "roundtrips": 100,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 10,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 11,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 12,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 13,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 14,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 15,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 16,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 17,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 18,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 19,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 20,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 21,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 22,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 23,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 24,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 25,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 26,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 27,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 28,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 29,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 30,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 31,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 32,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 33,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 34,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 35,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 36,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 37,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 38,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 39,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 40,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 41,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 42,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 43,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 44,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 45,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 46,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 47,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 48,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 49,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 50,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 51,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 52,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 53,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 54,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 55,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 56,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 57,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 58,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 59,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 60,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 61,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 62,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 63,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 64,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 65,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 66,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 67,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 68,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 69,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 70,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 71,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 72,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 73,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 74,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 75,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 76,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 77,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 78,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 79,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 80,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 81,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 82,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 83,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 84,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 85,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 86,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 87,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 88,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 89,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 90,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 91,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 92,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 93,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 94,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 95,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 96,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 97,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 98,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 99,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b16-s21-local",
+      "reference_case_id": "b16-s21-control"
+    },
+    {
+      "case_id": "b16-s22-control",
+      "mode": "control",
+      "size_mib": 16,
+      "seed": 22,
+      "roundtrips": 100,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 10,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 11,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 12,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 13,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 14,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 15,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 16,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 17,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 18,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 19,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 20,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 21,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 22,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 23,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 24,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 25,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 26,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 27,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 28,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 29,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 30,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 31,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 32,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 33,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 34,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 35,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 36,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 37,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 38,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 39,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 40,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 41,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 42,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 43,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 44,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 45,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 46,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 47,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 48,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 49,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 50,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 51,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 52,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 53,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 54,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 55,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 56,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 57,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 58,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 59,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 60,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 61,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 62,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 63,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 64,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 65,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 66,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 67,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 68,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 69,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 70,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 71,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 72,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 73,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 74,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 75,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 76,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 77,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 78,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 79,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 80,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 81,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 82,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 83,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 84,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 85,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 86,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 87,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 88,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 89,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 90,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 91,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 92,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 93,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 94,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 95,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 96,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 97,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 98,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 99,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b16-s22-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b16-s22-local",
+      "mode": "local",
+      "size_mib": 16,
+      "seed": 22,
+      "roundtrips": 100,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 10,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 11,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 12,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 13,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 14,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 15,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 16,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 17,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 18,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 19,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 20,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 21,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 22,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 23,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 24,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 25,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 26,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 27,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 28,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 29,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 30,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 31,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 32,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 33,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 34,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 35,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 36,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 37,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 38,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 39,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 40,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 41,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 42,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 43,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 44,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 45,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 46,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 47,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 48,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 49,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 50,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 51,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 52,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 53,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 54,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 55,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 56,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 57,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 58,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 59,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 60,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 61,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 62,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 63,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 64,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 65,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 66,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 67,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 68,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 69,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 70,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 71,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 72,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 73,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 74,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 75,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 76,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 77,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 78,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 79,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 80,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 81,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 82,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 83,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 84,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 85,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 86,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 87,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 88,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 89,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 90,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 91,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 92,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 93,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 94,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 95,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 96,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 97,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 98,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 99,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b16-s22-local",
+      "reference_case_id": "b16-s22-control"
+    },
+    {
+      "case_id": "b256-s20-control",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 20,
+      "roundtrips": 10,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b256-s20-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-s20-local",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 20,
+      "roundtrips": 10,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b256-s20-local",
+      "reference_case_id": "b256-s20-control"
+    },
+    {
+      "case_id": "b256-s21-control",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 21,
+      "roundtrips": 10,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b256-s21-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-s21-local",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 21,
+      "roundtrips": 10,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b256-s21-local",
+      "reference_case_id": "b256-s21-control"
+    },
+    {
+      "case_id": "b256-s22-control",
+      "mode": "control",
+      "size_mib": 256,
+      "seed": 22,
+      "roundtrips": 10,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b256-s22-control",
+      "reference_case_id": null
+    },
+    {
+      "case_id": "b256-s22-local",
+      "mode": "local",
+      "size_mib": 256,
+      "seed": 22,
+      "roundtrips": 10,
+      "events": [
+        {
+          "round_id": 0,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 1,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 2,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 3,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 4,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 5,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 6,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 7,
+          "planned_pause": "inflight"
+        },
+        {
+          "round_id": 8,
+          "planned_pause": "idle"
+        },
+        {
+          "round_id": 9,
+          "planned_pause": "inflight"
+        }
+      ],
+      "root": "../resume-e3-formal-01-b256-s22-local",
+      "reference_case_id": "b256-s22-control"
+    }
+  ],
+  "planned_migration_roundtrips": 330,
+  "planned_reference_roundtrips": 330,
+  "progress_policy": "per_size_seed_pause_direction_at_least_one_v1",
+  "frozen_files": {
+    "e3_local_case_v2.py": "87e3d1236c118d62caa02aef83c007cb6011541cdbdb2d4a8f7387df49c6f1f6",
+    "e3e4_worker_v2.py": "6fb4d18947b512a0feb15d10d344f8d34b0dee6380895d29d88fe04a6294435b",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "build-bounded-01/build-manifest.json": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+    "core-bounded-source-review/source-manifest.json": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+    "run_e3_batch_v2.ps1": "3f89c9d50a4b83f217da5e6ec8b30fbaf8f206db0a32e0cdee41511feb4030d2"
+  },
+  "E2_entry": "E3_ENTRY_CONDITIONAL_ON_PRESERVED_SUCCESSFUL_TRIPLETS",
+  "E2_eligible_repeats": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "E2_total_denominator": 15,
+  "E2_pressure_total_denominator": 5,
+  "source_root": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+  "pilot_batch": "e3-pilot-02",
+  "stop_rule": "Stop on any execution, numerical, identity, protocol, resource or cleanup error. Preserve scene-only misses and never replace formal cases.",
+  "progress_rule": "Retain every direction-window observation. Require at least one checksum-verified complete A request inside a positive copy RPC per size/seed/planned pause/direction; all B roundtrips must be numerically and protocol-correct."
+}

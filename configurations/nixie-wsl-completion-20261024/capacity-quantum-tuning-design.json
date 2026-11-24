@@ -1,0 +1,62 @@
+{
+  "cohort": "CAPACITY_QUANTUM_TUNING_V1",
+  "width": 10240,
+  "steps": 32,
+  "seeds": [
+    20,
+    21
+  ],
+  "quantum_candidates_ms": [
+    10,
+    50,
+    100,
+    250
+  ],
+  "max_active": [
+    1,
+    2
+  ],
+  "fixed_priority": "interactive",
+  "repeats": 1,
+  "random_order_seed": 2026102401,
+  "selection_rule": "For each slot count separately, minimize arrival-to-all-complete. Among candidates within 5 percent of minimum choose largest quantum. All must pass exact correctness/protocol/resource gates.",
+  "boundary": "One paired tuning trace per candidate, exploratory parameter selection; final test seeds 41..46 are disjoint. Same tuning budget for both policies.",
+  "shmem_mib": 2048,
+  "hostmem_base_mib": 256,
+  "hostmem_burst_mib": 0,
+  "managed_mib": 4096,
+  "order": [
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      50
+    ],
+    [
+      1,
+      100
+    ],
+    [
+      1,
+      50
+    ],
+    [
+      2,
+      250
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      100
+    ],
+    [
+      1,
+      250
+    ]
+  ]
+}

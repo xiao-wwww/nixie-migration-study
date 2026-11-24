@@ -1,0 +1,146 @@
+{
+  "schema": "e5-three-role-independent-raw-audit-design-v1",
+  "status": "PROSPECTIVE_RECEIPT_CONTRACT_ACTUAL_CORE_SERIALIZATION_PENDING",
+  "scope": "Raw-evidence requirements for the new default-off three-role E5 protocol. Logical requirements below must be mapped to actual emitted fields before freezing a complete case checker. Missing fields are not inferred from worker PASS or CLI exit0",
+  "inputs": {
+    "core_design": "core-protocol-design.json",
+    "worker": "e5_app_worker.py",
+    "worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "native_checker": "e5_native_audit.py",
+    "native_checker_sha256": "549fd85ed0d4d8fdd20e81eb5432f50c10b446ce876884976eafc599f8ffdcdf",
+    "numerical_role_adapter": "e5_role_audit.py",
+    "numerical_role_adapter_sha256": "87f844b1e95a2dbd7be347d526f03f31838963b074240e7cef9b4d60076ee9de"
+  },
+  "provenance": {
+    "case_files": ["design.json", "cohort-config.json", "build-manifest.json", "source-manifest.json", "scripts-snapshot/", "launches.json", "ready-identities.json", "operation-index.json", "completion.json"],
+    "required_binding": "External frozen batch/profile and script/build hashes bind the original bytes. Core config binds actual three distinct worker PID/starttime pairs, role quotas, device0, strategy, cap and profile hash. Wrapper PID/PGID is separately named; never substitute it for the CUDA client PID",
+    "loaded_code": "Native/nixie backend, actual resolved critical CUDA/cuBLAS library paths and hashes, inherited-source/build hashes, environment and deterministic flags; exact intended new sidecar path required for Nixie",
+    "references": "Each role has a same-seed same-profile eligible fresh Native report whose SHA is frozen. Recheck all referenced input file hashes; compare profile values without removing numerical fields. Cross-platform mirrors use explicit caller paths and hash binding, never reinterpret a Windows path as a live WSL process identity"
+  },
+  "pre_open_zero_GPU_regression": {
+    "reason": "The source review found eager initialization through a libc open hook. Worker cuda_initialized=false cannot prove that the sidecar or another library stayed CPU-only",
+    "mandatory_before_formal": "Run the actual new-sidecar full CPU preload for all three roles with GPU permits withheld. Preserve prelaunch/before-open registry/managed-table observations and intercept/driver-context initialization events. Require zero GPU clients, zero application managed handles, zero sidecar CUDA initialization/context-create/primary-retain/alloc/submit before explicit open plus role GPU permit",
+    "per_case": "Bind each first CUDA/init/registration event to the allowed role and permission. A/B first CUDA follows open and their permit. C remains absent through AB warmup, sealing and external arrival until successful admit_c. Record absence using actual registry/table snapshots and positively audited hook coverage, not merely no application log line",
+    "failure": "Any eager C initialization/registration or hidden unguarded initialization fails scope; do not relabel it as CPU preloading"
+  },
+  "operation_files": {
+    "layout_candidate": "operations/<sequence>-<action>/request.json, command.json, response.json, stdout.log, stderr.log",
+    "index": "One immutable ordered list with operation_id, session_id, sequence, action, relative directory, raw request SHA, start/end host timestamps and actual CLI exit code",
+    "request_response_join": "Exactly one accepted daemon request and one terminal completion per successful command. Match session/operation/command sequence/action/strategy/device/config hash and raw request payload. Command host window contains daemon request through terminal response. Replays, skipped command sequences, duplicate terminals or success after failure are hard errors",
+    "wait_sequence": ["open", "seal_b", "arrival", "admit_c", "c_released", "finish"],
+    "migration_sequence": ["open", "seal_b", "arrival", "admit_c", "c_released", "restore_b", "finish"],
+    "failure_sequence": "Retain attempted commands and all partial receipts; after protocol Failed there is no successful copy, C admission, B enable or ordinary fallback"
+  },
+  "state_transition_checks": [
+    {
+      "action": "open",
+      "before": "Unopened",
+      "after": "LoadingAB",
+      "required": "All three CPU-ready identities exact and live, no GPU registry or managed handles; config immutable, A/B authorization available and C authorization unavailable. Core response precedes controller A/B GPU-permit files"
+    },
+    {
+      "action": "seal_b",
+      "before": "LoadingAB",
+      "after": "ABSealed",
+      "required": "A/B fully initialized, B exactly total step1 with complete model/gradient/Adam checkpoint and host hold; B expected handles exactly equal current live whole process managed inventory including cached/non-model pages. Bind pre-epoch.checkpoint.json raw SHA. C has no GPU registration/state. A inventory may change within quota and is never frozen as B is"
+    },
+    {
+      "action": "arrival:wait",
+      "before": "ABSealed",
+      "after": "WaitingForBExit",
+      "required": "Frozen external C arrival emitted at or after scheduled time; daemon receipt follows it. B work permit only after successful arrival transition, then exactly63 tail steps, verification and actual release/exit. No B migration or A stop"
+    },
+    {
+      "action": "arrival:global/local",
+      "before": "ABSealed",
+      "after": "BHeld",
+      "required": "B quarantine installed before any Disable; exact stop target set global={A,B}, local={B}. Complete lease drain/context synchronization acknowledgements precede whole-B GPU-to-SHM copies. Positive successful copy and copied-state/capacity publication precede terminal BHeld. B remains gate-closed. Global re-enables A after copy; local never disables A"
+    },
+    {
+      "action": "admit_c",
+      "before": "WaitingForBExit|BHeld",
+      "after": "ACRunning",
+      "required": "wait: B actual exit0, old generation absent, registry and all GPU/SHM/host/table state zero. migration: B exact sealed handle set fully in SHM, no GPU B bytes, B gate still closed. C authorization only after these checks and fresh physical/managed resource checks. The completed admission response precedes C GPU-permit, first CUDA, handshake and all C allocations"
+    },
+    {
+      "action": "c_released",
+      "before": "ACRunning",
+      "after": "CReleased",
+      "required": "C64 steps and fixed validation complete. C numerical-role match to Native PASS. Controller's C-only exit permit, actual exit0/reap and original generation absence are bound; daemon registry and every C on/off-GPU allocation/storage/credit/pending transaction must be zero. A/B are not released or blocked by a shared all-worker exit barrier"
+    },
+    {
+      "action": "restore_b",
+      "before": "CReleased",
+      "after": "ABResumed",
+      "required": "No C physical or authorized credit remains. B live PID/starttime and sealed SHM handle generations unchanged. Managed B quota authorized only now; physical GPU free strictly exceeds complete payload plus1GiB. Stop targets global={A,B}, local={B}; drain/sync before successful full SHM-to-GPU copy and publication. Global A resume and B resume occur only after copy success. Controller B.work-allow follows successful response; worker post-release checkpoint equals pre-epoch and Native before any tail computation"
+    },
+    {
+      "action": "finish",
+      "before": "CReleased|ABResumed",
+      "after": "Finished",
+      "required": "A48x16 validated outputs, B64/C64 total steps and all three Native matches; all owned workers exit0 after separate finish barriers, registry/tables/held-state/quotas empty. Retain original wait B-before-C order and migration C-before-B-tail order"
+    }
+  ],
+  "daemon_and_sidecar_joins": {
+    "command_identity": "e5_cohort common fields: schema, session_id, operation_id, command sequence, action, strategy, state_before/after, monotonic_ns, full roles identity, active_pids. Exact enum spelling awaits actual serialization",
+    "quiescence_identity": "Keep command sequence distinct from sidecar quiesce sequence and scheduling epoch. Stop event gives target identity set and an operation-bound unique quiesce ID for each target; every sidecar receipt/daemon ACK uses that same binding",
+    "sidecar_required_chain": ["Disable received and gate closure", "all intercepted submit/allocation leases drained to0", "primary-context synchronization attempted", "successful context synchronization", "ACK emitted", "daemon ACK consumed", "copy begins"],
+    "quiescence_fields": "role/PID/starttime/device0/operation/session/epoch/quiesce-sequence, gate state, active_leases, current primary-context identity, sync CUDA result, single-submit-owner identity and scope. A prior or unrelated successful sync cannot satisfy this operation",
+    "enable_fields": "Identity-bound Enable request and ACK, corresponding state/permission and epoch, observed active set. Enable ACK is not a Disable ACK: do not require sync_success=true or zero leases after active work resumes",
+    "exact_targets": "Compare sets, not array order. In global each transfer pauses A+B, but measure A pause from A's own gate/quiesce receipt, not first group's B stop. Local must show no A Disable across the complete cohort session, including ordinary scheduler traces",
+    "ordinary_paths": "Audit all observed scheduling/auto-prefetch/retirement/control and submission events, not only e5-tagged success messages. Any B enable while held, premature C, unknown fourth client, local A stop or undeclared migration is rejected"
+  },
+  "copy_and_storage": {
+    "whole_B": "Expected inventory is exact generation-qualified complete B managed table at seal_b, not only model pointers. It must stay unchanged until restored and host-work released. Join model/gradient/optimizer CUDA storage pointer ranges from warm-ready.storages.json to current generation-qualified allocation_map lifetimes",
+    "allocation_map": "Existing allocation_map has PID/base/bytes/allocation_id and no device field. Establish device0 from the strict new-core identity/inventory and actual workload; do not invent device in old events. Full range coverage may span multiple internal128MiB handles",
+    "migration_binding": "For each direction, bind e5 copy_begin/end operation to exactly one migration cycle and its per-handle migration_start/end by PID, device, idx+generation and direction. Every expected handle succeeds with its exact positive byte count; no extra handles, missing end, cancellation or hidden SHM-to-host spill",
+    "publication_order": "GPU-to-SHM requires reservation, successful full copy, SHM state publish and Copied token before residency/capacity is usable by C. SHM-to-GPU requires successful full restore and residency publish before B Enable and work permit",
+    "counts": "wait has0 B migration cycles and0 A migration bytes; global/local have exactly1 complete D2H and1 complete H2D for B, and0 A/C migration bytes",
+    "numerical_confirmation": "B pre-epoch versus post-release checkpoint exact model/optimizer/gradient/RNG/data cursor equality plus matched Native all64 losses/finalstate; no assumption that a successful copy call alone proves correct data"
+  },
+  "credit_transactions": {
+    "required_receipt_identity": "A stable allocation transaction ID or equivalent uniquely joinable sequence is required from reserve through commit/rollback/free. Reserve precedes handle IDs, so handle IDs alone cannot bind an uncommitted failed allocation",
+    "ledger_fields": "role/PID/starttime/session, per-role monotonic credit sequence, transaction ID, requested bytes, rounded charged bytes, pending-before/after, logical-committed-before/after, actual on/off-GPU bytes, cap and authorization phase; commit/free adds pointer and exact generation handles",
+    "replay": "Reconstruct reserve→commit or reserve→rollback once per transaction; track every committed handle until exact free. Check sums and nonnegative arithmetic against role cap, coherent inventory snapshots and the daemon active-authorization pair. Duplicate commit/free, generation substitution, unexplained ledger jumps or successful allocation without table commit fail",
+    "held_B": "B logical committed allocation stays live in SHM while its physical GPU residency and active GPU authorization are zero. Never count removal of an authorization or ledger-only subtraction as a physical free",
+    "global_local_difference": "A credit allocations may proceed within its authorized ceiling in local copy windows. Global gate close must drain any pending transaction. A dynamic inventory snapshots must be transaction-coherent without silently stopping A for a local snapshot",
+    "failure_path": "Every allocation or insertion/population/storage-registration failure must release all partial physical/VA/table state and pending reservation. Failed free retains its charge and fails the cohort; no fallback automatic migration"
+  },
+  "worker_numerics_and_exit": {
+    "early_callable": "e5_role_audit.audit_role_numerics(root, role, reference_root, expected_reference_audit_sha256=...) validates one complete role and exact Native contents before the whole case completes; status has NUMERICAL_ROLE_ONLY scope",
+    "A": "Reuse raw 48x16 finite logits/SHA/argmax/token/timing validation. Compare all prompts, input IDs, output IDs and full logits exactly with the same-seed Native reference. The declared profile permits reuse across arrival patterns only when numerical request order and all inputs remain identical",
+    "B_C": "All64 losses and input/target/index hashes, exact complete checkpoint tensor/scalar/RNG/cursor manifest, raw data-order/eval predictions/labels and accuracy; B1+63, C0+64. Full raw tensor payloads are absent and are not claimed independently rehashed",
+    "exit_files_candidate": "exits/A.json, exits/B.json, exits/C.json contain role, session, actual worker PID/starttime, wrapper PID/PGID if distinct, actual exit code, host exit-observed/reaped timestamps and result SHA. Daemon role_exit independently confirms the old generation, registry and residual-state absence",
+    "release_order": "Finish-ready is written while GPU state is live. Exit permission precedes free/release candidate and actual exit. Worker allocator counters or empty_cache are diagnostic only. Cached dead identity handling must reject PID reuse/unknown identities and may accept only the narrowly verified owned generation with real exit0",
+    "audit_latency": "Save C numerical-audit start/end and exit/drain timestamps; if the audit delays B restoration it stays visible in the application timeline and all strategies use the same fixed validation rule"
+  },
+  "resources_and_budget": {
+    "same_floors": "Windows fresh nonce start>=4GiB/runtime>=1GiB, WSL>=1536MiB, GPU>=1GiB; existing3s local freshness and persistent NVML sequence/identity checks remain. Per-operation fresh resource receipts bind command times; restore actual physical free>payload+1GiB",
+    "separate_managed_evidence": "A+B and A+C measured actual managed state/peak fit the frozen cap while the separately measured real ABC complete-state requirement does not; quota totals are not evidence of pressure. Include tiny-allocation rounding/cache pages and separate physical unmanaged costs",
+    "SHM": "Whole B payload plus the frozen reservation margin fits the configured pool. Copy receipts prove SHM-only storage; no host-tier spill accepted",
+    "cleanup": "Real exits, empty registry and all cohort tables/held state/credits, owned daemon shutdown, expected SHM absence; failed attempts retain cleanup outcome separately"
+  },
+  "scene_and_measurement": {
+    "frozen_C_arrival": "Scheduled offset is identical across paired strategies and never adjusted after an observed miss. Record scheduled/emitted/worker-visible/core-received/C-admitted times separately, plus publisher lateness",
+    "actual_A_pending": "Join emitted arrival and actual response completion to the operation-bound switch envelope. Count requests pending at start versus arriving during the switch separately; scheduled arrival alone never qualifies",
+    "evict_and_restore": "Report pending and complete host request progress separately for each direction. Exact formal qualification policy for eviction versus restoration must be frozen prospectively; do not impose a new universal progress criterion after seeing traces",
+    "host_envelopes": "Copy RPC durations include host implementation overhead; complete A requests inside a positive copy RPC support host-observed progress only, not hardware DMA overlap",
+    "metrics": "A individual request queue/TTFT/TPOT/completion, C arrival/admission/modelready/fullAdamready/firststep/laststep/validation/free, B controlled hold and tail progress, all useful-work makespan and separate validation/release/cleanup makespan. Full-logit/state/eval validation overhead remains included according to the frozen correctness_instrumented_v1 lifecycle",
+    "limits": "48 requests and3 paired repeats support process/phenomenon examination, not stable P95/P99 or general system speedup. Wait deliberately changes B/C execution order. E2 natural queue and the direct controlled application endpoint are distinct causal mechanisms"
+  },
+  "outcomes_and_denominators": {
+    "hard_gates": "Numerical, protocol, scope, resource, provenance, real-exit or cleanup failure blocks formal acceptance. Missing mandatory safety evidence is explicit FAIL/INCOMPLETE_EVIDENCE, not a harmless scene miss",
+    "scene_gate": "Only predeclared actual-event/pending coverage missing with all hard gates passed becomes NOT_COVERED; preserve the attempt and never move trigger/retry as a replacement",
+    "matrix": "18 original cases: wait/global/local x steady/burst x3 paired repeats. Retain PASS/FAIL/NOT_COVERED/UNEXECUTED and all attempts. Strict paired statistics use only complete predetermined triplets meeting the same gates, independent of sign or magnitude; report numerator out of6 triplets",
+    "C_numerical_failure": "Do not issue B restore after failed C numerical verification. Preserve failure evidence and clean only owned processes without calling it a successful restore"
+  },
+  "open_schema_items_before_checker_freeze": [
+    "Actual Rust enum/JSON field names and one serialized example per action/phase",
+    "Command sequence versus sidecar quiesce sequence and scheduling epoch mapping",
+    "Stable allocation transaction/credit sequence and coherent snapshot version",
+    "Actual Copied token, SHM publish and migration-cycle join fields",
+    "Actual sidecar eager-init/context/handshake events for zero-GPU preload regression",
+    "Exact role_exit no-residual fields and independently observed process-generation absence",
+    "Prospective required A pending window(s) and C emission-lateness policy"
+  ]
+}

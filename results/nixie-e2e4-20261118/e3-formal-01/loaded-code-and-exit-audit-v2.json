@@ -1,0 +1,96 @@
+{
+  "schema": "e3-loaded-code-and-exit-provenance-v2-json-snapshot-values",
+  "status": "PASS",
+  "errors": [],
+  "planned_cases": 12,
+  "audited_cases": 12,
+  "cases": [
+    {
+      "case_id": "b16-s20-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "30e568993e35f1038339346b1bd1872d48e1abe8b1a17a515da531fafac93957",
+      "release_sha256": "ec4cadb9a9906c9b25ce1069dfbf5d5a3f2e12d761d75a356183d81018283fdc",
+      "completion_sha256": "96cc3889181286ed8df8c847f01c27c63af49c1295b76730026986cdc4bd6d6a"
+    },
+    {
+      "case_id": "b16-s20-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "36172c5a1253e951386e32a9b5d55a4693606d94fbf1a003f0a23268e543165b",
+      "release_sha256": "18ca95df2149dcbc3c6f2a94f577f15d3980f7283387c18f037b8b132a93888c",
+      "completion_sha256": "2f14986af9b2c8723f34a658cbab06472b9705c7dec2d7960b7f0e697356a57e"
+    },
+    {
+      "case_id": "b16-s21-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "d603935abbc3a372468faad748bb7a8fee5e3845e3e7ff9e9ab3842bf9c5fa5e",
+      "release_sha256": "b16011704ffb38351797bd11df32e821159504392c7a4cfc4e23ec0b822d77eb",
+      "completion_sha256": "048742d3bc7bfe14aebdf0271ce21d027c2d4f07c86c23f016dbd7e19e1783f7"
+    },
+    {
+      "case_id": "b16-s21-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "2f5771e2a08a99bf8ded2ecf6f971f8ec54a1420e331072593c0af3da2c6e8e8",
+      "release_sha256": "c3cc3d407a6cc298877de9cc6ff482c26029f2ba7bc69df4f9e437cf71ea1c4d",
+      "completion_sha256": "4bc298ddc00724e4bc70f8f83fa281a1b49bd29eb2e46defa681e5f22cda1de8"
+    },
+    {
+      "case_id": "b16-s22-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "be828af1c5becc81457e3d5a5d03c34fd066fa4057842876852bd62cf7c0b62c",
+      "release_sha256": "f3090697a7b060ff7cbcd506a6c2b2840d643899a10d055f1f873d450f8dc26f",
+      "completion_sha256": "5d9285b174671e3f17269a7344dbab64d0d39096f4ae99025a89f03e37498461"
+    },
+    {
+      "case_id": "b16-s22-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "4a7327afd1b06d2bab657d137e71663ba34f6ad9cc46506c178d4c8beac1c13c",
+      "release_sha256": "8e520ab2fbad61ecb7dde77af22d9bd92bca9678bd4d067239ed6b89e6064a36",
+      "completion_sha256": "e2a870e72abd74d429ef4013245e5718375e97e9b77a2a3664bb8c38e6f2fdcb"
+    },
+    {
+      "case_id": "b256-s20-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "4581afd5f524197ebc1131e476f36659cd8819077de9ca1a85481c56f1c16a70",
+      "release_sha256": "088065c5c5f181be366e25b8887b665cdd1a299f373727e171151bb74b0be2ac",
+      "completion_sha256": "dbb060aa3cbe04b63667405c1536472fc5214b4095a1fb972b3d0c3bc5235aa2"
+    },
+    {
+      "case_id": "b256-s20-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "33fe572846140e017fce28c4d918b286550c0b65557c0ad1076723eaa6410046",
+      "release_sha256": "97673cadcb6938d409175ad5bb551e2f268db1c85ce482de103b8a19508019bb",
+      "completion_sha256": "679d22ed4b4f0492ed66510a4cc56411f9fdbebd1f0cca41fe4bd5dcec30be0e"
+    },
+    {
+      "case_id": "b256-s21-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "ffe35a0d4dafee93e17ff0af8e837cf26f7f4146d95e4df28e2799658287da88",
+      "release_sha256": "c980e500755a4f5a4edbf161ddc177407eaf6506993defdfe42e637727f5336f",
+      "completion_sha256": "2a34bc1342bc176feec854c84548e9f2c2389c0f9234b98c2b5f8db3a0c3c752"
+    },
+    {
+      "case_id": "b256-s21-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "f575693b3fa4430c7f9a7cba5d854d99dbcbffbacfa9215cde3347fba55b7cca",
+      "release_sha256": "2ce4001261314faed01d48e2ca4ea403d8c140575c4cb4348ce28b3b8bd3fd56",
+      "completion_sha256": "e74186009e095e55610ab097f338beb229235ed9e3635b1519c6149cf6b7e234"
+    },
+    {
+      "case_id": "b256-s22-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "7d1d426e43061d338524d3604df62e3cdf8b78acaee059c8e04142564d7a2aaf",
+      "release_sha256": "db4a9f4fd098c6ed893cd6094ac409dbbcc322cc5670b3da38d1793c9881c156",
+      "completion_sha256": "46ff436fc5bb2cc4e6c2e59099787bdca6cdc97972b42a771ca2a165b5e7efb9"
+    },
+    {
+      "case_id": "b256-s22-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "246f9ced0e0a7612770df37c037b3dfb615e0be412a2a702191fad8982c5a3bd",
+      "release_sha256": "b62c055618444164a986176ec564ca9fa51557157e7f873cad20ab0589fb7490",
+      "completion_sha256": "e513f6751b73587ede47edf0319c43563abbb1378c9db8f2d4ecc260ae2cea4b"
+    }
+  ],
+  "manifest_sha256": "dc4b81292022f1aa436704609b02c49280cc9aee672a707319bbeb0f556d3322",
+  "auditor_sha256": "d78781d83471d6f5d8fae36ec59aec9335d0ea5091c5a821ee69fe8211d06f28",
+  "scope": "v1 incorrectly compared JSON reserialization byte hashes; v2 compares every JSON value plus original artifact hashes declared before execution. Supplementary provenance and completed worker lifecycle only; the frozen independent checker determines migration/progress correctness."
+}

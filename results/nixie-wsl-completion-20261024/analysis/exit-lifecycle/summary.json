@@ -1,0 +1,14 @@
+{
+  "runs": 11,
+  "fixed_regression_runs": 5,
+  "fixed_regression_passes": 5,
+  "fixed_observed_shutdown_cancellations": 3,
+  "fixed_failure_to_os_dead_ms": [
+    11.380724,
+    11.315158,
+    33.821718
+  ],
+  "archived_missing_cuda_error_code": 2,
+  "all_failed_attempts_remain_sync_false": true,
+  "failed_pid_postfailure_cuda_or_dma_or_enable": 0
+}

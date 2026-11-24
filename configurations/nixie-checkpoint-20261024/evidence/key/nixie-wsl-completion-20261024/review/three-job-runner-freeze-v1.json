@@ -1,0 +1,12 @@
+{
+  "status": "CPU_READY_MONITOR_INTEGRATION_PENDING",
+  "gpu_actions": false,
+  "test_exit_code": 0,
+  "test_log": "three-job-runner-cpu-v1.log",
+  "files": {
+    "run_three_job_capacity.py": "aea58e6e887936c0bea667a352c0c52a55a29b8b27f4a6e659496cd7fbb4fab4",
+    "test_three_job_capacity.py": "68f001219aa5d96b0f9aac6199842da53d7ae751a643befdd746043e07f41474",
+    "capacity_worker.py": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347"
+  },
+  "boundary": "Current runner CPU freeze only; final monitor helper/source identity captured separately before GPU execution"
+}

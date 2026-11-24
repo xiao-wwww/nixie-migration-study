@@ -1,0 +1,6 @@
+{
+  "status": "NOT_RUN",
+  "unit_of_independence": "one workload arrival-seed restart",
+  "fields": ["run_id", "cohort", "seed", "baseline", "gpu_uuid", "pressure_proxy_name", "pressure_proxy_value", "physical_free_bytes", "managed_resident_bytes", "unmanaged_resident_bytes", "reserved_bytes", "ttft_p95_ms", "tpot_p95_ms", "slo_met", "requests_arrived", "requests_completed", "requests_rejected", "requests_timed_out", "background_effective_samples_s", "background_relative_progress", "status", "exclusion_reason"],
+  "rule": "Only actual matched physical-pressure runs may populate this table. Failed/timeout points retained. Do not substitute logical managed cap or invent unavailable residency values."
+}

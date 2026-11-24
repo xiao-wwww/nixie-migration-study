@@ -1,0 +1,127 @@
+{
+  "status": "PASS_VISUAL_QA_AND_EXACT_DATA_INVARIANCE",
+  "inspected_pngs": 4,
+  "comparison_payloads": [
+    {
+      "comparison_set": "CAPACITY_V2_SUPPORTED",
+      "data_bytes_unchanged": true,
+      "old": {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/CAPACITY_V2_SUPPORTED/figure-data.json",
+        "sha256": "b8ce4fa9448b7f2f687f041127cb1917a3de4d9468732c95c1d126ec043dc360",
+        "bytes": 30989
+      },
+      "final": {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/CAPACITY_V2_SUPPORTED/figure-data.json",
+        "sha256": "b8ce4fa9448b7f2f687f041127cb1917a3de4d9468732c95c1d126ec043dc360",
+        "bytes": 30989
+      }
+    },
+    {
+      "comparison_set": "MIXED_REQUEST24_V1",
+      "data_bytes_unchanged": true,
+      "old": {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/MIXED_REQUEST24_V1/figure-data.json",
+        "sha256": "86e68f6a32b24f89aa9c215a8ef0e40e36041f5c0bad47737c2f484275f448ca",
+        "bytes": 23612
+      },
+      "final": {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/figure-data.json",
+        "sha256": "86e68f6a32b24f89aa9c215a8ef0e40e36041f5c0bad47737c2f484275f448ca",
+        "bytes": 23612
+      }
+    },
+    {
+      "comparison_set": "MIXED_WINDOW48_V1",
+      "data_bytes_unchanged": true,
+      "old": {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/MIXED_WINDOW48_V1/figure-data.json",
+        "sha256": "23eadf632512cd0c979f4bd2dc9ac3c4f3ad3685a5085c75df8d7e078a1bcc46",
+        "bytes": 5074
+      },
+      "final": {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_WINDOW48_V1/figure-data.json",
+        "sha256": "23eadf632512cd0c979f4bd2dc9ac3c4f3ad3685a5085c75df8d7e078a1bcc46",
+        "bytes": 5074
+      }
+    }
+  ],
+  "scope": "Only render layout changed after initial QA: separated title/legend, positive upper margin, spaced denominator labels. Old figures retained. Final PNGs visually inspected; same matplotlib figures exported as PDF. No source result, selected validation, design, aggregate or timing value changed.",
+  "final_render_script": {
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024/scripts/plot_capacity_completion_v2.py",
+    "sha256": "d46bad794878a4d87974d0b18f6000f85b51c108b2cf6db493ec8ed0b87da46a",
+    "bytes": 17211
+  },
+  "canonical_scripts_regular_file_preserved": true,
+  "final_outputs": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/mixed-v2-burst.pdf",
+      "sha256": "1bc0ed7b569c935cef138303c1b46162afeb16603d13e922ffd1bd06f6fa0033",
+      "bytes": 29326
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/figure-manifest.json",
+      "sha256": "e6c9705e38bd41e52490e8a1f35d45cfad019c340d660fd20aeea01045e178ee",
+      "bytes": 1689
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/mixed-v2-uniform.png",
+      "sha256": "599d49de019d75868827bc53644ba8dbf6820d832a46923dfab248673a55cd83",
+      "bytes": 193840
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/mixed-v2-uniform.pdf",
+      "sha256": "68de56f4b265900389b6f22c9b2961436c25a082862bca46261fba82a432f3c8",
+      "bytes": 29210
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/figure-data.json",
+      "sha256": "86e68f6a32b24f89aa9c215a8ef0e40e36041f5c0bad47737c2f484275f448ca",
+      "bytes": 23612
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_REQUEST24_V1/mixed-v2-burst.png",
+      "sha256": "11be77b8752fa53282ae43cc57b9ba1eedf4be4bbc02e79fc5b64c4866c81857",
+      "bytes": 209896
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/CAPACITY_V2_SUPPORTED/figure-manifest.json",
+      "sha256": "11f8400a65afa26f0191a804fb909f01a69f2d83474e650dc849865af8403d6b",
+      "bytes": 1163
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/CAPACITY_V2_SUPPORTED/capacity-v2-completion.png",
+      "sha256": "2590bcdbd38e15cbb928ccd19450d2a0ce9676a2919eec75f97e07607e53c99b",
+      "bytes": 158803
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/CAPACITY_V2_SUPPORTED/figure-data.json",
+      "sha256": "b8ce4fa9448b7f2f687f041127cb1917a3de4d9468732c95c1d126ec043dc360",
+      "bytes": 30989
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/CAPACITY_V2_SUPPORTED/capacity-v2-completion.pdf",
+      "sha256": "cd9c621eab3a578df3cb9e1a1319c69d65ebd4c20a51f789aa4e43fb0fdf7303",
+      "bytes": 27969
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_WINDOW48_V1/figure-manifest.json",
+      "sha256": "d2a5c16009fdee8d51fd0800fa61a6af56704c508cbc7cef458479e184c95506",
+      "bytes": 1150
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_WINDOW48_V1/figure-data.json",
+      "sha256": "23eadf632512cd0c979f4bd2dc9ac3c4f3ad3685a5085c75df8d7e078a1bcc46",
+      "bytes": 5074
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_WINDOW48_V1/mixed-window48-blocked.pdf",
+      "sha256": "79c2176597b9680ef0d6203a203bb9f11978588c149c11da903596e03f179c2c",
+      "bytes": 23918
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/figures-layout-v2/MIXED_WINDOW48_V1/mixed-window48-blocked.png",
+      "sha256": "679083ca3d77d79eed88002277a9d112a5d41d4c17f36b6688aed1f74bda83b2",
+      "bytes": 132909
+    }
+  ]
+}

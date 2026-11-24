@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "schema": "cublas-post-completion-exit-exception-v1",
+  "errors": [],
+  "fields": {
+    "event_type": "event_type",
+    "pid": "pid",
+    "tid": "tid",
+    "call_id": "call_id",
+    "symbol": "symbol",
+    "time": "monotonic_ns",
+    "context": "context",
+    "forward_path": "forward_path",
+    "forward_address": "forward_address",
+    "status": "status"
+  },
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/llm.log",
+      "bytes": 14966045,
+      "sha256": "434bdb96891f4242ac8b44a7cd408545e23753e7eb5bbe854d74de0d8d095a7d"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/train.log",
+      "bytes": 33828096,
+      "sha256": "e114d55119dfd205bdaf2bb612cdaece185d705e85c245a082a86bcdacbf7b48"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/pressure.log",
+      "bytes": 52017,
+      "sha256": "c16916eda20c62a77293b6f13673eb88206d77579123c12c84830c3a4bebf5df"
+    }
+  ],
+  "completed_calls": 47518,
+  "observed_symbols": {
+    "cublasLtMatmul": 21648,
+    "cublasSgemmStridedBatched": 4620,
+    "cublasSgemm_v2": 21250
+  },
+  "observed_forward_libraries": [
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+  ],
+  "threads_by_pid": {
+    "573676": [
+      573676
+    ],
+    "573680": [
+      573680
+    ]
+  },
+  "contexts_by_pid": {
+    "573676": [
+      "0x5b01611aa6d0"
+    ],
+    "573680": [
+      "0x60c517444670"
+    ]
+  },
+  "rejected_calls": 0,
+  "allowed_rejection_statuses": [],
+  "successful_quiescence_pairs": 278,
+  "acknowledged_quiescence_overlapping_cublas_calls": 0,
+  "scope": "Observed cuBLAS host-call evidence with an optional narrowly proven terminal exit exception. The failed sync remains false and cannot authorize DMA. Independent whole-group protocol and numerical/state validation are still required.",
+  "strict_report": {
+    "status": "PASS",
+    "schema": "cublas-trace-validator-v1",
+    "errors": [],
+    "fields": {
+      "event_type": "event_type",
+      "pid": "pid",
+      "tid": "tid",
+      "call_id": "call_id",
+      "symbol": "symbol",
+      "time": "monotonic_ns",
+      "context": "context",
+      "forward_path": "forward_path",
+      "forward_address": "forward_address",
+      "status": "status"
+    },
+    "input_files": [
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/llm.log",
+        "bytes": 14966045,
+        "sha256": "434bdb96891f4242ac8b44a7cd408545e23753e7eb5bbe854d74de0d8d095a7d"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/train.log",
+        "bytes": 33828096,
+        "sha256": "e114d55119dfd205bdaf2bb612cdaece185d705e85c245a082a86bcdacbf7b48"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/pressure.log",
+        "bytes": 52017,
+        "sha256": "c16916eda20c62a77293b6f13673eb88206d77579123c12c84830c3a4bebf5df"
+      }
+    ],
+    "completed_calls": 47518,
+    "observed_symbols": {
+      "cublasLtMatmul": 21648,
+      "cublasSgemmStridedBatched": 4620,
+      "cublasSgemm_v2": 21250
+    },
+    "observed_forward_libraries": [
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+    ],
+    "threads_by_pid": {
+      "573676": [
+        573676
+      ],
+      "573680": [
+        573680
+      ]
+    },
+    "contexts_by_pid": {
+      "573676": [
+        "0x5b01611aa6d0"
+      ],
+      "573680": [
+        "0x60c517444670"
+      ]
+    },
+    "rejected_calls": 0,
+    "allowed_rejection_statuses": [],
+    "successful_quiescence_pairs": 278,
+    "acknowledged_quiescence_overlapping_cublas_calls": 0,
+    "scope": "Observed cuBLAS host-call bindings/intervals only; GPU execution overlap, complete API coverage, application numerical correctness and whole-group migration authorization require separate evidence."
+  },
+  "completion_exit_proof": {
+    "status": "PASS",
+    "errors": [],
+    "exceptions": [],
+    "approved_strict_errors": []
+  },
+  "exit_codes_by_pid": {
+    "573676": 0,
+    "573680": 0,
+    "573684": 0
+  },
+  "exit_code_receipt": {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/results.json",
+    "bytes": 71992,
+    "sha256": "b3475e8dc819d95d9d82606ee9a095bdaac20ff3d809dfe100fe62b1e33aa997"
+  },
+  "additional_input_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/llm.log",
+      "bytes": 14966045,
+      "sha256": "434bdb96891f4242ac8b44a7cd408545e23753e7eb5bbe854d74de0d8d095a7d"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/train.log",
+      "bytes": 33828096,
+      "sha256": "e114d55119dfd205bdaf2bb612cdaece185d705e85c245a082a86bcdacbf7b48"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/pressure.log",
+      "bytes": 52017,
+      "sha256": "c16916eda20c62a77293b6f13673eb88206d77579123c12c84830c3a4bebf5df"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021832-993278-nixie-seed20-pressure100/daemon.trace.log",
+      "bytes": 865230,
+      "sha256": "ce28cd61c057975c2667d22dd5e48fb90d29762118c030cecb756bf0ca41ce96"
+    }
+  ],
+  "classification": "STRICT_PASS"
+}

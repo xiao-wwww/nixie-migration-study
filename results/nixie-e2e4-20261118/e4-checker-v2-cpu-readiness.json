@@ -1,0 +1,38 @@
+{
+  "schema": "nixie-e4-v2-checker-readiness-v1",
+  "status": "READY_FOR_NEW_FIXED_CALIBRATION",
+  "tests_run": 30,
+  "failures": 0,
+  "errors": 0,
+  "output": "test_actual_enable_semantics_allow_active_leases (test_e4_independent_checker_v2.E4AuditTests.test_actual_enable_semantics_allow_active_leases) ... ok\ntest_affine_all_elements_matches_loop (test_e4_independent_checker_v2.E4AuditTests.test_affine_all_elements_matches_loop) ... ok\ntest_all_135_unexecuted_are_retained (test_e4_independent_checker_v2.E4AuditTests.test_all_135_unexecuted_are_retained) ... ok\ntest_calibration_is_27_not_formal_completion (test_e4_independent_checker_v2.E4AuditTests.test_calibration_is_27_not_formal_completion) ... ok\ntest_complete_requests_pass (test_e4_independent_checker_v2.E4AuditTests.test_complete_requests_pass) ... ok\ntest_early_global_resume_rejected (test_e4_independent_checker_v2.E4AuditTests.test_early_global_resume_rejected) ... ok\ntest_enable_cannot_be_disguised_disable_ack (test_e4_independent_checker_v2.E4AuditTests.test_enable_cannot_be_disguised_disable_ack) ... ok\ntest_exact_binding_path_rejects_old_same_filename (test_e4_independent_checker_v2.E4AuditTests.test_exact_binding_path_rejects_old_same_filename) ... ok\ntest_full_b_digest_matches_direct_expected_bytes (test_e4_independent_checker_v2.E4AuditTests.test_full_b_digest_matches_direct_expected_bytes) ... ok\ntest_global_eviction_must_not_resume_b (test_e4_independent_checker_v2.E4AuditTests.test_global_eviction_must_not_resume_b) ... ok\ntest_global_missing_resume_not_pass (test_e4_independent_checker_v2.E4AuditTests.test_global_missing_resume_not_pass) ... ok\ntest_memory_nondivisible_tail_all_elements (test_e4_independent_checker_v2.E4AuditTests.test_memory_nondivisible_tail_all_elements) ... ok\ntest_missing_request_retains_denominator (test_e4_independent_checker_v2.E4AuditTests.test_missing_request_retains_denominator) ... ok\ntest_no_per_copy_progress_gate_added (test_e4_independent_checker_v2.E4AuditTests.test_no_per_copy_progress_gate_added) ... ok\ntest_profile_allows_seed_but_binds_work_and_timing (test_e4_independent_checker_v2.E4AuditTests.test_profile_allows_seed_but_binds_work_and_timing) ... ok\ntest_raw_readback_corruption_cannot_pass_claimed_hash (test_e4_independent_checker_v2.E4AuditTests.test_raw_readback_corruption_cannot_pass_claimed_hash) ... ok\ntest_self_declared_wrong_output_rejected (test_e4_independent_checker_v2.E4AuditTests.test_self_declared_wrong_output_rejected) ... ok\ntest_shifted_external_arrival_rejected (test_e4_independent_checker_v2.E4AuditTests.test_shifted_external_arrival_rejected) ... ok\ntest_v2_20ms_boundary_passes_10ms_target_not_required (test_e4_independent_checker_v2.E4AuditTests.test_v2_20ms_boundary_passes_10ms_target_not_required) ... ok\ntest_v2_20ms_plus_one_is_missing_not_safety_failure (test_e4_independent_checker_v2.E4AuditTests.test_v2_20ms_plus_one_is_missing_not_safety_failure) ... ok\ntest_v2_async_preflight_and_fast_poll_order_passes (test_e4_independent_checker_v2.E4AuditTests.test_v2_async_preflight_and_fast_poll_order_passes) ... ok\ntest_v2_both_actions_need_same_intermittent_phase (test_e4_independent_checker_v2.E4AuditTests.test_v2_both_actions_need_same_intermittent_phase) ... ok\ntest_v2_burst_phase_boundary_is_arrival_not_gpu_state (test_e4_independent_checker_v2.E4AuditTests.test_v2_burst_phase_boundary_is_arrival_not_gpu_state) ... ok\ntest_v2_compute_crossphase_still_valid20ms_pair (test_e4_independent_checker_v2.E4AuditTests.test_v2_compute_crossphase_still_valid20ms_pair) ... ok\ntest_v2_intermittent_crossphase_not_strict_pair (test_e4_independent_checker_v2.E4AuditTests.test_v2_intermittent_crossphase_not_strict_pair) ... ok\ntest_v2_missing_actual_request_never_substitutes_publisher (test_e4_independent_checker_v2.E4AuditTests.test_v2_missing_actual_request_never_substitutes_publisher) ... ok\ntest_v2_old_60_to_146ms_latencies_do_not_qualify (test_e4_independent_checker_v2.E4AuditTests.test_v2_old_60_to_146ms_latencies_do_not_qualify) ... ok\ntest_v2_slow_preflight_in_last150ms_notcovered (test_e4_independent_checker_v2.E4AuditTests.test_v2_slow_preflight_in_last150ms_notcovered) ... ok\ntest_v2_stale_resource_is_hard_failure_even_with_scene_missing (test_e4_independent_checker_v2.E4AuditTests.test_v2_stale_resource_is_hard_failure_even_with_scene_missing) ... ok\ntest_verification_inside_window_rejected (test_e4_independent_checker_v2.E4AuditTests.test_verification_inside_window_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 0.047s\n\nOK\n",
+  "sha256": {
+    "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+    "e4_case_v2.py": "5875403da3a4040a208076ad24ad83a987be9031cd5d5d7597161a2f489d6d5f",
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_independent_checker.py": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "test_e4_independent_checker_v2.py": "1f179f77741fe3ec44a907d4e57787d21f782694af1a710360791184dde99fc7",
+    "e4-timing-policy-v2.json": "7c96ebf3e4e5d2858b99796bfd43e927602a8edcf29316dd8a3cce71f48ab9b0"
+  },
+  "timing_policy": {
+    "schema": "e4-trigger20ms-v2",
+    "target_lateness_ns": 10000000,
+    "request_lateness_limit_ns": 20000000,
+    "preflight_lead_ns": 350000000,
+    "fast_poll_guard_ns": 150000000,
+    "resource_max_age_ns": 3000000000,
+    "intermittent_pair_policy": "same_arrival_emission_phase_in_both_actions",
+    "intermittent_pairing": "Per direction all three modes must occupy the same actual daemon request phase bin: [0,10ms) or [10,20ms]."
+  },
+  "controller_review": "Independent static review: single preflight sampling thread joins before main resumes sampling; dispatch sample ages derive from raw nonce/NVML receipts; child early-exit and preflight failure prevent dispatch; no core/worker changes.",
+  "peer_contract_review": "calibration_prepare confirmed final field and policy compatibility; separate AST-extracted dispatch mock covers success, preflight exception and stale resources.",
+  "boundary": [
+    "30 Windows CPU-only tests, no GPU/WSL execution by this audit",
+    "Original 785 checker and old calibration evidence unchanged",
+    "Raw daemon bounded request timestamps, not publishers, define 20ms coverage",
+    "10ms is a target, 20ms is per-case coverage; both intermittent actions must share arrival emission band across all three strategies",
+    "Burst arrival emission band is not a GPU busy/idle classification",
+    "No numeric, protocol, ownership or resource failures are exempted by timing eligibility",
+    "Each size needs all9 new calibration cases plus three strict timing-qualified workload triplets; old calibration gates cannot qualify new profile"
+  ]
+}

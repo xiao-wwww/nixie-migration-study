@@ -1,0 +1,53 @@
+{
+  "schema": "nixie-e4-frozen-inputs-v2",
+  "status": "FROZEN_CPU_REVIEWED_NOT_GPU_TESTED",
+  "created_utc": "2026-11-18T03:22:20.899836+00:00",
+  "file_sha256": {
+    "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+    "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_case.py": "49cde039d2fbf04cab903711859ed9d50ed44401548cd0d5bca910e475e66e45",
+    "e4_independent_checker.py": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9"
+  },
+  "timing_policy": {
+    "schema": "e4-trigger20ms-v2",
+    "target_lateness_ns": 10000000,
+    "request_lateness_limit_ns": 20000000,
+    "preflight_lead_ns": 350000000,
+    "fast_poll_guard_ns": 150000000,
+    "resource_max_age_ns": 3000000000,
+    "intermittent_pair_policy": "same_arrival_emission_phase_in_both_actions",
+    "intermittent_pairing": "Per direction all three modes must occupy the same actual daemon request phase bin: [0,10ms) or [10,20ms]."
+  },
+  "checker_cpu_tests": {
+    "tests": 30,
+    "errors": 0,
+    "failures": 0
+  },
+  "dispatch_cpu_mock_cases": [
+    {
+      "case": "success_single_channel_and_dispatch_order",
+      "status": "PASS"
+    },
+    {
+      "case": "preflight_failure_no_CLI",
+      "status": "PASS"
+    },
+    {
+      "case": "stale_resource_no_CLI",
+      "status": "PASS"
+    }
+  ],
+  "independent_source_review": "Final dispatch_started event ordering reviewed against controller 11a002c6; no remaining blocker.",
+  "test_script_sha256": "1f3381642110e8ad3cc2b4db70f3bb01c85edc49d7233560867185f1e673aa64",
+  "prior_frozen_configuration_sha256": "8d5b548a3fee1a1fb98278113cd99ec3bb3555ef0d3f20a525e9daead3f260d1",
+  "configuration_scope": "Same a63 worker, arithmetic, fixed arrivals, 2.3s observation, 2.5s B resume, 1536m pool and guards as v1. Only controller dispatch timing, prior-audit parsed-object release, and timing acceptance change.",
+  "single_NVML_channel": "One preflight thread; main performs no resource query while it is active. Join succeeds before command dispatch; dispatch_started event precedes resumed main sampling.",
+  "resource_freshness": "Raw Windows nonce and WSL/NVML timestamps are at most 3 seconds old at command dispatch; guard thresholds and core restore preflight are unchanged.",
+  "planned_calibration_cases": 27,
+  "planned_formal_cases": 135,
+  "size_gate": "All 9 new calibration cells and all 3 timing-qualified workload triplets per size must PASS; preserve original failed/unexecuted cells.",
+  "execution_owner": "Root only; no GPU/WSL started by preparation or CPU tests.",
+  "prior_attempts": "Old calibration and frozen v1 files remain unchanged; they cannot qualify the new v2 workload profile."
+}

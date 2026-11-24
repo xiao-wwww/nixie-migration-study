@@ -1,0 +1,5540 @@
+{
+  "schema": "e4-paired-screening-summary-v2-timing-qualified",
+  "audit_status": "INCOMPLETE",
+  "original_planned_cases": 135,
+  "original_planned_triplets": 45,
+  "status_counts": {
+    "PASS": 132,
+    "NOT_COVERED": 1,
+    "UNEXECUTED": 2
+  },
+  "qualified_complete_triplets": 38,
+  "cells": [
+    {
+      "size_mib": 16,
+      "a_kind": "compute",
+      "planned_triplets": 5,
+      "qualified_triplets": 5,
+      "local_minus_global_p95_ms": {
+        "n": 5,
+        "median": -0.7408584,
+        "minimum": -1.6844176999999991,
+        "maximum": 0.03158445000000021
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 5,
+        "median": -0.15019500000000008,
+        "minimum": -0.6288420000000006,
+        "maximum": 0.22009000000000079
+      },
+      "local_minus_control_p95_ms": {
+        "n": 5,
+        "median": -0.35156085000000026,
+        "minimum": -1.7874437499999971,
+        "maximum": 0.007647900000000263
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 5,
+          "median": 2.2906363499999998,
+          "minimum": 1.8344945499999996,
+          "maximum": 3.839340749999997
+        },
+        "global": {
+          "n": 5,
+          "median": 2.58300085,
+          "minimum": 1.9074910499999993,
+          "maximum": 4.400104799999999
+        },
+        "local": {
+          "n": 5,
+          "median": 1.8421424499999999,
+          "minimum": 1.7780198999999997,
+          "maximum": 2.7156871000000002
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 5,
+          "median": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 5,
+          "median": 6.935461,
+          "minimum": 6.574368,
+          "maximum": 7.210315
+        },
+        "local": {
+          "n": 5,
+          "median": 6.785266,
+          "minimum": 6.491429999999999,
+          "maximum": 7.37973
+        }
+      },
+      "observed_local_p95_lower_pairs": 4,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 16,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6984047,
+                    "global": 7723011,
+                    "local": 7310530
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 738964,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7503504,
+                    "global": 6960571,
+                    "local": 7708064
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 747493,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-compute-r1-control",
+              "global": "b16-compute-r1-global",
+              "local": "b16-compute-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 1.8344945499999996,
+              "global": 2.58300085,
+              "local": 1.8421424499999999
+            },
+            "local_minus_global_p95_ms": -0.7408584,
+            "local_minus_control_p95_ms": 0.007647900000000263,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 1.8344945499999996,
+            "global": 2.58300085,
+            "local": 1.8421424499999999
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.935461,
+            "local": 6.785266
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.38909,
+              "restore": 3.546371
+            },
+            "local": {
+              "evict": 3.185943,
+              "restore": 3.599323
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.118993,
+            "local": 5.974032
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 703.240554,
+            "global": 705.750519,
+            "local": 706.270547
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.006873,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.7408584,
+          "local_minus_global_copy_phase_ms": -0.15019500000000008,
+          "local_minus_control_p95_ms": 0.007647900000000263
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 16,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7356939,
+                    "local": 7566000,
+                    "global": 8255742
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 898803,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7860045,
+                    "local": 6707013,
+                    "global": 7963773
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1256760,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-compute-r2-control",
+              "local": "b16-compute-r2-local",
+              "global": "b16-compute-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 1.884269799999999,
+              "global": 1.9212371999999995,
+              "local": 1.8387206999999997
+            },
+            "local_minus_global_p95_ms": -0.08251649999999988,
+            "local_minus_control_p95_ms": -0.045549099999999454,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 1.884269799999999,
+            "global": 1.9212371999999995,
+            "local": 1.8387206999999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.915756,
+            "local": 6.716872
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.415765,
+              "restore": 3.499991
+            },
+            "local": {
+              "evict": 3.309564,
+              "restore": 3.407308
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.195552,
+            "local": 6.0559080000000005
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.249749,
+            "global": 706.292525,
+            "local": 705.130634
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.263175,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.08251649999999988,
+          "local_minus_global_copy_phase_ms": -0.19888399999999962,
+          "local_minus_control_p95_ms": -0.045549099999999454
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 16,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7916496,
+                    "global": 7689430,
+                    "local": 8068295
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 378865,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8778448,
+                    "global": 6186450,
+                    "local": 7169935
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 2591998,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-compute-r3-control",
+              "global": "b16-compute-r3-global",
+              "local": "b16-compute-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.5654636499999968,
+              "global": 3.1133746999999983,
+              "local": 1.7780198999999997
+            },
+            "local_minus_global_p95_ms": -1.3353547999999986,
+            "local_minus_control_p95_ms": -1.7874437499999971,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.5654636499999968,
+            "global": 3.1133746999999983,
+            "local": 1.7780198999999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 7.210315,
+            "local": 7.37973
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.482672,
+              "restore": 3.727643
+            },
+            "local": {
+              "evict": 3.767898,
+              "restore": 3.611832
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.396298,
+            "local": 6.402354
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.819732,
+            "global": 705.087495,
+            "local": 705.178778
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.445281,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -1.3353547999999986,
+          "local_minus_global_copy_phase_ms": 0.16941500000000076,
+          "local_minus_control_p95_ms": -1.7874437499999971
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 16,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7133655,
+                    "local": 7460124,
+                    "global": 8561491
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1427836,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 6750569,
+                    "local": 7540409,
+                    "global": 7917708
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1167139,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-compute-r4-control",
+              "local": "b16-compute-r4-local",
+              "global": "b16-compute-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.2906363499999998,
+              "global": 1.9074910499999993,
+              "local": 1.9390754999999995
+            },
+            "local_minus_global_p95_ms": 0.03158445000000021,
+            "local_minus_control_p95_ms": -0.35156085000000026,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.2906363499999998,
+            "global": 1.9074910499999993,
+            "local": 1.9390754999999995
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.574368,
+            "local": 6.7944580000000006
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.213712,
+              "restore": 3.360656
+            },
+            "local": {
+              "evict": 3.575351,
+              "restore": 3.219107
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 5.912344,
+            "local": 6.023822
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.833069,
+            "global": 706.099255,
+            "local": 705.625491
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.021951000000001,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.03158445000000021,
+          "local_minus_global_copy_phase_ms": 0.22009000000000079,
+          "local_minus_control_p95_ms": -0.35156085000000026
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 16,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7436945,
+                    "global": 8304501,
+                    "local": 6775385
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1529116,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7236697,
+                    "global": 8252852,
+                    "local": 6905156
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1347696,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-compute-r5-control",
+              "global": "b16-compute-r5-global",
+              "local": "b16-compute-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.839340749999997,
+              "global": 4.400104799999999,
+              "local": 2.7156871000000002
+            },
+            "local_minus_global_p95_ms": -1.6844176999999991,
+            "local_minus_control_p95_ms": -1.123653649999997,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.839340749999997,
+            "global": 4.400104799999999,
+            "local": 2.7156871000000002
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 7.120272,
+            "local": 6.491429999999999
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.329303,
+              "restore": 3.790969
+            },
+            "local": {
+              "evict": 2.975428,
+              "restore": 3.516002
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.312469999999999,
+            "local": 5.710943
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.53952,
+            "global": 707.332941,
+            "local": 706.321237
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.589976,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -1.6844176999999991,
+          "local_minus_global_copy_phase_ms": -0.6288420000000006,
+          "local_minus_control_p95_ms": -1.123653649999997
+        }
+      ]
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "memory",
+      "planned_triplets": 5,
+      "qualified_triplets": 5,
+      "local_minus_global_p95_ms": {
+        "n": 5,
+        "median": -0.2714855500000013,
+        "minimum": -4.349960649999947,
+        "maximum": 2.3445475999999967
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 5,
+        "median": -0.2470410000000003,
+        "minimum": -0.8207139999999997,
+        "maximum": 0.9749670000000012
+      },
+      "local_minus_control_p95_ms": {
+        "n": 5,
+        "median": 1.839295250000001,
+        "minimum": 0.5681193000000011,
+        "maximum": 2.9493767
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 5,
+          "median": 8.3277784,
+          "minimum": 8.0451837,
+          "maximum": 9.141266849999997
+        },
+        "global": {
+          "n": 5,
+          "median": 9.7484288,
+          "minimum": 7.90945945,
+          "maximum": 14.059346799999945
+        },
+        "local": {
+          "n": 5,
+          "median": 10.0620054,
+          "minimum": 9.476943249999998,
+          "maximum": 11.2771551
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 5,
+          "median": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 5,
+          "median": 7.013397,
+          "minimum": 6.76913,
+          "maximum": 7.764337
+        },
+        "local": {
+          "n": 5,
+          "median": 6.975102,
+          "minimum": 6.766356,
+          "maximum": 7.797541000000001
+        }
+      },
+      "observed_local_p95_lower_pairs": 3,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 16,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 10323631,
+                    "global": 7962004,
+                    "local": 7116141
+                  },
+                  "arrival_emission_phases": {
+                    "control": "post_burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 3207490,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8050135,
+                    "global": 7744461,
+                    "local": 7894198
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 305674,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-memory-r1-control",
+              "global": "b16-memory-r1-global",
+              "local": "b16-memory-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 8.3277784,
+              "global": 9.094086,
+              "local": 11.2771551
+            },
+            "local_minus_global_p95_ms": 2.183069099999999,
+            "local_minus_control_p95_ms": 2.9493767,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 8.3277784,
+            "global": 9.094086,
+            "local": 11.2771551
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 7.013397,
+            "local": 6.766356
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.339208,
+              "restore": 3.674189
+            },
+            "local": {
+              "evict": 3.253709,
+              "restore": 3.512647
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.093719,
+            "local": 6.051256
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 699.694872,
+            "global": 706.857812,
+            "local": 706.739088
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.512926,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 2.183069099999999,
+          "local_minus_global_copy_phase_ms": -0.2470410000000003,
+          "local_minus_control_p95_ms": 2.9493767
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 16,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8519329,
+                    "local": 6949134,
+                    "global": 8377927
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1570195,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7752776,
+                    "local": 7244274,
+                    "global": 7863565
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 619291,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-memory-r2-control",
+              "local": "b16-memory-r2-local",
+              "global": "b16-memory-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 8.0451837,
+              "global": 7.90945945,
+              "local": 10.254007049999997
+            },
+            "local_minus_global_p95_ms": 2.3445475999999967,
+            "local_minus_control_p95_ms": 2.208823349999996,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 8.0451837,
+            "global": 7.90945945,
+            "local": 10.254007049999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.76913,
+            "local": 6.975102
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.157326,
+              "restore": 3.611804
+            },
+            "local": {
+              "evict": 3.190842,
+              "restore": 3.78426
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 5.958015,
+            "local": 6.183578000000001
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.018324,
+            "global": 706.616759,
+            "local": 706.413023
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 8.955169000000001,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 2.3445475999999967,
+          "local_minus_global_copy_phase_ms": 0.20597200000000004,
+          "local_minus_control_p95_ms": 2.208823349999996
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 16,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7520094,
+                    "global": 7785245,
+                    "local": 8213119
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 693025,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7290950,
+                    "global": 8928743,
+                    "local": 8364446
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1637793,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-memory-r3-control",
+              "global": "b16-memory-r3-global",
+              "local": "b16-memory-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 8.22271015,
+              "global": 10.787510049999996,
+              "local": 10.0620054
+            },
+            "local_minus_global_p95_ms": -0.725504649999996,
+            "local_minus_control_p95_ms": 1.839295250000001,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 8.22271015,
+            "global": 10.787510049999996,
+            "local": 10.0620054
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.8225739999999995,
+            "local": 7.797541000000001
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.185648,
+              "restore": 3.636926
+            },
+            "local": {
+              "evict": 3.558488,
+              "restore": 4.239053
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.076075,
+            "local": 6.820926999999999
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.683444,
+            "global": 708.16884,
+            "local": 707.382329
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.490485,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.725504649999996,
+          "local_minus_global_copy_phase_ms": 0.9749670000000012,
+          "local_minus_control_p95_ms": 1.839295250000001
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 16,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7707721,
+                    "local": 7950358,
+                    "global": 9235712
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1527991,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7359978,
+                    "local": 9010045,
+                    "global": 7273886
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1736159,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-memory-r4-control",
+              "local": "b16-memory-r4-local",
+              "global": "b16-memory-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 8.521249849999991,
+              "global": 9.7484288,
+              "local": 9.476943249999998
+            },
+            "local_minus_global_p95_ms": -0.2714855500000013,
+            "local_minus_control_p95_ms": 0.9556934000000066,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 8.521249849999991,
+            "global": 9.7484288,
+            "local": 9.476943249999998
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 7.764337,
+            "local": 6.9436230000000005
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 4.267685,
+              "restore": 3.496652
+            },
+            "local": {
+              "evict": 3.326369,
+              "restore": 3.617254
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.97945,
+            "local": 6.062465
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.476252,
+            "global": 705.022014,
+            "local": 707.080947
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 10.191808,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.2714855500000013,
+          "local_minus_global_copy_phase_ms": -0.8207139999999997,
+          "local_minus_control_p95_ms": 0.9556934000000066
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 16,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7197878,
+                    "global": 7093444,
+                    "local": 8431415
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1337971,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8012833,
+                    "global": 7283991,
+                    "local": 8899346
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1615355,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-memory-r5-control",
+              "global": "b16-memory-r5-global",
+              "local": "b16-memory-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 9.141266849999997,
+              "global": 14.059346799999945,
+              "local": 9.709386149999998
+            },
+            "local_minus_global_p95_ms": -4.349960649999947,
+            "local_minus_control_p95_ms": 0.5681193000000011,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 9.141266849999997,
+            "global": 14.059346799999945,
+            "local": 9.709386149999998
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 7.756864,
+            "local": 6.976241
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.519177,
+              "restore": 4.237687
+            },
+            "local": {
+              "evict": 3.519695,
+              "restore": 3.456546
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.7249479999999995,
+            "local": 6.252925
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.8131,
+            "global": 707.789628,
+            "local": 706.326873
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 10.217799,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -4.349960649999947,
+          "local_minus_global_copy_phase_ms": -0.7806230000000003,
+          "local_minus_control_p95_ms": 0.5681193000000011
+        }
+      ]
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "planned_triplets": 5,
+      "qualified_triplets": 3,
+      "local_minus_global_p95_ms": {
+        "n": 3,
+        "median": 0.13224989999999948,
+        "minimum": -1.6653603499999905,
+        "maximum": 0.47064345000000474
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 3,
+        "median": -0.03539000000000048,
+        "minimum": -0.5634870000000003,
+        "maximum": -0.03197299999999892
+      },
+      "local_minus_control_p95_ms": {
+        "n": 3,
+        "median": -0.024154800000000254,
+        "minimum": -0.16337734999999975,
+        "maximum": 1.5566278499999988
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 3,
+          "median": 2.0629428999999995,
+          "minimum": 1.9361890999999998,
+          "maximum": 2.0930429999999998
+        },
+        "global": {
+          "n": 3,
+          "median": 3.022173499999994,
+          "minimum": 1.9366383,
+          "maximum": 3.56492589999999
+        },
+        "local": {
+          "n": 3,
+          "median": 2.0688881999999995,
+          "minimum": 1.8995655499999997,
+          "maximum": 3.4928169499999986
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 3,
+          "median": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 3,
+          "median": 6.8469750000000005,
+          "minimum": 6.826941,
+          "maximum": 7.138728
+        },
+        "local": {
+          "n": 3,
+          "median": 6.794968000000001,
+          "minimum": 6.575241,
+          "maximum": 6.811585
+        }
+      },
+      "observed_local_p95_lower_pairs": 1,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 16,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7854407,
+                    "global": 9430430,
+                    "local": 7937452
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1576023,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7856974,
+                    "global": 7778404,
+                    "local": 7389285
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 467689,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-intermittent-r1-control",
+              "global": "b16-intermittent-r1-global",
+              "local": "b16-intermittent-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.0930429999999998,
+              "global": 1.9366383,
+              "local": 2.0688881999999995
+            },
+            "local_minus_global_p95_ms": 0.13224989999999948,
+            "local_minus_control_p95_ms": -0.024154800000000254,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.0930429999999998,
+            "global": 1.9366383,
+            "local": 2.0688881999999995
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.8469750000000005,
+            "local": 6.811585
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.319522,
+              "restore": 3.527453
+            },
+            "local": {
+              "evict": 3.207683,
+              "restore": 3.603902
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.097754999999999,
+            "local": 6.080305
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.029481,
+            "global": 705.130979,
+            "local": 705.260605
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.26675,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.13224989999999948,
+          "local_minus_global_copy_phase_ms": -0.03539000000000048,
+          "local_minus_control_p95_ms": -0.024154800000000254
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 16,
+            "repeat": 2,
+            "status": "TIMING_PHASE_NOT_MATCHED",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6976234,
+                    "local": 8180277,
+                    "global": 7899294
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1204043,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 18488254,
+                    "local": 7874967,
+                    "global": 7204865
+                  },
+                  "arrival_emission_phases": {
+                    "control": "post_burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 11283389,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-intermittent-r2-control",
+              "local": "b16-intermittent-r2-local",
+              "global": "b16-intermittent-r2-global"
+            }
+          },
+          "complete_valid_triplet": false,
+          "p95_gpu_completion_ms": {
+            "control": 4.767999699999998,
+            "global": 3.608586399999996,
+            "local": 1.97325505
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.589834,
+            "local": 6.3416440000000005
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.126507,
+              "restore": 3.463327
+            },
+            "local": {
+              "evict": 3.030285,
+              "restore": 3.311359
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 5.80639,
+            "local": 5.594843
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 713.635188,
+            "global": 705.725058,
+            "local": 705.934062
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 8.894193999999999,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -1.6353313499999962,
+          "local_minus_global_copy_phase_ms": -0.24818999999999924,
+          "local_minus_control_p95_ms": -2.7947446499999984
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 16,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8044587,
+                    "global": 7573019,
+                    "local": 8211324
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 638305,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8631032,
+                    "global": 8243931,
+                    "local": 8615182
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 387101,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-intermittent-r3-control",
+              "global": "b16-intermittent-r3-global",
+              "local": "b16-intermittent-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 1.9361890999999998,
+              "global": 3.022173499999994,
+              "local": 3.4928169499999986
+            },
+            "local_minus_global_p95_ms": 0.47064345000000474,
+            "local_minus_control_p95_ms": 1.5566278499999988,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 1.9361890999999998,
+            "global": 3.022173499999994,
+            "local": 3.4928169499999986
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.826941,
+            "local": 6.794968000000001
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.341662,
+              "restore": 3.485279
+            },
+            "local": {
+              "evict": 3.477228,
+              "restore": 3.31774
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 5.994182,
+            "local": 5.966540999999999
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.636303,
+            "global": 707.329083,
+            "local": 706.023412
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.404598,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.47064345000000474,
+          "local_minus_global_copy_phase_ms": -0.03197299999999892,
+          "local_minus_control_p95_ms": 1.5566278499999988
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 16,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8203630,
+                    "local": 8634604,
+                    "global": 7365690
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1268914,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8188929,
+                    "local": 6417003,
+                    "global": 7792204
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1771926,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-intermittent-r4-control",
+              "local": "b16-intermittent-r4-local",
+              "global": "b16-intermittent-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.0629428999999995,
+              "global": 3.56492589999999,
+              "local": 1.8995655499999997
+            },
+            "local_minus_global_p95_ms": -1.6653603499999905,
+            "local_minus_control_p95_ms": -0.16337734999999975,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.0629428999999995,
+            "global": 3.56492589999999,
+            "local": 1.8995655499999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 7.138728,
+            "local": 6.575241
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.570701,
+              "restore": 3.568027
+            },
+            "local": {
+              "evict": 3.206155,
+              "restore": 3.369086
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 6.244509000000001,
+            "local": 5.883852
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.762295,
+            "global": 707.248944,
+            "local": 703.297038
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 9.768421,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -1.6653603499999905,
+          "local_minus_global_copy_phase_ms": -0.5634870000000003,
+          "local_minus_control_p95_ms": -0.16337734999999975
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 16,
+            "repeat": 5,
+            "status": "TIMING_PHASE_NOT_MATCHED",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8331325,
+                    "global": 13701487,
+                    "local": 8182924
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "post_burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 5518563,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7599582,
+                    "global": 7604230,
+                    "local": 8233930
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 634348,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b16-intermittent-r5-control",
+              "global": "b16-intermittent-r5-global",
+              "local": "b16-intermittent-r5-local"
+            }
+          },
+          "complete_valid_triplet": false,
+          "p95_gpu_completion_ms": {
+            "control": 3.935083099999999,
+            "global": 2.3808805499999988,
+            "local": 4.230230149999999
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 6.571401,
+            "local": 6.938073
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 3.307554,
+              "restore": 3.263847
+            },
+            "local": {
+              "evict": 3.221534,
+              "restore": 3.716539
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 5.920607,
+            "local": 6.182299
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.573116,
+            "global": 699.924541,
+            "local": 706.278117
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 8.684168,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 1.8493496,
+          "local_minus_global_copy_phase_ms": 0.36667200000000033,
+          "local_minus_control_p95_ms": 0.29514704999999974
+        }
+      ]
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "compute",
+      "planned_triplets": 5,
+      "qualified_triplets": 5,
+      "local_minus_global_p95_ms": {
+        "n": 5,
+        "median": 0.04006955000000012,
+        "minimum": -3.2685845499999995,
+        "maximum": 0.7169953500000359
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 5,
+        "median": -0.18406300000000186,
+        "minimum": -2.020260999999998,
+        "maximum": 0.8282930000000022
+      },
+      "local_minus_control_p95_ms": {
+        "n": 5,
+        "median": -1.3210266499999996,
+        "minimum": -1.5001481499999993,
+        "maximum": 1.4505674499999994
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 5,
+          "median": 3.5036277499999975,
+          "minimum": 1.9725183499999992,
+          "maximum": 3.761387749999999
+        },
+        "global": {
+          "n": 5,
+          "median": 2.9717849499999978,
+          "minimum": 2.029200199999998,
+          "maximum": 5.489454549999999
+        },
+        "local": {
+          "n": 5,
+          "median": 2.2946725999999997,
+          "minimum": 1.8223931499999997,
+          "maximum": 4.2379223
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 5,
+          "median": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 5,
+          "median": 49.7111,
+          "minimum": 49.218132,
+          "maximum": 50.649245
+        },
+        "local": {
+          "n": 5,
+          "median": 49.07184,
+          "minimum": 48.628984,
+          "maximum": 50.539393000000004
+        }
+      },
+      "observed_local_p95_lower_pairs": 2,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 256,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8246562,
+                    "global": 6912075,
+                    "local": 8046491
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1334487,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7992799,
+                    "global": 6839311,
+                    "local": 7743809
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1153488,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-compute-r1-control",
+              "global": "b256-compute-r1-global",
+              "local": "b256-compute-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 1.9725183499999992,
+              "global": 2.9717849499999978,
+              "local": 3.4230857999999986
+            },
+            "local_minus_global_p95_ms": 0.45130085000000086,
+            "local_minus_control_p95_ms": 1.4505674499999994,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 1.9725183499999992,
+            "global": 2.9717849499999978,
+            "local": 3.4230857999999986
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 50.649245,
+            "local": 48.628984
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 22.398532,
+              "restore": 28.250713
+            },
+            "local": {
+              "evict": 21.741952,
+              "restore": 26.887032
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 49.58996500000001,
+            "local": 47.930263999999994
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.435517,
+            "global": 731.640379,
+            "local": 729.286305
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 53.060289,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.45130085000000086,
+          "local_minus_global_copy_phase_ms": -2.020260999999998,
+          "local_minus_control_p95_ms": 1.4505674499999994
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 256,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7529336,
+                    "local": 6700216,
+                    "global": 6643868
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 885468,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7798930,
+                    "local": 8562862,
+                    "global": 6859340
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1703522,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-compute-r2-control",
+              "local": "b256-compute-r2-local",
+              "global": "b256-compute-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.5036277499999975,
+              "global": 3.5209269499999643,
+              "local": 4.2379223
+            },
+            "local_minus_global_p95_ms": 0.7169953500000359,
+            "local_minus_control_p95_ms": 0.7342945500000027,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.5036277499999975,
+            "global": 3.5209269499999643,
+            "local": 4.2379223
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.7111,
+            "local": 50.539393000000004
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.83469,
+              "restore": 27.87641
+            },
+            "local": {
+              "evict": 21.923114,
+              "restore": 28.616279
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 49.013813,
+            "local": 49.718023
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.982239,
+            "global": 731.944023,
+            "local": 732.892556
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 52.606829000000005,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.7169953500000359,
+          "local_minus_global_copy_phase_ms": 0.8282930000000022,
+          "local_minus_control_p95_ms": 0.7342945500000027
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 256,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6976744,
+                    "global": 6982922,
+                    "local": 8031593
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1054849,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7311073,
+                    "global": 9347543,
+                    "local": 6993839
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 2353704,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-compute-r3-control",
+              "global": "b256-compute-r3-global",
+              "local": "b256-compute-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.761387749999999,
+              "global": 2.2546030499999996,
+              "local": 2.2946725999999997
+            },
+            "local_minus_global_p95_ms": 0.04006955000000012,
+            "local_minus_control_p95_ms": -1.4667151499999993,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.761387749999999,
+            "global": 2.2546030499999996,
+            "local": 2.2946725999999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.255903,
+            "local": 49.07184
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.460266,
+              "restore": 27.795637
+            },
+            "local": {
+              "evict": 21.953098,
+              "restore": 27.118742
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.451499,
+            "local": 48.344462
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.19154,
+            "global": 733.368896,
+            "local": 728.523529
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 51.557375,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.04006955000000012,
+          "local_minus_global_copy_phase_ms": -0.18406300000000186,
+          "local_minus_control_p95_ms": -1.4667151499999993
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 256,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6934313,
+                    "local": 7086200,
+                    "global": 7963443
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1029130,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 9406734,
+                    "local": 7715560,
+                    "global": 8242614
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1691174,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-compute-r4-control",
+              "local": "b256-compute-r4-local",
+              "global": "b256-compute-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.7210181499999986,
+              "global": 5.489454549999999,
+              "local": 2.2208699999999992
+            },
+            "local_minus_global_p95_ms": -3.2685845499999995,
+            "local_minus_control_p95_ms": -1.5001481499999993,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.7210181499999986,
+            "global": 5.489454549999999,
+            "local": 2.2208699999999992
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 50.550713,
+            "local": 48.98995600000001
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.992405,
+              "restore": 28.558308
+            },
+            "local": {
+              "evict": 21.53957,
+              "restore": 27.450386
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 49.560287,
+            "local": 48.354087
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 704.327219,
+            "global": 732.562886,
+            "local": 730.564843
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 53.317678,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -3.2685845499999995,
+          "local_minus_global_copy_phase_ms": -1.5607569999999953,
+          "local_minus_control_p95_ms": -1.5001481499999993
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 256,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7690550,
+                    "global": 7551428,
+                    "local": 7218465
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 472085,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8311940,
+                    "global": 7182101,
+                    "local": 8102434
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1129839,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-compute-r5-control",
+              "global": "b256-compute-r5-global",
+              "local": "b256-compute-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.1434197999999993,
+              "global": 2.029200199999998,
+              "local": 1.8223931499999997
+            },
+            "local_minus_global_p95_ms": -0.2068070499999981,
+            "local_minus_control_p95_ms": -1.3210266499999996,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.1434197999999993,
+            "global": 2.029200199999998,
+            "local": 1.8223931499999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.218132,
+            "local": 49.452483
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.810631,
+              "restore": 27.407501
+            },
+            "local": {
+              "evict": 22.141725,
+              "restore": 27.310758
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.532283,
+            "local": 48.54173
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.608905,
+            "global": 729.890989,
+            "local": 730.572276
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 51.769605999999996,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.2068070499999981,
+          "local_minus_global_copy_phase_ms": 0.23435100000000375,
+          "local_minus_control_p95_ms": -1.3210266499999996
+        }
+      ]
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "memory",
+      "planned_triplets": 5,
+      "qualified_triplets": 5,
+      "local_minus_global_p95_ms": {
+        "n": 5,
+        "median": -8.478861249999948,
+        "minimum": -9.792351799999995,
+        "maximum": -6.368019249999955
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 5,
+        "median": -0.3579259999999991,
+        "minimum": -3.519508000000002,
+        "maximum": 0.8391849999999934
+      },
+      "local_minus_control_p95_ms": {
+        "n": 5,
+        "median": -0.952440349999998,
+        "minimum": -2.156632699999994,
+        "maximum": 2.710304550000002
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 5,
+          "median": 9.907503049999997,
+          "minimum": 7.9827192,
+          "maximum": 10.733203899999994
+        },
+        "global": {
+          "n": 5,
+          "median": 17.359111849999955,
+          "minimum": 16.921066949999947,
+          "maximum": 19.574490499999996
+        },
+        "local": {
+          "n": 5,
+          "median": 9.216928849999999,
+          "minimum": 8.442205699999999,
+          "maximum": 10.9910926
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 5,
+          "median": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 5,
+          "median": 50.482568,
+          "minimum": 49.481291,
+          "maximum": 53.319581
+        },
+        "local": {
+          "n": 5,
+          "median": 50.155973,
+          "minimum": 49.123365,
+          "maximum": 50.741605
+        }
+      },
+      "observed_local_p95_lower_pairs": 5,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 256,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7440107,
+                    "global": 8920627,
+                    "local": 7717261
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1480520,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8075296,
+                    "global": 7492503,
+                    "local": 7644315
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 582793,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-memory-r1-control",
+              "global": "b256-memory-r1-global",
+              "local": "b256-memory-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 7.9827192,
+              "global": 19.574490499999996,
+              "local": 10.59855525
+            },
+            "local_minus_global_p95_ms": -8.975935249999996,
+            "local_minus_control_p95_ms": 2.6158360500000004,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 7.9827192,
+            "global": 19.574490499999996,
+            "local": 10.59855525
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 51.196431000000004,
+            "local": 50.741605
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 23.259467,
+              "restore": 27.936964
+            },
+            "local": {
+              "evict": 22.143338,
+              "restore": 28.598267
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 50.026911999999996,
+            "local": 49.899733
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.480101,
+            "global": 730.18184,
+            "local": 730.816403
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 53.483864999999994,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -8.975935249999996,
+          "local_minus_global_copy_phase_ms": -0.45482600000000417,
+          "local_minus_control_p95_ms": 2.6158360500000004
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 256,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6986719,
+                    "local": 8262092,
+                    "global": 7447072
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1275373,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7757549,
+                    "local": 7429084,
+                    "global": 7628401
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 328465,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-memory-r2-control",
+              "local": "b256-memory-r2-local",
+              "global": "b256-memory-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 10.733203899999994,
+              "global": 17.042846499999964,
+              "local": 8.5765712
+            },
+            "local_minus_global_p95_ms": -8.466275299999964,
+            "local_minus_control_p95_ms": -2.156632699999994,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 10.733203899999994,
+            "global": 17.042846499999964,
+            "local": 8.5765712
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.492753,
+            "local": 50.331937999999994
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.566257,
+              "restore": 27.926496
+            },
+            "local": {
+              "evict": 22.155592,
+              "restore": 28.176346
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.731087,
+            "local": 49.455146
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 703.019722,
+            "global": 732.302277,
+            "local": 729.980209
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 52.257866,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -8.466275299999964,
+          "local_minus_global_copy_phase_ms": 0.8391849999999934,
+          "local_minus_control_p95_ms": -2.156632699999994
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 256,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8097851,
+                    "global": 7040797,
+                    "local": 6690840
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1407011,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7589772,
+                    "global": 7077181,
+                    "local": 6628872
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 960900,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-memory-r3-control",
+              "global": "b256-memory-r3-global",
+              "local": "b256-memory-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 10.169369199999997,
+              "global": 19.009280649999994,
+              "local": 9.216928849999999
+            },
+            "local_minus_global_p95_ms": -9.792351799999995,
+            "local_minus_control_p95_ms": -0.952440349999998,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 10.169369199999997,
+            "global": 19.009280649999994,
+            "local": 9.216928849999999
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 53.319581,
+            "local": 49.800073
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 25.577188,
+              "restore": 27.742393
+            },
+            "local": {
+              "evict": 22.031085,
+              "restore": 27.768988
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 52.429048,
+            "local": 49.007381
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.649678,
+            "global": 731.305396,
+            "local": 730.040678
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 55.815213,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -9.792351799999995,
+          "local_minus_global_copy_phase_ms": -3.519508000000002,
+          "local_minus_control_p95_ms": -0.952440349999998
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 256,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8510780,
+                    "local": 6819713,
+                    "global": 8068790
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1691067,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8009072,
+                    "local": 7752523,
+                    "global": 7656390
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 352682,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-memory-r4-control",
+              "local": "b256-memory-r4-local",
+              "global": "b256-memory-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 9.907503049999997,
+              "global": 16.921066949999947,
+              "local": 8.442205699999999
+            },
+            "local_minus_global_p95_ms": -8.478861249999948,
+            "local_minus_control_p95_ms": -1.4652973499999984,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 9.907503049999997,
+            "global": 16.921066949999947,
+            "local": 8.442205699999999
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.481291,
+            "local": 49.123365
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.748473,
+              "restore": 27.732818
+            },
+            "local": {
+              "evict": 21.576469,
+              "restore": 27.546896
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.688898,
+            "local": 48.397695
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.819154,
+            "global": 730.668716,
+            "local": 731.04643
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 52.073937,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -8.478861249999948,
+          "local_minus_global_copy_phase_ms": -0.3579259999999991,
+          "local_minus_control_p95_ms": -1.4652973499999984
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 256,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8684322,
+                    "global": 8472071,
+                    "local": 8556676
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 212251,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7048268,
+                    "global": 7221017,
+                    "local": 8352156
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1303888,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-memory-r5-control",
+              "global": "b256-memory-r5-global",
+              "local": "b256-memory-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 8.280788049999998,
+              "global": 17.359111849999955,
+              "local": 10.9910926
+            },
+            "local_minus_global_p95_ms": -6.368019249999955,
+            "local_minus_control_p95_ms": 2.710304550000002,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 8.280788049999998,
+            "global": 17.359111849999955,
+            "local": 10.9910926
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 50.482568,
+            "local": 50.155973
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.94148,
+              "restore": 28.541088
+            },
+            "local": {
+              "evict": 21.998582,
+              "restore": 28.157391
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 49.490407000000005,
+            "local": 49.239813
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 700.254321,
+            "global": 730.409375,
+            "local": 730.373208
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 53.004483,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -6.368019249999955,
+          "local_minus_global_copy_phase_ms": -0.3265949999999975,
+          "local_minus_control_p95_ms": 2.710304550000002
+        }
+      ]
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "planned_triplets": 5,
+      "qualified_triplets": 4,
+      "local_minus_global_p95_ms": {
+        "n": 4,
+        "median": -0.39267992499999904,
+        "minimum": -19.826992349999994,
+        "maximum": 0.457614249999998
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 4,
+        "median": 0.11480300000000199,
+        "minimum": -0.19957800000000248,
+        "maximum": 2.4594879999999932
+      },
+      "local_minus_control_p95_ms": {
+        "n": 4,
+        "median": -1.046251424999975,
+        "minimum": -4.753336499998536,
+        "maximum": -0.30950235000000204
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 4,
+          "median": 3.118579774999975,
+          "minimum": 2.7304362499999995,
+          "maximum": 6.828083749998536
+        },
+        "global": {
+          "n": 4,
+          "median": 2.3893196499999987,
+          "minimum": 1.9633196499999994,
+          "maximum": 22.053116849999995
+        },
+        "local": {
+          "n": 4,
+          "median": 2.1504358749999994,
+          "minimum": 1.9185321999999994,
+          "maximum": 2.4209338999999974
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 4,
+          "median": 0.0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 4,
+          "median": 50.001987,
+          "minimum": 49.129965,
+          "maximum": 50.673703
+        },
+        "local": {
+          "n": 4,
+          "median": 49.9477695,
+          "minimum": 49.268428,
+          "maximum": 53.133191
+        }
+      },
+      "observed_local_p95_lower_pairs": 3,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 256,
+            "repeat": 1,
+            "status": "TIMING_PHASE_NOT_MATCHED",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7984890,
+                    "global": 7907222,
+                    "local": 6613069
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1371821,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 10841781,
+                    "global": 7712023,
+                    "local": 9007997
+                  },
+                  "arrival_emission_phases": {
+                    "control": "post_burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 3129758,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-intermittent-r1-control",
+              "global": "b256-intermittent-r1-global",
+              "local": "b256-intermittent-r1-local"
+            }
+          },
+          "complete_valid_triplet": false,
+          "p95_gpu_completion_ms": {
+            "control": 4.4788900499999995,
+            "global": 2.1131338,
+            "local": 1.9853230999999998
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.818336,
+            "local": 49.22126299999999
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 22.218668,
+              "restore": 27.599668
+            },
+            "local": {
+              "evict": 21.664474,
+              "restore": 27.556789
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.837962000000005,
+            "local": 48.438169
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 705.022308,
+            "global": 731.099563,
+            "local": 732.34393
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 52.774756,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.12781070000000017,
+          "local_minus_global_copy_phase_ms": -0.5970730000000088,
+          "local_minus_control_p95_ms": -2.49356695
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 256,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7346613,
+                    "local": 7257614,
+                    "global": 7752909
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 495295,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8019913,
+                    "local": 7475528,
+                    "global": 7909014
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 544385,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-intermittent-r2-control",
+              "local": "b256-intermittent-r2-local",
+              "global": "b256-intermittent-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.7304362499999995,
+              "global": 1.9633196499999994,
+              "local": 2.4209338999999974
+            },
+            "local_minus_global_p95_ms": 0.457614249999998,
+            "local_minus_control_p95_ms": -0.30950235000000204,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.7304362499999995,
+            "global": 1.9633196499999994,
+            "local": 2.4209338999999974
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.468006,
+            "local": 49.268428
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.963753,
+              "restore": 27.504253
+            },
+            "local": {
+              "evict": 21.540459,
+              "restore": 27.727969
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.67646,
+            "local": 48.13529
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.443411,
+            "global": 731.101912,
+            "local": 730.41247
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 51.993867,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": 0.457614249999998,
+          "local_minus_global_copy_phase_ms": -0.19957800000000248,
+          "local_minus_control_p95_ms": -0.30950235000000204
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 256,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7027667,
+                    "global": 7538301,
+                    "local": 8386146
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1358479,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7813365,
+                    "global": 8096620,
+                    "local": 8225972
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 412607,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-intermittent-r3-control",
+              "global": "b256-intermittent-r3-global",
+              "local": "b256-intermittent-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.7700161499999516,
+              "global": 22.053116849999995,
+              "local": 2.2261244999999996
+            },
+            "local_minus_global_p95_ms": -19.826992349999994,
+            "local_minus_control_p95_ms": -0.543891649999952,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.7700161499999516,
+            "global": 22.053116849999995,
+            "local": 2.2261244999999996
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 50.535968,
+            "local": 50.421541
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 22.077997,
+              "restore": 28.457971
+            },
+            "local": {
+              "evict": 22.327315,
+              "restore": 28.094226
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 49.666939,
+            "local": 49.539405
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.680096,
+            "global": 732.270658,
+            "local": 730.912195
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 53.167260999999996,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -19.826992349999994,
+          "local_minus_global_copy_phase_ms": -0.11442699999999917,
+          "local_minus_control_p95_ms": -0.543891649999952
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 256,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8725563,
+                    "local": 7658784,
+                    "global": 7937053
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1066779,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8518315,
+                    "local": 7545608,
+                    "global": 7947165
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 972707,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-intermittent-r4-control",
+              "local": "b256-intermittent-r4-local",
+              "global": "b256-intermittent-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.4671433999999977,
+              "global": 1.997428249999999,
+              "local": 1.9185321999999994
+            },
+            "local_minus_global_p95_ms": -0.07889604999999955,
+            "local_minus_control_p95_ms": -1.5486111999999983,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.4671433999999977,
+            "global": 1.997428249999999,
+            "local": 1.9185321999999994
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 50.673703,
+            "local": 53.133191
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 22.798069,
+              "restore": 27.875634
+            },
+            "local": {
+              "evict": 25.466597,
+              "restore": 27.666594
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 49.445216,
+            "local": 52.276894
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.259901,
+            "global": 731.093428,
+            "local": 738.743048
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 53.038799,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.07889604999999955,
+          "local_minus_global_copy_phase_ms": 2.4594879999999932,
+          "local_minus_control_p95_ms": -1.5486111999999983
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 256,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7300929,
+                    "global": 6890315,
+                    "local": 6895339
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 410614,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 9264266,
+                    "global": 7271140,
+                    "local": 6771735
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 2492531,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b256-intermittent-r5-control",
+              "global": "b256-intermittent-r5-global",
+              "local": "b256-intermittent-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 6.828083749998536,
+              "global": 2.7812110499999982,
+              "local": 2.0747472499999997
+            },
+            "local_minus_global_p95_ms": -0.7064637999999985,
+            "local_minus_control_p95_ms": -4.753336499998536,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 6.828083749998536,
+            "global": 2.7812110499999982,
+            "local": 2.0747472499999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 49.129965,
+            "local": 49.473998
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 21.716016,
+              "restore": 27.413949
+            },
+            "local": {
+              "evict": 21.757289,
+              "restore": 27.716709
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 48.20461,
+            "local": 48.696232
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 703.920298,
+            "global": 730.836042,
+            "local": 730.4933
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 51.573482,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -0.7064637999999985,
+          "local_minus_global_copy_phase_ms": 0.34403300000000314,
+          "local_minus_control_p95_ms": -4.753336499998536
+        }
+      ]
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "compute",
+      "planned_triplets": 5,
+      "qualified_triplets": 5,
+      "local_minus_global_p95_ms": {
+        "n": 5,
+        "median": -53.58861824999995,
+        "minimum": -54.32188849999992,
+        "maximum": -51.75928599999997
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 5,
+        "median": 0.48717199999998684,
+        "minimum": -0.9251770000000192,
+        "maximum": 1.2762830000000065
+      },
+      "local_minus_control_p95_ms": {
+        "n": 5,
+        "median": -0.11975110000000133,
+        "minimum": -1.462392749999999,
+        "maximum": 1.8517113999999966
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 5,
+          "median": 2.6985116,
+          "minimum": 1.8906145,
+          "maximum": 3.5524099499999986
+        },
+        "global": {
+          "n": 5,
+          "median": 55.93694574999988,
+          "minimum": 55.35948164999995,
+          "maximum": 56.41190569999992
+        },
+        "local": {
+          "n": 5,
+          "median": 2.0900171999999997,
+          "minimum": 1.7708633999999988,
+          "maximum": 4.100307949999997
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 5,
+          "median": 0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 5,
+          "median": 198.081348,
+          "minimum": 195.55143800000002,
+          "maximum": 199.741297
+        },
+        "local": {
+          "n": 5,
+          "median": 198.964403,
+          "minimum": 196.199807,
+          "maximum": 199.753753
+        }
+      },
+      "observed_local_p95_lower_pairs": 5,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 1024,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6912264,
+                    "global": 7678302,
+                    "local": 8334962
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1422698,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7404468,
+                    "global": 7272423,
+                    "local": 7348813
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 132045,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-compute-r1-control",
+              "global": "b1024-compute-r1-global",
+              "local": "b1024-compute-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.6985116,
+              "global": 56.11169999999994,
+              "local": 1.8438962999999993
+            },
+            "local_minus_global_p95_ms": -54.267803699999945,
+            "local_minus_control_p95_ms": -0.8546153000000005,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.6985116,
+            "global": 56.11169999999994,
+            "local": 1.8438962999999993
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 197.980861,
+            "local": 197.05568399999999
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.58933,
+              "restore": 110.391531
+            },
+            "local": {
+              "evict": 86.61237,
+              "restore": 110.443314
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 195.886767,
+            "local": 195.217017
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.237637,
+            "global": 813.65662,
+            "local": 812.034487
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 200.913851,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -54.267803699999945,
+          "local_minus_global_copy_phase_ms": -0.9251770000000192,
+          "local_minus_control_p95_ms": -0.8546153000000005
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 1024,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7561270,
+                    "local": 7894679,
+                    "global": 7933183
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 371913,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8328020,
+                    "local": 6666468,
+                    "global": 6868043
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1661552,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-compute-r2-control",
+              "local": "b1024-compute-r2-local",
+              "global": "b1024-compute-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.149558999999997,
+              "global": 55.93694574999988,
+              "local": 4.100307949999997
+            },
+            "local_minus_global_p95_ms": -51.836637799999885,
+            "local_minus_control_p95_ms": 0.9507489499999999,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.149558999999997,
+            "global": 55.93694574999988,
+            "local": 4.100307949999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 199.741297,
+            "local": 199.753753
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 88.642335,
+              "restore": 111.098962
+            },
+            "local": {
+              "evict": 87.646487,
+              "restore": 112.107266
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 197.703488,
+            "local": 198.08103599999998
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.757009,
+            "global": 813.80061,
+            "local": 813.200598
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 203.05496499999998,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -51.836637799999885,
+          "local_minus_global_copy_phase_ms": 0.012455999999986034,
+          "local_minus_control_p95_ms": 0.9507489499999999
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 1024,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7315261,
+                    "global": 7553004,
+                    "local": 6996550
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 556454,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 6255484,
+                    "global": 7685470,
+                    "local": 7054964
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1429986,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-compute-r3-control",
+              "global": "b1024-compute-r3-global",
+              "local": "b1024-compute-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.5524099499999986,
+              "global": 56.41190569999992,
+              "local": 2.0900171999999997
+            },
+            "local_minus_global_p95_ms": -54.32188849999992,
+            "local_minus_control_p95_ms": -1.462392749999999,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.5524099499999986,
+            "global": 56.41190569999992,
+            "local": 2.0900171999999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 198.47723100000002,
+            "local": 198.964403
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.203738,
+              "restore": 111.273493
+            },
+            "local": {
+              "evict": 87.329435,
+              "restore": 111.634968
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 196.607969,
+            "local": 197.095507
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 700.777816,
+            "global": 814.737222,
+            "local": 814.042185
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 200.94035100000002,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -54.32188849999992,
+          "local_minus_global_copy_phase_ms": 0.48717199999998684,
+          "local_minus_control_p95_ms": -1.462392749999999
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 1024,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8038310,
+                    "local": 9902932,
+                    "global": 7548691
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 2354241,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 6805563,
+                    "local": 7834675,
+                    "global": 8132442
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1326879,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-compute-r4-control",
+              "local": "b1024-compute-r4-local",
+              "global": "b1024-compute-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.02454275,
+              "global": 55.63554014999996,
+              "local": 3.8762541499999967
+            },
+            "local_minus_global_p95_ms": -51.75928599999997,
+            "local_minus_control_p95_ms": 1.8517113999999966,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.02454275,
+            "global": 55.63554014999996,
+            "local": 3.8762541499999967
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 195.55143800000002,
+            "local": 196.199807
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 85.218512,
+              "restore": 110.332926
+            },
+            "local": {
+              "evict": 86.253525,
+              "restore": 109.946282
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 193.924655,
+            "local": 194.48559899999998
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 700.432599,
+            "global": 814.297797,
+            "local": 810.174689
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 198.10366199999999,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -51.75928599999997,
+          "local_minus_global_copy_phase_ms": 0.648368999999974,
+          "local_minus_control_p95_ms": 1.8517113999999966
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "compute",
+            "size_mib": 1024,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7128957,
+                    "global": 7380385,
+                    "local": 7250252
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 251428,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8110802,
+                    "global": 8287398,
+                    "local": 6490903
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1796495,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-compute-r5-control",
+              "global": "b1024-compute-r5-global",
+              "local": "b1024-compute-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 1.8906145,
+              "global": 55.35948164999995,
+              "local": 1.7708633999999988
+            },
+            "local_minus_global_p95_ms": -53.58861824999995,
+            "local_minus_control_p95_ms": -0.11975110000000133,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 1.8906145,
+            "global": 55.35948164999995,
+            "local": 1.7708633999999988
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 198.081348,
+            "local": 199.357631
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 86.752455,
+              "restore": 111.328893
+            },
+            "local": {
+              "evict": 88.602674,
+              "restore": 110.754957
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 195.989121,
+            "local": 197.412311
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 703.2886,
+            "global": 815.4113,
+            "local": 813.346672
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 200.44914699999998,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -53.58861824999995,
+          "local_minus_global_copy_phase_ms": 1.2762830000000065,
+          "local_minus_control_p95_ms": -0.11975110000000133
+        }
+      ]
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "planned_triplets": 5,
+      "qualified_triplets": 4,
+      "local_minus_global_p95_ms": {
+        "n": 4,
+        "median": -72.46700017499998,
+        "minimum": -86.34055009999999,
+        "maximum": -70.68312964999998
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 4,
+        "median": -3.8864705000000015,
+        "minimum": -7.759998999999993,
+        "maximum": 0.12153199999997355
+      },
+      "local_minus_control_p95_ms": {
+        "n": 4,
+        "median": 0.6969949499999992,
+        "minimum": -1.5927656500000005,
+        "maximum": 1.7542402499999996
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 4,
+          "median": 8.2937824,
+          "minimum": 5.65986355,
+          "maximum": 11.331458900000001
+        },
+        "global": {
+          "n": 4,
+          "median": 80.83911599999998,
+          "minimum": 79.3345565,
+          "maximum": 96.07924334999998
+        },
+        "local": {
+          "n": 4,
+          "median": 8.576398525,
+          "minimum": 7.228804899999998,
+          "maximum": 10.7527498
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 4,
+          "median": 0.0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 4,
+          "median": 199.4885205,
+          "minimum": 199.045069,
+          "maximum": 203.664615
+        },
+        "local": {
+          "n": 4,
+          "median": 197.495004,
+          "minimum": 191.28507000000002,
+          "maximum": 200.000239
+        }
+      },
+      "observed_local_p95_lower_pairs": 4,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 1024,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 6946367,
+                    "global": 7874617,
+                    "local": 7985298
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1038931,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8372401,
+                    "global": 11879966,
+                    "local": 6396146
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "post_burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 5483820,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-memory-r1-control",
+              "global": "b1024-memory-r1-global",
+              "local": "b1024-memory-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 6.1045338,
+              "global": 79.3345565,
+              "local": 7.228804899999998
+            },
+            "local_minus_global_p95_ms": -72.1057516,
+            "local_minus_control_p95_ms": 1.1242710999999987,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 6.1045338,
+            "global": 79.3345565,
+            "local": 7.228804899999998
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 203.664615,
+            "local": 196.37905899999998
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 91.183649,
+              "restore": 112.480966
+            },
+            "local": {
+              "evict": 89.234,
+              "restore": 107.145059
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 201.40892,
+            "local": 194.13102800000001
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 703.199154,
+            "global": 821.927729,
+            "local": 808.097096
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 208.50478900000002,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -72.1057516,
+          "local_minus_global_copy_phase_ms": -7.285556000000014,
+          "local_minus_control_p95_ms": 1.1242710999999987
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "NOT_COVERED",
+            "global": "UNEXECUTED",
+            "local": "UNEXECUTED"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 1024,
+            "repeat": 2,
+            "status": "NOT_COMPLETE_PAIRED_TRIPLET",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7045986,
+                    "local": null,
+                    "global": null
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "INVALID",
+                    "global": "INVALID"
+                  },
+                  "max_triplet_difference_ns": null,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7773988,
+                    "local": null,
+                    "global": null
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "INVALID",
+                    "global": "INVALID"
+                  },
+                  "max_triplet_difference_ns": null,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-memory-r2-control",
+              "local": "b1024-memory-r2-local",
+              "global": "b1024-memory-r2-global"
+            }
+          },
+          "complete_valid_triplet": false
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 1024,
+            "repeat": 3,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7830970,
+                    "global": 7583851,
+                    "local": 8536876
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 953025,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7332370,
+                    "global": 7579840,
+                    "local": 8000807
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 668437,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-memory-r3-control",
+              "global": "b1024-memory-r3-global",
+              "local": "b1024-memory-r3-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 11.331458900000001,
+              "global": 96.07924334999998,
+              "local": 9.73869325
+            },
+            "local_minus_global_p95_ms": -86.34055009999999,
+            "local_minus_control_p95_ms": -1.5927656500000005,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 11.331458900000001,
+            "global": 96.07924334999998,
+            "local": 9.73869325
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 199.098334,
+            "local": 198.610949
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.954927,
+              "restore": 111.143407
+            },
+            "local": {
+              "evict": 87.366457,
+              "restore": 111.244492
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 197.235386,
+            "local": 196.93695000000002
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.427439,
+            "global": 815.687182,
+            "local": 813.064431
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 204.06635599999998,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -86.34055009999999,
+          "local_minus_global_copy_phase_ms": -0.4873849999999891,
+          "local_minus_control_p95_ms": -1.5927656500000005
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 1024,
+            "repeat": 4,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7837578,
+                    "local": 7040290,
+                    "global": 8787656
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1747366,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 10373925,
+                    "local": 7992728,
+                    "global": 8172205
+                  },
+                  "arrival_emission_phases": {
+                    "control": "post_burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 2381197,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-memory-r4-control",
+              "local": "b1024-memory-r4-local",
+              "global": "b1024-memory-r4-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 10.483031,
+              "global": 81.43587944999999,
+              "local": 10.7527498
+            },
+            "local_minus_global_p95_ms": -70.68312964999998,
+            "local_minus_control_p95_ms": 0.2697187999999997,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 10.483031,
+            "global": 81.43587944999999,
+            "local": 10.7527498
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 199.87870700000002,
+            "local": 200.000239
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.314029,
+              "restore": 112.564678
+            },
+            "local": {
+              "evict": 88.023241,
+              "restore": 111.976998
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 197.94068099999998,
+            "local": 197.970053
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 704.672428,
+            "global": 815.527026,
+            "local": 815.566832
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 202.549891,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -70.68312964999998,
+          "local_minus_global_copy_phase_ms": 0.12153199999997355,
+          "local_minus_control_p95_ms": 0.2697187999999997
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "memory",
+            "size_mib": 1024,
+            "repeat": 5,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7764607,
+                    "global": 8546567,
+                    "local": 8473296
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 781960,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8084138,
+                    "global": 7329823,
+                    "local": 7506747
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 754315,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": false
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-memory-r5-control",
+              "global": "b1024-memory-r5-global",
+              "local": "b1024-memory-r5-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 5.65986355,
+              "global": 80.24235254999996,
+              "local": 7.4141037999999995
+            },
+            "local_minus_global_p95_ms": -72.82824874999997,
+            "local_minus_control_p95_ms": 1.7542402499999996,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 5.65986355,
+            "global": 80.24235254999996,
+            "local": 7.4141037999999995
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 199.045069,
+            "local": 191.28507000000002
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.504965,
+              "restore": 111.540104
+            },
+            "local": {
+              "evict": 86.832944,
+              "restore": 104.452126
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 197.03894,
+            "local": 189.23179399999998
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 702.383436,
+            "global": 814.261909,
+            "local": 806.243222
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 202.070902,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -72.82824874999997,
+          "local_minus_global_copy_phase_ms": -7.759998999999993,
+          "local_minus_control_p95_ms": 1.7542402499999996
+        }
+      ]
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "planned_triplets": 5,
+      "qualified_triplets": 2,
+      "local_minus_global_p95_ms": {
+        "n": 2,
+        "median": -15.219132999999996,
+        "minimum": -15.475402799999998,
+        "maximum": -14.962863199999992
+      },
+      "local_minus_global_copy_phase_ms": {
+        "n": 2,
+        "median": -2.7235574999999983,
+        "minimum": -4.710625999999991,
+        "maximum": -0.7364890000000059
+      },
+      "local_minus_control_p95_ms": {
+        "n": 2,
+        "median": 1.51739705,
+        "minimum": 1.1550317500000027,
+        "maximum": 1.8797623499999974
+      },
+      "per_mode_p95_ms": {
+        "control": {
+          "n": 2,
+          "median": 2.9390790499999975,
+          "minimum": 2.275921199999997,
+          "maximum": 3.6022368999999976
+        },
+        "global": {
+          "n": 2,
+          "median": 19.675609099999992,
+          "minimum": 18.393816149999992,
+          "maximum": 20.957402049999992
+        },
+        "local": {
+          "n": 2,
+          "median": 4.456476099999997,
+          "minimum": 3.4309529499999996,
+          "maximum": 5.481999249999995
+        }
+      },
+      "per_mode_copy_phase_ms": {
+        "control": {
+          "n": 2,
+          "median": 0.0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "global": {
+          "n": 2,
+          "median": 199.0641305,
+          "minimum": 197.708618,
+          "maximum": 200.419643
+        },
+        "local": {
+          "n": 2,
+          "median": 196.340573,
+          "minimum": 195.70901700000002,
+          "maximum": 196.972129
+        }
+      },
+      "observed_local_p95_lower_pairs": 2,
+      "records": [
+        {
+          "repeat": 1,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 1024,
+            "repeat": 1,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 7033390,
+                    "global": 8460237,
+                    "local": 6537157
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1923080,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8607142,
+                    "global": 6675681,
+                    "local": 6607520
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1999622,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-intermittent-r1-control",
+              "global": "b1024-intermittent-r1-global",
+              "local": "b1024-intermittent-r1-local"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 2.275921199999997,
+              "global": 18.393816149999992,
+              "local": 3.4309529499999996
+            },
+            "local_minus_global_p95_ms": -14.962863199999992,
+            "local_minus_control_p95_ms": 1.1550317500000027,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 2.275921199999997,
+            "global": 18.393816149999992,
+            "local": 3.4309529499999996
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 200.419643,
+            "local": 195.70901700000002
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 88.52718,
+              "restore": 111.892463
+            },
+            "local": {
+              "evict": 86.586915,
+              "restore": 109.122102
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 198.37359400000003,
+            "local": 193.951314
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 704.163371,
+            "global": 813.20815,
+            "local": 811.72869
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 202.963369,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -14.962863199999992,
+          "local_minus_global_copy_phase_ms": -4.710625999999991,
+          "local_minus_control_p95_ms": 1.1550317500000027
+        },
+        {
+          "repeat": 2,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 1024,
+            "repeat": 2,
+            "status": "PASS",
+            "timing_pair": {
+              "strict_timing_pair_eligible": true,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8308116,
+                    "local": 8142143,
+                    "global": 7324081
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 984035,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7964407,
+                    "local": 7663055,
+                    "global": 7852370
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 301352,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-intermittent-r2-control",
+              "local": "b1024-intermittent-r2-local",
+              "global": "b1024-intermittent-r2-global"
+            },
+            "scheduled_to_sync_p95_ms": {
+              "control": 3.6022368999999976,
+              "global": 20.957402049999992,
+              "local": 5.481999249999995
+            },
+            "local_minus_global_p95_ms": -15.475402799999998,
+            "local_minus_control_p95_ms": 1.8797623499999974,
+            "fixed_window_completed_requests": {
+              "control": 200,
+              "global": 200,
+              "local": 200
+            }
+          },
+          "complete_valid_triplet": true,
+          "p95_gpu_completion_ms": {
+            "control": 3.6022368999999976,
+            "global": 20.957402049999992,
+            "local": 5.481999249999995
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 197.708618,
+            "local": 196.972129
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 86.129099,
+              "restore": 111.579519
+            },
+            "local": {
+              "evict": 87.339604,
+              "restore": 109.632525
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 195.954817,
+            "local": 194.954866
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 701.496755,
+            "global": 815.825689,
+            "local": 811.461516
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 200.371304,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -15.475402799999998,
+          "local_minus_global_copy_phase_ms": -0.7364890000000059,
+          "local_minus_control_p95_ms": 1.8797623499999974
+        },
+        {
+          "repeat": 3,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 1024,
+            "repeat": 3,
+            "status": "TIMING_PHASE_NOT_MATCHED",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 10204466,
+                    "global": 8174778,
+                    "local": 7779840
+                  },
+                  "arrival_emission_phases": {
+                    "control": "post_burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 2424626,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7768126,
+                    "global": 7729108,
+                    "local": 7683083
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 85043,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-intermittent-r3-control",
+              "global": "b1024-intermittent-r3-global",
+              "local": "b1024-intermittent-r3-local"
+            }
+          },
+          "complete_valid_triplet": false,
+          "p95_gpu_completion_ms": {
+            "control": 2.795470149999999,
+            "global": 20.773970049999992,
+            "local": 4.768060349999998
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 199.337018,
+            "local": 198.68512900000002
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.41509,
+              "restore": 111.921928
+            },
+            "local": {
+              "evict": 87.631023,
+              "restore": 111.054106
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 197.31231499999998,
+            "local": 196.746266
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 699.469888,
+            "global": 815.818948,
+            "local": 813.765913
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 202.489332,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -16.005909699999993,
+          "local_minus_global_copy_phase_ms": -0.6518889999999828,
+          "local_minus_control_p95_ms": 1.972590199999999
+        },
+        {
+          "repeat": 4,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 1024,
+            "repeat": 4,
+            "status": "TIMING_PHASE_NOT_MATCHED",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 8932948,
+                    "local": 7512740,
+                    "global": 7584908
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1420208,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 7373057,
+                    "local": 13571155,
+                    "global": 6719481
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "local": "post_burst_arrival_emission",
+                    "global": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 6851674,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-intermittent-r4-control",
+              "local": "b1024-intermittent-r4-local",
+              "global": "b1024-intermittent-r4-global"
+            }
+          },
+          "complete_valid_triplet": false,
+          "p95_gpu_completion_ms": {
+            "control": 3.2991567999999973,
+            "global": 22.943409499999987,
+            "local": 4.547747299999996
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 198.516628,
+            "local": 198.768524
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 86.74549,
+              "restore": 111.771138
+            },
+            "local": {
+              "evict": 87.76345,
+              "restore": 111.005074
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 196.46392500000002,
+            "local": 196.800872
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 700.366144,
+            "global": 815.195411,
+            "local": 819.495218
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 201.52236299999998,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -18.39566219999999,
+          "local_minus_global_copy_phase_ms": 0.25189600000001633,
+          "local_minus_control_p95_ms": 1.2485904999999984
+        },
+        {
+          "repeat": 5,
+          "status": {
+            "control": "PASS",
+            "global": "PASS",
+            "local": "PASS"
+          },
+          "paired_qualification": {
+            "a_kind": "intermittent",
+            "size_mib": 1024,
+            "repeat": 5,
+            "status": "TIMING_PHASE_NOT_MATCHED",
+            "timing_pair": {
+              "strict_timing_pair_eligible": false,
+              "actions": {
+                "evict": {
+                  "actual_request_lateness_ns": {
+                    "control": 13995445,
+                    "global": 7716658,
+                    "local": 6557840
+                  },
+                  "arrival_emission_phases": {
+                    "control": "post_burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 7437605,
+                  "same_arrival_emission_phase": false,
+                  "same_phase_required": true
+                },
+                "restore": {
+                  "actual_request_lateness_ns": {
+                    "control": 8109195,
+                    "global": 6920597,
+                    "local": 6287450
+                  },
+                  "arrival_emission_phases": {
+                    "control": "burst_arrival_emission",
+                    "global": "burst_arrival_emission",
+                    "local": "burst_arrival_emission"
+                  },
+                  "max_triplet_difference_ns": 1821745,
+                  "same_arrival_emission_phase": true,
+                  "same_phase_required": true
+                }
+              },
+              "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+            },
+            "cases": {
+              "control": "b1024-intermittent-r5-control",
+              "global": "b1024-intermittent-r5-global",
+              "local": "b1024-intermittent-r5-local"
+            }
+          },
+          "complete_valid_triplet": false,
+          "p95_gpu_completion_ms": {
+            "control": 3.2879017999999998,
+            "global": 18.387419999999988,
+            "local": 2.2085382499999997
+          },
+          "copy_phase_sum_ms": {
+            "control": 0,
+            "global": 199.220548,
+            "local": 198.839453
+          },
+          "copy_phase_by_direction_ms": {
+            "control": {},
+            "global": {
+              "evict": 87.947189,
+              "restore": 111.273359
+            },
+            "local": {
+              "evict": 87.239371,
+              "restore": 111.600082
+            }
+          },
+          "copy_rpc_sum_ms": {
+            "control": 0,
+            "global": 197.352071,
+            "local": 197.054744
+          },
+          "migration_and_fixed_hold_roundtrip_ms": {
+            "control": 695.924418,
+            "global": 813.956458,
+            "local": 813.593199
+          },
+          "forced_A_pause_ms": {
+            "control": 0,
+            "global": 201.80850199999998,
+            "local": 0
+          },
+          "completed_in_window": {
+            "control": 200,
+            "global": 200,
+            "local": 200
+          },
+          "local_minus_global_p95_ms": -16.178881749999988,
+          "local_minus_global_copy_phase_ms": -0.38109500000001617,
+          "local_minus_control_p95_ms": -1.07936355
+        }
+      ]
+    }
+  ],
+  "source_audit_sha256": "11a72af30547244e8ae53d52ed6b511a3704b13d04bafb7075e53626ec8448f4",
+  "interpretation": [
+    "A negative local-minus-global P95 difference means the qualified paired run had a lower A completion-latency P95; it does not imply every request was faster.",
+    "Positive local-minus-global copy-phase time means local pause delayed B transfer phases.",
+    "The copy-phase sum excludes the intentionally fixed time B is held out; full roundtrip is recorded separately.",
+    "All 135 cells and all five paired repeats remain listed. Aggregate deltas require the independent timing-qualified paired gate as well as protocol/numerical success; no filtering by performance direction.",
+    "Intermittent triplets must share the same actual arrival-emission phase in both transfer directions. This describes emission timing, not instantaneous GPU busy state.",
+    "Control always runs first; global/local order alternates by repeat. Control contrasts retain an order limitation.",
+    "GPU completion is host-observed synchronization return. Output verification occurs after the observation window.",
+    "Five pairs describe screening observations and ranges, not production tail reliability or proof of DMA concurrency."
+  ]
+}

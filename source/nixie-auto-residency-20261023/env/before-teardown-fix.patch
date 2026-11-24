@@ -1,0 +1,844 @@
+diff --git a/src/common/src/constant.rs b/src/common/src/constant.rs
+index 9fa16a1..52e1aba 100644
+--- a/src/common/src/constant.rs
++++ b/src/common/src/constant.rs
+@@ -7,3 +7,46 @@ pub const MAX_ALLOCATION_SIZE: usize = 128 * 1024 * 1024;
+ 
+ pub const CUDA_CONTROL_PLANE_RESERVATION_SIZE: usize = 256 * 1024 * 1024;
+ pub const CUDA_PROCESS_RESERVATION_SIZE: usize = 768 * 1024 * 1024;
++
++/// Experimental per-GPU, cross-process VMM residency budget. This is separate
++/// from each process's logical allocation cap. Absent means original behavior.
++pub fn experimental_residency_budget() -> Option<u64> {
++    static BUDGET: std::sync::OnceLock<Option<u64>> = std::sync::OnceLock::new();
++    *BUDGET.get_or_init(|| std::env::var("NIXIE_RESIDENCY_BUDGET_MIB").ok().map(|raw| {
++        parse_residency_budget(&raw).expect("NIXIE_RESIDENCY_BUDGET_MIB must be an even integer from 64 through 4096")
++    }))
++}
++
++fn parse_residency_budget(raw: &str) -> Result<u64, ()> {
++    let mib = raw.parse::<u64>().map_err(|_| ())?;
++    if !(64..=4096).contains(&mib) || mib % 2 != 0 { return Err(()); }
++    Ok(mib * 1024 * 1024)
++}
++
++/// Physical free space retains its original 256 MiB safety margin. The tiny
++/// experimental managed budget does not lose this margin a second time.
++pub fn residency_eviction_bytes(requested: u64, physical_free: u64, managed_headroom: u64) -> u64 {
++    let safe_free = physical_free.saturating_sub(2 * MAX_ALLOCATION_SIZE as u64);
++    requested.saturating_sub(safe_free.min(managed_headroom))
++}
++
++#[cfg(test)]
++mod residency_tests {
++    use super::*;
++    const M: u64 = 1024 * 1024;
++    #[test]
++    fn budget_input_is_bounded_and_aligned() {
++        assert_eq!(parse_residency_budget("256"), Ok(256*M));
++        for raw in ["", "0", "63", "65", "4098", "256m", "-1"] {
++            assert_eq!(parse_residency_budget(raw), Err(()));
++        }
++    }
++    #[test]
++    fn admission_preserves_physical_margin_and_uses_budget_headroom() {
++        assert_eq!(residency_eviction_bytes(32*M, 4096*M, 56*M), 0);
++        assert_eq!(residency_eviction_bytes(80*M, 4096*M, 56*M), 24*M);
++        assert_eq!(residency_eviction_bytes(16*M, 4096*M, 0), 16*M);
++        assert_eq!(residency_eviction_bytes(16*M, 264*M, 100*M), 8*M);
++        assert_eq!(residency_eviction_bytes(16*M, 200*M, 100*M), 16*M);
++    }
++}
+diff --git a/src/common/src/shm_buffer.rs b/src/common/src/shm_buffer.rs
+index 3ea7c66..c52d297 100644
+--- a/src/common/src/shm_buffer.rs
++++ b/src/common/src/shm_buffer.rs
+@@ -1,8 +1,9 @@
+ use nix::libc;
++use std::ffi::CString;
+ 
+ pub struct ShmBuffer {
+     // control data
+-    shm_path: String,
++    shm_path: CString,
+     shm_fd: i32,
+     is_creator: bool,
+     // buffer
+@@ -17,7 +18,9 @@ impl ShmBuffer {
+         } else {
+             libc::O_RDWR
+         };
+-        let cstr_shm_path = std::ffi::CString::new(shm_path).unwrap();
++        let cstr_shm_path = CString::new(shm_path).map_err(|err| {
++            std::io::Error::new(std::io::ErrorKind::InvalidInput, err)
++        })?;
+         let shm_fd =
+             unsafe { libc::shm_open(cstr_shm_path.as_ptr(), oflag, libc::S_IRUSR | libc::S_IWUSR) };
+         if shm_fd < 0 {
+@@ -25,11 +28,12 @@ impl ShmBuffer {
+         }
+ 
+         if unsafe { libc::ftruncate(shm_fd, shm_size as libc::off_t) } < 0 {
++            let error = std::io::Error::last_os_error();
+             unsafe { libc::close(shm_fd) };
+             if is_creator {
+                 unsafe { libc::shm_unlink(cstr_shm_path.as_ptr()) };
+             }
+-            return Err(std::io::Error::last_os_error());
++            return Err(error);
+         }
+ 
+         let shm_addr = unsafe {
+@@ -43,15 +47,16 @@ impl ShmBuffer {
+             )
+         };
+         if shm_addr == libc::MAP_FAILED {
++            let error = std::io::Error::last_os_error();
+             unsafe { libc::close(shm_fd) };
+             if is_creator {
+                 unsafe { libc::shm_unlink(cstr_shm_path.as_ptr()) };
+             }
+-            return Err(std::io::Error::last_os_error());
++            return Err(error);
+         }
+ 
+         Ok(Self {
+-            shm_path: shm_path.to_string(),
++            shm_path: cstr_shm_path,
+             shm_fd,
+             shm_size,
+             shm_addr: shm_addr as u64,
+@@ -79,8 +84,84 @@ impl Drop for ShmBuffer {
+             libc::munmap(self.shm_addr as *mut libc::c_void, self.shm_size);
+             libc::close(self.shm_fd);
+             if self.is_creator {
+-                libc::shm_unlink(self.shm_path.as_ptr() as *const i8);
++                libc::shm_unlink(self.shm_path.as_ptr());
+             }
+         }
+     }
+ }
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use std::sync::atomic::{AtomicU64, Ordering};
++
++    fn unique_name() -> String {
++        static NEXT_ID: AtomicU64 = AtomicU64::new(0);
++        format!(
++            "/nixie-shm-test-{}-{}-{}",
++            std::process::id(),
++            std::time::SystemTime::now()
++                .duration_since(std::time::UNIX_EPOCH)
++                .unwrap()
++                .as_nanos(),
++            NEXT_ID.fetch_add(1, Ordering::Relaxed)
++        )
++    }
++
++    fn assert_name_missing(name: &str) {
++        let name = CString::new(name).unwrap();
++        let fd = unsafe { libc::shm_open(name.as_ptr(), libc::O_RDWR, 0) };
++        if fd >= 0 {
++            unsafe { libc::close(fd) };
++            panic!("shared memory name still exists");
++        }
++        assert_eq!(
++            std::io::Error::last_os_error().raw_os_error(),
++            Some(libc::ENOENT)
++        );
++    }
++
++    #[test]
++    fn only_creator_unlinks_and_existing_mapping_remains_valid() {
++        let name = unique_name();
++        let creator = ShmBuffer::new(&name, 4096, true).unwrap();
++        let attached = ShmBuffer::new(&name, 4096, false).unwrap();
++        unsafe {
++            creator.at_offset(0, 1).unwrap().write(0x5a);
++            assert_eq!(attached.at_offset(0, 1).unwrap().read(), 0x5a);
++        }
++
++        // A client exit must not remove the name needed by later clients.
++        drop(attached);
++        let attached = ShmBuffer::new(&name, 4096, false).unwrap();
++        drop(creator);
++        assert_name_missing(&name);
++        // POSIX unlink removes the name, while existing mappings survive.
++        unsafe {
++            assert_eq!(attached.at_offset(0, 1).unwrap().read(), 0x5a);
++        }
++        drop(attached);
++    }
++
++    #[test]
++    fn attaching_missing_name_returns_enoent() {
++        let name = unique_name();
++        let error = ShmBuffer::new(&name, 4096, false).err().unwrap();
++        assert_eq!(error.raw_os_error(), Some(libc::ENOENT));
++        assert_name_missing(&name);
++    }
++
++    #[test]
++    fn failed_mapping_preserves_errno_and_removes_creator_name() {
++        let name = unique_name();
++        let error = ShmBuffer::new(&name, 0, true).err().unwrap();
++        assert_eq!(error.raw_os_error(), Some(libc::EINVAL));
++        assert_name_missing(&name);
++    }
++    #[test]
++    fn interior_nul_returns_invalid_input() {
++        let name = format!("{}\0trailing", unique_name());
++        let error = ShmBuffer::new(&name, 4096, true).err().unwrap();
++        assert_eq!(error.kind(), std::io::ErrorKind::InvalidInput);
++    }
++}
+\ No newline at end of file
+diff --git a/src/daemon/src/runtime/migration/execution.rs b/src/daemon/src/runtime/migration/execution.rs
+index 0ccae77..a90c44a 100644
+--- a/src/daemon/src/runtime/migration/execution.rs
++++ b/src/daemon/src/runtime/migration/execution.rs
+@@ -34,6 +34,39 @@ use crate::{
+ 
+ use super::{AllocationCount, BufferId, ShmBufferManager};
+ 
++// Opt-in observation only. CLOCK_MONOTONIC shares the Linux clock domain
++// used by Python time.monotonic_ns; wall timestamps remain separate.
++fn migration_monotonic_ns() -> Option<u64> {
++    let mut value = nix::libc::timespec { tv_sec: 0, tv_nsec: 0 };
++    let result = unsafe { nix::libc::clock_gettime(nix::libc::CLOCK_MONOTONIC, &mut value) };
++    (result == 0).then_some(value.tv_sec as u64 * 1_000_000_000 + value.tv_nsec as u64)
++}
++
++#[allow(clippy::too_many_arguments)]
++fn migration_event(
++    phase: &str, buffer: &BufferId, source: &str, destination: &str,
++    started: Option<u64>, bytes: Option<u64>, success: Option<bool>, error: Option<&str>,
++) -> Option<u64> {
++    if std::env::var("NIXIE_EVENT_TRACE").as_deref() != Ok("1") { return None; }
++    let monotonic = migration_monotonic_ns();
++    let timestamp = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH)
++        .ok().and_then(|value| u64::try_from(value.as_nanos()).ok());
++    let duration = started.zip(monotonic).map(|(start, end)| end.saturating_sub(start));
++    let event = serde_json::json!({
++        "event_type": format!("migration_{}", phase), "timestamp_ns": timestamp,
++        "monotonic_ns": monotonic, "pid": buffer.pid, "device": buffer.device_id.0,
++        "allocation_id": format!("{}<{}>", buffer.block_id.idx, buffer.block_id.alloc_generation),
++        "bytes": bytes, "planned_bytes": buffer.size, "source": source,
++        "destination": destination, "duration_ns": duration, "success": success, "error": error,
++        "experiment_mode": if std::env::var("NIXIE_DIAGNOSTIC_EVICTION").as_deref() == Ok("1")
++            { "DIAGNOSTIC_FORCED_ENABLED" }
++            else if nixie_common::experimental_residency_budget().is_some() { "RESIDENCY_BUDGET_PROTOTYPE" }
++            else { "standard" },
++    });
++    tracing::debug!("NIXIE_EVENT {}", event);
++    monotonic
++}
++
+ macro_rules! warn_on_send_error {
+     ($res:expr) => {
+         if let Err(_) = $res {
+@@ -104,6 +137,18 @@ impl<Client, Handle> DataMigrationTask<Client, Handle> {
+         }
+     }
+ 
++    /// A present incoming specification can still contain no handles at all.
++    /// Such a task needs no channels or workers and must complete immediately.
++    fn has_work(&self) -> bool {
++        self.out_from_gpu.iter().any(|(_, spec, _, _)| spec.device_map.values().any(|entries| !entries.is_empty()))
++            || self.into_gpu.as_ref().is_some_and(|(_, spec, _, _)| spec.device_map.values().any(|entries| !entries.is_empty()))
++            || !self.storage_to_shm.is_empty()
++            || !self.hostmem_to_shm.is_empty()
++            || !self.shm_to_backend.is_empty()
++            || !self.storage_to_hostmem.is_empty()
++            || !self.hostmem_to_storage.is_empty()
++    }
++
+     pub fn json_summary(&self) -> String {
+         let into_gpu_size = self
+             .into_gpu
+@@ -255,6 +300,12 @@ impl DataMigrationTask<SidecarClient, DataManagerHandle> {
+     }
+ 
+     pub async fn run(mut self) {
++        // Mitigation for an observed zero-plan wait: do not create workers or
++        // channel lifetimes when there is no data in any direction.
++        if !self.has_work() {
++            tracing::debug!("No migration needed");
++            return;
++        }
+         let mut largest_transfer_size = [
+             self.hostmem_to_shm
+                 .iter()
+@@ -458,7 +509,12 @@ impl DataMigrationTask<SidecarClient, DataManagerHandle> {
+ 
+         let ts_start = std::time::Instant::now();
+         // Wait for all tasks to complete
+-        let _ = futures::future::join_all(task_handles).await;
++        let worker_results = futures::future::join_all(task_handles).await;
++        for result in worker_results {
++            if let Err(error) = result {
++                tracing::error!("Migration worker failed: {}", error);
++            }
++        }
+         let elapsed = ts_start.elapsed();
+         if largest_transfer_size > 0 {
+             tracing::debug!(
+@@ -590,13 +646,22 @@ async fn device_to_host_transfer(
+             let profiling_buf_size = src_buffer_id.size;
+ 
+             // Send migration request to the source process
+-            if let Ok(resp) = rpc_client.migrate(tarpc::context::current(), args).await {
+-                // Rx may close early if the client is requiring space for allocation
+-                let _ = gpu_mem_token_tx.send(resp);
+-                // Rx may close early if no shm to backend transfer is needed
+-                let _ = out_data_ready_tx.send(src_buffer_id);
+-            } else {
+-                tracing::warn!("Failed to complete D2H migration RPC to source process");
++            let event_start = migration_event("start", &src_buffer_id, "gpu", "shm", None, None, None, None);
++            match rpc_client.migrate(tarpc::context::current(), args).await {
++                Ok(resp) => {
++                    let (bytes, success, error) = match resp {
++                        MigrationResponse::Success { size, .. } => (Some(size), Some(true), None),
++                        MigrationResponse::AlreadyFreed { .. } => (None, Some(false), Some("AlreadyFreed")),
++                    };
++                    migration_event("end", &src_buffer_id, "gpu", "shm", event_start, bytes, success, error);
++                    // Preserve existing token and readiness behavior.
++                    let _ = gpu_mem_token_tx.send(resp);
++                    let _ = out_data_ready_tx.send(src_buffer_id);
++                }
++                Err(error) => {
++                    migration_event("end", &src_buffer_id, "gpu", "shm", event_start, None, Some(false), Some(&error.to_string()));
++                    tracing::warn!("Failed to complete D2H migration RPC to source process");
++                }
+             }
+ 
+             #[cfg(feature = "profiling")]
+@@ -807,16 +872,20 @@ async fn host_to_device_transfer_inner(
+         handle_idx: buffer_id.block_id,
+         host_to_device: true,
+     };
+-    if rpc_client
+-        .migrate(tarpc::context::current(), args)
+-        .await
+-        .is_ok()
+-    {
+-        shm_buffer_mgr
+-            .release(&buffer_id)
+-            .expect("Failed to release buffer after migration");
+-    } else {
+-        tracing::warn!("Failed to complete H2D migration RPC to destination process");
++    let event_start = migration_event("start", &buffer_id, "shm", "gpu", None, None, None, None);
++    match rpc_client.migrate(tarpc::context::current(), args).await {
++        Ok(response) => {
++            let (bytes, success, error) = match response {
++                MigrationResponse::Success { size, .. } => (Some(size), Some(true), None),
++                MigrationResponse::AlreadyFreed { .. } => (None, Some(false), Some("AlreadyFreed")),
++            };
++            migration_event("end", &buffer_id, "shm", "gpu", event_start, bytes, success, error);
++            shm_buffer_mgr.release(&buffer_id).expect("Failed to release buffer after migration");
++        }
++        Err(error) => {
++            migration_event("end", &buffer_id, "shm", "gpu", event_start, None, Some(false), Some(&error.to_string()));
++            tracing::warn!("Failed to complete H2D migration RPC to destination process");
++        }
+     }
+     Ok(())
+ }
+@@ -837,6 +906,8 @@ async fn backend_to_shm_transfer(
+     let total = host_mem_to_shm.len();
+     for buffer_id in host_mem_to_shm {
+         check_cancellation!(cancel_rx);
++        let event_source = match &backend_mgr { BackendManager::HostMem(_) => "hostmem", BackendManager::Storage(_) => "storage" };
++        let event_start = migration_event("start", &buffer_id, event_source, "shm", None, None, None, None);
+ 
+         let guard = with_cancel_rx_async!(cancel_rx, shm_coor.reserve_from_backend(&buffer_id));
+         let mut buf = unsafe {
+@@ -866,6 +937,7 @@ async fn backend_to_shm_transfer(
+             }
+         }
+ 
++        migration_event("end", &buffer_id, event_source, "shm", event_start, Some(buffer_id.size as u64), Some(true), None);
+         moved_cnt += 1;
+         tracing::trace!(
+             "[Ongoing] Moved {}/{} buffers from backend to shm: {{\"pid\": {}, \"block_id\":,\"{}<{}>\"  \"size\": \"{}\"}}",
+@@ -1236,6 +1308,8 @@ async fn shm_to_backend_transfer_inner(
+     storage_buffer_mgr: &Arc<StorageBufferManager>,
+     mut target_loc: BufferLocation,
+ ) -> Result<BufferLocation, HybridBufferError> {
++    let event_destination = if target_loc == BufferLocation::HostMem { "hostmem" } else { "storage" };
++    let event_start = migration_event("start", buffer_id, "shm", event_destination, None, None, None, None);
+     let blocks = shm_buffer_mgr
+         .get_buffer(buffer_id)
+         .ok_or_else(|| HybridBufferError::NoBufferId(buffer_id.clone()))?;
+@@ -1267,6 +1341,8 @@ async fn shm_to_backend_transfer_inner(
+         .release(buffer_id)
+         .map_err(|_| buffer_id.clone())
+         .expect("BufferId released twice");
++    let actual_destination = if target_loc == BufferLocation::HostMem { "hostmem" } else { "storage" };
++    migration_event("end", buffer_id, "shm", actual_destination, event_start, Some(buffer_id.size as u64), Some(true), None);
+     Ok(target_loc)
+ }
+ 
+@@ -1305,6 +1381,40 @@ mod tests {
+     use super::*;
+     use crate::runtime::migration::channel::create_out_data_ready_channel;
+ 
++    #[test]
++    fn empty_task_detection_includes_gpu_and_every_backend_direction() {
++        fn empty() -> DataMigrationTask<(), ()> {
++            DataMigrationTask::new(Vec::new(), None, Vec::new(), Vec::new(), HashMap::new(), Vec::new(), Vec::new(), ())
++        }
++        fn spec(entries: Vec<MigrationSpecEntry>) -> MigrationSpec {
++            MigrationSpec { device_map: HashMap::from([(GlobalDeviceId(0), entries)]) }
++        }
++        let mapping = Arc::new(DeviceOrdinalMapping::from_real_to_visible_map(HashMap::new()));
++        let buffer = buffer_id(0);
++        let entry = MigrationSpecEntry { size: buffer.size, handle_idx: buffer.block_id, ready_for_pcie_xfer: true };
++        let mut task = empty();
++        assert!(!task.has_work());
++        task.into_gpu = Some((1, spec(Vec::new()), (), mapping.clone()));
++        task.out_from_gpu.push((2, spec(Vec::new()), (), mapping.clone()));
++        assert!(!task.has_work());
++        task.into_gpu.as_mut().unwrap().1.device_map.get_mut(&GlobalDeviceId(0)).unwrap().push(entry.clone());
++        assert!(task.has_work());
++        task = empty();
++        task.out_from_gpu.push((2, spec(vec![entry]), (), mapping));
++        assert!(task.has_work());
++        for direction in 0..5 {
++            let mut task = empty();
++            match direction {
++                0 => task.storage_to_shm.push(buffer.clone()),
++                1 => task.hostmem_to_shm.push(buffer.clone()),
++                2 => { task.shm_to_backend.insert(buffer.clone(), BufferLocation::HostMem); },
++                3 => task.storage_to_hostmem.push(buffer.clone()),
++                _ => task.hostmem_to_storage.push(buffer.clone()),
++            }
++            assert!(task.has_work(), "nonempty backend direction {}", direction);
++        }
++    }
++
+     struct TestBuffers {
+         data: DataManagerHandle,
+         _dir: tempfile::TempDir,
+diff --git a/src/daemon/src/runtime/migration/migration_plan.rs b/src/daemon/src/runtime/migration/migration_plan.rs
+index 40cd1a2..277ba71 100644
+--- a/src/daemon/src/runtime/migration/migration_plan.rs
++++ b/src/daemon/src/runtime/migration/migration_plan.rs
+@@ -135,6 +135,19 @@ pub(crate) fn realtime_migrate_task<Client, Handle>(
+ where
+     Client: Clone,
+     Handle: AbstractDataHandle,
++{
++    realtime_migrate_task_with_headroom(into_gpu, out_from_gpu, data_manager, with_free_memory, None)
++}
++
++/// The explicit headroom is for the opt-in managed-residency experiment only.
++pub(crate) fn realtime_migrate_task_with_headroom<Client, Handle>(
++    into_gpu: (i32, DeviceRequestArgs, Client, Arc<DeviceOrdinalMapping>),
++    mut out_from_gpu: Vec<(i32, ProcessResidualData, Client, Arc<DeviceOrdinalMapping>)>,
++    data_manager: Handle,
++    with_free_memory: bool,
++    managed_headroom: Option<HashMap<GlobalDeviceId, u64>>,
++) -> Option<DataMigrationTask<Client, Handle>>
++where Client: Clone, Handle: AbstractDataHandle,
+ {
+     let profiling_timestamp_start = std::time::Instant::now();
+     let mut out_of_gpu_list = Vec::new();
+@@ -175,11 +188,18 @@ where
+                     }
+                     // We reserve 2 blocks to avoid potential OOM due to API inaccuracy
+                     .saturating_sub(2 * MAX_ALLOCATION_SIZE as u64);
++                    let free_space = managed_headroom.as_ref()
++                        .map_or(free_space, |map| free_space.min(map.get(id).copied().unwrap_or(0)));
+                     let required_size = sum_size.saturating_sub(free_space);
+                     (*id, required_size)
+                 })
+                 .collect::<HashMap<_, _>>(),
+-            DeviceRequestArgs::Allocation(allocation) => allocation.clone(),
++            DeviceRequestArgs::Allocation(allocation) => if let Some(headroom) = &managed_headroom {
++                allocation.iter().map(|(device, requested)| (*device,
++                    nixie_common::residency_eviction_bytes(*requested,
++                        gpu_free_space.get(device).copied().unwrap_or(0),
++                        headroom.get(device).copied().unwrap_or(0)))).collect()
++            } else { allocation.clone() },
+         }
+     };
+     let mut shm_free_blocks = data_manager.shm_free_blocks_count();
+diff --git a/src/daemon/src/runtime/migration/mod.rs b/src/daemon/src/runtime/migration/mod.rs
+index 18312d2..c20576c 100644
+--- a/src/daemon/src/runtime/migration/mod.rs
++++ b/src/daemon/src/runtime/migration/mod.rs
+@@ -1,5 +1,6 @@
+ mod channel;
+ mod execution;
++pub(crate) use execution::{DataMigrationTask, MigrationSpec, MigrationSpecEntry};
+ mod hostmem_buffer;
+ pub(super) mod migration_plan;
+ mod shm_buffer;
+diff --git a/src/daemon/src/runtime/proc_ctl.rs b/src/daemon/src/runtime/proc_ctl.rs
+index 8ae8d9d..8747e95 100644
+--- a/src/daemon/src/runtime/proc_ctl.rs
++++ b/src/daemon/src/runtime/proc_ctl.rs
+@@ -129,15 +129,13 @@ impl ProcessControl {
+                 self.sched_req_tx
+                     .send(ScheduleControlReq::GetState(state_para))
+                     .unwrap();
+-                let (state, priority) = match call_fut.await {
+-                    Some(x) => (x.state, x.priority),
+-                    None => (None, None),
+-                };
+-                param.ret(ProcessMetadata {
+-                    pid: self.peer_pid,
+-                    state,
+-                    priority,
+-                    allocations,
++                let pid = self.peer_pid;
++                tokio::spawn(async move {
++                    let (state, priority) = match call_fut.await {
++                        Some(x) => (x.state, x.priority),
++                        None => (None, None),
++                    };
++                    param.ret(ProcessMetadata { pid, state, priority, allocations });
+                 });
+             }
+             ProcCtlReq::ListProcessResidual(call_parameter) => {
+diff --git a/src/daemon/src/runtime/schedule/scheduler.rs b/src/daemon/src/runtime/schedule/scheduler.rs
+index 3d6eecd..de429b1 100644
+--- a/src/daemon/src/runtime/schedule/scheduler.rs
++++ b/src/daemon/src/runtime/schedule/scheduler.rs
+@@ -22,9 +22,10 @@ use crate::{
+         daemon_server::DeviceOrdinalMapping,
+         migration::{
+             BufferId, BufferLocation, DataManagerHandle,
++            DataMigrationTask, MigrationSpec, MigrationSpecEntry,
+             migration_plan::{
+                 DeviceRequestArgs, MigrationRequirement, gpu_prefetch_task, local_prefetch_task,
+-                realtime_migrate_task,
++                realtime_migrate_task, realtime_migrate_task_with_headroom,
+             },
+         },
+         schedule::{
+@@ -236,7 +237,9 @@ impl Scheduler {
+                     let (param, ret_tx) = req.parameter.into_parts();
+                     let rx_used = param.rx_used;
+                     let res = self.handle_prefetch_request(param).await;
+-                    // TODO: handle error of `res`
++                    if let Err(error) = &res {
++                        tracing::warn!("Prefetch request rejected: {}", error);
++                    }
+                     if rx_used && ret_tx.ret(res.unwrap_or(PrefetchResponse)).is_err() {
+                         tracing::warn!("Failed to send PrefetchResponse");
+                     }
+@@ -335,6 +338,35 @@ impl Scheduler {
+                 self.data_manager.clone(),
+             )
+             .await?;
++        } else if std::env::var("NIXIE_DIAGNOSTIC_EVICTION").as_deref() == Ok("1")
++            || nixie_common::experimental_residency_budget().is_some() {
++            // Prefetch clears LastActive. In diagnostic mode, guard against
++            // enabling an idle evicted client with residual unmapped handles.
++            // The normal planner uses actual physical free space for restore.
++            swap_out = Self::perform_migration(
++                incoming_pid, -1, None, mem_req, &control, self.data_manager.clone(),
++            ).await?;
++        }
++
++        if std::env::var("NIXIE_DIAGNOSTIC_EVICTION").as_deref() == Ok("1")
++            || nixie_common::experimental_residency_budget().is_some() {
++            // Worker/RPC failures do not propagate from DataMigrationTask::run.
++            // Never Enable an evicted diagnostic client while any handle is
++            // still off GPU, including a failed or partial explicit restore.
++            let handle = control.get(&incoming_pid)
++                .ok_or(ScheduleError::InvalidClient(incoming_pid))?;
++            let (parameter, future) = CallParameter::new(ProcessResidualRequest {
++                pid: incoming_pid, on_gpu: false,
++                gpu_list: (0..MAX_GPUS).map(|index| GlobalDeviceId(index as i32)).collect(),
++            });
++            handle.inst_tx().send(ProcCtlReq::ListProcessResidual(parameter))
++                .map_err(|_| ScheduleError::Unavailable("diagnostic pre-enable residual channel closed".to_string()))?;
++            let residual = future.await
++                .ok_or_else(|| ScheduleError::Unavailable("diagnostic pre-enable residual response missing".to_string()))?;
++            if residual.allocations.values().any(|entries| !entries.is_empty()) {
++                tracing::error!("DIAGNOSTIC_FORCED refused Enable for pid={} because off-GPU residual handles remain", incoming_pid);
++                return Err(ScheduleError::Unavailable("diagnostic restore incomplete; refusing Enable".to_string()));
++            }
+         }
+ 
+         let client = self.sched_queue.get_client_mut_or_insert(incoming_pid);
+@@ -366,6 +398,96 @@ impl Scheduler {
+         Ok(())
+     }
+ 
++    /// Explicit opt-in diagnostic, not a natural-pressure scheduling policy.
++    /// The orchestrator must hold this inactive client on the host until restore.
++    async fn handle_diagnostic_transfer(
++        &self,
++        args: PrefetchArgs,
++    ) -> Result<PrefetchResponse, ScheduleError> {
++        const MAX_DIAGNOSTIC_BYTES: u64 = 256 * 1024 * 1024;
++        let reject = |message: &str| {
++            tracing::warn!("DIAGNOSTIC_FORCED transfer rejected: {}", message);
++            ScheduleError::InvalidPrefetchRequest(message.to_string())
++        };
++        if args.list.len() != 1 {
++            return Err(reject("diagnostic transfer requires exactly one operation"));
++        }
++        let req = &args.list[0];
++        let (device, eviction) = match (req.from, req.to) {
++            (BufferLocation::Gpu(device), BufferLocation::Shm) => (device, true),
++            (BufferLocation::Shm, BufferLocation::Gpu(device)) => (device, false),
++            _ => return Err(reject("diagnostic requires GPU->SHM or SHM->GPU")),
++        };
++        if req.size == 0 || req.size > MAX_DIAGNOSTIC_BYTES {
++            return Err(reject("diagnostic requires 0 < requested bytes <= 256 MiB"));
++        }
++        if matches!(self.active_client, ActiveClientState::Active { pid, .. } if pid == req.pid) {
++            return Err(reject("target is active"));
++        }
++        let control = self.list.write().await;
++        let handle = control.get(&req.pid).ok_or_else(|| reject("target is not registered"))?;
++        if handle.dev_mapping().real_to_visible(device).is_none() {
++            return Err(reject("target does not expose requested GPU"));
++        }
++        // A Disable acknowledgement follows sidecar device synchronization.
++        // Do this before collecting handles; never re-enable here.
++        handle.client().schedule(tarpc::context::current(), SchedulingArgs::Disable)
++            .await.map_err(|_| reject("target Disable/synchronize RPC failed"))?;
++        let (parameter, future) = CallParameter::new(ProcessResidualRequest {
++            pid: req.pid,
++            on_gpu: eviction,
++            gpu_list: vec![device],
++        });
++        handle.inst_tx().send(ProcCtlReq::ListProcessResidual(parameter))
++            .map_err(|_| reject("target residual request channel closed"))?;
++        let residual = future.await.ok_or_else(|| reject("target residual response missing"))?;
++        let mut candidates = residual.allocations.get(&device).cloned().unwrap_or_default();
++        candidates.sort_by_key(|entry| entry.handle_idx.idx);
++        let mut selected = Vec::new();
++        let mut selected_bytes = 0u64;
++        for entry in candidates {
++            if selected_bytes >= req.size { break; }
++            if entry.on_gpu != eviction || selected_bytes + entry.size as u64 > MAX_DIAGNOSTIC_BYTES { continue; }
++            let buffer = BufferId { pid: req.pid, device_id: device, block_id: entry.handle_idx, size: entry.size };
++            if !eviction && self.data_manager.shm.get_buffer(&buffer).is_none() { continue; }
++            selected_bytes += entry.size as u64;
++            selected.push(MigrationSpecEntry {
++                size: entry.size,
++                handle_idx: entry.handle_idx,
++                ready_for_pcie_xfer: true,
++            });
++        }
++        if selected_bytes < req.size {
++            return Err(reject("insufficient eligible whole handles within diagnostic byte cap"));
++        }
++        let headroom = 2 * nixie_common::MAX_ALLOCATION_SIZE as u64;
++        if eviction {
++            let free_bytes = self.data_manager.shm.free_blocks_count().0 as u64
++                * nixie_common::MIN_ALLOCATION_SIZE as u64;
++            if free_bytes <= selected_bytes + headroom {
++                return Err(reject("SHM requires selected payload plus more than 256 MiB free headroom"));
++            }
++        } else {
++            let nvml_device = crate::staticly::get_nvml().device_by_index(device.0 as u32)
++                .map_err(|_| reject("cannot query physical GPU free memory"))?;
++            let free_bytes = nvml_device.memory_info()
++                .map_err(|_| reject("cannot query physical GPU free memory"))?.free;
++            if free_bytes <= selected_bytes + headroom {
++                return Err(reject("GPU restore requires selected payload plus more than 256 MiB free headroom"));
++            }
++        }
++        let transfer = (req.pid, MigrationSpec { device_map: HashMap::from([(device, selected)]) },
++            handle.client(), handle.dev_mapping());
++        let (out, incoming) = if eviction { (vec![transfer], None) } else { (Vec::new(), Some(transfer)) };
++        let task = DataMigrationTask::new(out, incoming,
++            Vec::new(), Vec::new(), HashMap::new(), Vec::new(), Vec::new(), self.data_manager.clone());
++        tracing::debug!("DIAGNOSTIC_FORCED transfer: pid={} device={} from={:?} to={:?} requested_bytes={} selected_bytes={} plan={}",
++            req.pid, device.0, req.from, req.to, req.size, selected_bytes, task.json_summary());
++        task.run().await;
++        tracing::debug!("DIAGNOSTIC_FORCED transfer workers returned for pid={}; verify per-buffer events and correctness", req.pid);
++        Ok(PrefetchResponse)
++    }
++
+     async fn handle_prefetch_request(
+         &self,
+         prefetch_args: PrefetchArgs,
+@@ -390,9 +512,20 @@ impl Scheduler {
+             .iter()
+             .any(|r| matches!(r.from, BufferLocation::Gpu(_)))
+         {
+-            return Err(ScheduleError::InvalidPrefetchRequest(
+-                "Cannot prefetch from GPU buffers".to_string(),
+-            ));
++            if std::env::var("NIXIE_DIAGNOSTIC_EVICTION").as_deref() != Ok("1") {
++                return Err(ScheduleError::InvalidPrefetchRequest(
++                    "Cannot prefetch from GPU buffers".to_string(),
++                ));
++            }
++            return self.handle_diagnostic_transfer(prefetch_args).await;
++        }
++
++        if std::env::var("NIXIE_DIAGNOSTIC_EVICTION").as_deref() == Ok("1")
++            && prefetch_args.list.len() == 1
++            && matches!(prefetch_args.list[0].from, BufferLocation::Shm)
++            && matches!(prefetch_args.list[0].to, BufferLocation::Gpu(_))
++        {
++            return self.handle_diagnostic_transfer(prefetch_args).await;
+         }
+ 
+         let (gpu_req, other_req) = prefetch_args
+@@ -538,7 +671,8 @@ impl Scheduler {
+     ) -> Result<Option<u64>, ScheduleError> {
+         let mut swap_out = None;
+         // disable current process if needed; and migrate VRAM
+-        if incoming_pid != active_pid || mem_req.is_some() {
++        if incoming_pid != active_pid || mem_req.is_some()
++            || nixie_common::experimental_residency_budget().is_some() {
+             // get info about incoming process
+             let Some(new_handle) = control.get(&incoming_pid) else {
+                 return Err(ScheduleError::InvalidClient(incoming_pid));
+@@ -603,16 +737,33 @@ impl Scheduler {
+             )
+             .await;
+ 
+-            let Some(task) = realtime_migrate_task(
+-                (
+-                    incoming_pid,
+-                    incoming_request,
+-                    new_handle.client(),
+-                    new_handle.dev_mapping(),
+-                ),
+-                others,
+-                data_manager,
+-                true,
++            let managed_headroom = if let Some(budget) = nixie_common::experimental_residency_budget() {
++                // Include the incoming process's already-resident handles as well
++                // as every donor. Sidecar admission sends before taking its table.
++                let inventory = collect_all_residuals(
++                    control.iter().map(|(pid, handle)| (*pid, handle)).collect::<Vec<_>>().as_slice(),
++                    true, (0..MAX_GPUS).map(|index| GlobalDeviceId(index as i32)).collect(),
++                ).await;
++                if inventory.len() != control.len() {
++                    return Err(ScheduleError::Unavailable("incomplete residency inventory; admission refused".to_string()));
++                }
++                let mut resident = HashMap::<GlobalDeviceId, u64>::new();
++                for (_, data, _, _) in &inventory {
++                    for (device, entries) in &data.allocations {
++                        *resident.entry(*device).or_default() += entries.iter().map(|e| e.size as u64).sum::<u64>();
++                    }
++                }
++                let headroom = (0..MAX_GPUS).map(|index| {
++                    let device = GlobalDeviceId(index as i32);
++                    (device, budget.saturating_sub(resident.get(&device).copied().unwrap_or(0)))
++                }).collect();
++                tracing::debug!("RESIDENCY_ADMISSION pid={} budget_bytes={} resident_bytes={:?} headroom={:?} request={:?}",
++                    incoming_pid, budget, resident, headroom, incoming_request);
++                Some(headroom)
++            } else { None };
++            let Some(task) = realtime_migrate_task_with_headroom(
++                (incoming_pid, incoming_request, new_handle.client(), new_handle.dev_mapping()),
++                others, data_manager, true, managed_headroom,
+             ) else {
+                 return Err(ScheduleError::Unavailable(
+                     "Cannot create migration task".to_string(),
+diff --git a/src/daemon/src/staticly.rs b/src/daemon/src/staticly.rs
+index 46e7edd..c2c259c 100644
+--- a/src/daemon/src/staticly.rs
++++ b/src/daemon/src/staticly.rs
+@@ -7,6 +7,7 @@ pub fn get_nvml() -> &'static Nvml {
+     NVML.get_or_init(|| {
+         let mut detected_path = None;
+         let paths = &[
++            "/usr/lib/wsl/lib/libnvidia-ml.so.1",
+             "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so",
+             "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.1",
+             "/usr/lib/libnvidia-ml.so",
+diff --git a/src/sidecar/src/intercept.rs b/src/sidecar/src/intercept.rs
+index 79aeecd..5d44dc4 100644
+--- a/src/sidecar/src/intercept.rs
++++ b/src/sidecar/src/intercept.rs
+@@ -128,10 +128,25 @@ pub extern "C" fn cudaMalloc(dev_ptr: *mut *mut libc::c_void, size: usize) -> cu
+         return res;
+     }
+ 
+-    init_memory_for_device(device_id);
+-
+-    // round up the size to the nearest multiple of MIN_ALLOCATION_SIZE
++    // Admission must happen before taking the allocation-table IPC mutex:
++    // the daemon needs that table to measure residency and plan safe eviction.
+     let rounded_up_size = (size + MIN_ALLOCATION_SIZE - 1) & !(MIN_ALLOCATION_SIZE - 1);
++    if let Some(budget) = nixie_common::experimental_residency_budget() {
++        let logical = CURRENT_ALLOCATION_SIZE[device_id as usize]
++            .load(std::sync::atomic::Ordering::Relaxed);
++        if logical.saturating_add(rounded_up_size as u64) > budget {
++            return cudaError_enum::CUDA_ERROR_OUT_OF_MEMORY;
++        }
++        SCHED_CTL.pause_then_require_memory(
++            LaunchType::Malloc,
++            Box::new(nixie_common::MemoryRequest {
++                mem_req: std::array::from_fn(|index| if index == device_id as usize {
++                    (ProcessLocalDeviceId(device_id), vec![rounded_up_size as u64])
++                } else { (ProcessLocalDeviceId(0), Vec::new()) }),
++            }),
++        );
++    }
++    init_memory_for_device(device_id);
+     let res = unsafe {
+         cu_api::cuMemAddressReserve(
+             dev_ptr as *mut _,
+@@ -207,7 +222,9 @@ pub extern "C" fn cudaMalloc(dev_ptr: *mut *mut libc::c_void, size: usize) -> cu
+             rounded_up_size as u64,
+             ProcessLocalDeviceId(device_id),
+         );
+-        require_reserved_memory(CUDA_CONTROL_PLANE_RESERVATION_SIZE, device_id);
++        if nixie_common::experimental_residency_budget().is_none() {
++            require_reserved_memory(CUDA_CONTROL_PLANE_RESERVATION_SIZE, device_id);
++        }
+     }
+     res
+ }
+@@ -558,12 +575,26 @@ pub extern "C" fn cudaMemGetInfo(free: *mut usize, total: *mut usize) -> cudaErr
+ 
+ #[allow(non_snake_case)]
+ #[unsafe(no_mangle)]
+-pub unsafe extern "C" fn open(path: *const c_char, oflag: c_int, mode: mode_t) -> c_int {
+-    type OpenType = extern "C" fn(*const c_char, c_int, mode_t) -> c_int;
++pub unsafe extern "C" fn open(
++    path: *const c_char,
++    oflag: c_int,
++    mut args: ...
++) -> c_int {
++    type OpenType = unsafe extern "C" fn(*const c_char, c_int, ...) -> c_int;
+     static OPEN_FN: OnceLock<OpenType> = OnceLock::new();
+     generate_init_fn!(OpenType, cr"open");
+     let open_func = OPEN_FN.get_or_init(init_fn);
+-    let res = open_func(path, oflag, mode);
++
++    let needs_mode = (oflag & libc::O_CREAT) != 0
++        || (oflag & libc::O_TMPFILE) == libc::O_TMPFILE;
++
++    let res = if needs_mode {
++        let mode: mode_t = unsafe { args.next_arg::<mode_t>() };
++        unsafe { open_func(path, oflag, mode) }
++    } else {
++        unsafe { open_func(path, oflag) }
++    };
++
+     init_all_entrypoint();
+     res
+ }
+diff --git a/src/sidecar/src/memory/mod.rs b/src/sidecar/src/memory/mod.rs
+index fa97cc8..003dc7b 100644
+--- a/src/sidecar/src/memory/mod.rs
++++ b/src/sidecar/src/memory/mod.rs
+@@ -69,7 +69,8 @@ pub(crate) fn populate_entry(
+         let handle = table.handle_list.get_handle_by_raw_idx_mut(index).unwrap();
+         let res = alloc_for_mem_handle(handle, &alloc_prop);
+         if let Err(mut res) = res {
+-            if res == cudaError_enum::CUDA_ERROR_OUT_OF_MEMORY && !has_requested_reservation {
++            if res == cudaError_enum::CUDA_ERROR_OUT_OF_MEMORY && !has_requested_reservation
++                && nixie_common::experimental_residency_budget().is_none() {
+                 has_requested_reservation = true;
+                 SCHED_CTL.pause_then_require_memory(
+                     LaunchType::Malloc,

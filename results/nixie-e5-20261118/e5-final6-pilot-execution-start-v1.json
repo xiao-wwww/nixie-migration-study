@@ -1,0 +1,33 @@
+{
+  "schema": "e5-final6-execution-start-v1",
+  "created": "2026-11-18T17:22:30.9750635+08:00",
+  "plan_sha256": "ea11b01c18142690288a1c3560a90f4a012e99db4f2f689b01c4251f770352e4",
+  "planned": 6,
+  "order": [
+    {
+      "file": "e5-cohort-pilot-r1-steady-wait-01-launch-v1.json",
+      "sha256": "26846246396b9e337e9f187ddf3315ddd6983645094c95dd868cc8e19bdcb7fa"
+    },
+    {
+      "file": "e5-cohort-pilot-r1-steady-global-01-launch-v1.json",
+      "sha256": "66d76cd7baf5d5185fb93a51727c9b69171bdef9878351c1f02e6979046a9d25"
+    },
+    {
+      "file": "e5-cohort-pilot-r1-steady-local-01-launch-v1.json",
+      "sha256": "fcde2cc94427b7c02908cb4102ec3d1236924b6bb9c07b7fe93da2f9443356a2"
+    },
+    {
+      "file": "e5-cohort-pilot-r1-burst-local-01-launch-v1.json",
+      "sha256": "4d1e204a76827a4d47ed5d62dde609cd786e27954f5fe6de5ad273cac0d81556"
+    },
+    {
+      "file": "e5-cohort-pilot-r1-burst-global-01-launch-v1.json",
+      "sha256": "c8ad5584c40536bbcd33062946e9aac583548a5e0dec3ded13f059bd4e2761eb"
+    },
+    {
+      "file": "e5-cohort-pilot-r1-burst-wait-01-launch-v1.json",
+      "sha256": "52d4a5ccd4522a4ebe7ba2c8a942b76d982f2bf0812560b003a88c51adfe6efa"
+    }
+  ],
+  "formal_attempted": 0
+}

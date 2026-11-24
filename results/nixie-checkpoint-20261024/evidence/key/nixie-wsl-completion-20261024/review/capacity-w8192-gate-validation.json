@@ -1,0 +1,2259 @@
+{
+  "schema": "actual-training-capacity-v1",
+  "run_id": "20261024-025617-622619-hybrid-gate-w8192-s20-n2",
+  "source_status": "PASS",
+  "numerical": {
+    "train0": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "status": "PASS",
+          "errors": [],
+          "compared_fields": [
+            "seed",
+            "width",
+            "batch",
+            "steps",
+            "effective_samples",
+            "evaluation_samples",
+            "initial_state_sha256",
+            "final_state_sha256",
+            "test_accuracy",
+            "loss_sha256"
+          ],
+          "full_loss_sequence_compared": true,
+          "reference": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024530-184879-solo-w8192-s20-n1",
+          "reference_is_self": false
+        }
+      ]
+    },
+    "train1": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "status": "PASS",
+          "errors": [],
+          "compared_fields": [
+            "seed",
+            "width",
+            "batch",
+            "steps",
+            "effective_samples",
+            "evaluation_samples",
+            "initial_state_sha256",
+            "final_state_sha256",
+            "test_accuracy",
+            "loss_sha256"
+          ],
+          "full_loss_sequence_compared": true,
+          "reference": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025609-488351-solo-w8192-s21-n1",
+          "reference_is_self": false
+        }
+      ]
+    }
+  },
+  "jobs": {
+    "train0": {
+      "status": "PASS",
+      "errors": [],
+      "timings": {
+        "arrival_ns": 285696322446935,
+        "admission_ns": 285696363004105,
+        "complete_ns": 285707451979465,
+        "queue_ms": 40.55717,
+        "cold_start_and_staging_ms": 3567.154004,
+        "training_window_ms": 6736.414574,
+        "evaluation_and_state_hash_ms": 785.406782,
+        "e2e_ms": 11129.53253,
+        "controlled_first_step_hold_ms": 3962.761867
+      },
+      "state_inventory": {
+        "status": "PASS",
+        "errors": [],
+        "counts": {
+          "parameter": 6,
+          "gradient": 6,
+          "optimizer": 12
+        },
+        "bytes_by_category": {
+          "parameter": 294518824,
+          "gradient": 294518824,
+          "optimizer": 589037648
+        },
+        "unique_storage_bytes": 1178075296,
+        "manifest_ns": 285700337840357,
+        "scope": "Live model, gradients, and CUDA Adam moments; no claim that all are physically resident together"
+      },
+      "seed": 20,
+      "pid": 653549,
+      "accuracy": 0.8662109375
+    },
+    "train1": {
+      "status": "PASS",
+      "errors": [],
+      "timings": {
+        "arrival_ns": 285696322446935,
+        "admission_ns": 285700387506684,
+        "complete_ns": 285707247525291,
+        "queue_ms": 4065.059749,
+        "cold_start_and_staging_ms": 3392.152844,
+        "training_window_ms": 2414.293892,
+        "evaluation_and_state_hash_ms": 1053.571871,
+        "e2e_ms": 10925.078356,
+        "controlled_first_step_hold_ms": 11.155656
+      },
+      "state_inventory": {
+        "status": "PASS",
+        "errors": [],
+        "counts": {
+          "parameter": 6,
+          "gradient": 6,
+          "optimizer": 12
+        },
+        "bytes_by_category": {
+          "parameter": 294518824,
+          "gradient": 294518824,
+          "optimizer": 589037648
+        },
+        "unique_storage_bytes": 1178075296,
+        "manifest_ns": 285704295450703,
+        "scope": "Live model, gradients, and CUDA Adam moments; no claim that all are physically resident together"
+      },
+      "seed": 21,
+      "pid": 654594,
+      "accuracy": 0.8857421875
+    }
+  },
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/metadata.json",
+      "bytes": 4199,
+      "sha256": "05d5c54838820ad1fd6747982206248fef1d68bc269fabc7822cf279c0ffb0b0"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/results.json",
+      "bytes": 8499,
+      "sha256": "a16b78206488bfb396f882db5ce71e8851fa5cca488bc5f9c4d8f68b7086c99e"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/launch-commands.jsonl",
+      "bytes": 1556,
+      "sha256": "607162c4f09d2e09bb9c77783cb988669c9fd4e7ae5a2a6965c2f75a25f46b8c"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/samples.jsonl",
+      "bytes": 230161,
+      "sha256": "aa1ea2fd7cefe97911d2acdd8c05d4558f94c0254ac2cf9fc003a31ea21293d0"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train0.log",
+      "bytes": 432911,
+      "sha256": "8ea2e5b1291f6c1dbbcb1194d01c69b5576fe3ed50978c1c760ff7e9c7434e5e"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train0.losses.json",
+      "bytes": 707,
+      "sha256": "dda9fd77daf50052a0ee58f51c216b527657509571f6fad000d249ca1eb3ebae"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train0.result.json",
+      "bytes": 1070,
+      "sha256": "cae10284ca2e481ef8f4c783d3b821c5a735b79a8f3356684af6741506544600"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024530-184879-solo-w8192-s20-n1/metadata.json",
+      "bytes": 3756,
+      "sha256": "6f76c6e085e1c6af2244c840f47558d18f4ccf05ca5d0f0e27e4dfe5383cc88d"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024530-184879-solo-w8192-s20-n1/results.json",
+      "bytes": 4393,
+      "sha256": "712da76ccf3ec57d8607bea2d2e2076725c67ee0f7e18915246a3d6ef1333ba2"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024530-184879-solo-w8192-s20-n1/train0.result.json",
+      "bytes": 1069,
+      "sha256": "283a88db0542bf887305e4ae548b25caeebe62e1b371884216073e9019c42ea0"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024530-184879-solo-w8192-s20-n1/train0.losses.json",
+      "bytes": 707,
+      "sha256": "dda9fd77daf50052a0ee58f51c216b527657509571f6fad000d249ca1eb3ebae"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train1.log",
+      "bytes": 409915,
+      "sha256": "57af7c858ee50a11da8d295701ef8ba1413159e4f7ec197e8c98af5fa2bdf3fa"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train1.losses.json",
+      "bytes": 712,
+      "sha256": "97616a48f183e966aa44dbab2c7d74cebb4715a69076c0198cdaad937b668c8d"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train1.result.json",
+      "bytes": 1070,
+      "sha256": "bd441d20897bf5348e01ab80c0a9c074a3e5365d85efe6bf5cd56fcf422dd4ef"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025609-488351-solo-w8192-s21-n1/metadata.json",
+      "bytes": 3756,
+      "sha256": "a44f03d57571b43092122203e722f99c3d5c7f373151475a835754cbf4c2c07b"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025609-488351-solo-w8192-s21-n1/results.json",
+      "bytes": 4477,
+      "sha256": "87ee070aa911e0d18cd2ca4d6dd0deb9bce48ca1bef931ecdd34eb0c78155fee"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025609-488351-solo-w8192-s21-n1/train0.result.json",
+      "bytes": 1071,
+      "sha256": "79b3ceb001159e571c8cef92b5311a7a09893d70fee0f6be1b076fa72e3236b6"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025609-488351-solo-w8192-s21-n1/train0.losses.json",
+      "bytes": 712,
+      "sha256": "97616a48f183e966aa44dbab2c7d74cebb4715a69076c0198cdaad937b668c8d"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/daemon.trace.log",
+      "bytes": 205211,
+      "sha256": "15303a8bd184224adafe6e4e297a917f0ce015ca8ea34e4cb2f0b1ce05ee393a"
+    }
+  ],
+  "errors": [],
+  "missing_evidence": [],
+  "warnings": [],
+  "resources": {
+    "status": "PASS",
+    "errors": [],
+    "sample_count": 74,
+    "min_gpu_free_bytes": 2646605824,
+    "min_mem_available_bytes": 4369186816,
+    "max_combined_sample_gap_ns": 300049077,
+    "sampler_physical_total_bytes": [
+      8546942976
+    ],
+    "capacity_bytes": 5559549952,
+    "observed_increment_bytes": 3986685952,
+    "scope": "Discrete controller plus raw NVML sampling; unsampled transient violations remain unmeasured"
+  },
+  "workload": {
+    "requested_jobs": 2,
+    "completed_jobs": 2,
+    "requested_effective_samples": 8192,
+    "completed_effective_samples": 8192,
+    "application_makespan_s": 11.12953253,
+    "controller_finalization_overhead_s": 0.985819344,
+    "controller_timing_not_used_as_application_makespan": true
+  },
+  "joint_state": {
+    "all_jobs_state_lifetimes_overlap": true,
+    "overlap_ns": 2952074588,
+    "live_recorded_state_bytes_sum": 2356150592,
+    "scope": "Logical live parameters/gradient/Adam storage, not GPU-resident bytes"
+  },
+  "pressure": {
+    "rho": 0.7170878913617503,
+    "numerator": 3986685952,
+    "denominator": 5559549952,
+    "scope": "sum of independently measured solo incremental physical peaks; peaks need not coincide; not proof of simultaneous peak or hard physical-memory OOM",
+    "measured_solo_increment_bytes": [
+      1993342976,
+      1993342976
+    ],
+    "physical_oversubscription_demonstrated": false
+  },
+  "protocol": {
+    "status": "PASS",
+    "data_status": "MEASURED",
+    "errors": [],
+    "max_active_permissions": 2,
+    "two_active_cpu_permission_ns": 2834595723,
+    "coherent_admission_checks": 34,
+    "max_coherent_admitted_bytes": 3665821696,
+    "global_residency_budget_bytes": 4294967296,
+    "gpu_migration_start_safety_checks": 0,
+    "positive_migration_operations": 0,
+    "migration_bytes_by_direction": {},
+    "teardown_cancellations": 0,
+    "device_kernel_overlap": "UNMEASURED_BY_THIS_CHECK",
+    "quiescence_evidence": {
+      "sidecar_sync_acknowledgements": 82,
+      "os_dead_acknowledgements": 0,
+      "whole_group_stops": 33
+    },
+    "coverage_limit": "Recorded protocol acknowledgements are checked; complete coverage of all CUDA/driver launch APIs is not proven by these events",
+    "interpretation": "Atomic scheduler state and quiescence checks do not prove device kernel overlap",
+    "adapter": "real-application-protocol-v1",
+    "successful_completion_pids": [
+      653549,
+      654594
+    ],
+    "migration_completion": {
+      "status": "PASS",
+      "errors": [],
+      "successful_matched_gpu_migrations": 0,
+      "gpu_migration_bytes_by_pid": {}
+    },
+    "required_application_migration_pids": [],
+    "application_integrity": "CHECKED_SEPARATELY_BY_CALLER",
+    "scope": "Protocol ordering only. Actual successful completion events are required; numerical outputs, model/optimizer equality, checkpoint restoration, exit codes and storage-level migration coverage require separate application validation."
+  },
+  "cuBLAS_strict": {
+    "status": "PASS",
+    "schema": "cublas-trace-validator-v1",
+    "errors": [],
+    "fields": {
+      "event_type": "event_type",
+      "pid": "pid",
+      "tid": "tid",
+      "call_id": "call_id",
+      "symbol": "symbol",
+      "time": "monotonic_ns",
+      "context": "context",
+      "forward_path": "forward_path",
+      "forward_address": "forward_address",
+      "status": "status"
+    },
+    "input_files": [
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train0.log",
+        "bytes": 432911,
+        "sha256": "8ea2e5b1291f6c1dbbcb1194d01c69b5576fe3ed50978c1c760ff7e9c7434e5e"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train1.log",
+        "bytes": 409915,
+        "sha256": "57af7c858ee50a11da8d295701ef8ba1413159e4f7ec197e8c98af5fa2bdf3fa"
+      }
+    ],
+    "completed_calls": 608,
+    "observed_symbols": {
+      "cublasLtMatmul": 288,
+      "cublasSgemm_v2": 320
+    },
+    "observed_forward_libraries": [
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+    ],
+    "threads_by_pid": {
+      "653549": [
+        653549
+      ],
+      "654594": [
+        654594
+      ]
+    },
+    "contexts_by_pid": {
+      "653549": [
+        "0x5bc423675eb0"
+      ],
+      "654594": [
+        "0x557654c63840"
+      ]
+    },
+    "rejected_calls": 0,
+    "allowed_rejection_statuses": [],
+    "successful_quiescence_pairs": 116,
+    "acknowledged_quiescence_overlapping_cublas_calls": 0,
+    "scope": "Observed cuBLAS host-call bindings/intervals only; GPU execution overlap, complete API coverage, application numerical correctness and whole-group migration authorization require separate evidence."
+  },
+  "cuBLAS": {
+    "status": "PASS",
+    "schema": "cublas-trace-validator-v1",
+    "errors": [],
+    "fields": {
+      "event_type": "event_type",
+      "pid": "pid",
+      "tid": "tid",
+      "call_id": "call_id",
+      "symbol": "symbol",
+      "time": "monotonic_ns",
+      "context": "context",
+      "forward_path": "forward_path",
+      "forward_address": "forward_address",
+      "status": "status"
+    },
+    "input_files": [
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train0.log",
+        "bytes": 432911,
+        "sha256": "8ea2e5b1291f6c1dbbcb1194d01c69b5576fe3ed50978c1c760ff7e9c7434e5e"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train1.log",
+        "bytes": 409915,
+        "sha256": "57af7c858ee50a11da8d295701ef8ba1413159e4f7ec197e8c98af5fa2bdf3fa"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/daemon.trace.log",
+        "bytes": 205211,
+        "sha256": "15303a8bd184224adafe6e4e297a917f0ce015ca8ea34e4cb2f0b1ce05ee393a"
+      }
+    ],
+    "completed_calls": 608,
+    "observed_symbols": {
+      "cublasLtMatmul": 288,
+      "cublasSgemm_v2": 320
+    },
+    "observed_forward_libraries": [
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+    ],
+    "threads_by_pid": {
+      "653549": [
+        653549
+      ],
+      "654594": [
+        654594
+      ]
+    },
+    "contexts_by_pid": {
+      "653549": [
+        "0x5bc423675eb0"
+      ],
+      "654594": [
+        "0x557654c63840"
+      ]
+    },
+    "rejected_calls": 0,
+    "allowed_rejection_statuses": [],
+    "successful_quiescence_pairs": 116,
+    "acknowledged_quiescence_overlapping_cublas_calls": 0,
+    "scope": "Exact code-4 terminal cancellation only; failed CUDA sync remains failed. Numerical correctness, other protocol ordering, and DMA integrity must pass independent checks.",
+    "classification": "STRICT_ONLY",
+    "terminal_cancellations": [],
+    "terminal_cancellation_count": 0,
+    "strict_report": {
+      "status": "PASS",
+      "schema": "cublas-trace-validator-v1",
+      "errors": [],
+      "fields": {
+        "event_type": "event_type",
+        "pid": "pid",
+        "tid": "tid",
+        "call_id": "call_id",
+        "symbol": "symbol",
+        "time": "monotonic_ns",
+        "context": "context",
+        "forward_path": "forward_path",
+        "forward_address": "forward_address",
+        "status": "status"
+      },
+      "input_files": [
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train0.log",
+          "bytes": 432911,
+          "sha256": "8ea2e5b1291f6c1dbbcb1194d01c69b5576fe3ed50978c1c760ff7e9c7434e5e"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/train1.log",
+          "bytes": 409915,
+          "sha256": "57af7c858ee50a11da8d295701ef8ba1413159e4f7ec197e8c98af5fa2bdf3fa"
+        },
+        {
+          "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-025617-622619-hybrid-gate-w8192-s20-n2/daemon.trace.log",
+          "bytes": 205211,
+          "sha256": "15303a8bd184224adafe6e4e297a917f0ce015ca8ea34e4cb2f0b1ce05ee393a"
+        }
+      ],
+      "completed_calls": 608,
+      "observed_symbols": {
+        "cublasLtMatmul": 288,
+        "cublasSgemm_v2": 320
+      },
+      "observed_forward_libraries": [
+        "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+        "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+      ],
+      "threads_by_pid": {
+        "653549": [
+          653549
+        ],
+        "654594": [
+          654594
+        ]
+      },
+      "contexts_by_pid": {
+        "653549": [
+          "0x5bc423675eb0"
+        ],
+        "654594": [
+          "0x557654c63840"
+        ]
+      },
+      "rejected_calls": 0,
+      "allowed_rejection_statuses": [],
+      "successful_quiescence_pairs": 116,
+      "acknowledged_quiescence_overlapping_cublas_calls": 0,
+      "scope": "Observed cuBLAS host-call bindings/intervals only; GPU execution overlap, complete API coverage, application numerical correctness and whole-group migration authorization require separate evidence."
+    },
+    "complete_marker_used": false
+  },
+  "shutdown_cancellation_rule": "Exact code 4 plus unique observed wait, OS death, no subsequent CUDA/permit/DMA; complete marker is never synchronization evidence. Original strict report preserved.",
+  "raw_storage_migration": {
+    "status": "INCONCLUSIVE",
+    "schema": "application-storage-migration-v1",
+    "errors": [],
+    "missing_requirements": [
+      "PID 653549 (train): parameters lack complete observed bidirectional storage coverage",
+      "PID 653549 (train): optimizer lack complete observed bidirectional storage coverage",
+      "PID 654594 (train): parameters lack complete observed bidirectional storage coverage",
+      "PID 654594 (train): optimizer lack complete observed bidirectional storage coverage",
+      "No positive successful paired GPU migration"
+    ],
+    "warnings": [],
+    "applications": {
+      "653549": {
+        "kind": "train",
+        "completion_ns": 285707451979465,
+        "allocation_maps": 22,
+        "requirements": {
+          "parameters": {
+            "required": true,
+            "names": [
+              "parameter.0.bias",
+              "parameter.0.weight",
+              "parameter.2.bias",
+              "parameter.2.weight",
+              "parameter.4.bias",
+              "parameter.4.weight"
+            ],
+            "fully_bidirectional_names": [],
+            "unproven_names": [
+              "parameter.0.bias",
+              "parameter.0.weight",
+              "parameter.2.bias",
+              "parameter.2.weight",
+              "parameter.4.bias",
+              "parameter.4.weight"
+            ],
+            "any_recorded_name_fully_bidirectional": false,
+            "all_recorded_names_fully_bidirectional": false
+          },
+          "optimizer": {
+            "required": true,
+            "names": [
+              "optimizer.0.exp_avg",
+              "optimizer.0.exp_avg_sq",
+              "optimizer.1.exp_avg",
+              "optimizer.1.exp_avg_sq",
+              "optimizer.2.exp_avg",
+              "optimizer.2.exp_avg_sq",
+              "optimizer.3.exp_avg",
+              "optimizer.3.exp_avg_sq",
+              "optimizer.4.exp_avg",
+              "optimizer.4.exp_avg_sq",
+              "optimizer.5.exp_avg",
+              "optimizer.5.exp_avg_sq"
+            ],
+            "fully_bidirectional_names": [],
+            "unproven_names": [
+              "optimizer.0.exp_avg",
+              "optimizer.0.exp_avg_sq",
+              "optimizer.1.exp_avg",
+              "optimizer.1.exp_avg_sq",
+              "optimizer.2.exp_avg",
+              "optimizer.2.exp_avg_sq",
+              "optimizer.3.exp_avg",
+              "optimizer.3.exp_avg_sq",
+              "optimizer.4.exp_avg",
+              "optimizer.4.exp_avg_sq",
+              "optimizer.5.exp_avg",
+              "optimizer.5.exp_avg_sq"
+            ],
+            "any_recorded_name_fully_bidirectional": false,
+            "all_recorded_names_fully_bidirectional": false
+          }
+        },
+        "storage_instances": [
+          {
+            "name": "parameter.0.weight",
+            "ptr": 34359738368,
+            "bytes": 25690112,
+            "start_ns": 285699888253111,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "1<1>",
+                "left": 34359738368,
+                "right": 34385428480,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 0,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "parameter.0.bias",
+            "ptr": 34387001344,
+            "bytes": 32768,
+            "start_ns": 285699888253111,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387001344,
+                "right": 34387034112,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 1,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "parameter.2.weight",
+            "ptr": 34393292800,
+            "bytes": 268435456,
+            "start_ns": 285699888253111,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "4<1>",
+                "left": 34527510528,
+                "right": 34661728256,
+                "valid_until_ns": 285707451979465
+              },
+              {
+                "allocation_id": "3<1>",
+                "left": 34393292800,
+                "right": 34527510528,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 2,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "parameter.2.bias",
+            "ptr": 34387034112,
+            "bytes": 32768,
+            "start_ns": 285699888253111,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387034112,
+                "right": 34387066880,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 3,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "parameter.4.weight",
+            "ptr": 34387066880,
+            "bytes": 327680,
+            "start_ns": 285699888253111,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387066880,
+                "right": 34387394560,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 4,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "parameter.4.bias",
+            "ptr": 34387394560,
+            "bytes": 40,
+            "start_ns": 285699888253111,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387394560,
+                "right": 34387394600,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 5,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          },
+          {
+            "name": "gradient.0.weight",
+            "ptr": 34997272576,
+            "bytes": 25690112,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "10<1>",
+                "left": 34997272576,
+                "right": 35022962688,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 6,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "gradient.0.bias",
+            "ptr": 34388890624,
+            "bytes": 32768,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388890624,
+                "right": 34388923392,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 7,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "gradient.2.weight",
+            "ptr": 34728837120,
+            "bytes": 268435456,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "9<1>",
+                "left": 34863054848,
+                "right": 34997272576,
+                "valid_until_ns": 285707451979465
+              },
+              {
+                "allocation_id": "8<1>",
+                "left": 34728837120,
+                "right": 34863054848,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 8,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "gradient.2.bias",
+            "ptr": 34388857856,
+            "bytes": 32768,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388857856,
+                "right": 34388890624,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 9,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "gradient.4.weight",
+            "ptr": 34682699776,
+            "bytes": 327680,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "7<1>",
+                "left": 34682699776,
+                "right": 34683027456,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 10,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "gradient.4.bias",
+            "ptr": 34388856832,
+            "bytes": 40,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388856832,
+                "right": 34388856872,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 11,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          },
+          {
+            "name": "optimizer.0.exp_avg",
+            "ptr": 35030827008,
+            "bytes": 25690112,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "11<1>",
+                "left": 35030827008,
+                "right": 35056517120,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 12,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "optimizer.0.exp_avg_sq",
+            "ptr": 35064381440,
+            "bytes": 25690112,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "12<1>",
+                "left": 35064381440,
+                "right": 35090071552,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 13,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "optimizer.1.exp_avg",
+            "ptr": 34388923392,
+            "bytes": 32768,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388923392,
+                "right": 34388956160,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 14,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.1.exp_avg_sq",
+            "ptr": 34388956160,
+            "bytes": 32768,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388956160,
+                "right": 34388988928,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 15,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.2.exp_avg",
+            "ptr": 35097935872,
+            "bytes": 268435456,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "14<1>",
+                "left": 35232153600,
+                "right": 35366371328,
+                "valid_until_ns": 285707451979465
+              },
+              {
+                "allocation_id": "13<1>",
+                "left": 35097935872,
+                "right": 35232153600,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 16,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "optimizer.2.exp_avg_sq",
+            "ptr": 35366371328,
+            "bytes": 268435456,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "16<1>",
+                "left": 35500589056,
+                "right": 35634806784,
+                "valid_until_ns": 285707451979465
+              },
+              {
+                "allocation_id": "15<1>",
+                "left": 35366371328,
+                "right": 35500589056,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 17,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "optimizer.3.exp_avg",
+            "ptr": 34388988928,
+            "bytes": 32768,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388988928,
+                "right": 34389021696,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 18,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.3.exp_avg_sq",
+            "ptr": 34389021696,
+            "bytes": 32768,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34389021696,
+                "right": 34389054464,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 19,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.4.exp_avg",
+            "ptr": 34683027456,
+            "bytes": 327680,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "7<1>",
+                "left": 34683027456,
+                "right": 34683355136,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 20,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "optimizer.4.exp_avg_sq",
+            "ptr": 34683355136,
+            "bytes": 327680,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "7<1>",
+                "left": 34683355136,
+                "right": 34683682816,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 21,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "optimizer.5.exp_avg",
+            "ptr": 34388857344,
+            "bytes": 40,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388857344,
+                "right": 34388857384,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 22,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          },
+          {
+            "name": "optimizer.5.exp_avg_sq",
+            "ptr": 34388851200,
+            "bytes": 40,
+            "start_ns": 285700337840357,
+            "end_ns": 285707451979465,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388851200,
+                "right": 34388851240,
+                "valid_until_ns": 285707451979465
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 23,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          }
+        ]
+      },
+      "654594": {
+        "kind": "train",
+        "completion_ns": 285707247525291,
+        "allocation_maps": 22,
+        "requirements": {
+          "parameters": {
+            "required": true,
+            "names": [
+              "parameter.0.bias",
+              "parameter.0.weight",
+              "parameter.2.bias",
+              "parameter.2.weight",
+              "parameter.4.bias",
+              "parameter.4.weight"
+            ],
+            "fully_bidirectional_names": [],
+            "unproven_names": [
+              "parameter.0.bias",
+              "parameter.0.weight",
+              "parameter.2.bias",
+              "parameter.2.weight",
+              "parameter.4.bias",
+              "parameter.4.weight"
+            ],
+            "any_recorded_name_fully_bidirectional": false,
+            "all_recorded_names_fully_bidirectional": false
+          },
+          "optimizer": {
+            "required": true,
+            "names": [
+              "optimizer.0.exp_avg",
+              "optimizer.0.exp_avg_sq",
+              "optimizer.1.exp_avg",
+              "optimizer.1.exp_avg_sq",
+              "optimizer.2.exp_avg",
+              "optimizer.2.exp_avg_sq",
+              "optimizer.3.exp_avg",
+              "optimizer.3.exp_avg_sq",
+              "optimizer.4.exp_avg",
+              "optimizer.4.exp_avg_sq",
+              "optimizer.5.exp_avg",
+              "optimizer.5.exp_avg_sq"
+            ],
+            "fully_bidirectional_names": [],
+            "unproven_names": [
+              "optimizer.0.exp_avg",
+              "optimizer.0.exp_avg_sq",
+              "optimizer.1.exp_avg",
+              "optimizer.1.exp_avg_sq",
+              "optimizer.2.exp_avg",
+              "optimizer.2.exp_avg_sq",
+              "optimizer.3.exp_avg",
+              "optimizer.3.exp_avg_sq",
+              "optimizer.4.exp_avg",
+              "optimizer.4.exp_avg_sq",
+              "optimizer.5.exp_avg",
+              "optimizer.5.exp_avg_sq"
+            ],
+            "any_recorded_name_fully_bidirectional": false,
+            "all_recorded_names_fully_bidirectional": false
+          }
+        },
+        "storage_instances": [
+          {
+            "name": "parameter.0.weight",
+            "ptr": 34359738368,
+            "bytes": 25690112,
+            "start_ns": 285703737953404,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "1<1>",
+                "left": 34359738368,
+                "right": 34385428480,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 0,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "parameter.0.bias",
+            "ptr": 34387001344,
+            "bytes": 32768,
+            "start_ns": 285703737953404,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387001344,
+                "right": 34387034112,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 1,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "parameter.2.weight",
+            "ptr": 34393292800,
+            "bytes": 268435456,
+            "start_ns": 285703737953404,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "4<1>",
+                "left": 34527510528,
+                "right": 34661728256,
+                "valid_until_ns": 285707247525291
+              },
+              {
+                "allocation_id": "3<1>",
+                "left": 34393292800,
+                "right": 34527510528,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 2,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "parameter.2.bias",
+            "ptr": 34387034112,
+            "bytes": 32768,
+            "start_ns": 285703737953404,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387034112,
+                "right": 34387066880,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 3,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "parameter.4.weight",
+            "ptr": 34387066880,
+            "bytes": 327680,
+            "start_ns": 285703737953404,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387066880,
+                "right": 34387394560,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 4,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "parameter.4.bias",
+            "ptr": 34387394560,
+            "bytes": 40,
+            "start_ns": 285703737953404,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "ready",
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34387394560,
+                "right": 34387394600,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 5,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          },
+          {
+            "name": "gradient.0.weight",
+            "ptr": 34997272576,
+            "bytes": 25690112,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "10<1>",
+                "left": 34997272576,
+                "right": 35022962688,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 6,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "gradient.0.bias",
+            "ptr": 34388890624,
+            "bytes": 32768,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388890624,
+                "right": 34388923392,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 7,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "gradient.2.weight",
+            "ptr": 34728837120,
+            "bytes": 268435456,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "9<1>",
+                "left": 34863054848,
+                "right": 34997272576,
+                "valid_until_ns": 285707247525291
+              },
+              {
+                "allocation_id": "8<1>",
+                "left": 34728837120,
+                "right": 34863054848,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 8,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "gradient.2.bias",
+            "ptr": 34388857856,
+            "bytes": 32768,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388857856,
+                "right": 34388890624,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 9,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "gradient.4.weight",
+            "ptr": 34682699776,
+            "bytes": 327680,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "7<1>",
+                "left": 34682699776,
+                "right": 34683027456,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 10,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "gradient.4.bias",
+            "ptr": 34388856832,
+            "bytes": 40,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388856832,
+                "right": 34388856872,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 11,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          },
+          {
+            "name": "optimizer.0.exp_avg",
+            "ptr": 35030827008,
+            "bytes": 25690112,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "11<1>",
+                "left": 35030827008,
+                "right": 35056517120,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 12,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "optimizer.0.exp_avg_sq",
+            "ptr": 35064381440,
+            "bytes": 25690112,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "12<1>",
+                "left": 35064381440,
+                "right": 35090071552,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 13,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 25690112
+          },
+          {
+            "name": "optimizer.1.exp_avg",
+            "ptr": 34388923392,
+            "bytes": 32768,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388923392,
+                "right": 34388956160,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 14,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.1.exp_avg_sq",
+            "ptr": 34388956160,
+            "bytes": 32768,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388956160,
+                "right": 34388988928,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 15,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.2.exp_avg",
+            "ptr": 35097935872,
+            "bytes": 268435456,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "14<1>",
+                "left": 35232153600,
+                "right": 35366371328,
+                "valid_until_ns": 285707247525291
+              },
+              {
+                "allocation_id": "13<1>",
+                "left": 35097935872,
+                "right": 35232153600,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 16,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "optimizer.2.exp_avg_sq",
+            "ptr": 35366371328,
+            "bytes": 268435456,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "16<1>",
+                "left": 35500589056,
+                "right": 35634806784,
+                "valid_until_ns": 285707247525291
+              },
+              {
+                "allocation_id": "15<1>",
+                "left": 35366371328,
+                "right": 35500589056,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 17,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 268435456
+          },
+          {
+            "name": "optimizer.3.exp_avg",
+            "ptr": 34388988928,
+            "bytes": 32768,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388988928,
+                "right": 34389021696,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 18,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.3.exp_avg_sq",
+            "ptr": 34389021696,
+            "bytes": 32768,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34389021696,
+                "right": 34389054464,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 19,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 32768
+          },
+          {
+            "name": "optimizer.4.exp_avg",
+            "ptr": 34683027456,
+            "bytes": 327680,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "7<1>",
+                "left": 34683027456,
+                "right": 34683355136,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 20,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "optimizer.4.exp_avg_sq",
+            "ptr": 34683355136,
+            "bytes": 327680,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "7<1>",
+                "left": 34683355136,
+                "right": 34683682816,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 21,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 327680
+          },
+          {
+            "name": "optimizer.5.exp_avg",
+            "ptr": 34388857344,
+            "bytes": 40,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388857344,
+                "right": 34388857384,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 22,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          },
+          {
+            "name": "optimizer.5.exp_avg_sq",
+            "ptr": 34388851200,
+            "bytes": 40,
+            "start_ns": 285704295450703,
+            "end_ns": 285707247525291,
+            "manifest_phases": [
+              "after_first_optimizer_step"
+            ],
+            "fragments": [
+              {
+                "allocation_id": "2<1>",
+                "left": 34388851200,
+                "right": 34388851240,
+                "valid_until_ns": 285707247525291
+              }
+            ],
+            "matched_migrations": [],
+            "instance": 23,
+            "coverage": {
+              "gpu->shm": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              },
+              "shm->gpu": {
+                "unique_storage_bytes_covered": 0,
+                "whole_storage_covered": false
+              }
+            },
+            "full_storage_bidirectional": false,
+            "mapped_storage_bytes": 40
+          }
+        ]
+      }
+    },
+    "matched_positive_gpu_migration_pairs": 0,
+    "state_attributed_operations": 0,
+    "state_attributed_full_handle_transfer_bytes": 0,
+    "all_apps_have_some_parameter_and_required_optimizer_state_fully_bidirectional": false,
+    "partial_handle_transfers_without_offset": [],
+    "migration_pair_validation": {
+      "status": "PASS",
+      "errors": [],
+      "successful_matched_gpu_migrations": 0,
+      "gpu_migration_bytes_by_pid": {}
+    },
+    "coverage_rule": "Every recorded model parameter name, plus every recorded CUDA optimizer-state name for training, needs one valid observed storage lifetime whose entire byte range was covered in both directions. Fragments from different lifetimes are never combined.",
+    "limitations": [
+      "No claim of full KV-cache, gradients, buffers, CPU optimizer state or arbitrary application-state coverage.",
+      "Tensor suballocation lifetime relies on the instrumented worker manifest/invalidation protocol; allocator maps alone cannot detect same-handle suballocation reuse.",
+      "New overlapping allocation generations conservatively invalidate old mappings. A partial-handle transfer without byte offset establishes no specific tensor-byte coverage.",
+      "This report proves recorded address/range attribution only; numerical correctness, cuBLAS interception and quiescence protocol are validated separately."
+    ]
+  },
+  "observed_research_quantum_ms": [
+    250
+  ],
+  "status": "PASS",
+  "scope": "Exact configured-workload correctness, event ordering, observed state lifetime and sampled resources. No automatic performance or hard-capacity benefit claim."
+}

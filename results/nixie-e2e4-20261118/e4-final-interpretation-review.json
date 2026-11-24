@@ -1,0 +1,98 @@
+{
+  "schema": "nixie-e4-final-interpretation-review-v1",
+  "status": "METHODS_REVIEW_COMPLETE_RESULTS_NOT_YET_EVALUATED",
+  "scope": "Read-only review of original plan, frozen definitions, summary and plotting code. No running-case audit, large binary read, GPU/WSL execution or frozen-file edit.",
+  "source_sha256": {
+    "definition-and-acceptance-review.json": "93b485179deb7c42e3781613faabb1592c8e385a945e90f10ee1d90b253422c6",
+    "e2_revised_design_v2.json": "97c7d72c60da7d5ac5d0e28437f6b4189adee564cf2013ef7dc24148d8df2794",
+    "e4-formal-01/design.json": "19bde4febbde457e3718b042f8f24076a4561c8ad4f57be54be01c500634b031",
+    "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+    "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "summarize_e4.py": "c90633a48519e1ddbd73aee188a8352002c31718cdd3b86a3d0319f7c698077f",
+    "plot_e4.py": "c3648d953977399ce116518894ca82cb2b292cc8ac1f6ea31096cee3bc771f84",
+    "e4-summary-plot-contract-review.json": "0292f594368952fa49c5b5811cfeef924e193d22b312609f56b74e8333e65c6d"
+  },
+  "summary_plot_contract": {
+    "qualification": "Three case PASS outcomes plus independent strict timing triplet PASS; no filtering by performance magnitude or sign.",
+    "denominators": "All 135 formal cases, 45 triplets, nine workload/size groups and five planned repeats per group remain visible. Prior calibrations/failures are separate cohorts, not promoted into formal repeats.",
+    "latency_aggregation": "Compute within-repeat local-minus-global P95 first, then describe those five or fewer qualified differences with points, median and range. Do not substitute the difference of pooled request quantiles.",
+    "copy_cost": "Plot separate D2H/H2D daemon copy_begin-to-copy_end host envelopes. The figure correctly excludes intentionally fixed hold and does not substitute full roundtrip.",
+    "conclusion": "Current summary/plot paths support a descriptive screening report. No blocking method mismatch found; the limitations below remain necessary."
+  },
+  "required_interpretation_limits": [
+    {
+      "topic": "A latency definition",
+      "finding": "The primary P95 uses each run's 200 external scheduled-arrival-to-host-cudaDeviceSynchronize-return intervals. It includes arrival/host queueing, scheduling and execution, and excludes deferred output delivery/verification. It is not GPU kernel duration, device event timing or production response latency.",
+      "report": "优先写“请求完成延迟P95（计划到达→主机同步返回）”。"
+    },
+    {
+      "topic": "P95 sensitivity",
+      "finding": "Each run has one eviction and one restoration. A whole-window P95 can be insensitive when only a small fraction of the 200 requests encounter the pause. An unchanged P95 does not prove absence of a pause or absence of any affected request. Retain existing max/forced-pause/completion evidence as secondary context, without changing the primary metric after observing results."
+    },
+    {
+      "topic": "B copy phase versus recovery",
+      "finding": "Copy-phase envelopes include host-side migration/RPC machinery and exclude quiescence, fixed hold, and later application computation. Their sum is not full recovery latency. The saved roundtrip endpoint is restore command completion/permission, not B's first post-window verified computation. Individual RPC duration sums need not equal elapsed time if any intervals overlap."
+    },
+    {
+      "topic": "Five paired runs",
+      "finding": "The independent replicate is the run/triplet, n<=5 per cell, not the 200 correlated requests or a pooled n=1000. Pairwise points and medians/ranges are exploratory. No stable service-tail, population reliability, causal significance, or universal policy claim follows from five pairs."
+    },
+    {
+      "topic": "Hardware concurrency",
+      "finding": "E3 proves safe protocol and A completion wholly inside a positive-byte B copy RPC envelope. E4 observes host-side timing and progress. Neither resolves the hardware DMA-active interval or proves simultaneous kernel/DMA execution. Device DMA overlap remains UNKNOWN."
+    },
+    {
+      "topic": "Order and time drift",
+      "finding": "Control always executes first; global/local alternate by repeat, with five repeats giving an unavoidable 3/2 order imbalance. This is not full randomization. Control contrasts retain startup/cache/thermal/time-order confounding, and resource floors do not eliminate background compute or frequency drift."
+    },
+    {
+      "topic": "Workload representativeness",
+      "finding": "A is a controlled wide-grid fixed-MAD probe, a 32 MiB global-memory read probe, or the same compute probe with external bursts. The read footprint may interact with caches; no measured DRAM saturation, memory-bandwidth bottleneck, full GPU saturation or real-model representativeness is established."
+    },
+    {
+      "topic": "Resident no-copy control",
+      "finding": "Control pauses B but leaves it resident. B is armed idle before the A epoch, and B verification/continued computation wait until the common post-window marker. It isolates transfer/pause effects for this setup, not full-system throughput, natural B computation competition or application speedup."
+    },
+    {
+      "topic": "B size and internal operation count",
+      "finding": "Two logical B buffers are fixed, but the 128 MiB internal allocation limit yields 2/2/8 allocation generations for 16/256/1024 MiB. Larger size changes both bytes and internal handle/RPC count. Do not attribute cross-size cost differences solely to payload bandwidth."
+    },
+    {
+      "topic": "Timing qualification",
+      "finding": "Actual daemon requests must be within 20 ms of frozen triggers; <=10 ms is a target. Intermittent triplets additionally require the same [0,10 ms) or [10,20 ms] arrival-emission band in both directions. This is neither an exact same-request-position guarantee nor a GPU busy/idle classifier; report actual lateness and cross-mode spread."
+    },
+    {
+      "topic": "E2 versus E3/E4 intervention",
+      "finding": "Revised E2 uses three processes and natural C-triggered capacity pressure, victim selection, admission and readmission on the existing scheduler path. E3/E4 use a default-off targeted whole-B experimental endpoint, two sealed independent processes, explicit victim identity and fixed restoration; E4 also changes A footprint/work/arrivals and SHM pool. E2 total A blocking cannot be numerically subtracted as the recoverable gain of E4 local pause."
+    },
+    {
+      "topic": "Support boundary",
+      "finding": "Results apply to the isolated build, device 0, independent allocations/default-stream single-submitter workers, whole-B migration and GPU<->SHM path actually tested. They do not establish support for arbitrary multi-stream/multi-thread/shared-memory applications, a deployed automatic local-pause scheduler, or general correctness outside the sealed scope."
+    },
+    {
+      "topic": "Conditional selection and reliability",
+      "finding": "Report all formal PASS/NOT_COVERED/FAIL/UNEXECUTED outcomes and the strict paired denominator. Protocol/numeric/resource failures cannot be relabeled scene misses or waived by successful cases. Timing-qualified results are conditional on eligibility; do not present their pass rate as unconditional runtime reliability."
+    }
+  ],
+  "how_to_read_joint_findings": [
+    "A P95 lower and B copy phases longer: observed foreground/copy-time tradeoff in this cell, compatible with concurrent resource competition but not proof of its hardware cause; C wait and later B progress remain E5 questions.",
+    "A P95 lower and B copy phases similar: evidence of reduced foreground latency for the measured configuration, not all-workload superiority.",
+    "A P95 equal/noisy or sign changes across pairs: retain all points; report insufficient or unstable screening evidence rather than a universal winner.",
+    "A P95 lower in every qualified tested cell: still say “all qualified tested cells in this controlled matrix”; dynamic selection necessity and real application gains remain unestablished."
+  ],
+  "recommended_final_language": [
+    "本轮结果比较的是固定实验条件下的暂停范围与搬运代价，不等同于真实应用的整体加速。",
+    "在该工作量与B规模的X/5个合格配对中，局部相对全组暂停的请求完成延迟P95配对差为……；负值表示该轮P95较低，不表示每个请求都更快。",
+    "同时分别报告B迁出/恢复的主机复制阶段包络，以及是否出现前台延迟改善而搬运阶段变长的权衡。",
+    "E2定位自然调度路径中的阻塞机会；E3验证限定接口的安全性；E4筛选该接口下的性能权衡。这三步不能合并为“自然队列总停顿已被局部迁移消除”。",
+    "若观察到改善，结论限于本GPU、构建、路径和已测微基准；真实运行组切换与应用收益仍需E5/E6验证。"
+  ],
+  "minor_wording_note": {
+    "source": "summarize_e4.py interpretation[0]",
+    "current": "Negative local-minus-global completion latency means local pause finished A requests sooner.",
+    "safer_reading": "Negative local-minus-global P95 means the local condition had a lower run-level P95 for that qualified pair; it does not establish that every A request finished sooner.",
+    "action": "No frozen file edit requested; use the precise wording in the final report."
+  },
+  "performance_verdict": "WITHHELD_UNTIL_FORMAL_MATRIX_AND_INDEPENDENT_AUDIT_FINISH"
+}

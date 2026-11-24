@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Shanghai",
+  "calibrations": [
+    {
+      "run": "resume-20261118-memory-01",
+      "status": "PASS",
+      "shmem": "2048m",
+      "windows_initial_bytes": 4976975872,
+      "windows_minimum_bytes": 1238953984,
+      "shm_maximum_allocated_bytes": 2147483648,
+      "foreground_maximum_pss_bytes": 3561891840,
+      "numerical_status": "PASS",
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          373
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false,
+        "foreground_exit": 0
+      },
+      "requests": 1,
+      "training_jobs": 0
+    },
+    {
+      "run": "resume-20261118-memory-02",
+      "status": "PASS",
+      "shmem": "512m",
+      "windows_initial_bytes": 5149380608,
+      "windows_minimum_bytes": 2814947328,
+      "shm_maximum_allocated_bytes": 536870912,
+      "foreground_maximum_pss_bytes": 1929915392,
+      "numerical_status": "PASS",
+      "cleanup": {
+        "status": "PASS",
+        "owned_daemon_pids": [
+          360
+        ],
+        "remaining_daemons": [],
+        "shm_name_exists": false,
+        "foreground_exit": 0
+      },
+      "requests": 1,
+      "training_jobs": 0
+    }
+  ],
+  "interpretation": "Whole SHM backing materialized during client initialization; reducing configured SHM from 2048 to 512 MiB reduced actual backing by 1536 MiB. Both one-request numerical checks passed. Starting host memory differs, so minimum-memory differences are exploratory observations, not paired performance estimates. Smaller SHM may change migration tier or spill; full mixed controls are separately required.",
+  "e1_small_buffer_status": "W8192_HYBRID_AND_TEMPORAL_PASS_ONCE_NO_MIGRATION",
+  "w10240_small_buffer_completion": {
+    "status": "FAIL",
+    "phase": "E1_REDUCED_SHM_SINGLE_POLICY",
+    "policy": "hybrid",
+    "shmem": "512m",
+    "planned": 1,
+    "attempted": 1,
+    "completed": 0,
+    "new_native_runs": 0,
+    "formal_repetitions": 0,
+    "path": "/home/biubiu/nixie-experiments/resume-20261118-pair512-hybrid-01/mixed-capacity-runs/20261118-010211-759991-hybrid-w10240-s20-n2",
+    "source_status": "FAIL",
+    "error": "RuntimeError('Source failed/refused: [\\'HostResourceError(\"HOST_RESOURCE_GUARD: ValueError(\\\\\\'Windows host-memory floor reached\\\\\\')\")\\']')",
+    "cleanup": {
+      "status": "PASS",
+      "owned_daemon_pids": [
+        373
+      ],
+      "remaining_daemons": [],
+      "shm_name_exists": false
+    },
+    "migration_layers": {
+      "by_direction": {
+        "gpu->shm": {
+          "operations": 15,
+          "bytes": 1170210816
+        },
+        "shm->hostmem": {
+          "operations": 8,
+          "bytes": 230686720
+        },
+        "shm->storage": {
+          "operations": 7,
+          "bytes": 939524096
+        }
+      },
+      "malformed_lines": [],
+      "scope": "Successful logged copy traffic by memory layer; cumulative bytes, not unique state size or capacity benefit."
+    }
+  },
+  "next_configuration": {
+    "width": 8192,
+    "training_steps": 32,
+    "seeds": [
+      20,
+      21
+    ],
+    "requests": 48,
+    "tokens_per_request": 16,
+    "arrival": "burst4every4seconds",
+    "shmem_mib": 512,
+    "managed_mib": 4096,
+    "hostmem_mib": 256,
+    "hostmem_burst_mib": 0,
+    "quantum_ms": 250,
+    "formal_repetitions": 0,
+    "scope": "New laptop diagnostic configuration; not an equivalent repetition of W10240. Two new training references, reuse explicit current-driver inference reference."
+  },
+  "verified_operating_point": "laptop-operating-point.json"
+}

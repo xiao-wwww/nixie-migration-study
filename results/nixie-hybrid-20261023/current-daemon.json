@@ -1,0 +1,30 @@
+{
+  "config_id": "20261023-141812-823828-baseline",
+  "daemon_pid": 368139,
+  "argv": [
+    "/home/biubiu/Nixie/target/release/nixie",
+    "daemon",
+    "--shmem",
+    "128m",
+    "--hostmem",
+    "256m",
+    "--device-limit",
+    "g:0.5",
+    "--auto-prefetch",
+    "false"
+  ],
+  "shmem": "128m",
+  "hostmem": "256m",
+  "budget": "g:0.5",
+  "diagnostic_eviction": false,
+  "event_trace": false,
+  "stdout_path": "/home/biubiu/nixie-experiments/hybrid-20261023/daemons/20261023-141812-823828-baseline/daemon.stdout.log",
+  "trace_path": "/tmp/tmp-nixie-daemon-20261023-141812.log",
+  "timestamp_ns": 1792736293248762411,
+  "monotonic_ns": 240211907950403,
+  "residency_budget_mib": null,
+  "global_residency_budget_bytes": null,
+  "research_scheduler": null,
+  "hybrid_max_active": null,
+  "experiment_mode": "DEFAULT_DISABLED"
+}

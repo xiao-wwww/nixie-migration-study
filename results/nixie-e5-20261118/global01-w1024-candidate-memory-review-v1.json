@@ -1,0 +1,1318 @@
+{
+  "schema": "e5-global01-w1024-candidate-review-v1",
+  "scope": "Read-only evidence and theoretical estimate; no workload execution or frozen record modification. Not a completed migration roundtrip or eligibility verdict.",
+  "case": "artifacts\\nixie-e5-20261118\\e5-cohort-cal-global-steady-r1-01",
+  "completion": {
+    "schema": "e5-cohort-completion-v1",
+    "status": "FAIL",
+    "phase": "calibration",
+    "strategy": "global",
+    "formal_cases": 0,
+    "resource_status": "FAIL",
+    "workload_status": "NOT_COMPLETED",
+    "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+    "cleanup": {
+      "status": "PASS",
+      "owned_worker_identities": {
+        "A": {
+          "pid": 528,
+          "starttime_ticks": 1596,
+          "pgid": 528
+        },
+        "B": {
+          "pid": 2773,
+          "starttime_ticks": 2162,
+          "pgid": 2773
+        },
+        "C": {
+          "pid": 3269,
+          "starttime_ticks": 2303,
+          "pgid": 3269
+        }
+      },
+      "owned_daemon_identities": {
+        "386": {
+          "pid": 386,
+          "starttime_ticks": 1541,
+          "pgid": 386
+        }
+      },
+      "probe_expected_termination": false,
+      "client_drain": {
+        "status": "PASS",
+        "timeout_seconds": 3.0,
+        "polls": 1,
+        "last_observation": {
+          "poll": 1,
+          "monotonic_ns": 36288225027,
+          "elapsed_seconds": 0.010331139000001599,
+          "exit_code": 0,
+          "output": "[]\n",
+          "clients": []
+        },
+        "elapsed_seconds": 0.010420414000002154
+      },
+      "exit_codes": {
+        "A": -15,
+        "B": -15,
+        "C": 0
+      },
+      "registered_clients_empty": true,
+      "shm_name_exists": false
+    },
+    "error": "HostResourceError(\"HOST_RESOURCE_GUARD: ValueError('Windows host-memory floor reached')\")",
+    "exit_codes": {
+      "A": -15,
+      "B": -15,
+      "C": 0
+    },
+    "design_sha256": "31d4520a043d2134cbab431514e1a916f943b52be1de5f0df2ba0c971554f32c",
+    "completed_monotonic_ns": 36391658361
+  },
+  "host_failure": {
+    "request": {
+      "nonce": "b19da2755db34c00bee8bc2f295ee53e",
+      "requested_unix_ms": 1794988897131
+    },
+    "minimum_bytes": 1073741824,
+    "provider": "Windows_GlobalMemoryStatusEx_unique_nonce_guard_v3",
+    "request_file": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/host-guard-cohort-02/requests/b19da2755db34c00bee8bc2f295ee53e.json",
+    "response_file": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/host-guard-cohort-02/responses/b19da2755db34c00bee8bc2f295ee53e.json",
+    "start_monotonic_ns": 35868650951,
+    "deadline_monotonic_ns": 38868650951,
+    "clock_rule": "Only WSL-local monotonic roundtrip determines freshness; wall clocks are informational.",
+    "mismatched_response_nonces": [],
+    "polls": 4,
+    "request_published_monotonic_ns": 35878714165,
+    "response": {
+      "nonce": "b19da2755db34c00bee8bc2f295ee53e",
+      "observed_unix_ms": 1794988897150,
+      "available_bytes": 1066229760,
+      "total_bytes": 16340455424,
+      "monitor_pid": 11468,
+      "memory_load_percent": 93,
+      "available_pagefile_bytes": 1259044864,
+      "total_pagefile_bytes": 25474416640,
+      "vmmem_working_set_bytes": 6146609152.0
+    },
+    "response_received_monotonic_ns": 35926414701,
+    "observed_unix_ms": 1794988897150,
+    "available_bytes": 1066229760,
+    "total_bytes": 16340455424,
+    "monitor_pid": 11468,
+    "status": "FAIL",
+    "error": "ValueError('Windows host-memory floor reached')",
+    "finish_monotonic_ns": 35926427243,
+    "roundtrip_ns": 57776292
+  },
+  "last_sample": {
+    "number": 241,
+    "phase": "independent_numerical_C",
+    "start_ns": 35868626128,
+    "end_ns": 35927458599,
+    "windows_available_bytes": null,
+    "windows_pagefile_available_bytes": null,
+    "vmmem_working_set_bytes": null,
+    "resources": {},
+    "per_role_managed": null,
+    "meminfo": {
+      "MemAvailable": 4671520768,
+      "Cached": 2503593984,
+      "Mlocked": 0,
+      "AnonPages": 1881448448,
+      "Shmem": 741220352,
+      "PageTables": 12713984
+    },
+    "processes": {
+      "role:A": {
+        "status": "OBSERVED_STABLE_IDENTITY",
+        "expected_identity": {
+          "pid": 528,
+          "starttime_ticks": 1596,
+          "pgid": 528
+        },
+        "rss_bytes": 1851469824,
+        "rss_anon_bytes": 853676032,
+        "rss_file_bytes": 361832448,
+        "rss_shmem_bytes": 635961344
+      },
+      "role:B": {
+        "status": "OBSERVED_STABLE_IDENTITY",
+        "expected_identity": {
+          "pid": 2773,
+          "starttime_ticks": 2162,
+          "pgid": 2773
+        },
+        "rss_bytes": 1823055872,
+        "rss_anon_bytes": 836870144,
+        "rss_file_bytes": 350224384,
+        "rss_shmem_bytes": 635961344
+      },
+      "role:C": {
+        "status": "UNAVAILABLE_OR_IDENTITY_CHANGED",
+        "expected_identity": {
+          "pid": 3269,
+          "starttime_ticks": 2303,
+          "pgid": 3269
+        },
+        "rss_bytes": null,
+        "rss_anon_bytes": null,
+        "rss_file_bytes": null,
+        "rss_shmem_bytes": null
+      },
+      "daemon:386": {
+        "status": "OBSERVED_STABLE_IDENTITY",
+        "expected_identity": {
+          "pid": 386,
+          "starttime_ticks": 1541,
+          "pgid": 386
+        },
+        "rss_bytes": 44302336,
+        "rss_anon_bytes": 30670848,
+        "rss_file_bytes": 13631488,
+        "rss_shmem_bytes": 0
+      }
+    }
+  },
+  "minimum_wsl_bytes": 3694776320,
+  "minimum_gpu_free_bytes": 6165876736,
+  "migration_out": {
+    "handle_count": 13,
+    "bytes": 184549376,
+    "all_success": true,
+    "host_copy_envelope_ns": 24840703,
+    "copy_begin": {
+      "action": "arrival",
+      "active_pids": [],
+      "event_type": "e5_cohort",
+      "extra": {
+        "expected_bytes": 184549376,
+        "physical_free_bytes": null,
+        "required_physical_free_strict_bytes": null,
+        "required_shm_capacity_strict_bytes": 452984832,
+        "restore": false,
+        "shm_capacity_bytes": 536870912,
+        "shm_free_bytes": 536870912,
+        "whole_handles": [
+          {
+            "bytes": 20971520,
+            "generation": 1,
+            "idx": 1
+          },
+          {
+            "bytes": 2097152,
+            "generation": 1,
+            "idx": 2
+          },
+          {
+            "bytes": 16777216,
+            "generation": 1,
+            "idx": 3
+          },
+          {
+            "bytes": 33554432,
+            "generation": 1,
+            "idx": 4
+          },
+          {
+            "bytes": 2097152,
+            "generation": 1,
+            "idx": 5
+          },
+          {
+            "bytes": 2097152,
+            "generation": 1,
+            "idx": 6
+          },
+          {
+            "bytes": 2097152,
+            "generation": 1,
+            "idx": 7
+          },
+          {
+            "bytes": 16777216,
+            "generation": 1,
+            "idx": 8
+          },
+          {
+            "bytes": 20971520,
+            "generation": 1,
+            "idx": 9
+          },
+          {
+            "bytes": 16777216,
+            "generation": 1,
+            "idx": 10
+          },
+          {
+            "bytes": 16777216,
+            "generation": 1,
+            "idx": 11
+          },
+          {
+            "bytes": 16777216,
+            "generation": 1,
+            "idx": 12
+          },
+          {
+            "bytes": 16777216,
+            "generation": 1,
+            "idx": 13
+          }
+        ]
+      },
+      "monotonic_ns": 31072189771,
+      "operation_id": "342cf44aa6a24bcaaca851a132f0b4bd-3",
+      "phase": "copy_begin",
+      "roles": {
+        "A": {
+          "pid": 528,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1596
+        },
+        "B": {
+          "pid": 2773,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2162
+        },
+        "C": {
+          "pid": 3269,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2303
+        }
+      },
+      "schema": 1,
+      "sequence": 3,
+      "session_id": "342cf44aa6a24bcaaca851a132f0b4bd",
+      "state": "b_held",
+      "state_after": "b_held",
+      "state_before": "ab_sealed",
+      "strategy": "global"
+    },
+    "copy_end": {
+      "action": "arrival",
+      "active_pids": [],
+      "event_type": "e5_cohort",
+      "extra": {
+        "expected_bytes": 184549376,
+        "migration_cycle_id": 1,
+        "restore": false,
+        "success": true
+      },
+      "monotonic_ns": 31097030474,
+      "operation_id": "342cf44aa6a24bcaaca851a132f0b4bd-3",
+      "phase": "copy_end",
+      "roles": {
+        "A": {
+          "pid": 528,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1596
+        },
+        "B": {
+          "pid": 2773,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2162
+        },
+        "C": {
+          "pid": 3269,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2303
+        }
+      },
+      "schema": 1,
+      "sequence": 3,
+      "session_id": "342cf44aa6a24bcaaca851a132f0b4bd",
+      "state": "b_held",
+      "state_after": "b_held",
+      "state_before": "ab_sealed",
+      "strategy": "global"
+    }
+  },
+  "daemon_failure_events": [
+    {
+      "action": "admit_c",
+      "active_pids": [
+        528
+      ],
+      "event_type": "e5_cohort",
+      "extra": {
+        "error": "E5 participant exited outside its permitted completion phase",
+        "permanent": true
+      },
+      "monotonic_ns": 36018867604,
+      "operation_id": "342cf44aa6a24bcaaca851a132f0b4bd-4",
+      "phase": "failure",
+      "roles": {
+        "A": {
+          "pid": 528,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1596
+        },
+        "B": {
+          "pid": 2773,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2162
+        },
+        "C": {
+          "pid": 3269,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2303
+        }
+      },
+      "schema": 1,
+      "sequence": 4,
+      "session_id": "342cf44aa6a24bcaaca851a132f0b4bd",
+      "state": "failed",
+      "state_after": "failed",
+      "state_before": "b_held",
+      "strategy": "global"
+    }
+  ],
+  "stage_samples": {
+    "compute_proof_B_warm-ready": [
+      {
+        "number": 167,
+        "phase": "compute_proof_B_warm-ready",
+        "start_ns": 29563995837,
+        "end_ns": 29607736144,
+        "windows_available_bytes": 1826410496,
+        "windows_pagefile_available_bytes": 999600128,
+        "vmmem_working_set_bytes": 5383770112.0,
+        "resources": {
+          "mem_available_bytes": 4350357504,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6332702720
+        },
+        "per_role_managed": {
+          "A": 94371840,
+          "B": 184549376,
+          "C": 0
+        },
+        "meminfo": {
+          "MemAvailable": 4348772352,
+          "Cached": 2309738496,
+          "Mlocked": 0,
+          "AnonPages": 2207490048,
+          "Shmem": 738865152,
+          "PageTables": 14680064
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1827090432,
+            "rss_anon_bytes": 835063808,
+            "rss_file_bytes": 358162432,
+            "rss_shmem_bytes": 633864192
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 602193920,
+            "rss_anon_bytes": 349749248,
+            "rss_file_bytes": 252444672,
+            "rss_shmem_bytes": 0
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 43515904,
+            "rss_anon_bytes": 30146560,
+            "rss_file_bytes": 13369344,
+            "rss_shmem_bytes": 0
+          }
+        }
+      },
+      {
+        "number": 167,
+        "phase": "compute_proof_B_warm-ready",
+        "start_ns": 29563995837,
+        "end_ns": 29607736144,
+        "windows_available_bytes": 1826410496,
+        "windows_pagefile_available_bytes": 999600128,
+        "vmmem_working_set_bytes": 5383770112.0,
+        "resources": {
+          "mem_available_bytes": 4350357504,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6332702720
+        },
+        "per_role_managed": {
+          "A": 94371840,
+          "B": 184549376,
+          "C": 0
+        },
+        "meminfo": {
+          "MemAvailable": 4348772352,
+          "Cached": 2309738496,
+          "Mlocked": 0,
+          "AnonPages": 2207490048,
+          "Shmem": 738865152,
+          "PageTables": 14680064
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1827090432,
+            "rss_anon_bytes": 835063808,
+            "rss_file_bytes": 358162432,
+            "rss_shmem_bytes": 633864192
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 602193920,
+            "rss_anon_bytes": 349749248,
+            "rss_file_bytes": 252444672,
+            "rss_shmem_bytes": 0
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 43515904,
+            "rss_anon_bytes": 30146560,
+            "rss_file_bytes": 13369344,
+            "rss_shmem_bytes": 0
+          }
+        }
+      }
+    ],
+    "before_admit_c": [
+      {
+        "number": 187,
+        "phase": "before_admit_c",
+        "start_ns": 31213746627,
+        "end_ns": 31293214245,
+        "windows_available_bytes": 1818046464,
+        "windows_pagefile_available_bytes": 1010020352,
+        "vmmem_working_set_bytes": 5393600512.0,
+        "resources": {
+          "mem_available_bytes": 4325314560,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6515154944
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 0
+        },
+        "meminfo": {
+          "MemAvailable": 4325675008,
+          "Cached": 2330820608,
+          "Mlocked": 0,
+          "AnonPages": 2226728960,
+          "Shmem": 740962304,
+          "PageTables": 14909440
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 602193920,
+            "rss_anon_bytes": 349749248,
+            "rss_file_bytes": 252444672,
+            "rss_shmem_bytes": 0
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      },
+      {
+        "number": 187,
+        "phase": "before_admit_c",
+        "start_ns": 31213746627,
+        "end_ns": 31293214245,
+        "windows_available_bytes": 1818046464,
+        "windows_pagefile_available_bytes": 1010020352,
+        "vmmem_working_set_bytes": 5393600512.0,
+        "resources": {
+          "mem_available_bytes": 4325314560,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6515154944
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 0
+        },
+        "meminfo": {
+          "MemAvailable": 4325675008,
+          "Cached": 2330820608,
+          "Mlocked": 0,
+          "AnonPages": 2226728960,
+          "Shmem": 740962304,
+          "PageTables": 14909440
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 602193920,
+            "rss_anon_bytes": 349749248,
+            "rss_file_bytes": 252444672,
+            "rss_shmem_bytes": 0
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      }
+    ],
+    "core_inventory_AC_complete_state": [
+      {
+        "number": 213,
+        "phase": "core_inventory_AC_complete_state",
+        "start_ns": 33622901448,
+        "end_ns": 33685941319,
+        "windows_available_bytes": 1223438336,
+        "windows_pagefile_available_bytes": 1265651712,
+        "vmmem_working_set_bytes": 5998366720.0,
+        "resources": {
+          "mem_available_bytes": 3730567168,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6165876736
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 184549376
+        },
+        "meminfo": {
+          "MemAvailable": 3730059264,
+          "Cached": 2438897664,
+          "Mlocked": 0,
+          "AnonPages": 2712711168,
+          "Shmem": 840048640,
+          "PageTables": 17932288
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 1821573120,
+            "rss_anon_bytes": 834863104,
+            "rss_file_bytes": 350748672,
+            "rss_shmem_bytes": 635961344
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      },
+      {
+        "number": 213,
+        "phase": "core_inventory_AC_complete_state",
+        "start_ns": 33622901448,
+        "end_ns": 33685941319,
+        "windows_available_bytes": 1223438336,
+        "windows_pagefile_available_bytes": 1265651712,
+        "vmmem_working_set_bytes": 5998366720.0,
+        "resources": {
+          "mem_available_bytes": 3730567168,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6165876736
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 184549376
+        },
+        "meminfo": {
+          "MemAvailable": 3730059264,
+          "Cached": 2438897664,
+          "Mlocked": 0,
+          "AnonPages": 2712711168,
+          "Shmem": 840048640,
+          "PageTables": 17932288
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 1821573120,
+            "rss_anon_bytes": 834863104,
+            "rss_file_bytes": 350748672,
+            "rss_shmem_bytes": 635961344
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      }
+    ],
+    "certified_finish_C": [
+      {
+        "number": 217,
+        "phase": "certified_finish_C",
+        "start_ns": 34038030157,
+        "end_ns": 34104696812,
+        "windows_available_bytes": 1178898432,
+        "windows_pagefile_available_bytes": 1218883584,
+        "vmmem_working_set_bytes": 6039326720.0,
+        "resources": {
+          "mem_available_bytes": 3694952448,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6165876736
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 184549376
+        },
+        "meminfo": {
+          "MemAvailable": 3694776320,
+          "Cached": 2443616256,
+          "Mlocked": 0,
+          "AnonPages": 2750365696,
+          "Shmem": 840052736,
+          "PageTables": 17821696
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 1860710400,
+            "rss_anon_bytes": 872427520,
+            "rss_file_bytes": 352321536,
+            "rss_shmem_bytes": 635961344
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      },
+      {
+        "number": 217,
+        "phase": "certified_finish_C",
+        "start_ns": 34038030157,
+        "end_ns": 34104696812,
+        "windows_available_bytes": 1178898432,
+        "windows_pagefile_available_bytes": 1218883584,
+        "vmmem_working_set_bytes": 6039326720.0,
+        "resources": {
+          "mem_available_bytes": 3694952448,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6165876736
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 184549376
+        },
+        "meminfo": {
+          "MemAvailable": 3694776320,
+          "Cached": 2443616256,
+          "Mlocked": 0,
+          "AnonPages": 2750365696,
+          "Shmem": 840052736,
+          "PageTables": 17821696
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": 1860710400,
+            "rss_anon_bytes": 872427520,
+            "rss_file_bytes": 352321536,
+            "rss_shmem_bytes": 635961344
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      }
+    ],
+    "drain_C": [
+      {
+        "number": 235,
+        "phase": "drain_C",
+        "start_ns": 35367090331,
+        "end_ns": 35425182016,
+        "windows_available_bytes": 1081659392,
+        "windows_pagefile_available_bytes": 1266089984,
+        "vmmem_working_set_bytes": 6145888256.0,
+        "resources": {
+          "mem_available_bytes": 4675297280,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6523703296
+        },
+        "per_role_managed": null,
+        "meminfo": {
+          "MemAvailable": 4675297280,
+          "Cached": 2502664192,
+          "Mlocked": 0,
+          "AnonPages": 1877790720,
+          "Shmem": 741220352,
+          "PageTables": 13152256
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "UNAVAILABLE_OR_IDENTITY_CHANGED",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": null,
+            "rss_anon_bytes": null,
+            "rss_file_bytes": null,
+            "rss_shmem_bytes": null
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      },
+      {
+        "number": 235,
+        "phase": "drain_C",
+        "start_ns": 35367090331,
+        "end_ns": 35425182016,
+        "windows_available_bytes": 1081659392,
+        "windows_pagefile_available_bytes": 1266089984,
+        "vmmem_working_set_bytes": 6145888256.0,
+        "resources": {
+          "mem_available_bytes": 4675297280,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6523703296
+        },
+        "per_role_managed": null,
+        "meminfo": {
+          "MemAvailable": 4675297280,
+          "Cached": 2502664192,
+          "Mlocked": 0,
+          "AnonPages": 1877790720,
+          "Shmem": 741220352,
+          "PageTables": 13152256
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "UNAVAILABLE_OR_IDENTITY_CHANGED",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": null,
+            "rss_anon_bytes": null,
+            "rss_file_bytes": null,
+            "rss_shmem_bytes": null
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      }
+    ],
+    "independent_numerical_C": [
+      {
+        "number": 236,
+        "phase": "independent_numerical_C",
+        "start_ns": 35451115740,
+        "end_ns": 35517874429,
+        "windows_available_bytes": 1082290176,
+        "windows_pagefile_available_bytes": 1270104064,
+        "vmmem_working_set_bytes": 6145953792.0,
+        "resources": {
+          "mem_available_bytes": 4671561728,
+          "swap_free_bytes": 2147483648,
+          "gpu_free_bytes": 6526193664
+        },
+        "per_role_managed": {
+          "A": 96468992,
+          "B": 0,
+          "C": 0
+        },
+        "meminfo": {
+          "MemAvailable": 4671614976,
+          "Cached": 2502664192,
+          "Mlocked": 0,
+          "AnonPages": 1881382912,
+          "Shmem": 741220352,
+          "PageTables": 12853248
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "UNAVAILABLE_OR_IDENTITY_CHANGED",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": null,
+            "rss_anon_bytes": null,
+            "rss_file_bytes": null,
+            "rss_shmem_bytes": null
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      },
+      {
+        "number": 241,
+        "phase": "independent_numerical_C",
+        "start_ns": 35868626128,
+        "end_ns": 35927458599,
+        "windows_available_bytes": null,
+        "windows_pagefile_available_bytes": null,
+        "vmmem_working_set_bytes": null,
+        "resources": {},
+        "per_role_managed": null,
+        "meminfo": {
+          "MemAvailable": 4671520768,
+          "Cached": 2503593984,
+          "Mlocked": 0,
+          "AnonPages": 1881448448,
+          "Shmem": 741220352,
+          "PageTables": 12713984
+        },
+        "processes": {
+          "role:A": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 528,
+              "starttime_ticks": 1596,
+              "pgid": 528
+            },
+            "rss_bytes": 1851469824,
+            "rss_anon_bytes": 853676032,
+            "rss_file_bytes": 361832448,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:B": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 2773,
+              "starttime_ticks": 2162,
+              "pgid": 2773
+            },
+            "rss_bytes": 1823055872,
+            "rss_anon_bytes": 836870144,
+            "rss_file_bytes": 350224384,
+            "rss_shmem_bytes": 635961344
+          },
+          "role:C": {
+            "status": "UNAVAILABLE_OR_IDENTITY_CHANGED",
+            "expected_identity": {
+              "pid": 3269,
+              "starttime_ticks": 2303,
+              "pgid": 3269
+            },
+            "rss_bytes": null,
+            "rss_anon_bytes": null,
+            "rss_file_bytes": null,
+            "rss_shmem_bytes": null
+          },
+          "daemon:386": {
+            "status": "OBSERVED_STABLE_IDENTITY",
+            "expected_identity": {
+              "pid": 386,
+              "starttime_ticks": 1541,
+              "pgid": 386
+            },
+            "rss_bytes": 44302336,
+            "rss_anon_bytes": 30670848,
+            "rss_file_bytes": 13631488,
+            "rss_shmem_bytes": 0
+          }
+        }
+      }
+    ]
+  },
+  "candidate_w1024": {
+    "parameters": 1863690,
+    "fp32_parameter_bytes": 7454760,
+    "model_gradient_two_Adam_moments_bytes": 29819040,
+    "observed_W2048_terminal_library_allocator_segment_bytes": 35651584,
+    "comparison_components_sum_bytes": 65470624,
+    "interpretation": "This sum is not a managed inventory upper bound. Adam scalars, activations, temporary tensors, caching, allocation rounding and workload-specific library choices remain unmeasured.",
+    "shm_bytes": 402653184,
+    "shm_multiple_of_128MiB": true,
+    "strict_B_payload_upper_exclusive_bytes": 134217728,
+    "max_B_payload_at_2MiB_granularity_bytes": 132120576,
+    "core_refs": [
+      "src/common/src/constant.rs:5-6",
+      "src/daemon/src/runtime/migration/shm_buffer.rs:117-121",
+      "src/daemon/src/runtime/migration/shm_buffer.rs:196-206",
+      "src/daemon/src/runtime/schedule/scheduler/cohort.rs:139-147"
+    ],
+    "requires": "New Native references, same-build CPU-preload probe, actual complete managed inventory and migration roundtrip calibration. No guard or C-audit-before-restore order change."
+  },
+  "interpretation": [
+    "B successfully migrated all176MiB and C completed/actually exited; c_released and restore_b were not invoked.",
+    "C CUDA initialization while B remains alive increases C anonymous RSS by about485MB and vmmem by about604MB through AC inventory. Categories are diagnostic, not exact unique physical attribution.",
+    "After C exit, WSL available rises while Windows memory remains near floor. Failure occurred during independent numerical validation but that phase label does not establish the validator as sole memory cause.",
+    "The later cohort failure follows the Windows guard trigger and cleanup TERM of A/B; it must remain recorded, not reclassified as a successful protocol run."
+  ]
+}

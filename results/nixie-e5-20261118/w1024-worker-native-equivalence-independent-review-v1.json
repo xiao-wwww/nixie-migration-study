@@ -1,0 +1,20 @@
+{
+  "schema": "e5-w1024-candidate-independent-source-review-v1",
+  "status": "PASS_STATIC_REVIEW_ONLY",
+  "reviewed_sha256": {
+    "e5_app_worker_v3.py": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72",
+    "e5_native_case_v3.py": "a617dbcdd8d562d2391155a373cfbb2a2cf9edf3fc1a4f7325138cf0a340e377",
+    "e5_native_A_equivalence_v2.py": "37d1588f23368440fe63da70ba512e95131939e237975a25d6bdee5c022cb097",
+    "native-A-worker-equivalence-gate-v2.json": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0"
+  },
+  "worker_delta": "Only width whitelist adds1024; original calculation, CUDA permissions, full-state verification and cleanup text unchanged.",
+  "native_delta": "Only width choices adds1024 and default worker switches v2 to v3; all other text unchanged. Explicit --width1024 required because default remains4096.",
+  "A_gate": "Original worker to worker3 is exact one whitelist byte replacement and normalized full AST equality; candidate/checker hashes and6 selected reference audit/profile hashes rechecked. Raw logits not rehashed in this static check; each actual case still requires numerical audit.",
+  "resource_and_sequence": "No floor, timeout, termination or cleanup modifications. C full numerical audit remains before c_released/restore B.",
+  "not_certified": [
+    "W1024 managed inventory",
+    "SHM384 migration fit",
+    "new cohort v4c before its own review",
+    "GPU or formal eligibility"
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "schema": "checkpoint-archive-inventory-v1",
+  "created_unix_ns": 1792806150557946200,
+  "archive_count": 7,
+  "top_level_evidence_archives": 6,
+  "nested_early_concurrent_archives": 1,
+  "total_archive_bytes": 975669296,
+  "archives": [
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-concurrent-20261023\\nixie-concurrent-20261023-012537.zip",
+      "source_relative_to_artifacts": "nixie-concurrent-20261023/nixie-concurrent-20261023-012537.zip",
+      "archive_member": "evidence/archives/nixie-concurrent-20261023-012537.zip",
+      "bytes": 28844,
+      "sha256": "ea10f6ecabf6544cf122d256e20a97b948ac6c2ed929430a69b537a82f2e1fec",
+      "expected_sha256": null,
+      "expected_sha256_matches": null,
+      "expected_hash_source": null,
+      "history_note": "Early concurrent experiment archive; no historical external seal was found.",
+      "historical_seal": null,
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 54,
+        "top_levels": [
+          "20261023-012537"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      }
+    },
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-research-20261023-evidence.zip",
+      "source_relative_to_artifacts": "nixie-research-20261023-evidence.zip",
+      "archive_member": "evidence/archives/nixie-research-20261023-evidence.zip",
+      "bytes": 6157649,
+      "sha256": "955dee4662a04cfe20fff6c4a9f7ddc37b2a4845d6f95e12513029f10a3b2b41",
+      "expected_sha256": "955dee4662a04cfe20fff6c4a9f7ddc37b2a4845d6f95e12513029f10a3b2b41",
+      "expected_sha256_matches": true,
+      "expected_hash_source": "nixie-auto-residency-20261023/README.md",
+      "history_note": "Historical SHA256 is quoted in nixie-auto-residency-20261023/README.md; no separate external seal file.",
+      "historical_seal": null,
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 3965,
+        "top_levels": [
+          "nixie-research-20261023"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      }
+    },
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-auto-residency-20261023-evidence.zip",
+      "source_relative_to_artifacts": "nixie-auto-residency-20261023-evidence.zip",
+      "archive_member": "evidence/archives/nixie-auto-residency-20261023-evidence.zip",
+      "bytes": 45207299,
+      "sha256": "c078f59c00262883a016e78fae37c6ab753c1219757d4e5d909514769255639d",
+      "expected_sha256": "c078f59c00262883a016e78fae37c6ab753c1219757d4e5d909514769255639d",
+      "expected_sha256_matches": true,
+      "expected_hash_source": "nixie-auto-residency-20261023-evidence.manifest.json",
+      "history_note": "External manifest",
+      "historical_seal": {
+        "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-auto-residency-20261023-evidence.zip",
+        "bytes": 45207299,
+        "sha256": "c078f59c00262883a016e78fae37c6ab753c1219757d4e5d909514769255639d",
+        "manifest_verified_files": 10506,
+        "crc_verified": true,
+        "raw_logs_changed": false
+      },
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 10507,
+        "top_levels": [
+          "README.md",
+          "build-manifest.json",
+          "builds",
+          "current-daemon.json",
+          "daemons",
+          "env",
+          "file-manifest.json",
+          "handoff-daemon.json",
+          "reports",
+          "research-a",
+          "research-b",
+          "research-c",
+          "runs",
+          "scripts",
+          "source-final"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      },
+      "seal_source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-auto-residency-20261023-evidence.manifest.json",
+      "seal_archive_member": "evidence/archives/nixie-auto-residency-20261023-evidence.manifest.json",
+      "seal_sha256": "2240e8924173999ecf0c60e8a0e27d51f601dbd91614fa802f172f80cf5fb0ea"
+    },
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-hybrid-20261023-evidence.zip",
+      "source_relative_to_artifacts": "nixie-hybrid-20261023-evidence.zip",
+      "archive_member": "evidence/archives/nixie-hybrid-20261023-evidence.zip",
+      "bytes": 18619971,
+      "sha256": "29dac026b0e475c3956e8806688200485e5eb36d0168334e3abf1e957c6c6d51",
+      "expected_sha256": "29dac026b0e475c3956e8806688200485e5eb36d0168334e3abf1e957c6c6d51",
+      "expected_sha256_matches": true,
+      "expected_hash_source": "nixie-hybrid-20261023-seal.json",
+      "history_note": "External seal",
+      "historical_seal": {
+        "archive": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-hybrid-20261023-evidence.zip",
+        "bytes": 18619971,
+        "sha256": "29dac026b0e475c3956e8806688200485e5eb36d0168334e3abf1e957c6c6d51",
+        "verified_manifest_files": 4128,
+        "zip_crc": "PASS",
+        "every_manifest_hash": "PASS",
+        "copied_windows_hash": "PASS"
+      },
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 4129,
+        "top_levels": [
+          "hybrid-20261023"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      },
+      "seal_source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-hybrid-20261023-seal.json",
+      "seal_archive_member": "evidence/archives/nixie-hybrid-20261023-seal.json",
+      "seal_sha256": "8052c042c0aef40126974f7d11b310b543af3860a96d763447211204b37a80ef"
+    },
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-gap-study-20261024-checkpoint2-evidence.zip",
+      "source_relative_to_artifacts": "nixie-gap-study-20261024-checkpoint2-evidence.zip",
+      "archive_member": "evidence/archives/nixie-gap-study-20261024-checkpoint2-evidence.zip",
+      "bytes": 86197929,
+      "sha256": "9debf047fbc6e076ce10b73ad19fb5a6c166572d4e41a98ff31845eef1756b31",
+      "expected_sha256": "9debf047fbc6e076ce10b73ad19fb5a6c166572d4e41a98ff31845eef1756b31",
+      "expected_sha256_matches": true,
+      "expected_hash_source": "nixie-gap-study-20261024-checkpoint2-seal.json",
+      "history_note": "External seal",
+      "historical_seal": {
+        "status": "SEALED_VERIFIED",
+        "timestamp_ns": 1792777824089270982,
+        "timezone": "Asia/Shanghai",
+        "zip_path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-gap-study-20261024-checkpoint2-evidence.zip",
+        "bytes": 86197929,
+        "sha256": "9debf047fbc6e076ce10b73ad19fb5a6c166572d4e41a98ff31845eef1756b31",
+        "verified_file_count": 6094,
+        "zip_crc_checked": true,
+        "all_entry_sha256_match": true,
+        "source_unchanged": true,
+        "old_sealed_artifacts_modified": false,
+        "decision": "INCONCLUSIVE",
+        "server_access": "PROJECT_CHAT_EVIDENCE_ONLY"
+      },
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 6095,
+        "top_levels": [
+          "00_inventory.md",
+          "01_execution_audit.md",
+          "02_attribution.md",
+          "03_related_work_matrix.md",
+          "04_workload_support.md",
+          "05_characterization.md",
+          "06_go_no_go.md",
+          "README.md",
+          "analysis",
+          "apps",
+          "build-manifest.json",
+          "configs",
+          "daemons",
+          "delivery-checks.json",
+          "environment.json",
+          "file-manifest.json",
+          "final-state",
+          "inventory",
+          "literature",
+          "one_page_gap.md",
+          "real-app-runs",
+          "real-app-validation.json",
+          "runs",
+          "scripts",
+          "server-checkpoint1",
+          "source-final"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      },
+      "seal_source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-gap-study-20261024-checkpoint2-seal.json",
+      "seal_archive_member": "evidence/archives/nixie-gap-study-20261024-checkpoint2-seal.json",
+      "seal_sha256": "eb5a75c1332f934427d23f3cb811d41f67d36458de7a1a4826a135fa40d459e6"
+    },
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-cublas-20261024-evidence.zip",
+      "source_relative_to_artifacts": "nixie-cublas-20261024-evidence.zip",
+      "archive_member": "evidence/archives/nixie-cublas-20261024-evidence.zip",
+      "bytes": 188035727,
+      "sha256": "31b36eaa59f9b4d4e3bef95ec77e5ee19bf66e6f412db92a3344f55beaab8e0a",
+      "expected_sha256": "31b36eaa59f9b4d4e3bef95ec77e5ee19bf66e6f412db92a3344f55beaab8e0a",
+      "expected_sha256_matches": true,
+      "expected_hash_source": "nixie-cublas-20261024-seal.json",
+      "history_note": "External seal",
+      "historical_seal": {
+        "status": "SEALED_VERIFIED",
+        "sha256": "31b36eaa59f9b4d4e3bef95ec77e5ee19bf66e6f412db92a3344f55beaab8e0a",
+        "zip_path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-cublas-20261024-evidence.zip",
+        "bytes": 188035727,
+        "verified_files": 3878,
+        "all_entry_sha256_match": true,
+        "zip_crc_checked": true,
+        "timestamp_ns": 1792780105806874981,
+        "prior_sealed_artifacts_untouched": true,
+        "registered_clients": [],
+        "source_and_binary_match_tested_build": true
+      },
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 3879,
+        "top_levels": [
+          "README.md",
+          "analysis",
+          "baseline-v3",
+          "build-manifest.json",
+          "builds",
+          "current-daemon.json",
+          "daemons",
+          "diagnostics",
+          "env",
+          "file-manifest.json",
+          "final-state",
+          "migration-app-design.json",
+          "migration-app-summary.json",
+          "real-app-runs",
+          "reference",
+          "review",
+          "runs",
+          "scripts",
+          "scripts-history",
+          "source-final",
+          "state-migration-design.json",
+          "state-migration-summary.json"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      },
+      "seal_source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-cublas-20261024-seal.json",
+      "seal_archive_member": "evidence/archives/nixie-cublas-20261024-seal.json",
+      "seal_sha256": "5e76c9680c133745141d7cdab3902581ecd1a1e3e57fa8417cf118cfe3df3fca"
+    },
+    {
+      "source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-wsl-completion-20261024-evidence.zip",
+      "source_relative_to_artifacts": "nixie-wsl-completion-20261024-evidence.zip",
+      "archive_member": "evidence/archives/nixie-wsl-completion-20261024-evidence.zip",
+      "bytes": 631421877,
+      "sha256": "7d832f46aa407aa24ca843c34fadd9c890ef53009eb92a849c0a833090faaab5",
+      "expected_sha256": "7d832f46aa407aa24ca843c34fadd9c890ef53009eb92a849c0a833090faaab5",
+      "expected_sha256_matches": true,
+      "expected_hash_source": "nixie-wsl-completion-20261024-seal.json",
+      "history_note": "External seal",
+      "historical_seal": {
+        "status": "SEALED",
+        "created_unix_ns": 1792794122984160223,
+        "archive": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-wsl-completion-20261024-evidence.zip",
+        "archive_bytes": 631421877,
+        "archive_sha256": "7d832f46aa407aa24ca843c34fadd9c890ef53009eb92a849c0a833090faaab5",
+        "manifest_sha256": "9a227ecc11086c5b3e17e6f217b7607dd4e771e81e79023c0b9b3b5257e38187",
+        "packaged_files": 35482,
+        "verified_zip_crc": true,
+        "verified_every_member_sha256": true,
+        "previous_cublas_archive_unchanged": true,
+        "previous_cublas_archive_sha256": "31b36eaa59f9b4d4e3bef95ec77e5ee19bf66e6f412db92a3344f55beaab8e0a"
+      },
+      "current_checkpoint_verification": {
+        "zip_crc": "PASS",
+        "member_count": 35482,
+        "top_levels": [
+          "nixie-wsl-completion-20261024"
+        ],
+        "source_size_and_mtime_unchanged": true,
+        "sha256_read": true
+      },
+      "seal_source_absolute": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-wsl-completion-20261024-seal.json",
+      "seal_archive_member": "evidence/archives/nixie-wsl-completion-20261024-seal.json",
+      "seal_sha256": "099d9da5ad9278a6a6d0e37876d8981fe473a98e8b0e31315dc9be4ced43077b"
+    }
+  ],
+  "contract": "Existing ZIP bytes are not rewritten. They are streamed into the outer checkpoint as ZIP_STORED entries. Archive source paths remain local; archive_member is the portable path inside the new checkpoint. Current SHA/CRC checks do not manufacture a historical seal."
+}

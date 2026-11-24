@@ -1,0 +1,70 @@
+{
+  "schema": "e5-role-audit-v2-cpu-readiness",
+  "status": "PASS",
+  "tests": 8,
+  "results": [
+    {
+      "name": "new_width_B_Native_self",
+      "status": "PASS",
+      "observed": "PASS",
+      "errors": []
+    },
+    {
+      "name": "new_width_C_Native_self",
+      "status": "PASS",
+      "observed": "PASS",
+      "errors": []
+    },
+    {
+      "name": "wrong_reference_approval_rejected",
+      "status": "PASS",
+      "observed": "FAIL",
+      "errors": [
+        "REFERENCE_APPROVAL_HASH_CHANGED"
+      ]
+    },
+    {
+      "name": "unsafe_reference_filename_rejected",
+      "status": "PASS",
+      "observed": "FAIL",
+      "errors": [
+        "EXPLICIT_SAFE_REFERENCE_AUDIT_FILENAME_REQUIRED",
+        "MISSING_OR_MALFORMED_ROLE_EVIDENCE: ValueError('Reference audit_file must be an explicit approved basename')"
+      ]
+    },
+    {
+      "name": "old_A_exact_numeric_truth_with_byte_equivalence",
+      "status": "PASS",
+      "observed": "PASS",
+      "errors": []
+    },
+    {
+      "name": "additional_worker_edit_rejected",
+      "status": "PASS",
+      "observed": "FAIL",
+      "errors": [
+        "A_EXACT_SOLE_ADMISSION_LITERAL_CHANGE"
+      ]
+    },
+    {
+      "name": "missing_A_equivalence_gate_rejected",
+      "status": "PASS",
+      "observed": "FAIL",
+      "errors": [
+        "MISSING_OR_MALFORMED_ROLE_EVIDENCE: FileNotFoundError(2, 'No such file or directory')"
+      ]
+    },
+    {
+      "name": "new_width_checkpoint_tamper_rejected",
+      "status": "PASS",
+      "observed": "FAIL",
+      "errors": [
+        "STATE_CHECKPOINT_DIFFERS_FROM_NATIVE: final"
+      ]
+    }
+  ],
+  "reference_inputs_unchanged": true,
+  "checker_sha256": "914be4a57046fbe9b9202c2202b198abfdd36007dd686794499c05c3d10eb592",
+  "native_checker_sha256": "f4e0063bcb8bf11567386200e53165692af78e543c0cd80f0be5b9cd02acf63e",
+  "scope": "Isolated hardlink CPU fixtures only. Candidate metadata in A fixture is synthetic; no new Native execution or timing result is claimed."
+}

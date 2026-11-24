@@ -1,0 +1,1154 @@
+{
+  "scope": "Read-only two completed runs and fixed source slices; no claim of GPU execution overlap",
+  "runs": [
+    {
+      "run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-052829-705276-hybrid-w10240-s20-n2",
+      "trace_sha256": "68dd975f167897a22ecaa4fd6c00cc6da60d34300ee819550fbc37c250a26b73",
+      "trace_bytes": 983619,
+      "trace_excerpt": [
+        {
+          "line": 203,
+          "raw": "2026-10-23T21:28:39.830302Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1227895],\"budget_bytes\":4294967296,\"candidate_pids\":[1227895,1229423],\"epoch\":41,\"event_type\":\"hybrid_admission\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"inventory_complete\":true,\"managed_resident_bytes\":551550976,\"max_active\":2,\"monotonic_ns\":294838489486876,\"pending_bytes\":0,\"pid\":1229423,\"reason\":\"before_enable\",\"restore_bytes\":0,\"timestamp_ns\":1792790919830299244}",
+          "event": {
+            "active_pids": [
+              1227895
+            ],
+            "budget_bytes": 4294967296,
+            "candidate_pids": [
+              1227895,
+              1229423
+            ],
+            "epoch": 41,
+            "event_type": "hybrid_admission",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "inventory_complete": true,
+            "managed_resident_bytes": 551550976,
+            "max_active": 2,
+            "monotonic_ns": 294838489486876,
+            "pending_bytes": 0,
+            "pid": 1229423,
+            "reason": "before_enable",
+            "restore_bytes": 0,
+            "timestamp_ns": 1792790919830299244
+          }
+        },
+        {
+          "line": 204,
+          "raw": "2026-10-23T21:28:39.830482Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1227895,1229423],\"budget_bytes\":4294967296,\"enabled_pid\":1229423,\"epoch\":42,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":294838489669289,\"reason\":\"enable\",\"timestamp_ns\":1792790919830481647}",
+          "event": {
+            "active_pids": [
+              1227895,
+              1229423
+            ],
+            "budget_bytes": 4294967296,
+            "enabled_pid": 1229423,
+            "epoch": 42,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 294838489669289,
+            "reason": "enable",
+            "timestamp_ns": 1792790919830481647
+          }
+        },
+        {
+          "line": 205,
+          "raw": "2026-10-23T21:28:39.830496Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":583255,\"event_type\":\"schedule_switch_end\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":294838489682153,\"pid\":1229423,\"source\":\"scheduler\",\"timestamp_ns\":1792790919830495593}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": 583255,
+            "event_type": "schedule_switch_end",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 294838489682153,
+            "pid": 1229423,
+            "source": "scheduler",
+            "timestamp_ns": 1792790919830495593
+          }
+        },
+        {
+          "line": 206,
+          "raw": "2026-10-23T21:28:40.041680Z TRACE nixie::runtime::schedule::scheduler: Received data from process 1229423: ActivityUpdate { message_id: 5, content: YieldThenRequestSchedulingAndMem { memory_request: MemoryRequest { mem_req: [(ProcessLocalDeviceId(0), [20971520]), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), [])] } } }"
+        },
+        {
+          "line": 207,
+          "raw": "2026-10-23T21:28:40.042199Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1227895],\"budget_bytes\":4294967296,\"epoch\":43,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"explicit_disable_confirmed\":true,\"max_active\":2,\"monotonic_ns\":294838701384128,\"os_confirmed_dead\":false,\"paused_pid\":1229423,\"reason\":\"yield\",\"timestamp_ns\":1792790920042196516}",
+          "event": {
+            "active_pids": [
+              1227895
+            ],
+            "budget_bytes": 4294967296,
+            "epoch": 43,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "explicit_disable_confirmed": true,
+            "max_active": 2,
+            "monotonic_ns": 294838701384128,
+            "os_confirmed_dead": false,
+            "paused_pid": 1229423,
+            "reason": "yield",
+            "timestamp_ns": 1792790920042196516
+          }
+        },
+        {
+          "line": 208,
+          "raw": "2026-10-23T21:28:56.860278Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"budget_bytes\":4294967296,\"epoch\":44,\"event_type\":\"hybrid_active_set\",\"exited_pid\":1227895,\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":294855519457009,\"reason\":\"confirmed_exit\",\"timestamp_ns\":1792790936860269618}",
+          "event": {
+            "active_pids": [],
+            "budget_bytes": 4294967296,
+            "epoch": 44,
+            "event_type": "hybrid_active_set",
+            "exited_pid": 1227895,
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 294855519457009,
+            "reason": "confirmed_exit",
+            "timestamp_ns": 1792790936860269618
+          }
+        },
+        {
+          "line": 209,
+          "raw": "2026-10-23T21:28:56.860543Z DEBUG nixie::runtime::schedule::policy: NIXIE_EVENT {\"aging_enabled\":true,\"candidates\":[{\"off_gpu_bytes\":0,\"off_gpu_physical_buffers\":0,\"overdue\":true,\"pid\":1229423,\"predicted_h2d_ms\":0.0,\"prediction_status\":\"PREDICTED\",\"priority\":1,\"wait_ms\":16818.827339}],\"event_type\":\"research_policy_selection\",\"experiment_mode\":\"RESEARCH_B_SCHEDULER_PROTOTYPE\",\"max_wait_ms\":1500,\"model_scope\":\"incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops\",\"monotonic_ns\":294855519727768,\"pid\":1229423,\"policy\":\"fifo\",\"quantum_ms\":250,\"source\":\"scheduler\",\"timestamp_ns\":1792790936860540296,\"yield_exempt\":true}",
+          "event": {
+            "aging_enabled": true,
+            "candidates": [
+              {
+                "off_gpu_bytes": 0,
+                "off_gpu_physical_buffers": 0,
+                "overdue": true,
+                "pid": 1229423,
+                "predicted_h2d_ms": 0.0,
+                "prediction_status": "PREDICTED",
+                "priority": 1,
+                "wait_ms": 16818.827339
+              }
+            ],
+            "event_type": "research_policy_selection",
+            "experiment_mode": "RESEARCH_B_SCHEDULER_PROTOTYPE",
+            "max_wait_ms": 1500,
+            "model_scope": "incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops",
+            "monotonic_ns": 294855519727768,
+            "pid": 1229423,
+            "policy": "fifo",
+            "quantum_ms": 250,
+            "source": "scheduler",
+            "timestamp_ns": 1792790936860540296,
+            "yield_exempt": true
+          }
+        },
+        {
+          "line": 210,
+          "raw": "2026-10-23T21:28:56.860598Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":null,\"event_type\":\"schedule_switch_start\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":294855519783352,\"pid\":1229423,\"source\":\"scheduler\",\"timestamp_ns\":1792790936860597524}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": null,
+            "event_type": "schedule_switch_start",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 294855519783352,
+            "pid": 1229423,
+            "source": "scheduler",
+            "timestamp_ns": 1792790936860597524
+          }
+        },
+        {
+          "line": 211,
+          "raw": "2026-10-23T21:28:56.860722Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"budget_bytes\":4294967296,\"epoch\":45,\"event_type\":\"hybrid_stop_start\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":294855519909570,\"reason\":\"capacity_or_residency\",\"target_pids\":[1229423],\"timestamp_ns\":1792790936860721938}",
+          "event": {
+            "active_pids": [],
+            "budget_bytes": 4294967296,
+            "epoch": 45,
+            "event_type": "hybrid_stop_start",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 294855519909570,
+            "reason": "capacity_or_residency",
+            "target_pids": [
+              1229423
+            ],
+            "timestamp_ns": 1792790936860721938
+          }
+        },
+        {
+          "line": 212,
+          "raw": "2026-10-23T21:28:56.861289Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"acknowledged_pids\":[1229423],\"active_pids\":[],\"all_quiesced\":true,\"budget_bytes\":4294967296,\"epoch\":46,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":294855520476325,\"os_confirmed_dead_pids\":[],\"quiesced_pids\":[1229423],\"reason\":\"all_live_stopped\",\"target_pids\":[1229423],\"timestamp_ns\":1792790936861288693}",
+          "event": {
+            "acknowledged_pids": [
+              1229423
+            ],
+            "active_pids": [],
+            "all_quiesced": true,
+            "budget_bytes": 4294967296,
+            "epoch": 46,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 294855520476325,
+            "os_confirmed_dead_pids": [],
+            "quiesced_pids": [
+              1229423
+            ],
+            "reason": "all_live_stopped",
+            "target_pids": [
+              1229423
+            ],
+            "timestamp_ns": 1792790936861288693
+          }
+        },
+        {
+          "line": 213,
+          "raw": "2026-10-23T21:28:56.861521Z DEBUG nixie::runtime::schedule::scheduler: RESIDENCY_ADMISSION pid=1229423 budget_bytes=4294967296 resident_bytes={GlobalDeviceId(0): 455081984} headroom={GlobalDeviceId(6): 4294967296, GlobalDeviceId(5): 4294967296, GlobalDeviceId(2): 4294967296, GlobalDeviceId(3): 4294967296, GlobalDeviceId(0): 3839885312, GlobalDeviceId(1): 4294967296, GlobalDeviceId(4): 4294967296, GlobalDeviceId(7): 4294967296} request=Allocation({GlobalDeviceId(0): 20971520})"
+        },
+        {
+          "line": 214,
+          "raw": "2026-10-23T21:28:56.861660Z DEBUG nixie::runtime::migration::migration_plan: Device GlobalDeviceId(0) requires 0.00 B of data to migrate in"
+        },
+        {
+          "line": 215,
+          "raw": "2026-10-23T21:28:56.861672Z DEBUG nixie::runtime::migration::migration_plan: Created migration task: {\"shm -> gpu\":{\"1229423\":\"0.00 B(0)\"}} for 136 us"
+        },
+        {
+          "line": 216,
+          "raw": "2026-10-23T21:28:56.861679Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"all_quiesced\":true,\"epoch\":46,\"event_type\":\"hybrid_evict_quiesced\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"monotonic_ns\":294855520866929,\"target_pids\":[]}",
+          "event": {
+            "active_pids": [],
+            "all_quiesced": true,
+            "epoch": 46,
+            "event_type": "hybrid_evict_quiesced",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "monotonic_ns": 294855520866929,
+            "target_pids": []
+          }
+        },
+        {
+          "line": 217,
+          "raw": "2026-10-23T21:28:56.861686Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":null,\"event_type\":\"migration_task_start\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":294855520872760,\"pid\":1229423,\"source\":\"scheduler\",\"timestamp_ns\":1792790936861685709}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": null,
+            "event_type": "migration_task_start",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 294855520872760,
+            "pid": 1229423,
+            "source": "scheduler",
+            "timestamp_ns": 1792790936861685709
+          }
+        },
+        {
+          "line": 218,
+          "raw": "2026-10-23T21:28:56.861693Z DEBUG nixie::runtime::migration::execution: No migration needed"
+        },
+        {
+          "line": 219,
+          "raw": "2026-10-23T21:28:56.861719Z DEBUG nixie::runtime::migration::execution: NIXIE_EVENT {\"active_workers\":0,\"event_type\":\"migration_workers_drained\",\"migration_cycle_id\":12,\"monotonic_ns\":294855520907024}",
+          "event": {
+            "active_workers": 0,
+            "event_type": "migration_workers_drained",
+            "migration_cycle_id": 12,
+            "monotonic_ns": 294855520907024
+          }
+        },
+        {
+          "line": 220,
+          "raw": "2026-10-23T21:28:56.861728Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":42680,\"event_type\":\"migration_task_end\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":294855520915440,\"pid\":1229423,\"source\":\"scheduler\",\"timestamp_ns\":1792790936861728470}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": 42680,
+            "event_type": "migration_task_end",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 294855520915440,
+            "pid": 1229423,
+            "source": "scheduler",
+            "timestamp_ns": 1792790936861728470
+          }
+        },
+        {
+          "line": 221,
+          "raw": "2026-10-23T21:28:56.861792Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"budget_bytes\":4294967296,\"bytes\":455081984,\"destination\":\"gpu\",\"device\":0,\"duration_ns\":null,\"event_type\":\"residency_admitted\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":294855520978358,\"pending_bytes\":20971520,\"pid\":1229423,\"source\":null,\"success\":true,\"timestamp_ns\":1792790936861791829}",
+          "event": {
+            "allocation_id": null,
+            "budget_bytes": 4294967296,
+            "bytes": 455081984,
+            "destination": "gpu",
+            "device": 0,
+            "duration_ns": null,
+            "event_type": "residency_admitted",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 294855520978358,
+            "pending_bytes": 20971520,
+            "pid": 1229423,
+            "source": null,
+            "success": true,
+            "timestamp_ns": 1792790936861791829
+          }
+        },
+        {
+          "line": 222,
+          "raw": "2026-10-23T21:28:56.862126Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"budget_bytes\":4294967296,\"candidate_pids\":[1229423],\"epoch\":46,\"event_type\":\"hybrid_admission\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"inventory_complete\":true,\"managed_resident_bytes\":455081984,\"max_active\":2,\"monotonic_ns\":294855521311043,\"pending_bytes\":20971520,\"pid\":1229423,\"reason\":\"before_enable\",\"restore_bytes\":0,\"timestamp_ns\":1792790936862123441}",
+          "event": {
+            "active_pids": [],
+            "budget_bytes": 4294967296,
+            "candidate_pids": [
+              1229423
+            ],
+            "epoch": 46,
+            "event_type": "hybrid_admission",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "inventory_complete": true,
+            "managed_resident_bytes": 455081984,
+            "max_active": 2,
+            "monotonic_ns": 294855521311043,
+            "pending_bytes": 20971520,
+            "pid": 1229423,
+            "reason": "before_enable",
+            "restore_bytes": 0,
+            "timestamp_ns": 1792790936862123441
+          }
+        },
+        {
+          "line": 223,
+          "raw": "2026-10-23T21:28:56.862364Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1229423],\"budget_bytes\":4294967296,\"enabled_pid\":1229423,\"epoch\":47,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":294855521550323,\"reason\":\"enable\",\"timestamp_ns\":1792790936862362712}",
+          "event": {
+            "active_pids": [
+              1229423
+            ],
+            "budget_bytes": 4294967296,
+            "enabled_pid": 1229423,
+            "epoch": 47,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 294855521550323,
+            "reason": "enable",
+            "timestamp_ns": 1792790936862362712
+          }
+        },
+        {
+          "line": 224,
+          "raw": "2026-10-23T21:28:56.862382Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":1785316,\"event_type\":\"schedule_switch_end\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":294855521568668,\"pid\":1229423,\"source\":\"scheduler\",\"timestamp_ns\":1792790936862381667}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": 1785316,
+            "event_type": "schedule_switch_end",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 294855521568668,
+            "pid": 1229423,
+            "source": "scheduler",
+            "timestamp_ns": 1792790936862381667
+          }
+        }
+      ],
+      "source_status": "PASS",
+      "exit_codes": {
+        "train0": 0,
+        "train1": 0
+      },
+      "all_exit_codes": {
+        "llm": 0,
+        "train0": 0,
+        "train1": 0
+      },
+      "epoch_ns": 294834481543125,
+      "llm_complete_ns": 294855103251160,
+      "llm_complete_from_go_s": 20.621708035,
+      "first_step_ready": {
+        "train0": {
+          "pid": 1229423,
+          "monotonic_ns": 294856165874274,
+          "from_go_s": 21.684331149
+        },
+        "train1": {
+          "pid": 1234473,
+          "monotonic_ns": 294860443483206,
+          "from_go_s": 25.961940081
+        }
+      },
+      "full_state": {
+        "train0": {
+          "line": 533,
+          "monotonic_ns": 294856165378061,
+          "event": "storage_manifest"
+        },
+        "train1": {
+          "line": 515,
+          "monotonic_ns": 294860442955074,
+          "event": "storage_manifest"
+        }
+      },
+      "stage4_allow": {
+        "allow": true,
+        "monotonic_ns": 294838689425320,
+        "physical": {
+          "mem_available_bytes": 3263778816,
+          "swap_free_bytes": 1998110720,
+          "gpu_free_bytes": 5910847488,
+          "monitor": {
+            "schema": "persistent-nvml-memory-v2",
+            "kind": "memory",
+            "session": "67283b94d39ebbf565baf265363ad978",
+            "seq": 43,
+            "nonce": "762658f67f27db6ce45bb6d358e4b120",
+            "status": "OK",
+            "errors": [],
+            "calls": [
+              {
+                "stage": "nvmlDeviceGetMemoryInfo",
+                "nvml_result": 0
+              }
+            ],
+            "probe_pid": 1227718,
+            "gpu_index": 0,
+            "gpu_uuid": "GPU-0f63e836-56e0-8291-5916-408b84e513b7",
+            "device_count": 1,
+            "library_path": "/usr/lib/wsl/lib/libnvidia-ml.so.1",
+            "query_start_ns": 294838673934828,
+            "query_end_ns": 294838689200298,
+            "memory_query_start_ns": 294838673988329,
+            "memory_query_end_ns": 294838689168398,
+            "total_bytes": 8546942976,
+            "free_bytes": 5910847488,
+            "used_bytes": 2636095488,
+            "parent_start_ns": 294838673734932,
+            "parent_end_ns": 294838689291318,
+            "parent_duration_ns": 15556386,
+            "timeout_seconds": 3.0,
+            "ram_query_start_ns": 294838673734932,
+            "ram_query_end_ns": 294838673803261,
+            "gpu_floor_bytes": 1073741824,
+            "ram_floor_bytes": 1610612736,
+            "startup_query_start_ns": 294827766542818,
+            "startup_query_end_ns": 294827795850187
+          }
+        },
+        "check": {
+          "admit": true,
+          "reasons": [],
+          "projected_free_gpu_bytes": 5910847488,
+          "projected_free_ram_bytes": 3263778816
+        },
+        "mode": "staged_actual_model"
+      },
+      "window": {
+        "status": "NO_WINDOW_RECEIPT_IN_CANONICAL_RUN"
+      }
+    },
+    {
+      "run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-053707-124986-hybrid-w10240-s20-n2",
+      "trace_sha256": "33af16c8bac0ebd6599ff570c30294d55ea1847292bbdac88951a050ff339df4",
+      "trace_bytes": 980168,
+      "trace_excerpt": [
+        {
+          "line": 203,
+          "raw": "2026-10-23T21:37:20.098387Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1250590],\"budget_bytes\":4294967296,\"candidate_pids\":[1250590,1252742],\"epoch\":41,\"event_type\":\"hybrid_admission\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"inventory_complete\":true,\"managed_resident_bytes\":551550976,\"max_active\":2,\"monotonic_ns\":295358757572910,\"pending_bytes\":0,\"pid\":1252742,\"reason\":\"before_enable\",\"restore_bytes\":0,\"timestamp_ns\":1792791440098385278}",
+          "event": {
+            "active_pids": [
+              1250590
+            ],
+            "budget_bytes": 4294967296,
+            "candidate_pids": [
+              1250590,
+              1252742
+            ],
+            "epoch": 41,
+            "event_type": "hybrid_admission",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "inventory_complete": true,
+            "managed_resident_bytes": 551550976,
+            "max_active": 2,
+            "monotonic_ns": 295358757572910,
+            "pending_bytes": 0,
+            "pid": 1252742,
+            "reason": "before_enable",
+            "restore_bytes": 0,
+            "timestamp_ns": 1792791440098385278
+          }
+        },
+        {
+          "line": 204,
+          "raw": "2026-10-23T21:37:20.098605Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1250590,1252742],\"budget_bytes\":4294967296,\"enabled_pid\":1252742,\"epoch\":42,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":295358757791320,\"reason\":\"enable\",\"timestamp_ns\":1792791440098603749}",
+          "event": {
+            "active_pids": [
+              1250590,
+              1252742
+            ],
+            "budget_bytes": 4294967296,
+            "enabled_pid": 1252742,
+            "epoch": 42,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 295358757791320,
+            "reason": "enable",
+            "timestamp_ns": 1792791440098603749
+          }
+        },
+        {
+          "line": 205,
+          "raw": "2026-10-23T21:37:20.098625Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":672622,\"event_type\":\"schedule_switch_end\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":295358757812009,\"pid\":1252742,\"source\":\"scheduler\",\"timestamp_ns\":1792791440098625339}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": 672622,
+            "event_type": "schedule_switch_end",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 295358757812009,
+            "pid": 1252742,
+            "source": "scheduler",
+            "timestamp_ns": 1792791440098625339
+          }
+        },
+        {
+          "line": 206,
+          "raw": "2026-10-23T21:37:20.520373Z TRACE nixie::runtime::schedule::scheduler: Received data from process 1252742: ActivityUpdate { message_id: 5, content: YieldThenRequestSchedulingAndMem { memory_request: MemoryRequest { mem_req: [(ProcessLocalDeviceId(0), [20971520]), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), []), (ProcessLocalDeviceId(0), [])] } } }"
+        },
+        {
+          "line": 207,
+          "raw": "2026-10-23T21:37:20.520802Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1250590],\"budget_bytes\":4294967296,\"epoch\":43,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"explicit_disable_confirmed\":true,\"max_active\":2,\"monotonic_ns\":295359179986683,\"os_confirmed_dead\":false,\"paused_pid\":1252742,\"reason\":\"yield\",\"timestamp_ns\":1792791440520799081}",
+          "event": {
+            "active_pids": [
+              1250590
+            ],
+            "budget_bytes": 4294967296,
+            "epoch": 43,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "explicit_disable_confirmed": true,
+            "max_active": 2,
+            "monotonic_ns": 295359179986683,
+            "os_confirmed_dead": false,
+            "paused_pid": 1252742,
+            "reason": "yield",
+            "timestamp_ns": 1792791440520799081
+          }
+        },
+        {
+          "line": 208,
+          "raw": "2026-10-23T21:38:01.856686Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"budget_bytes\":4294967296,\"epoch\":44,\"event_type\":\"hybrid_active_set\",\"exited_pid\":1250590,\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":295400515865702,\"reason\":\"confirmed_exit\",\"timestamp_ns\":1792791481856678310}",
+          "event": {
+            "active_pids": [],
+            "budget_bytes": 4294967296,
+            "epoch": 44,
+            "event_type": "hybrid_active_set",
+            "exited_pid": 1250590,
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 295400515865702,
+            "reason": "confirmed_exit",
+            "timestamp_ns": 1792791481856678310
+          }
+        },
+        {
+          "line": 209,
+          "raw": "2026-10-23T21:38:01.857072Z DEBUG nixie::runtime::schedule::policy: NIXIE_EVENT {\"aging_enabled\":true,\"candidates\":[{\"off_gpu_bytes\":0,\"off_gpu_physical_buffers\":0,\"overdue\":true,\"pid\":1252742,\"predicted_h2d_ms\":0.0,\"prediction_status\":\"PREDICTED\",\"priority\":1,\"wait_ms\":41336.661967}],\"event_type\":\"research_policy_selection\",\"experiment_mode\":\"RESEARCH_B_SCHEDULER_PROTOTYPE\",\"max_wait_ms\":1500,\"model_scope\":\"incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops\",\"monotonic_ns\":295400516256414,\"pid\":1252742,\"policy\":\"fifo\",\"quantum_ms\":250,\"source\":\"scheduler\",\"timestamp_ns\":1792791481857068903,\"yield_exempt\":true}",
+          "event": {
+            "aging_enabled": true,
+            "candidates": [
+              {
+                "off_gpu_bytes": 0,
+                "off_gpu_physical_buffers": 0,
+                "overdue": true,
+                "pid": 1252742,
+                "predicted_h2d_ms": 0.0,
+                "prediction_status": "PREDICTED",
+                "priority": 1,
+                "wait_ms": 41336.661967
+              }
+            ],
+            "event_type": "research_policy_selection",
+            "experiment_mode": "RESEARCH_B_SCHEDULER_PROTOTYPE",
+            "max_wait_ms": 1500,
+            "model_scope": "incoming off-GPU H2D proxy; excludes victim eviction, CPU queueing, and extra tier hops",
+            "monotonic_ns": 295400516256414,
+            "pid": 1252742,
+            "policy": "fifo",
+            "quantum_ms": 250,
+            "source": "scheduler",
+            "timestamp_ns": 1792791481857068903,
+            "yield_exempt": true
+          }
+        },
+        {
+          "line": 210,
+          "raw": "2026-10-23T21:38:01.857135Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":null,\"event_type\":\"schedule_switch_start\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":295400516320424,\"pid\":1252742,\"source\":\"scheduler\",\"timestamp_ns\":1792791481857134496}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": null,
+            "event_type": "schedule_switch_start",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 295400516320424,
+            "pid": 1252742,
+            "source": "scheduler",
+            "timestamp_ns": 1792791481857134496
+          }
+        },
+        {
+          "line": 211,
+          "raw": "2026-10-23T21:38:01.857446Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"budget_bytes\":4294967296,\"epoch\":45,\"event_type\":\"hybrid_stop_start\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":295400516632369,\"reason\":\"capacity_or_residency\",\"target_pids\":[1252742],\"timestamp_ns\":1792791481857444788}",
+          "event": {
+            "active_pids": [],
+            "budget_bytes": 4294967296,
+            "epoch": 45,
+            "event_type": "hybrid_stop_start",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 295400516632369,
+            "reason": "capacity_or_residency",
+            "target_pids": [
+              1252742
+            ],
+            "timestamp_ns": 1792791481857444788
+          }
+        },
+        {
+          "line": 212,
+          "raw": "2026-10-23T21:38:01.857856Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"acknowledged_pids\":[1252742],\"active_pids\":[],\"all_quiesced\":true,\"budget_bytes\":4294967296,\"epoch\":46,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":295400517042318,\"os_confirmed_dead_pids\":[],\"quiesced_pids\":[1252742],\"reason\":\"all_live_stopped\",\"target_pids\":[1252742],\"timestamp_ns\":1792791481857854686}",
+          "event": {
+            "acknowledged_pids": [
+              1252742
+            ],
+            "active_pids": [],
+            "all_quiesced": true,
+            "budget_bytes": 4294967296,
+            "epoch": 46,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 295400517042318,
+            "os_confirmed_dead_pids": [],
+            "quiesced_pids": [
+              1252742
+            ],
+            "reason": "all_live_stopped",
+            "target_pids": [
+              1252742
+            ],
+            "timestamp_ns": 1792791481857854686
+          }
+        },
+        {
+          "line": 213,
+          "raw": "2026-10-23T21:38:01.858035Z DEBUG nixie::runtime::schedule::scheduler: RESIDENCY_ADMISSION pid=1252742 budget_bytes=4294967296 resident_bytes={GlobalDeviceId(0): 455081984} headroom={GlobalDeviceId(1): 4294967296, GlobalDeviceId(0): 3839885312, GlobalDeviceId(3): 4294967296, GlobalDeviceId(5): 4294967296, GlobalDeviceId(7): 4294967296, GlobalDeviceId(4): 4294967296, GlobalDeviceId(6): 4294967296, GlobalDeviceId(2): 4294967296} request=Allocation({GlobalDeviceId(0): 20971520})"
+        },
+        {
+          "line": 214,
+          "raw": "2026-10-23T21:38:01.868470Z DEBUG nixie::runtime::migration::migration_plan: Device GlobalDeviceId(0) requires 0.00 B of data to migrate in"
+        },
+        {
+          "line": 215,
+          "raw": "2026-10-23T21:38:01.868508Z DEBUG nixie::runtime::migration::migration_plan: Created migration task: {\"shm -> gpu\":{\"1252742\":\"0.00 B(0)\"}} for 10455 us"
+        },
+        {
+          "line": 216,
+          "raw": "2026-10-23T21:38:01.868521Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"all_quiesced\":true,\"epoch\":46,\"event_type\":\"hybrid_evict_quiesced\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"monotonic_ns\":295400527709007,\"target_pids\":[]}",
+          "event": {
+            "active_pids": [],
+            "all_quiesced": true,
+            "epoch": 46,
+            "event_type": "hybrid_evict_quiesced",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "monotonic_ns": 295400527709007,
+            "target_pids": []
+          }
+        },
+        {
+          "line": 217,
+          "raw": "2026-10-23T21:38:01.868537Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":null,\"event_type\":\"migration_task_start\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":295400527722542,\"pid\":1252742,\"source\":\"scheduler\",\"timestamp_ns\":1792791481868536413}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": null,
+            "event_type": "migration_task_start",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 295400527722542,
+            "pid": 1252742,
+            "source": "scheduler",
+            "timestamp_ns": 1792791481868536413
+          }
+        },
+        {
+          "line": 218,
+          "raw": "2026-10-23T21:38:01.868553Z DEBUG nixie::runtime::migration::execution: No migration needed"
+        },
+        {
+          "line": 219,
+          "raw": "2026-10-23T21:38:01.868612Z DEBUG nixie::runtime::migration::execution: NIXIE_EVENT {\"active_workers\":0,\"event_type\":\"migration_workers_drained\",\"migration_cycle_id\":12,\"monotonic_ns\":295400527799326}",
+          "event": {
+            "active_workers": 0,
+            "event_type": "migration_workers_drained",
+            "migration_cycle_id": 12,
+            "monotonic_ns": 295400527799326
+          }
+        },
+        {
+          "line": 220,
+          "raw": "2026-10-23T21:38:01.868633Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":96802,\"event_type\":\"migration_task_end\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":295400527819344,\"pid\":1252742,\"source\":\"scheduler\",\"timestamp_ns\":1792791481868632684}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": 96802,
+            "event_type": "migration_task_end",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 295400527819344,
+            "pid": 1252742,
+            "source": "scheduler",
+            "timestamp_ns": 1792791481868632684
+          }
+        },
+        {
+          "line": 221,
+          "raw": "2026-10-23T21:38:01.868781Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"budget_bytes\":4294967296,\"bytes\":455081984,\"destination\":\"gpu\",\"device\":0,\"duration_ns\":null,\"event_type\":\"residency_admitted\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":295400527965908,\"pending_bytes\":20971520,\"pid\":1252742,\"source\":null,\"success\":true,\"timestamp_ns\":1792791481868780831}",
+          "event": {
+            "allocation_id": null,
+            "budget_bytes": 4294967296,
+            "bytes": 455081984,
+            "destination": "gpu",
+            "device": 0,
+            "duration_ns": null,
+            "event_type": "residency_admitted",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 295400527965908,
+            "pending_bytes": 20971520,
+            "pid": 1252742,
+            "source": null,
+            "success": true,
+            "timestamp_ns": 1792791481868780831
+          }
+        },
+        {
+          "line": 222,
+          "raw": "2026-10-23T21:38:01.869506Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[],\"budget_bytes\":4294967296,\"candidate_pids\":[1252742],\"epoch\":46,\"event_type\":\"hybrid_admission\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"inventory_complete\":true,\"managed_resident_bytes\":455081984,\"max_active\":2,\"monotonic_ns\":295400528691428,\"pending_bytes\":20971520,\"pid\":1252742,\"reason\":\"before_enable\",\"restore_bytes\":0,\"timestamp_ns\":1792791481869503817}",
+          "event": {
+            "active_pids": [],
+            "budget_bytes": 4294967296,
+            "candidate_pids": [
+              1252742
+            ],
+            "epoch": 46,
+            "event_type": "hybrid_admission",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "inventory_complete": true,
+            "managed_resident_bytes": 455081984,
+            "max_active": 2,
+            "monotonic_ns": 295400528691428,
+            "pending_bytes": 20971520,
+            "pid": 1252742,
+            "reason": "before_enable",
+            "restore_bytes": 0,
+            "timestamp_ns": 1792791481869503817
+          }
+        },
+        {
+          "line": 223,
+          "raw": "2026-10-23T21:38:01.869739Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"active_pids\":[1252742],\"budget_bytes\":4294967296,\"enabled_pid\":1252742,\"epoch\":47,\"event_type\":\"hybrid_active_set\",\"experiment_mode\":\"HYBRID_ACTIVE_SET_PROTOTYPE\",\"max_active\":2,\"monotonic_ns\":295400528925507,\"reason\":\"enable\",\"timestamp_ns\":1792791481869737895}",
+          "event": {
+            "active_pids": [
+              1252742
+            ],
+            "budget_bytes": 4294967296,
+            "enabled_pid": 1252742,
+            "epoch": 47,
+            "event_type": "hybrid_active_set",
+            "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+            "max_active": 2,
+            "monotonic_ns": 295400528925507,
+            "reason": "enable",
+            "timestamp_ns": 1792791481869737895
+          }
+        },
+        {
+          "line": 224,
+          "raw": "2026-10-23T21:38:01.869758Z DEBUG nixie::runtime::schedule::scheduler: NIXIE_EVENT {\"allocation_id\":null,\"bytes\":null,\"destination\":null,\"device\":null,\"duration_ns\":12623929,\"event_type\":\"schedule_switch_end\",\"experiment_mode\":\"RESIDENCY_BUDGET_PROTOTYPE\",\"monotonic_ns\":295400528944353,\"pid\":1252742,\"source\":\"scheduler\",\"timestamp_ns\":1792791481869757863}",
+          "event": {
+            "allocation_id": null,
+            "bytes": null,
+            "destination": null,
+            "device": null,
+            "duration_ns": 12623929,
+            "event_type": "schedule_switch_end",
+            "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+            "monotonic_ns": 295400528944353,
+            "pid": 1252742,
+            "source": "scheduler",
+            "timestamp_ns": 1792791481869757863
+          }
+        }
+      ],
+      "source_status": "PASS",
+      "exit_codes": {
+        "train0": 0,
+        "train1": 0
+      },
+      "all_exit_codes": {
+        "llm": 0,
+        "train0": 0,
+        "train1": 0
+      },
+      "epoch_ns": 295354751766526,
+      "llm_complete_ns": 295399365266364,
+      "llm_complete_from_go_s": 44.613499838,
+      "first_step_ready": {
+        "train0": {
+          "pid": 1252742,
+          "monotonic_ns": 295401232752112,
+          "from_go_s": 46.480985586
+        },
+        "train1": {
+          "pid": 1263529,
+          "monotonic_ns": 295405641403051,
+          "from_go_s": 50.889636525
+        }
+      },
+      "full_state": {
+        "train0": {
+          "line": 533,
+          "monotonic_ns": 295401232197372,
+          "event": "storage_manifest"
+        },
+        "train1": {
+          "line": 515,
+          "monotonic_ns": 295405640918582,
+          "event": "storage_manifest"
+        }
+      },
+      "stage4_allow": {
+        "allow": true,
+        "monotonic_ns": 295359097954290,
+        "physical": {
+          "mem_available_bytes": 3294851072,
+          "swap_free_bytes": 1998110720,
+          "gpu_free_bytes": 5910847488,
+          "monitor": {
+            "schema": "persistent-nvml-memory-v2",
+            "kind": "memory",
+            "session": "089bcb3f64d8a4ca42fa0c0fa43d4b54",
+            "seq": 228,
+            "nonce": "896075fba9f5418bfd460e859579c664",
+            "status": "OK",
+            "errors": [],
+            "calls": [
+              {
+                "stage": "nvmlDeviceGetMemoryInfo",
+                "nvml_result": 0
+              }
+            ],
+            "probe_pid": 1238248,
+            "gpu_index": 0,
+            "gpu_uuid": "GPU-0f63e836-56e0-8291-5916-408b84e513b7",
+            "device_count": 1,
+            "library_path": "/usr/lib/wsl/lib/libnvidia-ml.so.1",
+            "query_start_ns": 295359097052599,
+            "query_end_ns": 295359097422723,
+            "memory_query_start_ns": 295359097122149,
+            "memory_query_end_ns": 295359097347903,
+            "total_bytes": 8546942976,
+            "free_bytes": 5910847488,
+            "used_bytes": 2636095488,
+            "parent_start_ns": 295359096805996,
+            "parent_end_ns": 295359097527309,
+            "parent_duration_ns": 721313,
+            "timeout_seconds": 3.0,
+            "ram_query_start_ns": 295359096805996,
+            "ram_query_end_ns": 295359096883983,
+            "gpu_floor_bytes": 1073741824,
+            "ram_floor_bytes": 1610612736,
+            "startup_query_start_ns": 295276025142577,
+            "startup_query_end_ns": 295276103676866
+          }
+        },
+        "check": {
+          "admit": true,
+          "reasons": [],
+          "projected_free_gpu_bytes": 5910847488,
+          "projected_free_ram_bytes": 3294851072
+        },
+        "mode": "staged_actual_model"
+      },
+      "window": {
+        "status": "INCONCLUSIVE",
+        "state_interval_ns": [
+          295405640918582,
+          295414717993258
+        ],
+        "overlapping_request_ids": [],
+        "scope": "CPU-observed request service and logical state lifetime intersection; not simultaneous GPU execution"
+      }
+    }
+  ],
+  "source": [
+    {
+      "path": "/home/biubiu/Nixie/src/daemon/src/runtime/schedule/policy.rs",
+      "sha256": "f37f93a5dd15f044c22c334cd90cb2b19535b386a2b30f27b966156108f2e72d",
+      "excerpts": [
+        {
+          "first": 198,
+          "last": 218,
+          "numbered_lines": [
+            "198:     fn apply_research_order(&mut self) {",
+            "199:         let Some(policy)=self.research_policy else {return};",
+            "200:         // Keep all allocation/yield requests in the established lock-safe order.",
+            "201:         if self.sched_req.iter().any(|request|request.is_yield) {return;}",
+            "202:         let candidates=self.research_candidates();",
+            "203:         // Only fill a free Hybrid slot with a fully resident pending process.",
+            "204:         // Preserve priority and the same bounded aging rule as the FIFO control.",
+            "205:         if !candidates.iter().any(|candidate|candidate.wait_ms>=super::research::ResearchPolicy::MAX_WAIT_MS) {",
+            "206:             let priority=candidates.iter().map(|candidate|candidate.priority).max();",
+            "207:             if let Some((index,_))=candidates.iter().enumerate()",
+            "208:                 .filter(|(_,candidate)|Some(candidate.priority)==priority && self.hybrid_cofit_candidates.contains(&candidate.pid))",
+            "209:                 .max_by(|(_,a),(_,b)|a.wait_ms.total_cmp(&b.wait_ms)) {",
+            "210:                 let request=self.sched_req.remove(index).expect(\"valid Hybrid co-fit index\");",
+            "211:                 self.sched_req.push_front(request);return;",
+            "212:             }",
+            "213:         }",
+            "214:         if let Some(index)=policy.choose(&candidates) {",
+            "215:             let request=self.sched_req.remove(index).expect(\"valid research candidate index\");",
+            "216:             self.sched_req.push_front(request);",
+            "217:         }",
+            "218:     }"
+          ]
+        },
+        {
+          "first": 254,
+          "last": 266,
+          "numbered_lines": [
+            "254:             ActivityUpdateContent::YieldThenRequestSchedulingAndMem { .. } => {",
+            "255:                 client.set_is_in_schedule_queue(true);",
+            "256:                 self.idle_req_queue.push_back(IdleRequest {",
+            "257:                     pid,",
+            "258:                     time: Instant::now(),",
+            "259:                     request_type: IdleRequestType::Yield,",
+            "260:                 });",
+            "261:                 self.sched_req.push_back(SchedRequest {",
+            "262:                     pid,",
+            "263:                     args,",
+            "264:                     time: Instant::now(),",
+            "265:                     is_yield: true,",
+            "266:                 });"
+          ]
+        },
+        {
+          "first": 316,
+          "last": 344,
+          "numbered_lines": [
+            "316:     pub fn schedule_pop(&mut self, active_client: ActiveClientState) -> Option<GenericRequest> {",
+            "317:         self.update_priority();",
+            "318:         self.compute_prioritization();",
+            "319:         self.apply_research_order();",
+            "320:         if self.idle_req_queue.len() > 1 {",
+            "321:             tracing::warn!(",
+            "322:                 \"There are {} idle requests pending: {:?}\",",
+            "323:                 self.idle_req_queue.len(),",
+            "324:                 self.idle_req_queue",
+            "325:             );",
+            "326:         }",
+            "327:         if let Some(front) = self.idle_req_queue.pop_front() {",
+            "328:             return Some(GenericRequest::Idle(front));",
+            "329:         } else if let Some(prefetch_req) = self.prefetch_queue.pop_front() {",
+            "330:             return Some(GenericRequest::Prefetch(prefetch_req));",
+            "331:         }",
+            "332:         // A verified co-fit process uses a free slot; it does not preempt the",
+            "333:         // existing higher-priority process and need not wait for its cooldown.",
+            "334:         let will_preempt = if self.sched_req.front().is_some_and(|request|",
+            "335:             !request.is_yield && self.hybrid_cofit_candidates.contains(&request.pid)) {",
+            "336:             PreemptionDecision::AllowPreempt { follow_same_priority_cooldown:false }",
+            "337:         } else { self.compute_can_preempt(active_client) };",
+            "338:         if let PreemptionDecision::AllowPreempt {",
+            "339:             follow_same_priority_cooldown,",
+            "340:         } = will_preempt",
+            "341:             // (higher priority) or (same priority but cooldown passed)",
+            "342:             && !(follow_same_priority_cooldown && Instant::now() < self.cooldown_until",
+            "343:                 && !self.sched_req.front().is_some_and(|request|self.hybrid_cofit_candidates.contains(&request.pid)))",
+            "344:         {"
+          ]
+        },
+        {
+          "first": 574,
+          "last": 632,
+          "numbered_lines": [
+            "574:     fn compute_prioritization(&mut self) {",
+            "575:         // sort by priority",
+            "576:         self.sched_req.make_contiguous().sort_by(|a, b| {",
+            "577:             let Some(stat_a) = self.clients.get(&a.pid) else {",
+            "578:                 return std::cmp::Ordering::Greater;",
+            "579:             };",
+            "580:             let Some(stat_b) = self.clients.get(&b.pid) else {",
+            "581:                 return std::cmp::Ordering::Less;",
+            "582:             };",
+            "583:             if a.is_yield != b.is_yield {",
+            "584:                 // yield has higher priority because sidecars will hold the metadata lock",
+            "585:                 return if a.is_yield {",
+            "586:                     std::cmp::Ordering::Less",
+            "587:                 } else {",
+            "588:                     std::cmp::Ordering::Greater",
+            "589:                 };",
+            "590:             }",
+            "591:             match stat_a.priority().level().cmp(&stat_b.priority().level()) {",
+            "592:                 std::cmp::Ordering::Equal => {",
+            "593:                     // if same priority, sort by time",
+            "594:                     a.time.cmp(&b.time)",
+            "595:                 }",
+            "596:                 std::cmp::Ordering::Less => {",
+            "597:                     // a has lower priority",
+            "598:                     std::cmp::Ordering::Greater",
+            "599:                 }",
+            "600:                 std::cmp::Ordering::Greater => {",
+            "601:                     // a has higher priority",
+            "602:                     std::cmp::Ordering::Less",
+            "603:                 }",
+            "604:             }",
+            "605:         });",
+            "606:     }",
+            "607: ",
+            "608:     // determine if preemption event needs to be generated",
+            "609:     fn compute_can_preempt(&mut self, active_client: ActiveClientState) -> PreemptionDecision {",
+            "610:         if let ActiveClientState::Active { pid, .. } = active_client",
+            "611:             && let Some(queue_front) = self.sched_req.front()",
+            "612:         {",
+            "613:             if queue_front.pid == pid {",
+            "614:                 return PreemptionDecision::AllowPreempt {",
+            "615:                     follow_same_priority_cooldown: false,",
+            "616:                 };",
+            "617:             }",
+            "618:             if self.research_policy.is_some_and(|policy| policy.overdue(queue_front.time.elapsed()))",
+            "619:                 && !queue_front.is_yield {",
+            "620:                 return PreemptionDecision::AllowPreempt { follow_same_priority_cooldown: false };",
+            "621:             }",
+            "622:             if let Some(active_stat) = self.clients.get(&pid)",
+            "623:                 && let Some(queue_front_stats) = self.clients.get(&queue_front.pid)",
+            "624:             {",
+            "625:                 // only preempt if the most front process has higher or equal priority",
+            "626:                 return if queue_front_stats.priority().level() >= active_stat.priority().level() {",
+            "627:                     PreemptionDecision::AllowPreempt {",
+            "628:                         follow_same_priority_cooldown: queue_front_stats.priority().level()",
+            "629:                             == active_stat.priority().level(),",
+            "630:                     }",
+            "631:                 } else {",
+            "632:                     PreemptionDecision::DenyPreempt"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/home/biubiu/Nixie/src/daemon/src/runtime/schedule/scheduler.rs",
+      "sha256": "678fce9970d9389f4456f35d17b48c5c46cd31b151635552df36dfe209307ae1",
+      "excerpts": [
+        {
+          "first": 330,
+          "last": 384,
+          "numbered_lines": [
+            "330:                     self.hybrid_pending_allocations.remove(&pid);",
+            "331:                     self.sched_queue.remove_client(pid);",
+            "332:                     self.hybrid_trace(\"hybrid_active_set\", \"confirmed_exit\", serde_json::json!({\"exited_pid\":pid}));",
+            "333:                 }",
+            "334:             }",
+            "335:             self.hybrid_refresh_representative();",
+            "336:         }",
+            "337:         if let ActiveClientState::Active { pid, .. } = self.active_client {",
+            "338:             let control = self.list.write().await;",
+            "339:             if control.get(&pid).is_none() {",
+            "340:                 // the active process has exited",
+            "341:                 self.active_client = ActiveClientState::None;",
+            "342:                 self.sched_queue.remove_client(pid);",
+            "343:                 tracing::debug!(\"Process {} exited\", pid);",
+            "344:             }",
+            "345:         }",
+            "346:         if self.hybrid.as_ref().is_some_and(|group|group.len()<self.hybrid_max_active)",
+            "347:             && self.hybrid_pending_allocations.is_empty() {",
+            "348:             if let Ok((resident,off))=self.hybrid_inventory().await {",
+            "349:                 let group=self.hybrid.as_ref().unwrap();",
+            "350:                 let warm=self.sched_queue.hybrid_pending_normal_pids().into_iter()",
+            "351:                     .filter(|pid| !group.contains(*pid) && off.get(pid)==Some(&0)",
+            "352:                         && group.prepare_admission(*pid,resident,0,0).is_ok()).collect();",
+            "353:                 self.sched_queue.hybrid_set_cofit_candidates(warm);",
+            "354:             } else {self.sched_queue.hybrid_set_cofit_candidates(HashSet::new());}",
+            "355:         } else {self.sched_queue.hybrid_set_cofit_candidates(HashSet::new());}",
+            "356:         self.sched_queue.update_active(self.active_client);",
+            "357:         // if we meet pending or yield, we continue trying to poll the queue",
+            "358:         while let Some(req) = self.sched_queue.schedule_pop(self.active_client) {",
+            "359:             match req {",
+            "360:                 GenericRequest::Idle(req) => {",
+            "361:                     if self.hybrid.is_some() {",
+            "362:                         let reason = if req.request_type == IdleRequestType::Idle { \"idle\" } else { \"yield\" };",
+            "363:                         if let Err(error) = self.hybrid_pause_member(req.pid, reason).await {",
+            "364:                             self.hybrid.as_mut().unwrap().fail_closed(error.to_string());",
+            "365:                             tracing::error!(\"Hybrid pause failed: {}\", error);",
+            "366:                         }",
+            "367:                     } else {",
+            "368:                         match req.request_type {",
+            "369:                             IdleRequestType::Idle => self.handle_activity_idle(req),",
+            "370:                             IdleRequestType::Yield => self.handle_activity_yield(req.pid),",
+            "371:                         }",
+            "372:                     }",
+            "373:                 },",
+            "374:                 GenericRequest::Schedule(req) => {",
+            "375:                     let res = match req.args.content {",
+            "376:                         ActivityUpdateContent::RequestScheduling => {",
+            "377:                             self.handle_sched_request(req.pid, None).await",
+            "378:                         }",
+            "379:                         ActivityUpdateContent::YieldThenRequestSchedulingAndMem {",
+            "380:                             memory_request,",
+            "381:                         } => {",
+            "382:                             // convert local device ids to global device ids",
+            "383:                             self.handle_sched_request(req.pid, Some(memory_request))",
+            "384:                                 .await"
+          ]
+        },
+        {
+          "first": 1060,
+          "last": 1087,
+          "numbered_lines": [
+            "1060:         let retain=mem_req.is_none() && self.hybrid_pending_allocations.is_empty()",
+            "1061:             && off.get(&incoming).copied().unwrap_or(0)==0",
+            "1062:             && group.prepare_admission(incoming,resident,0,0).is_ok();",
+            "1063:         if retain {",
+            "1064:             self.hybrid_enable(incoming,resident,0).await?;",
+            "1065:         } else {",
+            "1066:             let quiesced=self.hybrid_stop_all(incoming).await?;",
+            "1067:             self.hybrid.as_ref().unwrap().assert_migration_safe(&quiesced.iter().copied().collect::<Vec<_>>())",
+            "1068:                 .map_err(|error|ScheduleError::Unavailable(error.to_string()))?;",
+            "1069:             let needs_restore=mem_req.is_some()",
+            "1070:                 && self.hybrid_inventory().await?.1.get(&incoming).copied().unwrap_or(0)>0;",
+            "1071:             let shared=self.list.clone();let control=shared.write().await;",
+            "1072:             if needs_restore {",
+            "1073:                 Self::perform_migration(incoming,-1,None,None,&control,self.data_manager.clone(),",
+            "1074:                     Some((self.hybrid.as_ref().unwrap().epoch(),&quiesced))).await?;",
+            "1075:             }",
+            "1076:             Self::perform_migration(incoming,-1,None,mem_req,&control,self.data_manager.clone(),",
+            "1077:                 Some((self.hybrid.as_ref().unwrap().epoch(),&quiesced))).await?;",
+            "1078:             drop(control);",
+            "1079:             let (actual,residual)=self.hybrid_inventory().await?;",
+            "1080:             if residual.get(&incoming).copied().unwrap_or(0)!=0 {",
+            "1081:                 self.hybrid.as_mut().unwrap().fail_closed(\"incoming off-GPU handles remain\");",
+            "1082:                 return Err(ScheduleError::Unavailable(\"Hybrid restore incomplete; refusing Enable\".into()));",
+            "1083:             }",
+            "1084:             if requested>0 {self.hybrid_pending_allocations.insert(incoming,requested);}",
+            "1085:             let pending=self.hybrid_pending_allocations.values().try_fold(0u64,|sum,size|sum.checked_add(*size))",
+            "1086:                 .ok_or_else(||ScheduleError::Unavailable(\"Hybrid pending reservation overflow\".into()))?;",
+            "1087:             self.hybrid_enable(incoming,actual,pending).await?;"
+          ]
+        }
+      ]
+    }
+  ]
+}

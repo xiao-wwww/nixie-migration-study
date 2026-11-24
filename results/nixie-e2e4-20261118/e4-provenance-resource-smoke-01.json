@@ -1,0 +1,52 @@
+{
+  "schema": "e4-provenance-resource-audit-v1",
+  "status": "PASS",
+  "errors": [],
+  "planned_cases": 27,
+  "selected_cases": 1,
+  "completed_cases": 1,
+  "status_counts": {
+    "PASS": 1
+  },
+  "full_batch_audited": false,
+  "cases": [
+    {
+      "case_id": "b16-compute-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-compute-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 86,
+      "host_receipts": 86,
+      "nvml_queries": 86,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3557715968,
+        "wsl_bytes": 5057720320,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "c882d97aace0b1a7a329a5ee9dba9a563231e5d21e1d626ce9c25c88543ad2a3",
+      "exit_barrier_sha256": "cea2f5a9e6df442927bfec2afedd3a37fedad8cd25314145fd097db347bb77cd",
+      "release_sha256": "6f7ad0278520bb113d11d409b8bf05811a284b582f4a5bf9c4f4210d44f411f6"
+    }
+  ],
+  "original_manifest_sha256": "4b271f37a410d86999437c04ab2df2646358864578c3339111278cef84d288be",
+  "auditor_sha256": "6417f0d0774378d81bd66aac8af12ea51f4af549eb67371d143d50f896edd0b8",
+  "scope": "Supplementary provenance, successful worker exit, cleanup records, and every persisted Windows/NVML resource receipt only. The frozen E4 checker separately establishes numerical/protocol/timing coverage. JSON snapshots are compared by complete parsed values plus original artifact byte hashes; script snapshots use original byte hashes.",
+  "limitations": [
+    "Loaded critical binding paths were observed by each worker; historical in-memory library bytes were not independently hashed. Binary byte identities are the frozen build manifest declaration.",
+    "Exit0 and final daemon/SHM cleanup are historical controller records; raw client-drain and worker lifecycle logs are cross-checked. This audit does not inspect current OS/GPU state.",
+    "No large A output or E3 prerequisite report is read, and E4 compute, migration, or timing results are not revalidated. A selected-case PASS does not mean the entire batch passed."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "capacity-figures-v2-explicit-comparison",
+  "comparison_set": "MIXED_WINDOW48_V1",
+  "requests_per_run": 48,
+  "cohorts": [
+    {
+      "name": "persistent-v2-MIXED_WINDOW48_V1-mixed-native-not-started",
+      "phase": "mixed-native",
+      "status": "BLOCKED_WINDOW_PRECONDITION",
+      "planned": 12,
+      "attempted": 0,
+      "unexecuted": 12,
+      "performance_allowed": false
+    },
+    {
+      "name": "persistent-v2-MIXED_WINDOW48_V1-mixed-nixie-not-started",
+      "phase": "mixed-nixie",
+      "status": "BLOCKED_WINDOW_PRECONDITION",
+      "planned": 12,
+      "attempted": 0,
+      "unexecuted": 12,
+      "performance_allowed": false
+    }
+  ],
+  "cells": [
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "hybrid",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-nixie-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "native-admission",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-native-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "native-llm-solo",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-native-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "burst",
+      "policy": "temporal",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-nixie-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "hybrid",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-nixie-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "native-admission",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-native-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "native-llm-solo",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-native-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    },
+    {
+      "kind": "mixed",
+      "axis": "uniform",
+      "policy": "temporal",
+      "planned": 3,
+      "points": [],
+      "status_counts": {},
+      "censored_pass": 0,
+      "cohorts": [
+        "persistent-v2-MIXED_WINDOW48_V1-mixed-nixie-not-started"
+      ],
+      "configuration": null,
+      "unexecuted": 3,
+      "eligible": 0,
+      "medians": {}
+    }
+  ],
+  "identity_groups": {},
+  "blocked_width": 12288,
+  "blocked_reason": "BLOCKED_MONITOR_PRECONDITION; no interpolation or capacity claim",
+  "capacity_scope": "Two real training jobs; 64 steps each, disjoint final seed pairs 41/42, 43/44, 45/46; all startup/queue/hold/evaluation/hash overhead included.",
+  "mixed_scope": "Fresh-process repeats of fixed arrival/data. Background seeds 20/21 overlap tuning, not a fully held-out training test. Per-run p95 uses 48 requests; no pooled tail or P99/significance claim.",
+  "budget_scope": "Native free-minus-1GiB admission and Nixie 4096MiB managed VMM budget are not the same physical hard cap.",
+  "cache_scope": "Old cache-control timings excluded. Cache cooperation with serial compute is a separate mechanism control.",
+  "foreground_only_scope": "Foreground-only runs have no training jobs and are a latency reference, not a same-total-workload speedup baseline.",
+  "input_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/design.json",
+      "sha256": "6abf904d63e33f11d9193ba5e8e2e710a6ed3cef09c4245309a5565b79977dab",
+      "bytes": 284784
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/aggregate.json",
+      "sha256": "33e27e45e82b709ba5ac8dc000b57d09f8c31e2167f3559ac5089c3c042fbfea",
+      "bytes": 930372
+    }
+  ]
+}

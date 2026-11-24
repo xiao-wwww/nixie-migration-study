@@ -1,0 +1,23 @@
+{
+  "schema": "e5-readonly-gpu-pid-observation-history-v1",
+  "formal_cases": 0,
+  "script_sha256": "28af2631e7e9c5c552529cb749614b2b570d61b6517919f3d0936b4336025dc0",
+  "attempts": [
+    {
+      "case": "e5-native-a-w4096-r2-steady-01",
+      "status": "MISSED_LIVE_PROCESS",
+      "error": "FileNotFoundError /proc/389/stat; worker had already exited",
+      "nvidia_smi_query_executed": false,
+      "output_created": false,
+      "reference_mutated": false
+    },
+    {
+      "case": "e5-native-a-w4096-r2-burst-01",
+      "status": "PASS_POSITIVE_CONTROL",
+      "native_pid": 415,
+      "output": "nvml-process-namespace-positive-control-v1.json",
+      "output_sha256": "40a05e8a270933e2fbcc08479eac030fde1ca632275567164056c67d58999d1d",
+      "reference_mutated": false
+    }
+  ]
+}

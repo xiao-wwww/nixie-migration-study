@@ -1,0 +1,67 @@
+{
+  "schema": "e5-cohort-controller-v4-cpu-readiness-v1",
+  "status": "PASS_CPU_READY_FOR_NEW_GUARDED_PRELOAD",
+  "files": {
+    "worker": {
+      "file": "e5_app_worker_v2.py",
+      "sha256": "6fcafbb87f8ce5219e09acceed0fc4dc1f8e78d0335ad2d29007437a7ce8a00c"
+    },
+    "native_controller": {
+      "file": "e5_native_case_v2.py",
+      "sha256": "6ea811d740cb51e58cba7a4432e0a2171e7117a3aa2becd4211d3f61007ceab2"
+    },
+    "cohort_controller": {
+      "file": "e5_cohort_case_v4.py",
+      "sha256": "cb4bb9f1a60a8607db0c1bc5b69360ed62b81febbe1f1e499b6cbbfaafb329da"
+    },
+    "native_checker": {
+      "file": "e5_native_audit_v2.py",
+      "sha256": "f4e0063bcb8bf11567386200e53165692af78e543c0cd80f0be5b9cd02acf63e"
+    },
+    "role_checker": {
+      "file": "e5_role_audit_v2.py",
+      "sha256": "914be4a57046fbe9b9202c2202b198abfdd36007dd686794499c05c3d10eb592"
+    },
+    "cpu_fixtures": {
+      "file": "test_e5_w2048_prepare.py",
+      "sha256": "dd9c3b1184d52a9840bce58978ab6dedb415f0d81bb086f0cc039f2387bc1a1e"
+    }
+  },
+  "checks": {
+    "AST_parse": "PASS",
+    "pure_CPU_fixture_count": 14,
+    "pure_CPU_fixture_result": "PASS",
+    "worker_diff": "Only add2048 to width whitelist; entire remaining file bytes unchanged",
+    "native_diff": "Add2048 choice, defaultworker_v2, explicit script_files only",
+    "control_flow": "All original live control/guard/helper functions except approved reference admission, and the main execution try/finally, retain equivalent AST; sample adds diagnostics only",
+    "memory_diagnostics": "Full proc/meminfo and owned-role/daemon proc/status, kB converted to bytes, identity checked on both sides; unavailable is not zero; RSS shared-page caveat explicit",
+    "reference_admission": "Explicit safe audit basename; new BC exact worker/work and v2approval; old A only hash-bound approved worker byte equivalence and exact seed/arrival/root/approval/profile"
+  },
+  "independent_reviews": {
+    "memory_source_review": "PASS narrow worker/native/controller memory-diagnostic diff; floors/startup/cleanup unchanged",
+    "evidence_review": "PASS final A-equivalence fields, safe approval filename, role_v2 interface and BC separation"
+  },
+  "A_equivalence_gate": {
+    "file": "native-A-worker-equivalence-gate-v1.json",
+    "sha256": "763ea19b9053e92e0ff3726a1a07516ad74907c213635b70d926a1420dd73b9a",
+    "scope": "Numerical truth only; no old memory/timing reuse"
+  },
+  "original_frozen_files_unchanged": {
+    "e5_app_worker.py": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+    "e5_native_case.py": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0",
+    "e5_cohort_case_v3.py": "1aa360c7fde1f4eede16f3404e1bfe637dab7c0a7b84565eb5dfb906363c38df"
+  },
+  "guard_floors_bytes": {
+    "windows_actual_daemon_prestart": 4294967296,
+    "windows_runtime": 1073741824,
+    "wsl_runtime": 1610612736,
+    "gpu_runtime": 1073741824
+  },
+  "cpu_probe_requires_new_controller_worker_profile_binding": true,
+  "gpu_calibration_requires_new_CPU_probe_PASS": true,
+  "formal_entry_exists": false,
+  "formal_eligible": false,
+  "managed_B_payload_and_pressure_not_measured_by_this_preparation": true,
+  "gpu_started_by_preparation": false,
+  "old_experiment_results_modified": false
+}

@@ -1,0 +1,114 @@
+{
+  "scope": "Synthetic CPU predicate checks only; not E3 execution or batch certification.",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "inflight actual query",
+      "observed": "PASS",
+      "expected": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "idle label cannot substitute inflight proof",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED",
+      "status": "PASS"
+    },
+    {
+      "name": "query error fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "active host lease fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "sync before drain fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate sequence evidence fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "exact successful D2H chain",
+      "observed": "PASS",
+      "expected": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "fully contained A request",
+      "observed": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "name": "AlreadyFreed is not copied token",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "publication before copy end fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "partial byte count fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "completion alone does not prove contained work",
+      "observed": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "missing generation does not pass",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED",
+      "status": "PASS"
+    },
+    {
+      "name": "local observer quiesced fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "independent affine checksum agrees iterative arithmetic",
+      "observed": 17990597760473022465,
+      "expected": 17990597760473022465,
+      "status": "PASS"
+    },
+    {
+      "name": "full reference records match",
+      "observed": "PASS",
+      "expected": "PASS",
+      "status": "PASS"
+    },
+    {
+      "name": "restored compute mismatch fails",
+      "observed": "FAIL",
+      "expected": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "name": "missing round cannot pass",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED",
+      "status": "PASS"
+    }
+  ]
+}

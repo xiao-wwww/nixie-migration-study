@@ -1,0 +1,66 @@
+{
+  "status": "MEASURED_NATIVE_FEASIBILITY_PILOT",
+  "runs": 13,
+  "calibration_runs": 1,
+  "performance_runs": 9,
+  "checkpoint_correctness_runs": 3,
+  "eval_seeds": 3,
+  "eval_requests_per_mode": 72,
+  "training_steps_per_run": 4096,
+  "comparisons": [
+    {
+      "seed": 20,
+      "solo_ttft_p95_ms": 130.96658029999998,
+      "pair_ttft_p95_ms": 126.09689749999997,
+      "pair_over_solo_ttft_p95": 0.9628173631101521,
+      "solo_train_samples_s": 47038.147326142054,
+      "pair_train_samples_s": 53753.05533123451,
+      "pair_over_solo_train_throughput": 1.1427545170632296,
+      "pair_completed_requests": 24,
+      "pair_slo2_met": 24,
+      "pair_slo4_met": 24,
+      "foreground_training_overlap_ms": 2714.826625
+    },
+    {
+      "seed": 21,
+      "solo_ttft_p95_ms": 221.45323719999996,
+      "pair_ttft_p95_ms": 643.91704405,
+      "pair_over_solo_ttft_p95": 2.9076885585034926,
+      "solo_train_samples_s": 62856.427607551464,
+      "pair_train_samples_s": 43780.06270170279,
+      "pair_over_solo_train_throughput": 0.696508923081768,
+      "pair_completed_requests": 24,
+      "pair_slo2_met": 19,
+      "pair_slo4_met": 24,
+      "foreground_training_overlap_ms": 4196.257728
+    },
+    {
+      "seed": 22,
+      "solo_ttft_p95_ms": 65.97315324999994,
+      "pair_ttft_p95_ms": 73.39545269999999,
+      "pair_over_solo_ttft_p95": 1.112504846052664,
+      "solo_train_samples_s": 63613.96906539346,
+      "pair_train_samples_s": 54994.5543466871,
+      "pair_over_solo_train_throughput": 0.864504371518686,
+      "pair_completed_requests": 24,
+      "pair_slo2_met": 24,
+      "pair_slo4_met": 24,
+      "foreground_training_overlap_ms": 2567.6085
+    }
+  ],
+  "min_test_accuracy": 0.9767,
+  "min_sampled_free_mib": 5517,
+  "all_generation_tokens_equal": true,
+  "all_final_model_optimizer_states_equal": true,
+  "checkpoint_resume_validated": true,
+  "p99_status": "NOT_REPORTED_INSUFFICIENT_TAIL_SAMPLES",
+  "physical_pressure": false,
+  "nixie_real_app_support": "UNMEASURED_API_COVERAGE_GATE",
+  "caveats": [
+    "Single small pretrained model and small MLP; pilot not representative serving or physical memory pressure.",
+    "Actual external arrival timestamps include controller scheduling jitter; scheduled and actual times are both saved.",
+    "Whole-run training throughput includes training after foreground completes; not a stationary interference estimate.",
+    "Train-resume is correctness-only and excluded from solo-versus-pair throughput comparisons.",
+    "No device trace: host service/training interval intersection does not establish simultaneous GPU kernels."
+  ]
+}

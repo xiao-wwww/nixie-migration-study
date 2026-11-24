@@ -1,0 +1,46 @@
+{
+  "gate0": {
+    "status": "PASS",
+    "evidence": "Native/A/B/A+B and post-build single/dual full-integrity exit0"
+  },
+  "gate1": {
+    "status": "PASS_WITH_LIMITATIONS",
+    "evidence": "replayable scripts/raw outputs/status.csv/events.jsonl/monotonic clocks/overhead pilot",
+    "limits": [
+      "no device kernel timeline",
+      "allocation lifetime/hotness trace incomplete"
+    ]
+  },
+  "gate2": {
+    "status": "EXPLORATION_COMPLETE_AUTOMATIC_PRESSURE_UNVERIFIED",
+    "evidence": "WSS128/256/512/768MiB; logical cap192m permits128m+128m; cap96m rejects128m",
+    "osr": null,
+    "reason": "device-limit is per-process logical cap, not global residency budget"
+  },
+  "gate3": {
+    "status": "DIAGNOSTIC_ROUNDTRIP_PASS_AUTOMATIC_MIGRATION_UNVERIFIED",
+    "positive_runs": 13,
+    "full_residency_runs": 6,
+    "source": "explicit opt-in diagnostic control",
+    "directions": [
+      "gpu->shm",
+      "shm->hostmem",
+      "hostmem->shm",
+      "shm->gpu"
+    ]
+  },
+  "gate4": {
+    "status": "NOT_ESTABLISHED",
+    "reason": "natural pressure automatic switching/migration baseline and latency decomposition absent"
+  },
+  "research_a": {
+    "status": "TRACE_PILOT_ONLY",
+    "reason": "equal logical WSS traces exist; actual reserved bytes and CPU operator count differ; no policy/model implemented"
+  },
+  "research_b": {
+    "status": "NOT_STARTED"
+  },
+  "research_c": {
+    "status": "NOT_STARTED"
+  }
+}

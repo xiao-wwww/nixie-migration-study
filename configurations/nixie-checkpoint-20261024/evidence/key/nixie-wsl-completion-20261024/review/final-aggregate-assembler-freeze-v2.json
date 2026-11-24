@@ -1,0 +1,16 @@
+{
+  "status": "CPU_READY_FINAL_DATA_PENDING",
+  "gpu_actions": false,
+  "cpu_tests": 24,
+  "test_log": "final-aggregate-assembler-cpu-v2.log",
+  "files": {
+    "assemble_final_capacity_design.py": "6501f6375eb35d522d8f9aa1a19ac57ef1efb54137d7c357f7383a306d18aa57",
+    "test_final_capacity_design.py": "f3e7e05c8b6036781bca79fd804cdc67a411ddd4f6d678a5a5ca7117b3c01422",
+    "aggregate_capacity.py": "688acb3fa6faa1050cb20f58c203ad465bed9433223bfc84d16650e3e4a28d51",
+    "test_aggregate_capacity.py": "14a8c562ade5ec51dc917b43e85dadb2e4094c0ac321bbfc4b30bc34551f399c",
+    "build_evidence_index.py": "51adc1194ffea618f2889e089aaf5d0b5e797014b31f8ba786adf52eed7e8ab3",
+    "test_evidence_index.py": "7adea9f96fbb2f23a3020ce91375d081dd9717e3019382bb923da73ef6ecda22"
+  },
+  "all_raw_results_read_only": true,
+  "performance_gate": "Only complete valid PASS cohorts summarize timing; failed phase partial PASS remains censored; missing declared phase remains NOT_STARTED with full planned denominator"
+}

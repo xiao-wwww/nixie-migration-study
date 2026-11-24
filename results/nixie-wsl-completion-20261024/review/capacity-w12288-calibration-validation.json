@@ -1,0 +1,141 @@
+{
+  "schema": "actual-training-capacity-v1",
+  "run_id": "20261024-024537-436789-solo-w12288-s20-n1",
+  "source_status": "PASS",
+  "numerical": {
+    "train0": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "status": "PASS",
+          "errors": [],
+          "compared_fields": [
+            "seed",
+            "width",
+            "batch",
+            "steps",
+            "effective_samples",
+            "evaluation_samples",
+            "initial_state_sha256",
+            "final_state_sha256",
+            "test_accuracy",
+            "loss_sha256"
+          ],
+          "full_loss_sequence_compared": true,
+          "reference": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024537-436789-solo-w12288-s20-n1",
+          "reference_is_self": true
+        }
+      ]
+    }
+  },
+  "jobs": {
+    "train0": {
+      "status": "PASS",
+      "errors": [],
+      "timings": {
+        "arrival_ns": 285056136875531,
+        "admission_ns": 285056181191156,
+        "complete_ns": 285064308891134,
+        "queue_ms": 44.315625,
+        "cold_start_and_staging_ms": 3778.576191,
+        "training_window_ms": 2649.131164,
+        "evaluation_and_state_hash_ms": 1699.992623,
+        "e2e_ms": 8172.015603,
+        "controlled_first_step_hold_ms": 0
+      },
+      "state_inventory": {
+        "status": "PASS",
+        "errors": [],
+        "counts": {
+          "parameter": 6,
+          "gradient": 6,
+          "optimizer": 12
+        },
+        "bytes_by_category": {
+          "parameter": 643104808,
+          "gradient": 643104808,
+          "optimizer": 1286209616
+        },
+        "unique_storage_bytes": 2572419232,
+        "manifest_ns": 285060383508247,
+        "scope": "Live model, gradients, and CUDA Adam moments; no claim that all are physically resident together"
+      },
+      "seed": 20,
+      "pid": 619360,
+      "accuracy": 0.87939453125
+    }
+  },
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024537-436789-solo-w12288-s20-n1/metadata.json",
+      "bytes": 3760,
+      "sha256": "83da2871f0c0feaae31bacd254504cf44cf3ecb402ab5e9db2478fb026b6dfeb"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024537-436789-solo-w12288-s20-n1/results.json",
+      "bytes": 5715,
+      "sha256": "2116e3c08722f503657bdf47d49150277b524add460f7c36d272ecde93faa072"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024537-436789-solo-w12288-s20-n1/train0.log",
+      "bytes": 21934,
+      "sha256": "ca9f466310125e706c5fd2deb0c2e2036b7d20b921f05efc28eca151c34aa2a7"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024537-436789-solo-w12288-s20-n1/train0.losses.json",
+      "bytes": 704,
+      "sha256": "58866ad5d88c4ff6bc0493146c04353b3fc5d9e679ff9a7fd7e5ca88ae460e59"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-024537-436789-solo-w12288-s20-n1/train0.result.json",
+      "bytes": 1070,
+      "sha256": "8a120265ae4ff8bb8163287b9668823693db7fa14c07853f8105a8c3ee374255"
+    }
+  ],
+  "errors": [],
+  "missing_evidence": [],
+  "warnings": [
+    "legacy sampler discovers ready*.json, not trainN.ready.json; per-PID RSS may be missing, global MemAvailable remains separate"
+  ],
+  "resources": {
+    "status": "PASS",
+    "errors": [],
+    "sample_count": 54,
+    "min_gpu_free_bytes": 2506096640,
+    "min_mem_available_bytes": 5900566528,
+    "max_combined_sample_gap_ns": 300039143,
+    "sampler_physical_total_bytes": [
+      8546942976
+    ],
+    "capacity_bytes": 5537529856,
+    "observed_increment_bytes": 4105175040,
+    "scope": "Discrete controller plus raw NVML sampling; unsampled transient violations remain unmeasured"
+  },
+  "workload": {
+    "requested_jobs": 1,
+    "completed_jobs": 1,
+    "requested_effective_samples": 4096,
+    "completed_effective_samples": 4096,
+    "application_makespan_s": 8.172015603,
+    "controller_finalization_overhead_s": 0.760852202,
+    "controller_timing_not_used_as_application_makespan": true
+  },
+  "joint_state": {
+    "all_jobs_state_lifetimes_overlap": true,
+    "overlap_ns": 3925382887,
+    "live_recorded_state_bytes_sum": 2572419232,
+    "scope": "Logical live parameters/gradient/Adam storage, not GPU-resident bytes"
+  },
+  "pressure": {
+    "rho": 0.7413368680174209,
+    "numerator": 4105175040,
+    "denominator": 5537529856,
+    "scope": "sum of independently measured solo incremental physical peaks; peaks need not coincide; not proof of simultaneous peak or hard physical-memory OOM",
+    "measured_solo_increment_bytes": [
+      4105175040
+    ],
+    "physical_oversubscription_demonstrated": false
+  },
+  "status": "PASS",
+  "scope": "Exact configured-workload correctness, event ordering, observed state lifetime and sampled resources. No automatic performance or hard-capacity benefit claim."
+}

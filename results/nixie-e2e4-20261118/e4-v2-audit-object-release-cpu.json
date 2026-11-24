@@ -1,0 +1,21 @@
+{
+  "schema": "e4-v2-audit-object-release-cpu-v1",
+  "provider": "Windows GetProcessMemoryInfo separate CPU-only Python process",
+  "file_bytes": 36772032,
+  "before": {
+    "working_set_bytes": 19611648,
+    "private_bytes": 10649600
+  },
+  "loaded": {
+    "working_set_bytes": 70316032,
+    "private_bytes": 61345792
+  },
+  "source_sha256": "b32632463198eb93207b2b925fd1995ecd7f03f272d128ad8daf5d66fe117bbb",
+  "after_del_gc": {
+    "working_set_bytes": 22106112,
+    "private_bytes": 13017088
+  },
+  "no_gpu_or_wsl": true,
+  "private_bytes_released": 48328704,
+  "scope": "CPU-only measurement of the actual audit JSON; WSL process behavior is not measured here."
+}

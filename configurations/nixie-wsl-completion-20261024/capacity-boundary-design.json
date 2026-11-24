@@ -1,0 +1,10 @@
+{
+  "width": 10240,
+  "steps": 32,
+  "seeds": [
+    20,
+    21
+  ],
+  "reason": "W12288 two-job host pressure crossed safety floor twice. Do not decrease safety margins or use more host spill.",
+  "next_gate": "10240 represents the intermediate real-state demand; existing512MiB SHM bounds pinning but lower tiers require audit"
+}

@@ -1,0 +1,12 @@
+{
+  "v1_reconstructed_from_exact_reverse_patch": true,
+  "v1_sha256": "a8366b9f24782d67b2c60fc9fdb7227226c7cb4e52ea12a1e51a1202c00f70d0",
+  "verified_against_prelaunch_metadata": [
+    "/home/biubiu/nixie-experiments/wsl-completion-20261024/overlap-runs/20261024-024250-170412-native-single-stream-pair-limit1-r0/payload/metadata.json",
+    "/home/biubiu/nixie-experiments/wsl-completion-20261024/overlap-runs/20261024-024252-134189-native-dual-stream-limit1-r0/payload/metadata.json",
+    "/home/biubiu/nixie-experiments/wsl-completion-20261024/overlap-runs/20261024-024254-052250-native-two-process-limit1-r0/payload/metadata.json"
+  ],
+  "v2_sha256": "429b6a2b9cebddfe5be7e46fb1c0b920c8c01ea67a658670ab863c3d44cc7cc4",
+  "v1_failure": "TypeError: duplicate pid in event emitter after first successfully returned device kernel; no completed result",
+  "v2_status": "Checksum extension prepared after v1 launches; never sent as an independently validated cohort"
+}

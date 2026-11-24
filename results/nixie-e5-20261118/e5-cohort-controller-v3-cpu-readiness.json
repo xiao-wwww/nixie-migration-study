@@ -1,0 +1,43 @@
+{
+  "schema": "e5-cohort-controller-v3-cpu-readiness-v1",
+  "status": "PASS_FROZEN_READY_FOR_NEW_CPU_PRELOAD",
+  "utc": "2026-11-18T06:53:49.474140+00:00",
+  "controller": {
+    "file": "e5_cohort_case_v3.py",
+    "sha256": "1aa360c7fde1f4eede16f3404e1bfe637dab7c0a7b84565eb5dfb906363c38df"
+  },
+  "prior_controller_sha256": "e6b9b012bbf59dcf094b1854bcb70886d9cd586c42ef72804b5178fd3e584a74",
+  "worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+  "profile_sha256": "53f0685fbbd70873966b8a20546992e39b5b7631db3923144874722ce60ad591",
+  "changes": [
+    "Only GPUcal/pilot startup order and its evidence change: actualdaemon start precedes CPU preload while manifest remains absent/Unopened",
+    "Immediately predaemon fresh Windows4GiB gate; postdaemon and subsequent samples retain original Windows1GiB runtime floor, WSL1.5GiB and GPU1GiB",
+    "Postdaemon and allCPUready actual status registry[] preserved as separate raw files, bound to resource sample numbers and exact PID generations",
+    "All CPUready/no initialization precede immutable manifest and seq1Open; Open completed/empty inventory precede every GPU permit",
+    "CPUpreload phase still has no daemon or manifest; new v3 hash requires fresh CPUprobe approval",
+    "Full v2 compute prefix predicates, forward library hash checks, work, arrival, core, worker, quotas, profile, runtime guards and ownedcleanup preserved"
+  ],
+  "startup_receipts": [
+    "startup-order-v3.json",
+    "daemon-start-call-v3.json",
+    "startup-daemon_unopened-registry.log",
+    "startup-all_cpu_ready_unopened-registry.log"
+  ],
+  "tests": {
+    "AST": "PASS",
+    "pure_CPU_order_and_invariance_fixtures": 8,
+    "status": "PASS"
+  },
+  "independent_reviews": {
+    "source": "Frozen core supports manifest-absent Unopened daemon; onlyOpen loadsconfig; prematurehandshake terminalfailure before registration",
+    "evidence": "Narrow startup order and unchangedfloors approved; independent supplemental rawreceipt audit follows"
+  },
+  "limitations": [
+    "Startingdaemon earlier does not reduce total peak host/GPU memory",
+    "No claim of4GiB atGPUpermit",
+    "Runtime or workload may still fail; no identical retry guarantee",
+    "No GPU/daemon/controller runtime execution performed by preparation"
+  ],
+  "existing_attempts_preserved": true,
+  "source_worker_profile_modified": false
+}

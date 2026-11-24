@@ -1,0 +1,128 @@
+{
+  "schema": "nixie-e3-cpu-checker-test-v1",
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "complete local eviction chain",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "planned idle cannot replace actual pending query",
+      "status": "PASS",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED"
+    },
+    {
+      "name": "lease still active fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "AlreadyFreed is not a positive copy",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "ready publication before copy end fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "partial bytes fail",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "reused PID generation fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "device query error fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "local A quiescence fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "duplicate migration cannot be paired",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "completion alone cannot show A work inside copy",
+      "status": "PASS",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED"
+    },
+    {
+      "name": "matching H2D consumes published generation",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "unpublished H2D source is missing evidence",
+      "status": "PASS",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED"
+    },
+    {
+      "name": "control stops B without transfer",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "independent iterative checksum",
+      "status": "PASS",
+      "observed": 17990597760473022465,
+      "expected": 17990597760473022465
+    },
+    {
+      "name": "fixed A work passes",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "A numeric mismatch fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "whole state matches reference",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "restored computation state mismatch fails",
+      "status": "PASS",
+      "observed": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "name": "missing round stays missing",
+      "status": "PASS",
+      "observed": "NOT_COVERED",
+      "expected": "NOT_COVERED"
+    }
+  ],
+  "checker_sha256": "5b2cfdb62fd7734e2958e28e0c5eaac5f4f4afcf5324a8b296bef0654df68b83",
+  "scope": "Synthetic CPU checks only. No GPU execution, E3 evidence or permission for E4."
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "e5-worker-cpu-readiness-v1",
+  "status": "PASS_CPU_STATIC_READY_FOR_GUARDED_NATIVE_TRIAL",
+  "utc": "2026-11-18T05:28:51.093185+00:00",
+  "worker": {
+    "file": "e5_app_worker.py",
+    "sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648"
+  },
+  "contract": {
+    "file": "e5_worker_contract.json",
+    "sha256": "067796d0ec74e17f581aae40fa8ad73a61e647c41d2dcbf919f5264c43df14ec"
+  },
+  "native_controller_review": {
+    "file": "e5_native_case.py",
+    "sha256": "6d2647d7da115fb19dfe62601d69b895690e83cde0846a329bf3c63cdea01dc0",
+    "status": "PASS_FIELD_CONTRACT",
+    "checks": [
+      "single-role CPU-ready and GPU permission",
+      "A48x16 fixed arrivals",
+      "B1+63 total64",
+      "C arrival before GPU and64 total",
+      "finish-ready before authorized exit",
+      "native environment removes NIXIE_* and LD_PRELOAD",
+      "seeds A/B20..22,C120..122"
+    ]
+  },
+  "checks": [
+    "worker and controller AST parse",
+    "one library hash per unique resolved path",
+    "fixed CPU-preloaded raw int64 data order and evaluation targets",
+    "full state digest includes tensor/scalar optimizer, gradients, RNG and data cursor",
+    "independent reviewer found no necessary worker logic blocker"
+  ],
+  "limitations": [
+    "No GPU execution by this preparation",
+    "No claim of core protocol acceptance or memory feasibility",
+    "Full model tensor raw bytes not saved; Native comparison checks full per-tensor digest inventories",
+    "Real PyTorch internal stream scope still requires core trace/calibration audit"
+  ],
+  "gpu_started": false,
+  "old_artifacts_modified": false
+}

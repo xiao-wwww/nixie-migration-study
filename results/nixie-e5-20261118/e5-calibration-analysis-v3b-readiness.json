@@ -1,0 +1,30 @@
+{
+  "schema": "e5-calibration-analyzer-v3b-readiness-v1",
+  "status": "PASS",
+  "analyzer_sha256": "437912c43ded501d96b91334ca2269d77ad3fe9dc3418be52d36cb504eb4da60",
+  "method_contract_sha256": "e10ed59041c08b952563fe1101542550ed4db8a8d8f46a01550698feead1642a",
+  "tests": {
+    "status": "PASS",
+    "count": 26
+  },
+  "actual": [
+    {
+      "strategy": "global",
+      "status": "PASS_EXACT_CROSSCHECK_WITH_BOUND_INVENTORY_ACKS",
+      "analysis_sha256": "e72c0bdd8cad5a1172ea8c81659e7d6ec8d0876d97e8fb28cbd268efbe5407b3",
+      "independent_sha256": "88563c8e657d2f93d86ec3265ed4c22e4c3c56e9faabccc6b54c92c341fd1191",
+      "lower_bytes": 255852544
+    },
+    {
+      "strategy": "local",
+      "status": "PASS_EXACT_CROSSCHECK_WITH_BOUND_INVENTORY_ACKS",
+      "analysis_sha256": "71137884488191122edf340a7327dddbccf8a232cc3f6c420b9d0bcc42e5e542",
+      "independent_sha256": "633e8ae71cbb698115e534c04e76651bab924624febade8b967937ef89717bf5",
+      "lower_bytes": 255852544
+    }
+  ],
+  "prior_v3_unchanged": true,
+  "formal_eligible": false,
+  "cap_selected": false,
+  "gpu_executed": false
+}

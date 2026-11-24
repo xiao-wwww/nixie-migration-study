@@ -1,0 +1,49 @@
+{
+  "original_design": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-quantum-tuning-design.json",
+  "original_design_sha256": "db21e7214c5e0df24809739bc2a9c03c3b0a877be20fd7959b5283b2f5efef12",
+  "original_summary": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-quantum-tuning-summary.json",
+  "original_summary_sha256": "94d8f25cc42efb9c3b200ded1e9567886b78979ad408cf62054e76d1195b5098",
+  "corrections": {
+    "20261024-040544-476320-quantum-tuning-w10240-s20-n2": "independent-capacity-validation-v2.json"
+  },
+  "remaining_order": [
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      100
+    ],
+    [
+      1,
+      250
+    ]
+  ],
+  "rule": "Same frozen order/budget/selection, one original raw run per candidate; keep original failed validation alongside explicit corrected evidence.",
+  "source_build": {
+    "argv": [
+      "/home/biubiu/.cargo/bin/cargo",
+      "build",
+      "--release",
+      "--locked",
+      "-j",
+      "2"
+    ],
+    "source_diff_sha256": "273f5fac4a0977258b4d2f8c9f605a6f5cb2ad92de788be55c288144bfac8267",
+    "untracked_source_sha256": {
+      "src/daemon/src/runtime/schedule/hybrid.rs": "98d467c68f010c471bc87a579dda676fd9c14aa56ad3268c997be9769b53b20e",
+      "src/daemon/src/runtime/schedule/research.rs": "e2238225f072542f77fcc099b6f740c174b7d3ea6252036ded109fe35817ad46",
+      "src/sidecar/src/intercept_cublas.rs": "9621a4d09c895a6914058ae659d1673c00b8e12d0fed04e8ac9af7260c86f8c0"
+    },
+    "env": {
+      "CUDARC_CUDA_VERSION": "12080",
+      "RUSTFLAGS": "-L native=/usr/lib/wsl/lib",
+      "LD_LIBRARY_PATH": "/usr/lib/wsl/lib"
+    },
+    "binary_sha256": {
+      "nixie": "fef04933539f26a0f96556718fd30e94e91b67b897d919799cad41d7d16ea79f",
+      "libnixiesidecar.so": "412eadcc9f461be35ec273e8ac37ef0ddd8ac7a3659bd6dbba3e31fd8dfa2a40"
+    }
+  }
+}

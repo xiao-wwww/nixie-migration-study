@@ -1,0 +1,27 @@
+{
+  "schema": "e5-native-w2048-remaining-batch-v1",
+  "status": "STOPPED_FAILURE_OR_RESOURCE_GATE",
+  "manifest_sha256": "15c4c51e9e687275e36cad5613e5096e0a89d6b17f72d544342b49a7d697ca4c",
+  "planned": 4,
+  "records": [
+    {
+      "root": "e5-native-b-w2048-r2-01",
+      "role": "B",
+      "repeat": 2,
+      "arrival": "steady",
+      "started_at": "2026-11-18T15:25:07.9016732+08:00",
+      "finished_at": "2026-11-18T15:25:21.6078338+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "4ca7226418980e2e3e311bef34d058a1d1398001444c74a1cc9ff887d8754294"
+    },
+    {
+      "root": "e5-native-c-w2048-r2-01",
+      "failure": "Pre-WSL headroom below floor: 4698648576",
+      "time": "2026-11-18T15:25:21.7408076+08:00"
+    }
+  ],
+  "updated_at": "2026-11-18T15:25:21.7412947+08:00"
+}

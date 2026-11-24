@@ -1,0 +1,163 @@
+{
+  "status": "PASS_NAMED_REPORT_RECEIPTS",
+  "errors": [],
+  "totals": {
+    "runs": 8,
+    "runs_with_terminal": 1,
+    "submitted": 1,
+    "unsubmitted": 1
+  },
+  "runs": [
+    {
+      "run_id": "20261024-040228-933653-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "4de44aee77b64db2032a364e4a0fcab4a454720102bd2eb5135a9c9e6c17b44d",
+      "validation_status": "PASS",
+      "original_validation_status": "PASS",
+      "max_active": 2,
+      "quantum_ms": 10,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-040312-654467-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "9eca72e1b73a237cd0b1be25f76299cd040ff656c63cdb8f6a8300aff2f7182d",
+      "validation_status": "PASS",
+      "original_validation_status": "PASS",
+      "max_active": 2,
+      "quantum_ms": 50,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-040403-741232-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "1478caeeadee0e588a86cde6a3cba864600b7c519e21858b4c8aabf935ac9f4d",
+      "validation_status": "PASS",
+      "original_validation_status": "PASS",
+      "max_active": 1,
+      "quantum_ms": 100,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-040453-500954-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "af588042fe851ac1c9bb73df164791b6933f667e06136c1be58b6a375341231f",
+      "validation_status": "PASS",
+      "original_validation_status": "PASS",
+      "max_active": 1,
+      "quantum_ms": 50,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation-v2.json",
+      "validation_sha256": "c7868ce483635b6e031c044ef1f04e1eced8633ed59497226155031cad16efa7",
+      "validation_status": "PASS",
+      "original_validation_status": "FAIL",
+      "max_active": 2,
+      "quantum_ms": 250,
+      "terminal_status": "PASS_OS_DEAD_NO_COPY",
+      "counts": {
+        "submitted": 1,
+        "unsubmitted": 1
+      },
+      "accepted_cancellations": [
+        {
+          "identity": [
+            968722,
+            0,
+            "17<1>"
+          ],
+          "migration_cycle_id": 55,
+          "direction": "gpu->shm",
+          "cancel_index": 2430,
+          "endpoint_index": 2431,
+          "rpc_submitted": true,
+          "os_death_observed_ns": 289886905015100,
+          "cancelled_ns": 289886905032162,
+          "copied_bytes": 0,
+          "data_ready": false
+        },
+        {
+          "identity": [
+            968722,
+            0,
+            "23<1>"
+          ],
+          "migration_cycle_id": 55,
+          "direction": "gpu->shm",
+          "cancel_index": 2433,
+          "endpoint_index": 2434,
+          "rpc_submitted": false,
+          "os_death_observed_ns": 289886905015100,
+          "cancelled_ns": 289886905124044,
+          "copied_bytes": 0,
+          "data_ready": false
+        }
+      ],
+      "strict_protocol_status": "FAIL",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-041012-955141-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "0409e7fd53245dc6fccb37d9dd7306e970b3d2b83b7d11cab5f176d3a8793588",
+      "validation_status": "PASS",
+      "original_validation_status": null,
+      "max_active": 1,
+      "quantum_ms": 10,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-041052-315989-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "ef991bda3cd395830eada80cfc92f9333d4940f228a55c224b0af9b3a2bdbe6a",
+      "validation_status": "PASS",
+      "original_validation_status": null,
+      "max_active": 2,
+      "quantum_ms": 100,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    },
+    {
+      "run_id": "20261024-041131-701896-quantum-tuning-w10240-s20-n2",
+      "validation_file": "independent-capacity-validation.json",
+      "validation_sha256": "84e5b7847ab971f9eadd8e95382171ec5d7efaf8ad24c46c28e7d4fd57f0484a",
+      "validation_status": "PASS",
+      "original_validation_status": null,
+      "max_active": 1,
+      "quantum_ms": 250,
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "counts": {},
+      "accepted_cancellations": [],
+      "strict_protocol_status": "PASS",
+      "cuBLAS_status": "PASS"
+    }
+  ],
+  "summary_file": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-quantum-tuning-completed-summary.json",
+  "summary_sha256": "a67bc11069f9ff0898f84606e852dbaf4d2eed2ac884c696c26f441b6d23293d",
+  "scope": "Counts only explicitly named completed-cohort reports. Does not rerun experiments or turn cancellation into successful copied bytes; raw strict failures remain in their original reports."
+}

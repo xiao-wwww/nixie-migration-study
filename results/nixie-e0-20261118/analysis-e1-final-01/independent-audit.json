@@ -1,0 +1,195 @@
+{
+  "schema": "nixie-e1-independent-audit-v1",
+  "status": "PASS",
+  "input_summary_sha256": "d50a2bad9f4cca8343ecf85cbbab5c2e26bacbf461bc3fa7f77d781d2c4e7759",
+  "checks": [
+    "12 distinct planned cells; 3 repeats per priority/policy",
+    "All source, numeric, protocol, exit and cleanup gates PASS",
+    "All independent-checker input hashes verified against their complete canonical run paths",
+    "Every reported background yield-to-admission interval rechecked against raw daemon lines and same PID",
+    "P95 recomputed from 48 raw foreground requests per run",
+    "Full-state/service intersection and training progress recomputed from raw logs",
+    "No migration_start and no positive successful migration_end across all 12 traces"
+  ],
+  "verified_input_files": 192,
+  "cases": [
+    {
+      "repeat": 1,
+      "priority": "original",
+      "policy": "hybrid",
+      "max_background_yield_to_admission_s": 41.412060209,
+      "foreground_p95_e2e_ms": 483.55675379999997,
+      "scene_covered": false,
+      "foreground_intersections": 0,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 1,
+      "priority": "equal",
+      "policy": "temporal",
+      "max_background_yield_to_admission_s": 0.305964698,
+      "foreground_p95_e2e_ms": 1210.3750208499998,
+      "scene_covered": true,
+      "foreground_intersections": 4,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 1,
+      "priority": "equal",
+      "policy": "hybrid",
+      "max_background_yield_to_admission_s": 0.30766655800000003,
+      "foreground_p95_e2e_ms": 758.1738966499998,
+      "scene_covered": true,
+      "foreground_intersections": 4,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 1,
+      "priority": "original",
+      "policy": "temporal",
+      "max_background_yield_to_admission_s": 36.527993319000004,
+      "foreground_p95_e2e_ms": 516.00452105,
+      "scene_covered": false,
+      "foreground_intersections": 0,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 2,
+      "priority": "equal",
+      "policy": "hybrid",
+      "max_background_yield_to_admission_s": 0.205336011,
+      "foreground_p95_e2e_ms": 1049.3406093499998,
+      "scene_covered": true,
+      "foreground_intersections": 3,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 2,
+      "priority": "original",
+      "policy": "temporal",
+      "max_background_yield_to_admission_s": 36.43535183,
+      "foreground_p95_e2e_ms": 497.77177859999995,
+      "scene_covered": false,
+      "foreground_intersections": 0,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 2,
+      "priority": "original",
+      "policy": "hybrid",
+      "max_background_yield_to_admission_s": 40.849964537,
+      "foreground_p95_e2e_ms": 477.52017774999996,
+      "scene_covered": false,
+      "foreground_intersections": 0,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 2,
+      "priority": "equal",
+      "policy": "temporal",
+      "max_background_yield_to_admission_s": 0.002940256,
+      "foreground_p95_e2e_ms": 1484.03365715,
+      "scene_covered": true,
+      "foreground_intersections": 5,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 3,
+      "priority": "original",
+      "policy": "temporal",
+      "max_background_yield_to_admission_s": 40.86770241,
+      "foreground_p95_e2e_ms": 475.7992005,
+      "scene_covered": false,
+      "foreground_intersections": 0,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 3,
+      "priority": "equal",
+      "policy": "hybrid",
+      "max_background_yield_to_admission_s": 0.30655229,
+      "foreground_p95_e2e_ms": 820.7154241499999,
+      "scene_covered": true,
+      "foreground_intersections": 4,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 3,
+      "priority": "equal",
+      "policy": "temporal",
+      "max_background_yield_to_admission_s": 0.002681489,
+      "foreground_p95_e2e_ms": 1122.5694646,
+      "scene_covered": true,
+      "foreground_intersections": 4,
+      "migration_operations": 0
+    },
+    {
+      "repeat": 3,
+      "priority": "original",
+      "policy": "hybrid",
+      "max_background_yield_to_admission_s": 40.857632782,
+      "foreground_p95_e2e_ms": 506.8096659,
+      "scene_covered": false,
+      "foreground_intersections": 0,
+      "migration_operations": 0
+    }
+  ],
+  "summary": {
+    "original_yield_to_admission_range_s": [
+      36.43535183,
+      41.412060209
+    ],
+    "equal_yield_to_admission_range_s": [
+      0.002681489,
+      0.30766655800000003
+    ],
+    "original_scene_covered": 0,
+    "equal_scene_covered": 6,
+    "positive_migration_runs": 0
+  },
+  "foreground_tradeoff": [
+    {
+      "policy": "hybrid",
+      "pairs": [
+        {
+          "repeat": 1,
+          "equal_minus_original_p95_ms": 274.6171428499999
+        },
+        {
+          "repeat": 2,
+          "equal_minus_original_p95_ms": 571.8204315999999
+        },
+        {
+          "repeat": 3,
+          "equal_minus_original_p95_ms": 313.90575824999985
+        }
+      ],
+      "median_paired_p95_increase_ms": 313.90575824999985
+    },
+    {
+      "policy": "temporal",
+      "pairs": [
+        {
+          "repeat": 1,
+          "equal_minus_original_p95_ms": 694.3704997999998
+        },
+        {
+          "repeat": 2,
+          "equal_minus_original_p95_ms": 986.26187855
+        },
+        {
+          "repeat": 3,
+          "equal_minus_original_p95_ms": 646.7702641
+        }
+      ],
+      "median_paired_p95_increase_ms": 694.3704997999998
+    }
+  ],
+  "limits": [
+    "Maximum is per-run maximum across background requests; not the average wait of all requests.",
+    "Equal priorities are a diagnostic intervention, not preservation of foreground priority.",
+    "Every same-policy paired equal-priority run has higher foreground P95 in these instrumented 48-request runs; three repeats do not establish stable service-tail behavior.",
+    "No migration occurred, so the waiting reduction cannot be attributed to faster copying or overlap.",
+    "State/service overlap is a CPU logical observation, not SM simultaneous execution."
+  ]
+}

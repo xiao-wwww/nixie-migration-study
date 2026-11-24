@@ -1,0 +1,37 @@
+{
+  "schema": "e5-cuda-forward-library-manifest-v1",
+  "status": "FROZEN_HASH_RECORD_FROM_VERIFIED_INPUT_FREEZES",
+  "created_utc": "2026-11-19T06:54:23.999919+00:00",
+  "forward_library_sha256": {
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublas.so.12": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublasLt.so.12": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+  },
+  "libraries": [
+    {
+      "path": "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublas.so.12",
+      "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+      "bytes": 116388640
+    },
+    {
+      "path": "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublasLt.so.12",
+      "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+      "bytes": 751771728
+    }
+  ],
+  "source_input_freezes": {
+    "steady": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/cohort-pilot-inputs-v5-steady.json",
+      "sha256": "a675af9651f03ae537c77b517533aa4693f7eff23287763d24bbed62e1534bcc"
+    },
+    "burst": {
+      "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/cohort-pilot-inputs-v5-burst.json",
+      "sha256": "91dba29ae8dc46666aa3719fc7e102c26d5113bfbe2ed9f3dcdbbe7b658739dd"
+    }
+  },
+  "verification_scope": "Hashes copied from the already executed direct-I/O input freezes. No CUDA library bytes were reread for this derived manifest. Each runtime case retains its existing exact-library direct-I/O verification.",
+  "large_library_bytes_read_here": 0,
+  "creator": {
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/prepare_final_bindings_batch02_v1.py",
+    "sha256": "388fed222eca5071c47a8a0718fb4c4090174408ae9515bac5ead86ea703cf1c"
+  }
+}

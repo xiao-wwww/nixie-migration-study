@@ -1,0 +1,41 @@
+{
+  "schema": "e5-batch03-gate-tools-readiness-v1",
+  "status": "PASS_TARGETED_CPU_CHECKS_AWAITING_SIX_ACTUAL_PILOTS",
+  "components": {
+    "e5_preformal_raw_audit_v5.py": "e7bb45cc0effe5162d480b7ce12e295016bc8f54f00d4a55463d4e3ee6622012",
+    "e5_batch03_gate_inputs_v1.py": "e7235226ba04e2df3e9dae752724516a3bba879c9302e43e653b95e2e3257279",
+    "test_e5_preformal_raw_audit_v5.py": "901b4535b29433b6c21754534dfc17d7f236b2f4d99cc3a352b3a1be33dbc2fb",
+    "test_e5_batch03_gate_inputs_v1.py": "754bd62a744b19a7f07627be7bf4e109ab4f256240330f3e158ad98bdc6f70c5",
+    "test_e5_host_wait_replay_v1.py": "d44620794c5af9873bb80b521f57dae1c74d8341274905869bf592f6cce0c592",
+    "e5_formal_manifest_builder_v2g.py": "de3f3abd3ce8084558d3874c81cbd7399bcacd3a42c65a5c61bfe0204a8bdf06"
+  },
+  "tests": {
+    "raw_boundary_tests": 12,
+    "raw_seconds": 0.038,
+    "helper_boundary_tests": 5,
+    "helper_seconds": 0.039,
+    "host_wait_tests": 8,
+    "host_wait_seconds": 0.002,
+    "total_passed": 25
+  },
+  "batch_id": "batch03",
+  "pilot_plan_sha256": "3b389ae9e5569dcf97fd5cd4a909a79680c25deaf949880b73d1d8b3fd522276",
+  "strict_original_batch_count": 6,
+  "formal_count": 18,
+  "formal_launch_authorized": false,
+  "full_raw_replay_performed": false,
+  "leaf_created": false,
+  "host_wait_scope": "Replay the pre-existing 6.5GiB/30second sampled stability rule and exact runner handoff. Record timeout as UNEXECUTED waiting, never case FAIL or an application retry; include every wait attempt and retain both prior batch outcome bindings.",
+  "usage": [
+    "python -B e5_batch03_gate_inputs_v1.py prepare-spec --output FRESH_SPEC.json",
+    "python -B e5_preformal_raw_audit_v5.py FRESH_SPEC.json --output-dir FRESH_RAW_DIRECTORY",
+    "python -B e5_batch03_gate_inputs_v1.py freeze-leaf --spec FRESH_SPEC.json --receipt FRESH_RAW_DIRECTORY/raw-validation-receipt.json --output FRESH_LEAF.json",
+    "Fill explicit component/leaf bindings and run e5_formal_manifest_builder_v2g.py --bindings BINDINGS.json --output FRESH_FORMAL_MANIFEST.json --kind formal --final"
+  ],
+  "conditions": [
+    "Full raw replay only when GPU is idle and all six actual whole10/startup7 reports PASS including required scenes.",
+    "All outputs exclusive. No pilot substitution or changed workload/runtime/profile/resource guards.",
+    "Leaf joins original batch03 IDs/roots and metadata, then invokes the frozen runtime admission validator before writing. Final manifest --final validation still required.",
+    "Actual complete-six integration is not inferred from these small CPU tests."
+  ]
+}

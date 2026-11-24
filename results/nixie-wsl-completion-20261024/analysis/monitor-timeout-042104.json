@@ -1,0 +1,586 @@
+{
+  "schema": "resource-timeout-diagnosis-v2",
+  "run_id": "20261024-042104-792291-hybrid-tuned-w12288-s43-n2",
+  "source_status": "FAIL",
+  "source_error": [
+    "TimeoutExpired(['/usr/lib/wsl/lib/nvidia-smi', '--query-gpu=memory.free', '--format=csv,noheader,nounits'], 3)"
+  ],
+  "source_exit_codes": {
+    "train0": -15,
+    "train1": 1
+  },
+  "source_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/samples.jsonl",
+      "bytes": 772884,
+      "sha256": "586d0d3adcf88b626cb838048bf6a7b0bbe953b574646c0a8f0983da46336ac0",
+      "mtime_ns": 1792787012477792611
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/results.json",
+      "bytes": 54122,
+      "sha256": "8be416fc5a32d5ed570e7867292d3c8907886e9c6624a40eb19dc0254c2b2b75",
+      "mtime_ns": 1792787013137780239
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/metadata.json",
+      "bytes": 4807,
+      "sha256": "b5cf5df9a6eebfc464b94294f1fbebeb532ac49d501bade71c94678f58ae7742",
+      "mtime_ns": 1792786864852625116
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/launcher-error.log",
+      "bytes": 1478,
+      "sha256": "9849f92767102360e28e174951019ca64ccc1ed6c3d63eefdf9098d3beecca2c",
+      "mtime_ns": 1792787004893940353
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-result.json",
+      "bytes": 203,
+      "sha256": "e16a3fc31752a2d369278f20a852ef4c60dd2af975e4dc03aeaa25eb32c71f20",
+      "mtime_ns": 1792787012725787962
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/stop",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mtime_ns": 1792787004897940274
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000124_gpu.json",
+      "bytes": 528,
+      "sha256": "4e611c669c2a4ee70bebedb4503025617319d79227e5788dcae3c0cb6ee56657",
+      "mtime_ns": 1792786998374069063
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000125_gpu.json",
+      "bytes": 528,
+      "sha256": "4c1b836c4b96ce9c64324e636728905b22c3e8e33d3bbf8cfb252c41c920efc9",
+      "mtime_ns": 1792786999578045292
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000126_gpu.json",
+      "bytes": 529,
+      "sha256": "ce615469a0c0328fc55d09f1d96e6fca9caea5c4f21e8e2c25cf1dcb177ad869",
+      "mtime_ns": 1792787004893940353
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000127_gpu.json",
+      "bytes": 529,
+      "sha256": "91d9a217c8c23da985b40965783f65bb02f69ce70ff8a6e09cff6a11b005774b",
+      "mtime_ns": 1792787006901900723
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000128_gpu.json",
+      "bytes": 528,
+      "sha256": "bc41337e14b50c42e297bcf140487d4a195fa0e5bd011b2438ba97411580e885",
+      "mtime_ns": 1792787008909861057
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000129_gpu.json",
+      "bytes": 528,
+      "sha256": "3f51a1a5d85cbf915f80f79a90475f13e591abfb0c96a41ded6a3e4868b033ea",
+      "mtime_ns": 1792787010921821766
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-042104-792291-hybrid-tuned-w12288-s43-n2/sampler-raw/000130_gpu.json",
+      "bytes": 530,
+      "sha256": "bd574e8404ca8446f9aed3490f27b1ec59ae467695391d750bdbd928841d7b9f",
+      "mtime_ns": 1792787011073818918
+    }
+  ],
+  "stop_file_mtime_ns": 1792787004897940274,
+  "estimated_stop_monotonic_ns": 290923557126994,
+  "conversion_sample_index": 127,
+  "conversion": "Wall-minus-monotonic offset from closest sample; mtime and conversion are approximate, not an exact controller exception timestamp.",
+  "sampler_samples": 135,
+  "successful_gpu_queries": 135,
+  "gpu_timeouts": 0,
+  "max_gpu_query_duration_ns": 868210137,
+  "max_sample_start_gap_ns": 5315437559,
+  "min_sampler_ram_bytes": 2700935168,
+  "min_sampler_gpu_free_bytes": 2010120192,
+  "last_controller_resource_record": {
+    "monotonic_ns": 290918230457879,
+    "mem_available_bytes": 3242893312,
+    "swap_free_bytes": 1466789888,
+    "gpu_free_bytes": 2030043136
+  },
+  "configured_floors": {
+    "gpu_floor_bytes": 1073741824,
+    "ram_floor_bytes": 1610612736
+  },
+  "system_cpu_utilization_historically_measured": false,
+  "focus_samples": [
+    {
+      "sample_index": 124,
+      "start_ns": 290915029154399,
+      "duration_ns": 2007357178,
+      "previous_sample_start_gap_ns": 2021868298,
+      "gpu_start_ns": 290915029338514,
+      "gpu_end_ns": 290915074809752,
+      "gpu_duration_ns": 45468593,
+      "gpu_success": true,
+      "gpu_free_bytes": 2705326080,
+      "ram_available_bytes": 3267174400,
+      "swap_free_bytes": 1466789888,
+      "gpu_end_to_estimated_stop_ms": 8482.317242,
+      "raw_gpu_file_mtime_minus_stop_ms": -6523.871211,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290915029338514,
+          "end_monotonic_ns": 290915074809752,
+          "duration_ns": 45468593,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290915029259376,
+          "end_monotonic_ns": 290917035097969,
+          "duration_ns": 2005835938,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        },
+        "status_process": {
+          "monotonic_ns": 290915029429554,
+          "end_monotonic_ns": 290917035736305,
+          "duration_ns": 2006305499,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        }
+      },
+      "processes": [
+        {
+          "RssAnon_bytes": 398270464,
+          "RssFile_bytes": 15466496,
+          "VmSize_bytes": 46773219328,
+          "alive": true,
+          "major_faults": 3759,
+          "minor_faults": 947452,
+          "name": "python",
+          "pid": 1020803,
+          "rss_bytes": 2643271680,
+          "state": "S (sleeping)",
+          "swap_bytes": 473432064
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 3,
+          "minor_faults": 947914,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3128897536,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ]
+    },
+    {
+      "sample_index": 125,
+      "start_ns": 290917036618467,
+      "duration_ns": 1204327317,
+      "previous_sample_start_gap_ns": 2007464068,
+      "gpu_start_ns": 290917036813232,
+      "gpu_end_ns": 290917075571204,
+      "gpu_duration_ns": 38755448,
+      "gpu_success": true,
+      "gpu_free_bytes": 3036676096,
+      "ram_available_bytes": 3264798720,
+      "swap_free_bytes": 1466789888,
+      "gpu_end_to_estimated_stop_ms": 6481.55579,
+      "raw_gpu_file_mtime_minus_stop_ms": -5319.894982,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290917036813232,
+          "end_monotonic_ns": 290917075571204,
+          "duration_ns": 38755448,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290917036742930,
+          "end_monotonic_ns": 290918240133062,
+          "duration_ns": 1203387908,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status_process": {
+          "monotonic_ns": 290917036846765,
+          "end_monotonic_ns": 290918207167169,
+          "duration_ns": 1170317689,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        }
+      },
+      "processes": [
+        {
+          "RssAnon_bytes": 398270464,
+          "RssFile_bytes": 15466496,
+          "VmSize_bytes": 46773219328,
+          "alive": true,
+          "major_faults": 3759,
+          "minor_faults": 947456,
+          "name": "python",
+          "pid": 1020803,
+          "rss_bytes": 2643271680,
+          "state": "D (disk sleep)",
+          "swap_bytes": 473432064
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 3,
+          "minor_faults": 947914,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3128897536,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ]
+    },
+    {
+      "sample_index": 126,
+      "start_ns": 290918241058165,
+      "duration_ns": 5315117079,
+      "previous_sample_start_gap_ns": 1204439698,
+      "gpu_start_ns": 290918241291031,
+      "gpu_end_ns": 290918293463899,
+      "gpu_duration_ns": 52170855,
+      "gpu_success": true,
+      "gpu_free_bytes": 2030043136,
+      "ram_available_bytes": 3264327680,
+      "swap_free_bytes": 1466789888,
+      "gpu_end_to_estimated_stop_ms": 5263.663095,
+      "raw_gpu_file_mtime_minus_stop_ms": -3.999921,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290918241291031,
+          "end_monotonic_ns": 290918293463899,
+          "duration_ns": 52170855,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290918241174263,
+          "end_monotonic_ns": 290918295550880,
+          "duration_ns": 54375185,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status_process": {
+          "monotonic_ns": 290918242088064,
+          "end_monotonic_ns": 290918254372205,
+          "duration_ns": 12282417,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        }
+      },
+      "processes": [
+        {
+          "RssAnon_bytes": 396435456,
+          "RssFile_bytes": 15466496,
+          "VmSize_bytes": 46773219328,
+          "alive": true,
+          "major_faults": 3759,
+          "minor_faults": 947456,
+          "name": "python",
+          "pid": 1020803,
+          "rss_bytes": 2641436672,
+          "state": "D (disk sleep)",
+          "swap_bytes": 475267072
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 3,
+          "minor_faults": 947914,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3128897536,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ]
+    },
+    {
+      "sample_index": 127,
+      "start_ns": 290923556495724,
+      "duration_ns": 2009927362,
+      "previous_sample_start_gap_ns": 5315437559,
+      "gpu_start_ns": 290923557040805,
+      "gpu_end_ns": 290923683790395,
+      "gpu_duration_ns": 126746544,
+      "gpu_success": true,
+      "gpu_free_bytes": 2168455168,
+      "ram_available_bytes": 3273650176,
+      "swap_free_bytes": 1464954880,
+      "gpu_end_to_estimated_stop_ms": -126.663401,
+      "raw_gpu_file_mtime_minus_stop_ms": 2003.960449,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290923557040805,
+          "end_monotonic_ns": 290923683790395,
+          "duration_ns": 126746544,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290923556923566,
+          "end_monotonic_ns": 290925564933416,
+          "duration_ns": 2008006975,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        },
+        "status_process": {
+          "monotonic_ns": 290923557127253,
+          "end_monotonic_ns": 290925565079740,
+          "duration_ns": 2007950333,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        }
+      },
+      "processes": [
+        {
+          "RssAnon_bytes": 396697600,
+          "RssFile_bytes": 15466496,
+          "VmSize_bytes": 46773219328,
+          "alive": true,
+          "major_faults": 3759,
+          "minor_faults": 947458,
+          "name": "python",
+          "pid": 1020803,
+          "rss_bytes": 2641698816,
+          "state": "S (sleeping)",
+          "swap_bytes": 475267072
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 3,
+          "minor_faults": 947914,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3128897536,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ]
+    },
+    {
+      "sample_index": 128,
+      "start_ns": 290925566544313,
+      "duration_ns": 2009032509,
+      "previous_sample_start_gap_ns": 2010048589,
+      "gpu_start_ns": 290925566730572,
+      "gpu_end_ns": 290925611854198,
+      "gpu_duration_ns": 45121412,
+      "gpu_success": true,
+      "gpu_free_bytes": 2436890624,
+      "ram_available_bytes": 3272138752,
+      "swap_free_bytes": 1464954880,
+      "gpu_end_to_estimated_stop_ms": -2054.727204,
+      "raw_gpu_file_mtime_minus_stop_ms": 4011.920783,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290925566730572,
+          "end_monotonic_ns": 290925611854198,
+          "duration_ns": 45121412,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290925566652225,
+          "end_monotonic_ns": 290927573489803,
+          "duration_ns": 2006834081,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        },
+        "status_process": {
+          "monotonic_ns": 290925566770877,
+          "end_monotonic_ns": 290927574679559,
+          "duration_ns": 2007907289,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        }
+      },
+      "processes": [
+        {
+          "alive": true,
+          "major_faults": 3760,
+          "minor_faults": 947458,
+          "name": "python",
+          "pid": 1020803,
+          "rss_bytes": null,
+          "state": "Z (zombie)",
+          "swap_bytes": null
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 3,
+          "minor_faults": 947914,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3128897536,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ]
+    },
+    {
+      "sample_index": 129,
+      "start_ns": 290927575745168,
+      "duration_ns": 2009982595,
+      "previous_sample_start_gap_ns": 2009200855,
+      "gpu_start_ns": 290927576297893,
+      "gpu_end_ns": 290927626874303,
+      "gpu_duration_ns": 50572703,
+      "gpu_success": true,
+      "gpu_free_bytes": 2436890624,
+      "ram_available_bytes": 3271610368,
+      "swap_free_bytes": 1522102272,
+      "gpu_end_to_estimated_stop_ms": -4069.747309,
+      "raw_gpu_file_mtime_minus_stop_ms": 6023.881492,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290927576297893,
+          "end_monotonic_ns": 290927626874303,
+          "duration_ns": 50572703,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290927575869009,
+          "end_monotonic_ns": 290929584897448,
+          "duration_ns": 2009024392,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        },
+        "status_process": {
+          "monotonic_ns": 290927576339340,
+          "end_monotonic_ns": 290929584681032,
+          "duration_ns": 2008338025,
+          "success": false,
+          "timed_out": true,
+          "returncode": null
+        }
+      },
+      "processes": [
+        {
+          "alive": true,
+          "major_faults": 3760,
+          "minor_faults": 947458,
+          "name": "python",
+          "pid": 1020803,
+          "rss_bytes": null,
+          "state": "Z (zombie)",
+          "swap_bytes": null
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 3,
+          "minor_faults": 947914,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3128897536,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ]
+    },
+    {
+      "sample_index": 130,
+      "start_ns": 290929585842688,
+      "duration_ns": 151802792,
+      "previous_sample_start_gap_ns": 2010097520,
+      "gpu_start_ns": 290929586042353,
+      "gpu_end_ns": 290929736745063,
+      "gpu_duration_ns": 150701588,
+      "gpu_success": true,
+      "gpu_free_bytes": 2679111680,
+      "ram_available_bytes": 3684827136,
+      "swap_free_bytes": 1946251264,
+      "gpu_end_to_estimated_stop_ms": -6179.618069,
+      "raw_gpu_file_mtime_minus_stop_ms": 6175.878644,
+      "commands": {
+        "gpu": {
+          "monotonic_ns": 290929586042353,
+          "end_monotonic_ns": 290929736745063,
+          "duration_ns": 150701588,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status": {
+          "monotonic_ns": 290929585959633,
+          "end_monotonic_ns": 290929734362568,
+          "duration_ns": 148400390,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        },
+        "status_process": {
+          "monotonic_ns": 290929586149965,
+          "end_monotonic_ns": 290929643211601,
+          "duration_ns": 57058810,
+          "success": true,
+          "timed_out": false,
+          "returncode": 0
+        }
+      },
+      "processes": [
+        {
+          "alive": false,
+          "error": "[Errno 2] No such file or directory: '/proc/1020803/status'",
+          "pid": 1020803
+        },
+        {
+          "RssAnon_bytes": 866332672,
+          "RssFile_bytes": 20447232,
+          "VmSize_bytes": 46773669888,
+          "alive": true,
+          "major_faults": 83,
+          "minor_faults": 947944,
+          "name": "python",
+          "pid": 1022945,
+          "rss_bytes": 3133353984,
+          "state": "R (running)",
+          "swap_bytes": 0
+        }
+      ]
+    }
+  ],
+  "conclusion": "Original safe-abort remains FAIL. Independent sampler successes do not erase the missing controller measurement or establish fresh-data availability at its decision."
+}

@@ -1,0 +1,69 @@
+{
+  "status": "PREDECLARED_UNTUNED_EXTENSION",
+  "N_total_each_policy": 6,
+  "additional_order": [
+    {
+      "repeat": 4,
+      "policy": "original"
+    },
+    {
+      "repeat": 4,
+      "policy": "fifo"
+    },
+    {
+      "repeat": 4,
+      "policy": "allocation"
+    },
+    {
+      "repeat": 4,
+      "policy": "bytes"
+    },
+    {
+      "repeat": 4,
+      "policy": "allocation-no-aging"
+    },
+    {
+      "repeat": 5,
+      "policy": "original"
+    },
+    {
+      "repeat": 5,
+      "policy": "allocation-no-aging"
+    },
+    {
+      "repeat": 5,
+      "policy": "bytes"
+    },
+    {
+      "repeat": 5,
+      "policy": "allocation"
+    },
+    {
+      "repeat": 5,
+      "policy": "fifo"
+    },
+    {
+      "repeat": 6,
+      "policy": "fifo"
+    },
+    {
+      "repeat": 6,
+      "policy": "original"
+    },
+    {
+      "repeat": 6,
+      "policy": "bytes"
+    },
+    {
+      "repeat": 6,
+      "policy": "allocation"
+    },
+    {
+      "repeat": 6,
+      "policy": "allocation-no-aging"
+    }
+  ],
+  "native_control_repeats": 6,
+  "seed": 29814,
+  "changes": "No model, quantum, aging, WSS, work, or driver changes; only additional balanced repeats."
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "nixie-switch-temporal-evidence-v2",
+  "source_status": "PASS",
+  "analysis_status": "DESCRIPTIVE_ONLY",
+  "errors": [],
+  "observed_end_ns": 293885138488634,
+  "cycles": [],
+  "intervals": [],
+  "quiescence": [],
+  "terminal_observations": [],
+  "training_windows": [
+    {
+      "pid": 1076993,
+      "job": "train0",
+      "kind": "train",
+      "steady_start_ns": 293874256846209,
+      "start_reason": "first_optimizer_step_completed",
+      "training_end_ns": 293876488674942,
+      "end_evidence": "last_completed_optimizer_step",
+      "completed": true,
+      "failure": false,
+      "first_observation_ns": 293871898475445
+    },
+    {
+      "pid": 1078669,
+      "job": "train1",
+      "kind": "train",
+      "steady_start_ns": 293881101068742,
+      "start_reason": "first_optimizer_step_completed",
+      "training_end_ns": 293883309961036,
+      "end_evidence": "last_completed_optimizer_step",
+      "completed": true,
+      "failure": false,
+      "first_observation_ns": 293878877310789
+    }
+  ],
+  "requests": [],
+  "summary": {
+    "all_stop_cycles": 0,
+    "primary_steady_training_cycles": 0,
+    "phases": {},
+    "outcomes": {},
+    "primary_control_union_ns": 0,
+    "primary_stop_to_progress_observed_union_ns": 0,
+    "copy_attempts": 0,
+    "incomplete_copy_attempts": 0,
+    "unsubmitted_transfer_cancellations": 0,
+    "copied_bytes": 0,
+    "process_exit_capacity_token_bytes": 0,
+    "explicit_lease_drain_attempts": 0,
+    "legacy_unmeasured_lease_drain_attempts": 0,
+    "completed_requests": 0,
+    "censored_requests": 0,
+    "declared_requests": null
+  },
+  "limitations": [
+    "This is a host-observed temporal envelope, not a device critical-path DAG or causal slowdown estimate.",
+    "Primary training starts after the first optimizer step and any explicit hold release; initialization, first-step Adam allocation and evaluation/exit remain separate rows.",
+    "No leases-drained event in legacy traces means drain and device enumeration cannot be separated.",
+    "CUDA stage completion brackets include instrumentation/setup overhead; copy RPC envelopes include waiting and are not CUPTI activity.",
+    "Unfinished copy intervals end at observation censoring, not a measured copy completion. Successful and censored envelope unions are reported separately.",
+    "migration_task_end is emitted before checking the task Result and therefore does not encode success.",
+    "HostMem-to-Storage and Storage-to-HostMem direct execution paths have no per-copy events in this build; missing spans remain unattributed.",
+    "Intervals within and across cycles overlap. Only interval unions and exclusive label partitions are additive.",
+    "A successful progress observation does not retire a failed run or replace numerical/protocol validation.",
+    "A completed optimizer step can follow multiple intervening Stop cycles; its recovery envelope cannot be assigned solely to one Stop."
+  ],
+  "run_id": "20261024-051232-110944-native-admission-w8192-s43-n2",
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051232-110944-native-admission-w8192-s43-n2/metadata.json",
+      "bytes": 6688,
+      "sha256": "c887d6822f8e63065cbd1ef0cc484a3348b810c3689b3bab63b1b953ccb8dba0"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051232-110944-native-admission-w8192-s43-n2/results.json",
+      "bytes": 71344,
+      "sha256": "60a1d5e874e75ecd0c5e0dfe98c8b3d82e9750b83d4e4db367fc9e6042e77143"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051232-110944-native-admission-w8192-s43-n2/daemon.trace.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "json_records": 0
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051232-110944-native-admission-w8192-s43-n2/train0.log",
+      "bytes": 37740,
+      "sha256": "35a3cef41773663561984f1775454b92ecbe3142473774531188025ca511f641",
+      "json_records": 81
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-051232-110944-native-admission-w8192-s43-n2/train1.log",
+      "bytes": 37737,
+      "sha256": "fcf3c3e0b8af9b556f196fcf5a5dda0423f90714e861b5e0ad45a4048b2abc80",
+      "json_records": 81
+    }
+  ],
+  "daemon_stream": "daemon.trace.log"
+}

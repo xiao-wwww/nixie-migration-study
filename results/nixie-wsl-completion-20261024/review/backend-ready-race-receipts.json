@@ -1,0 +1,48 @@
+{
+  "schema": "backend-ready-race-audit-receipts-v1",
+  "observed_utc": "2026-10-23T19:31:06.4366703Z",
+  "run_id": "20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2",
+  "source_status": "FAIL",
+  "files": [
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\metadata.json",
+      "bytes": 4804,
+      "sha256": "741356bab81e45ad94c6b0bca9bdf1236b5938e68c57497df92d823578d564ec"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\results.json",
+      "bytes": 45783,
+      "sha256": "bdaa4a887613de0cc956545d617b17d89a1e8ae8cef0cd83ccc6df9fd8810b97"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\samples.jsonl",
+      "bytes": 2073257,
+      "sha256": "b3cb4591239721be76eeb4eeed83f42233d2c5bb11119cd1c33c7093987bbb2a"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\daemon.stdout.log",
+      "bytes": 273362,
+      "sha256": "dc19057d17b952eca828783ab99db410bcf30ad2dbacbaf6f3813d1c3c6c4522"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\daemon.trace.log",
+      "bytes": 299858,
+      "sha256": "c1aeb6629369a8e67f1bfe4d79ea6bcf82a2c814b3204fcf6c5d4a1ed99701cf"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\train0.log",
+      "bytes": 151186,
+      "sha256": "961dc0a0e8ba53529de815790ff1526c565f534c3f67288e635ab634c9b72026"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\train1.log",
+      "bytes": 147010,
+      "sha256": "53ab209a77cddc6c86ae16cc46f99ceb83456c0dea6601267ac5c52493f7b50d"
+    },
+    {
+      "path": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\biubiu\\nixie-experiments\\wsl-completion-20261024\\capacity-runs\\20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2\\independent-capacity-validation.json",
+      "bytes": 2225,
+      "sha256": "aaa31d8bfc3d76cbec59ca5225b8d952827abaf4bbd6f8fd5fa106c586ae0765"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PRESERVED_PATH_COLLISION_DIAGNOSIS",
+  "canonical_path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/scripts",
+  "observed_type": "regular_file",
+  "bytes": 5260,
+  "sha256": "68f001219aa5d96b0f9aac6199842da53d7ae751a643befdd746043e07f41474",
+  "matches_frozen_test_three_job_capacity_v1": true,
+  "cause": "Copy-Item with multiple source files and a nonexistent destination path treated canonical/scripts as a file; missing explicit New-Item directory step",
+  "impact": "Execution uses Windows artifacts/scripts directory; original runtime source, worker, raw experiments and daemon were not modified by this copy",
+  "preservation": "Do not overwrite, rename or delete canonical/scripts file. Final seal needs an explicit mapping because mirror/scripts is a directory.",
+  "corrected_snapshot_directory": "/home/biubiu/nixie-experiments/wsl-completion-20261024/scripts-snapshot/three-job-v2",
+  "original_copy": "review/canonical-scripts-path-collision.original.py"
+}

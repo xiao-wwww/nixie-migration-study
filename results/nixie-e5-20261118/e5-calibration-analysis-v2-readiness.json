@@ -1,0 +1,41 @@
+{
+  "schema": "e5-managed-calibration-analysis-v2-readiness",
+  "status": "PASS_CPU_AND_ACTUAL_WAIT_ACCOUNTING_VALIDATION",
+  "analyzer": {
+    "file": "e5_calibration_analysis_v2.py",
+    "sha256": "b53eb7e83e2e7a186f8a79aa7b3495797c99533aed557640432481f7231b3f0a"
+  },
+  "tests": {
+    "file": "test_e5_calibration_analysis_v2.py",
+    "sha256": "b6dbb0f645d60bd2d04614d704184d461dcaf91f1301d520394bd4253112df84",
+    "count": 20,
+    "status": "PASS"
+  },
+  "actual_validations": {
+    "e5-analyzer-v2-actual-wait05-cpu-validation.json": "8aa9d37a0735551e5452e8b8024f13a4f856f813f27aba33f55e3a9dd7329397",
+    "e5-analyzer-v2-actual-retained-A-fixture.json": "d9c6ac1b555f75a95e26dfd6233f9ed9bef168033c6486cbbd08b0ce1f154379"
+  },
+  "protocol_checker_sha256": "548b69e4015a3d624eb5490a4bb31cdf5c92345c54537fe1b181c567dc5db1fa",
+  "independent_source_review": "Evidence agent narrow review found no blocker in exact terminal generations, raw exit/drain/daemon guard order, raw-credit separation, free precedence, or named-state retirement closure.",
+  "semantics": [
+    "Raw credit snapshots/last34MiB/free_ns remain untouched.",
+    "Separate effective ownership closes only at qualified daemon_guard_completed_ns, after actual exit and registry drain.",
+    "No explicit free or physical GPU release timestamp is synthesized.",
+    "B full-off interval retains logical ownership while managed GPU residency is0; context/driver memory is not0.",
+    "Named persistent map allows exact verified process-owned retirement; early real free still wins.",
+    "Per-role maxima and summed compatible-pair conservative upper bounds remain separate from simultaneous residency."
+  ],
+  "actual_wait_findings": {
+    "each_role_terminal_raw_bytes": 35651584,
+    "each_role_effective_owned_terminal_bytes": 0,
+    "A_persistent_named_handle_lower_bytes": 60817408,
+    "pair_conservative_upper_bytes": 281018368,
+    "wait_proves_B_reclaimability": false,
+    "formal_cap_interval_selected": false
+  },
+  "full_stable_resident_set_extension": "Not implemented in this frozen retirement-only revision; any later addition requires a separate version and review.",
+  "formal_eligible": false,
+  "cap_selected": false,
+  "GPU_started": false,
+  "old_analyzer_modified": false
+}

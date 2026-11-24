@@ -1,0 +1,19 @@
+{
+  "schema": "e2-revised-frozen-files-v1",
+  "files": {
+    "e2_revised_case.py": "e8adadb0929c6bf7d87b1273a734a8240d45816d6c0eb315bc1aa4855c945b0c",
+    "e2_formal_audit.py": "7160bef4e728e61c000f2d42affba695cbacf6ad34e76c1089b8fc8f1b20a17a",
+    "e2_revised_design.json": "58c753a777d5abc4c6508b15f922524a11d6e9da295e50dddbb78c6d7c3ab64e"
+  },
+  "worker": {
+    "path": "../nixie-e0-20261118/e2_pressure_worker.py",
+    "sha256": "bcc3f12cb61fc0b51440ba892e217868ae4ed8280ff3f012f15fa1003f3b73b5"
+  },
+  "cpu_validation": {
+    "AST": "PASS",
+    "frozen_order": "15 unique cases",
+    "historical_all_three_without_tier_restriction": "PASS",
+    "historical_512m_strict_shm_gate": "NOT_COVERED as required"
+  },
+  "gpu_executed": false
+}

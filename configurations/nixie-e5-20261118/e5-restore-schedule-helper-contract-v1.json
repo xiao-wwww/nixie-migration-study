@@ -1,0 +1,33 @@
+{
+  "schema": "e5-restore-schedule-helper-contract-v1",
+  "status": "DRAFT_READY_FOR_INTEGRATION_REVIEW_NOT_EXECUTED",
+  "scope": "Pure prospective helper only; no clock reads, files, pending-request data, latency, resource queries, GPU, sleeps, processes or RPC. Controller integration and independent checker remain separate gates.",
+  "helper_sha256": "aa4f17b848069e442eb622ce8986b13c19d6c25ca02038a479989d4cf6870aee",
+  "APIs": {
+    "selector": "select_restore_arrival(epoch_ns, offsets_ns, eligible_ns, selection_ns)",
+    "validator": "validate_restore_dispatch_sample(sample, now_ns, payload_bytes, expected_monitor_session, expected_gpu_uuid)",
+    "root_compatibility_names": [
+      "select_restore_slot(selection_ns, epoch_ns, offsets_ns)",
+      "validate_dispatch_snapshot(sample, dispatch_ns, B_payload_bytes, expected_monitor_session, expected_gpu_uuid)"
+    ]
+  },
+  "selector": {
+    "eligibility": "All C actualexit, independent numericPASS and c_released terminal completed before eligible_ns. selection_ns is captured afterward; the helper checks selection_ns>=eligible_ns.",
+    "offsets": "Exactly48 nonnegative integers equal original steady i*1second or burst floor(i/4)*4seconds. request_id=index0..47.",
+    "selection": "Lexicographic minimum(scheduled_ns, request_id) among scheduled_ns>selection_ns. Same-time burst ties use smallest request_id. No dependence on actual pending/latency.",
+    "none": "immediate_for_work_completion_NC with forced_scene_not_covered=true; preserve all resource gates and attempt only one restore for work completion, never add requests.",
+    "marker": "Controller must validate exact original publisher marker session/request_id/scheduled_ns, actualemitted>=scheduled and marker observed before dispatch. It must not reselect a different request if the selected one completed.",
+    "scene": "Even selected dispatch requires independent actual positive-byte copy-window pending coverage. Selection alone grants no scenePASS. Existing calibrations retain original scene result."
+  },
+  "dispatch": {
+    "publication": "Root is sole resource sampler. Under one lock publish a detached immutable row only after complete PASS, persistence and end_ns. Dispatcher obtains the latest such row; no query and no mutable shared reference. A root failure/cancellation takes precedence and forbids dispatch even if a prior row passed.",
+    "validation": "Canonical detached JSON; row/windows PASS; request-response host nonce; NVMLschema/status/call0, session, GPU UUID/index0 and sequence/nonce; raw and summary byte equality; original floorsWindows1GiB/WSL1.5GiB/GPU1GiB; strictGPUfree>Bpayload+1GiB. All time chains use same-WSL monotonic clocks only.",
+    "freshness": "Every conservative receipt anchor <=3sec old at now_ns: host request publication, WSL RAM query start, NVML memory query start. Complete row end cannot conceal an old receipt. No future timestamps. Equality at3sec is allowed, greater is rejected.",
+    "launch_deadline": "valid_through_monotonic_ns=min(three anchors)+3sec. Controller must check actual launch timestamp<=deadline and root fail flag stillclear immediately before single CLI/RPC. No claim that helper observed future launch.",
+    "sha": "sample_canonical_sha256 uses UTF8 sorted-key compact JSON ensure_asciiFalse allow_nanFalse; explicitly not original JSONL/raw-file SHA. Preserve original row/raw pointers independently.",
+    "core": "Existing restore core fresh NVML strictfree gate remains untouched; helper does not replace it."
+  },
+  "accounting": "Preserve eligible_ns, selection_ns, scheduled_ns, emitted_ns, observed_ns, dispatch_ns, copystart/end, Bresume. Report total B hold and its added eligible-to-dispatch wait; never exclude the synchronization-induced wait from B completion cost.",
+  "integration": "May embed unchanged function AST and constants in NEWcontroller5 and record helperSHA/embeddedAST identity. Do not edit executed4c/core/worker.",
+  "formal_eligible": false
+}

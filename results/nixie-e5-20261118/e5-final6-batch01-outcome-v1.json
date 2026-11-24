@@ -1,0 +1,177 @@
+{
+  "schema": "e5-final-six-batch-outcome-v1",
+  "status": "FAILED_PREFORMAL_RESOURCE_GATE",
+  "created_utc": "2026-11-19T06:32:40.030845+00:00",
+  "original_plan_sha256": "ea11b01c18142690288a1c3560a90f4a012e99db4f2f689b01c4251f770352e4",
+  "planned": 6,
+  "attempted": 2,
+  "passed": 1,
+  "failed": 1,
+  "unexecuted": 4,
+  "formal_attempted": 0,
+  "formal_planned": 18,
+  "no_formal_launch_authorized": true,
+  "cases": [
+    {
+      "case_id": "e5-pilot-r1-steady-wait",
+      "case": "e5-cohort-pilot-r1-steady-wait-01",
+      "status": "PASS",
+      "completion": {
+        "schema": "e5-cohort-completion-v1",
+        "status": "PASS_EXECUTION_PENDING_INDEPENDENT_COHORT_AUDIT",
+        "phase": "pilot",
+        "strategy": "wait",
+        "formal_cases": 0,
+        "resource_status": "PASS",
+        "workload_status": "PASS",
+        "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+        "cleanup": {
+          "status": "PASS",
+          "owned_worker_identities": {
+            "A": {
+              "pid": 528,
+              "starttime_ticks": 1498,
+              "pgid": 528
+            },
+            "B": {
+              "pid": 2773,
+              "starttime_ticks": 2079,
+              "pgid": 2773
+            },
+            "C": {
+              "pid": 3335,
+              "starttime_ticks": 2230,
+              "pgid": 3335
+            }
+          },
+          "owned_daemon_identities": {
+            "386": {
+              "pid": 386,
+              "starttime_ticks": 1445,
+              "pgid": 386
+            }
+          },
+          "probe_expected_termination": false,
+          "restore_spawn_barrier_ns": 93682018307,
+          "restore_spawn_barrier_before_worker_signals": true,
+          "client_drain": {
+            "status": "PASS",
+            "timeout_seconds": 3.0,
+            "polls": 1,
+            "last_observation": {
+              "poll": 1,
+              "monotonic_ns": 93693599773,
+              "elapsed_seconds": 0.010570462999993424,
+              "exit_code": 0,
+              "output": "[]\n",
+              "clients": []
+            },
+            "elapsed_seconds": 0.0106646899999987
+          },
+          "exit_codes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "registered_clients_empty": true,
+          "shm_name_exists": false
+        },
+        "epoch_ns": 30006803787,
+        "C_scheduled_ns": 30056803787,
+        "B_payload_bytes": 79691776,
+        "exit_codes": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "numerical_status": {
+          "A": "PASS",
+          "B": "PASS",
+          "C": "PASS"
+        },
+        "design_sha256": "7cc389dc28aa734d0cb1908b24f32c959429da3d9f3681b461e5c9533e9dcf68",
+        "completed_monotonic_ns": 93797559744
+      },
+      "completion_sha256": "7ccf41b74cb97f79433a83d41a7c6f7fee20eafbdccafa0afb694a92afc4b0ca",
+      "independent_audit_file": "e5-cohort-pilot-r1-steady-wait-01/independent-cohort-audit-v10.json",
+      "independent_audit_sha256": "cf0e6d03f6c3471690a7a4fc41ab4b3ae663e10c23543d038ea0f06f031bc0d6",
+      "errors": []
+    },
+    {
+      "case_id": "e5-pilot-r1-steady-global",
+      "case": "e5-cohort-pilot-r1-steady-global-01",
+      "status": "FAIL",
+      "completion": {
+        "schema": "e5-cohort-completion-v1",
+        "status": "FAIL",
+        "phase": "pilot",
+        "strategy": "global",
+        "formal_cases": 0,
+        "resource_status": "FAIL",
+        "workload_status": "NOT_COMPLETED",
+        "protocol_status": "PENDING_INDEPENDENT_AUDIT",
+        "cleanup": {
+          "status": "PASS",
+          "owned_worker_identities": {},
+          "owned_daemon_identities": {},
+          "probe_expected_termination": false,
+          "restore_spawn_barrier_ns": 17209010553,
+          "restore_spawn_barrier_before_worker_signals": true,
+          "exit_codes": {},
+          "registered_clients_empty": true,
+          "shm_name_exists": false
+        },
+        "error": "HostResourceError(\"HOST_RESOURCE_GUARD: ValueError('Windows host-memory floor reached')\")",
+        "exit_codes": {},
+        "design_sha256": "b7a06e1c923d32072b323739e288426ef4d79d77413e68d1d85a45e8af89cad0",
+        "completed_monotonic_ns": 17210092820
+      },
+      "completion_sha256": "e72cc107c64b44b7adcc9cdfb67fec18aa91806422be68d1ec2520c713dc9234",
+      "independent_audit_file": "e5-cohort-pilot-r1-steady-global-01/independent-cohort-audit-v10.json",
+      "independent_audit_sha256": "b0c0dffac617aba55125076cdf385480d9ee4510454d95bdddbee98ccf56814e",
+      "errors": [
+        {
+          "code": "OBSERVED_EXECUTION_FAILURE",
+          "detail": {
+            "phase": "pilot",
+            "error": "HostResourceError(\"HOST_RESOURCE_GUARD: ValueError('Windows host-memory floor reached')\")",
+            "resource_status": "FAIL",
+            "workload_status": "NOT_COMPLETED"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "e5-pilot-r1-steady-local",
+      "case": "e5-cohort-pilot-r1-steady-local-01",
+      "status": "UNEXECUTED_DEPENDENT_BATCH_STOP"
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-local",
+      "case": "e5-cohort-pilot-r1-burst-local-01",
+      "status": "UNEXECUTED_DEPENDENT_BATCH_STOP"
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-global",
+      "case": "e5-cohort-pilot-r1-burst-global-01",
+      "status": "UNEXECUTED_DEPENDENT_BATCH_STOP"
+    },
+    {
+      "case_id": "e5-pilot-r1-burst-wait",
+      "case": "e5-cohort-pilot-r1-burst-wait-01",
+      "status": "UNEXECUTED_DEPENDENT_BATCH_STOP"
+    }
+  ],
+  "limiting_gate": {
+    "phase": "fresh_start",
+    "available_windows_bytes": 4278439936,
+    "required_windows_bytes": 4294967296,
+    "shortfall_bytes": 16527360,
+    "workers_started": 0,
+    "daemon_started": false,
+    "cleanup": "PASS"
+  },
+  "first_case_old_whole9_fail_preserved": true,
+  "first_case_new_whole10": "PASS",
+  "next_condition": "Restore host memory headroom and prospectively declare a new complete pilot batch; do not replace this failure or use this batch to authorize formal runs."
+}

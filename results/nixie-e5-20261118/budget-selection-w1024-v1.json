@@ -1,0 +1,41 @@
+{
+  "schema": "e5-prospective-budget-selection-v1",
+  "status": "CANDIDATE_SELECTED_PENDING_SIX_PILOTS",
+  "method_contract_sha256": "e10ed59041c08b952563fe1101542550ed4db8a8d8f46a01550698feead1642a",
+  "independent_calibration_reports": [
+    {
+      "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-cal-w1024-global-steady-r1-01",
+      "report": "independent-resident-pressure-audit-v2.json",
+      "sha256": "88563c8e657d2f93d86ec3265ed4c22e4c3c56e9faabccc6b54c92c341fd1191"
+    },
+    {
+      "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-cohort-cal-w1024-local-steady-r1-01",
+      "report": "independent-resident-pressure-audit-v2.json",
+      "sha256": "633e8ae71cbb698115e534c04e76651bab924624febade8b967937ef89717bf5"
+    }
+  ],
+  "role_reservation_upper_bytes": {
+    "A": 96468992,
+    "B": 79691776,
+    "C": 79691776
+  },
+  "pair_conservative_upper_bytes": 176160768,
+  "full_managed_resident_counterfactual_lower_bytes": 255852544,
+  "pair_margin_bytes": 25165824,
+  "role_margin_bytes": 12582912,
+  "quota_rounding_bytes": 2097152,
+  "cap_rounding_bytes": 8388608,
+  "selected_managed_cap_bytes": 201326592,
+  "selected_role_quota_bytes": {
+    "A": 109051904,
+    "B": 92274688,
+    "C": 92274688
+  },
+  "selected_SHM_bytes": 402653184,
+  "strict_SHM_reserve_bytes": 268435456,
+  "formal_eligible": false,
+  "final_pilots_complete": false,
+  "scope": "Complete audited managed VMM residency under the frozen Torch/cache policy with B held at its sealed checkpoint; includes runtime/cache allocations. Not minimum named tensor state, physical GPU capacity exhaustion, optimized empty_cache demand, or naturally concurrent B computation.",
+  "mandatory_next_gate": "All six fixed strategy x arrival repeat1 pilots under these profiles and one final controller; all hard gates plus required pending windows; independent raw budget replay across all six.",
+  "legacy_device_limit_note": "Actual g:0.5 is 50% of device memory on the ordinary path. The E5 managed cap is independently enforced by the residency budget, manifest, role credits and admission phases."
+}

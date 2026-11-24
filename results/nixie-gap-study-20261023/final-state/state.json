@@ -1,0 +1,78 @@
+{
+  "timestamp_ns": 1792777368543089802,
+  "timezone": "Asia/Shanghai",
+  "status": "PASS",
+  "head": "eebf5839a869041e8ee2f342775b4b3041ab2fd0",
+  "git_status": " M src/common/src/constant.rs\n M src/common/src/general.rs\n M src/common/src/lib.rs\n M src/common/src/rpc.rs\n M src/common/src/shm_buffer.rs\n M src/daemon/src/runtime/migration/channel.rs\n M src/daemon/src/runtime/migration/execution.rs\n M src/daemon/src/runtime/migration/migration_plan.rs\n M src/daemon/src/runtime/migration/mod.rs\n M src/daemon/src/runtime/proc_ctl.rs\n M src/daemon/src/runtime/schedule/mod.rs\n M src/daemon/src/runtime/schedule/policy.rs\n M src/daemon/src/runtime/schedule/scheduler.rs\n M src/daemon/src/staticly.rs\n M src/sidecar/src/comm/communication.rs\n M src/sidecar/src/comm/msg.rs\n M src/sidecar/src/intercept.rs\n M src/sidecar/src/intercept_launch.rs\n M src/sidecar/src/intercept_sync.rs\n M src/sidecar/src/memory/mod.rs\n M src/sidecar/src/memory/streaming.rs\n M src/sidecar/src/schedule/mod.rs\n M src/sidecar/src/utils.rs\n?? src/daemon/src/runtime/schedule/hybrid.rs\n?? src/daemon/src/runtime/schedule/research.rs\n",
+  "source_files_sha256": {
+    "src/common/src/constant.rs": "8bab69828173a6991281e519e3ca1be83e02cf22cd6ed06a5e62ed401a4cfaad",
+    "src/common/src/general.rs": "7086d1e1bcb923c6a9c08cfc9754c7c683e64af5772c1343001845ee42210fd3",
+    "src/common/src/lib.rs": "da6ba2c47dcfa89954eaa6861cbb435e7bac7a7fa29cb585a3a138f77734de48",
+    "src/common/src/rpc.rs": "c682998ddb0cbed34add99f3aeca27b12cb49f3237311a648e792c36e0fb8ec1",
+    "src/common/src/shm_buffer.rs": "8565129eef3ed4dbe80370c713dcf6ce7760e8151780d0c051311ece36c3c019",
+    "src/daemon/src/runtime/migration/channel.rs": "8c3bbf17ef06700880b890f5d6bf038f64a5c8d4012d2763d251cb3dcb88471d",
+    "src/daemon/src/runtime/migration/execution.rs": "b25803ef47fc5bcac717b2831655c280441ae18fafd4d71b012429534e5ce59b",
+    "src/daemon/src/runtime/migration/migration_plan.rs": "98656c5abcb37d0341afd93e4f69144487a617350d84204acef8fcf196916ba4",
+    "src/daemon/src/runtime/migration/mod.rs": "98d3d304763511a2ac78a2a40e6d1eabd0d1654a885433e8be36f35e6acbea8c",
+    "src/daemon/src/runtime/proc_ctl.rs": "ab89449ef91d53b79b716e61d420f6a24ab48fd589f47f0df4fd44d8a96b274a",
+    "src/daemon/src/runtime/schedule/mod.rs": "64abae6ca1065e7afbac878c031b5a146ebc2990f501226f097e10a11403a4c4",
+    "src/daemon/src/runtime/schedule/policy.rs": "6efc5698b0a99bfebde3d69e9b43477241a61e2c065a254d20d96c9434e37616",
+    "src/daemon/src/runtime/schedule/scheduler.rs": "7c2ee81e288371795822682d6fe3ab103bf1884673225b6fed842fbf8e8c733b",
+    "src/daemon/src/staticly.rs": "fee8cab3dc34765d109c8fd74dea2450da107054f6436361c53918702ee43444",
+    "src/sidecar/src/comm/communication.rs": "f6cae2c66fbb62aecb1a09ed708efac23e59cef4e796ccd56823c78169f0dbb4",
+    "src/sidecar/src/comm/msg.rs": "dd097983ffa8b321344cdef542d4c4fc90d07976d9e2d9dbd83147275301f43b",
+    "src/sidecar/src/intercept.rs": "11dce257ffcdf4c6e87c7a43c2f8f2e0bc0723258a926a6e42a0e9887979cbfc",
+    "src/sidecar/src/intercept_launch.rs": "62163d609745f5ed0ffd6508a23eeb47c9df41b0e5e28b766cca0e1963fc03c9",
+    "src/sidecar/src/intercept_sync.rs": "06bbee5bd239bc3836d22f7a08c5209ed66875d0ccf3d79e56685738f95eed91",
+    "src/sidecar/src/memory/mod.rs": "7155a84cf5037a883b87bd38feafc0bb229c0896d8035d3e479286660469f9b0",
+    "src/sidecar/src/memory/streaming.rs": "0c730ad8a3ff27c184fde955b2a4972403ef6b958816d7f32b6aab8fec8718a9",
+    "src/sidecar/src/schedule/mod.rs": "2ade4dbcb1416d34a7d886160f3de0a3576e72fdfbc24f7b9e52ae2dca831f92",
+    "src/sidecar/src/utils.rs": "c9aba64927d57e13bad1fb22a51abf746c6bc4656630f2d522895debd0b6001d",
+    "src/daemon/src/runtime/schedule/hybrid.rs": "98d467c68f010c471bc87a579dda676fd9c14aa56ad3268c997be9769b53b20e",
+    "src/daemon/src/runtime/schedule/research.rs": "55ec01d06fbe76d503c8fa9d50a00824b13d9029f6a9dfef69877b8570035bb4"
+  },
+  "source_diff_sha256": "c054d78c71b6bafd3de06e2dbf3e22587f6233bcbfad2961a017be20e5e3804d",
+  "binary_sha256": {
+    "nixie": "ae099ed0e4bf8882e7671745ffd2605912c66a27be8cd947366296068d287474",
+    "libnixiesidecar.so": "7a57646f79ab65fba8c7996fa46d9b2c33c5c43a80139ef697bc3b5daf51f3bd"
+  },
+  "source_matches_v3": true,
+  "binaries_match_v3": true,
+  "daemons": [
+    {
+      "pid": 460462,
+      "argv": [
+        "/home/biubiu/Nixie/target/release/nixie",
+        "daemon",
+        "--shmem",
+        "128m",
+        "--hostmem",
+        "256m",
+        "--device-limit",
+        "g:0.5",
+        "--auto-prefetch",
+        "false",
+        ""
+      ],
+      "environment": {
+        "NIXIE_HYBRID_MAX_ACTIVE": null,
+        "NIXIE_RESIDENCY_BUDGET_MIB": null,
+        "NIXIE_RESEARCH_SCHEDULER": null,
+        "NIXIE_EVENT_TRACE": null,
+        "NIXIE_DIAGNOSTIC_EVICTION": null,
+        "LD_LIBRARY_PATH": "/usr/lib/wsl/lib"
+      },
+      "shared_memory_live": true
+    }
+  ],
+  "registered_clients": [],
+  "gpu": {
+    "exit_code": 0,
+    "stdout": "uuid, name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]\nGPU-0f63e836-56e0-8291-5916-408b84e513b7, NVIDIA GeForce RTX 5060 Laptop GPU, 610.74, 8151 MiB, 1872 MiB, 6028 MiB\n"
+  },
+  "upstream_recommended_object": {
+    "exit_code": 0,
+    "stdout": "commit\n"
+  },
+  "scope": "All current experiments finished; existing patched source unchanged. One ordinary daemon kept live with opt-in research flags off."
+}

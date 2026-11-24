@@ -1,0 +1,19 @@
+{
+  "status": "CPU_READY_FINAL_DATA_PENDING",
+  "gpu_actions": false,
+  "plot_rendered": false,
+  "cpu_tests": 38,
+  "test_log": "final-aggregate-assembler-cpu-v3.log",
+  "files": {
+    "assemble_final_capacity_design.py": "6501f6375eb35d522d8f9aa1a19ac57ef1efb54137d7c357f7383a306d18aa57",
+    "test_final_capacity_design.py": "f3e7e05c8b6036781bca79fd804cdc67a411ddd4f6d678a5a5ca7117b3c01422",
+    "aggregate_capacity.py": "732d5473ab40299ac1cbe00533baaf834fb0d51809b7b25515bf4583917e28a0",
+    "test_aggregate_capacity.py": "5f5850c01bacaff819ad1a25a37f7eb4971a8ec826eb2aaab347c79f6ee6ce4b",
+    "build_evidence_index.py": "51adc1194ffea618f2889e089aaf5d0b5e797014b31f8ba786adf52eed7e8ab3",
+    "test_evidence_index.py": "7adea9f96fbb2f23a3020ce91375d081dd9717e3019382bb923da73ef6ecda22",
+    "plot_capacity_completion.py": "e83576bbdaa58ce168f71fccb5ceadfbd74dc5b35dd89b923b219c0eba883a1e",
+    "test_capacity_completion_plot.py": "16fbed8ea1cf0bac747f75ed7e3faaa41ffe5bc3ade053ca8653fe294034a382"
+  },
+  "all_raw_results_read_only": true,
+  "performance_gate": "Whole-phase completion and frozen receipts required; plots preserve complete aggregate configuration identities and explicit censored/refusal denominators"
+}

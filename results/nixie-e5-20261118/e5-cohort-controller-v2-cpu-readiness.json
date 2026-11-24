@@ -1,0 +1,40 @@
+{
+  "schema": "e5-cohort-controller-v2-cpu-readiness-v1",
+  "status": "PASS_FROZEN_READY_FOR_NEW_CPU_PRELOAD",
+  "utc": "2026-11-18T06:32:59.372382+00:00",
+  "controller": {
+    "file": "e5_cohort_case_v2.py",
+    "sha256": "e6b9b012bbf59dcf094b1854bcb70886d9cd586c42ef72804b5178fd3e584a74"
+  },
+  "previous_controller": {
+    "file": "e5_cohort_case.py",
+    "sha256": "b1f6f84bd37d15f12532c5d39326622242568adb1f5f96d351b445d05bf3b2c5",
+    "preserved": true
+  },
+  "worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+  "test_file": "test_e5_compute_prefix_v2.py",
+  "test_sha256": "c012ac3b9baa9aeb35b4c7ba9878a95f3f7eaa17c98b959c5880ae0212d9561b",
+  "changes": [
+    "Required sidecar binding list keeps7 actual submit/memory hooks; non-submitting cublasSetStream_v2 stays raw observation only",
+    "Postwarmup actual covered compute prefix gate checks6 API whitelist, matched nonempty enter/exit, owner TID, primary-context evidence, held submission lease, successful status, exact frozen original NVIDIA DSO and getter resolution",
+    "A/B gates at held warmready; C gate only afterfirst-step-ready and permits a single current unfinished tail while requiring complete successful calls",
+    "Read complete log lines only; preserve raw prefix/hash and proof start/end timestamps",
+    "External forward_library_sha256 maps two canonical NVIDIA DSO paths; exact file hashes checked with streaming1MiB hashing",
+    "design.script_files maps new controller identity explicitly; all other resources/arrival/work/protocol/cleanup unchanged"
+  ],
+  "CPU_checks": {
+    "AST": "PASS",
+    "predicate_tests": 12,
+    "status": "PASS",
+    "actual_failed_v1_A_prefix_pairs": 38,
+    "actual_prefix_scope": "Only raw saved compute predicate proof; does not relabel failed calibration as PASS or validate live DSO bytes on Windows"
+  },
+  "independent_review": {
+    "evidence_review": "PASS_NARROW_REVIEW",
+    "memory_source_review": "PASS_NARROW_REVIEW"
+  },
+  "requirement": "Fresh v2 CPU preload gate is mandatory because controller hash changed. Root owns all execution. Existing v1 failed attempt remains unchanged.",
+  "scope": "Current frozen library resolutions are versioned_DSO_RTLD_NOLOAD. No generalized setter interception, hidden driver-path, pure service-latency or formal acceptance claim.",
+  "gpu_executed_by_preparation": false,
+  "core_worker_profile_modified": false
+}

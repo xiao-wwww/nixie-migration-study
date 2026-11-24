@@ -1,0 +1,15 @@
+{
+  "width": 12288,
+  "jobs": 2,
+  "steps": 32,
+  "seeds": [
+    20,
+    21
+  ],
+  "shmem_mib": 2048,
+  "hostmem_mib": 256,
+  "prior_failure": "3072MiB pinned SHM plus two workers crossed1536MiB RAM floor; stopped with GPU floor intact",
+  "change": "Reduce pinned pool by1024MiB, keep same app/managedcap/safety floors; record any lower-tier spill",
+  "gpu_floor_mib": 1024,
+  "ram_floor_mib": 1536
+}

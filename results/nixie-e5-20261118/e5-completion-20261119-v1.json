@@ -1,0 +1,124 @@
+{
+  "schema": "e5-verified-completion-v1",
+  "status": "COMPLETE",
+  "completed_utc": "2026-11-19T08:37:17.479402+00:00",
+  "experiment": "E5 constructed real-application group switching",
+  "platform": "RTX 5060 Laptop / WSL2",
+  "formal": {
+    "planned": 18,
+    "attempted": 18,
+    "PASS": 18,
+    "FAIL": 0,
+    "NOT_COVERED": 0,
+    "UNEXECUTED": 0,
+    "complete_paired_triplets": 6,
+    "A_requests": 864,
+    "A_generated_tokens": 13824,
+    "B_total_optimizer_steps": 1152,
+    "C_total_optimizer_steps": 1152
+  },
+  "final_pilots": {
+    "batch_id": "batch03",
+    "planned": 6,
+    "PASS": 6,
+    "raw_budget_gate": "PASS"
+  },
+  "historical_pilot_denominators_preserved": {
+    "batch01": {
+      "planned": 6,
+      "PASS": 1,
+      "FAIL": 1,
+      "UNEXECUTED": 4
+    },
+    "batch02": {
+      "planned": 6,
+      "PASS": 3,
+      "FAIL": 1,
+      "UNEXECUTED": 2
+    }
+  },
+  "measurement_mode": "correctness_instrumented_v1",
+  "managed_budget_mib": 192,
+  "role_quotas_mib": {
+    "A": 104,
+    "B": 88,
+    "C": 88
+  },
+  "resource_sample_minima_bytes": {
+    "windows": 1672953856,
+    "wsl": 3850944512,
+    "gpu": 6779691008
+  },
+  "limits": [
+    "Constructed cooperative B checkpoint and managed residency budget.",
+    "Full verification remains in measured service and training timelines.",
+    "48 requests per case and three repeats describe this workload; no stable P95/P99 or overall-optimum claim.",
+    "Counterfactual managed residency pressure is not physical GPU OOM or actual simultaneous ABC execution."
+  ],
+  "artifacts": {
+    "formal_manifest": {
+      "file": "e5-formal-manifest-v1.json",
+      "sha256": "5da9cf0eb9da24e721ddabd5daeb9c9997b81faa83ea73b3e6bed33ffa1ad79e"
+    },
+    "preformal_gates": {
+      "file": "e5-batch03-preformal-gates-v1.json",
+      "sha256": "b0c20a6a3c037c0e36f499ca993bbfbf8b07b5487eb3fbc938b0ada622a751d2"
+    },
+    "batch_reconciliation": {
+      "file": "e5-formal18-final-audit-01/reconciliation.json",
+      "sha256": "da58a8a03bd072848c8bc0cdbd19698b698f2d634441aec6851c0d6c82b5c6aa"
+    },
+    "raw_integrity": {
+      "file": "e5-formal18-final-audit-01/raw-integrity.json",
+      "sha256": "7bfd27227279afb08c7bb0ab44064b8e009c04825dfce8fe89786260baa0a570"
+    },
+    "results": {
+      "file": "e5-formal18-results-v1.json",
+      "sha256": "072c5fa9d87dc7c815372945d9140d81b4cf165cc0168c04accd128d4c0fc977"
+    },
+    "descriptive_check": {
+      "file": "e5-formal18-descriptive-check-v1.json",
+      "sha256": "3b53ff3d4f04bf5ad1100b61e10b2d905dec12c9de6c67856da2ccf985e35392"
+    },
+    "paired_results_png": {
+      "file": "e5-formal18-figures-v1/paired-results.png",
+      "sha256": "5adc27e3ac730216c8460293872f07e588d4a91979ce96be90897ef395258505"
+    },
+    "steady_timeline_png": {
+      "file": "e5-formal18-figures-v1/timeline-steady.png",
+      "sha256": "e7d63facdc62633031b26e9278b79c1a6a0f0b2561433c3d247878ea57b4cc69"
+    },
+    "burst_timeline_png": {
+      "file": "e5-formal18-figures-v1/timeline-burst.png",
+      "sha256": "1574df894cfadc28e30b3e7b26d0dd4a198ba2c90f3d92d2a5fda83e5c45c05e"
+    },
+    "paired_results_svg": {
+      "file": "e5-formal18-figures-v1/paired-results.svg",
+      "sha256": "d82bfe1be68b2eb5e9cb4231461dc4ee8989a2d1a55d312b024824e535f0481f"
+    },
+    "steady_timeline_svg": {
+      "file": "e5-formal18-figures-v1/timeline-steady.svg",
+      "sha256": "f081fb83c8b2d8f7fa9b9f027dc4475ef1fc6a83a45610403ed354bbf3a213bc"
+    },
+    "burst_timeline_svg": {
+      "file": "e5-formal18-figures-v1/timeline-burst.svg",
+      "sha256": "6ba7406f6b73db7225284a7ce501c39985bfe091014254a6dea0e2a304ad086b"
+    },
+    "figure_receipt": {
+      "file": "e5-formal18-figures-v1/figure-receipt.json",
+      "sha256": "eb83693a2be03ab184a4d21c452fbfdd3cfd7cb433cde0dd93cf03b978a3e893"
+    },
+    "prior_batch01": {
+      "file": "e5-final6-batch01-outcome-v1.json",
+      "sha256": "b6cf9aaaa581c248f219762b892398e721567231493c780606493ebb3f46bdaa"
+    },
+    "prior_batch02": {
+      "file": "e5-final6-batch02-outcome-v1.json",
+      "sha256": "94af73f76df31da21c36d6b875bb6ffb39d7e94a90e790db7df814304e67c696"
+    }
+  },
+  "all_GPU_work_finished": true,
+  "host_monitor06_stopped": true,
+  "extra_experiments_started": false,
+  "writer_sha256": "2762700a755093e4194ed55430cda3d9aa76b85714749e17a4a35aa31d1d85cd"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "e5-native-w1024-r1-batch-v1",
+  "status": "PASS_BOTH_R1_REFERENCES",
+  "manifest_sha256": "2449d5dcd45db7d6c7bb5871046548402b4fa361120b3414dab908fd398f2409",
+  "planned": 2,
+  "records": [
+    {
+      "root": "e5-native-b-w1024-r1-01",
+      "role": "B",
+      "repeat": 1,
+      "arrival": "steady",
+      "started_at": "2026-11-18T16:10:43.8623583+08:00",
+      "finished_at": "2026-11-18T16:10:57.1331709+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "55d223c1a3d2c45bbb3690681bbdbbc8140facc251a04954b485cb5c2d7e4df1"
+    },
+    {
+      "root": "e5-native-c-w1024-r1-01",
+      "role": "C",
+      "repeat": 1,
+      "arrival": "steady",
+      "started_at": "2026-11-18T16:10:59.4936661+08:00",
+      "finished_at": "2026-11-18T16:11:05.3213935+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "1d8a7d0c08449ec1c8b1a779672e40649dd3cf2d4cf761551c702f3426034f66"
+    }
+  ],
+  "updated_at": "2026-11-18T16:11:05.3238510+08:00"
+}

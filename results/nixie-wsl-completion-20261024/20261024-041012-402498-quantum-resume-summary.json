@@ -1,0 +1,160 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040228-933653-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 10,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 30.048784678,
+    "observed_quantum_ms": [
+      10
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "original_validation_status": "PASS",
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "4de44aee77b64db2032a364e4a0fcab4a454720102bd2eb5135a9c9e6c17b44d"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040312-654467-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 50,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 36.857768902,
+    "observed_quantum_ms": [
+      50
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "original_validation_status": "PASS",
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "9eca72e1b73a237cd0b1be25f76299cd040ff656c63cdb8f6a8300aff2f7182d"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040403-741232-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 1,
+    "quantum_ms": 100,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 35.931354717,
+    "observed_quantum_ms": [
+      100
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "original_validation_status": "PASS",
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "1478caeeadee0e588a86cde6a3cba864600b7c519e21858b4c8aabf935ac9f4d"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040453-500954-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 1,
+    "quantum_ms": 50,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 36.286311183,
+    "observed_quantum_ms": [
+      50
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "original_validation_status": "PASS",
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "af588042fe851ac1c9bb73df164791b6933f667e06136c1be58b6a375341231f"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 250,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 24.018263508,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "original_validation_status": "FAIL",
+    "validation_filename": "independent-capacity-validation-v2.json",
+    "validation_sha256": "c7868ce483635b6e031c044ef1f04e1eced8633ed59497226155031cad16efa7",
+    "correction_reason": "Original strict storage pairing did not represent independently proved no-RPC OS-dead cancellation; original FAIL report preserved. No GPU rerun, success bytes, state coverage, or numerical exemption added."
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041012-955141-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 1,
+    "quantum_ms": 10,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 26.933597839,
+    "observed_quantum_ms": [
+      10
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "0409e7fd53245dc6fccb37d9dd7306e970b3d2b83b7d11cab5f176d3a8793588"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041052-315989-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 100,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 27.26957773,
+    "observed_quantum_ms": [
+      100
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "ef991bda3cd395830eada80cfc92f9333d4940f228a55c224b0af9b3a2bdbe6a"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041131-701896-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 1,
+    "quantum_ms": 250,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 22.00941617,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true,
+    "validation_filename": "independent-capacity-validation.json",
+    "validation_sha256": "84e5b7847ab971f9eadd8e95382171ec5d7efaf8ad24c46c28e7d4fd57f0484a"
+  }
+]

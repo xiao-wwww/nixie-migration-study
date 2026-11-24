@@ -1,0 +1,27 @@
+{
+  "schema": "nixie-e4-checker-readiness-v1",
+  "status": "READY_FOR_DECLARED_CALIBRATION",
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0,
+  "output": "test_actual_enable_semantics_allow_active_leases (test_e4_independent_checker.E4AuditTests.test_actual_enable_semantics_allow_active_leases) ... ok\ntest_affine_all_elements_matches_loop (test_e4_independent_checker.E4AuditTests.test_affine_all_elements_matches_loop) ... ok\ntest_all_135_unexecuted_are_retained (test_e4_independent_checker.E4AuditTests.test_all_135_unexecuted_are_retained) ... ok\ntest_calibration_is_27_not_formal_completion (test_e4_independent_checker.E4AuditTests.test_calibration_is_27_not_formal_completion) ... ok\ntest_complete_requests_pass (test_e4_independent_checker.E4AuditTests.test_complete_requests_pass) ... ok\ntest_early_global_resume_rejected (test_e4_independent_checker.E4AuditTests.test_early_global_resume_rejected) ... ok\ntest_enable_cannot_be_disguised_disable_ack (test_e4_independent_checker.E4AuditTests.test_enable_cannot_be_disguised_disable_ack) ... ok\ntest_exact_binding_path_rejects_old_same_filename (test_e4_independent_checker.E4AuditTests.test_exact_binding_path_rejects_old_same_filename) ... ok\ntest_full_b_digest_matches_direct_expected_bytes (test_e4_independent_checker.E4AuditTests.test_full_b_digest_matches_direct_expected_bytes) ... ok\ntest_global_eviction_must_not_resume_b (test_e4_independent_checker.E4AuditTests.test_global_eviction_must_not_resume_b) ... ok\ntest_global_missing_resume_not_pass (test_e4_independent_checker.E4AuditTests.test_global_missing_resume_not_pass) ... ok\ntest_memory_nondivisible_tail_all_elements (test_e4_independent_checker.E4AuditTests.test_memory_nondivisible_tail_all_elements) ... ok\ntest_missing_request_retains_denominator (test_e4_independent_checker.E4AuditTests.test_missing_request_retains_denominator) ... ok\ntest_no_per_copy_progress_gate_added (test_e4_independent_checker.E4AuditTests.test_no_per_copy_progress_gate_added) ... ok\ntest_profile_allows_seed_but_binds_work_and_timing (test_e4_independent_checker.E4AuditTests.test_profile_allows_seed_but_binds_work_and_timing) ... ok\ntest_raw_readback_corruption_cannot_pass_claimed_hash (test_e4_independent_checker.E4AuditTests.test_raw_readback_corruption_cannot_pass_claimed_hash) ... ok\ntest_self_declared_wrong_output_rejected (test_e4_independent_checker.E4AuditTests.test_self_declared_wrong_output_rejected) ... ok\ntest_shifted_external_arrival_rejected (test_e4_independent_checker.E4AuditTests.test_shifted_external_arrival_rejected) ... ok\ntest_verification_inside_window_rejected (test_e4_independent_checker.E4AuditTests.test_verification_inside_window_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.049s\n\nOK\n",
+  "sha256": {
+    "e4_independent_checker.py": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+    "e4_case.py": "49cde039d2fbf04cab903711859ed9d50ed44401548cd0d5bca910e475e66e45",
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "test_e4_independent_checker.py": "ab5f252b31666b7f4d5c1ac41d948defd0ee65a0435ec9e64931ad2618159194"
+  },
+  "static_peer_review": "memory_source_review: no blocking mismatch in global Enable ACK semantics, raw output slots, verification timestamps, or preflight ledger binding",
+  "case_api": "audit_case(root, reference_root=None, execution=None, case=None)",
+  "batch_api": "audit_batch(manifest_path); e4-batch-v1 phase calibration=27/formal=135",
+  "measurement_policy": "fixed_arrivals_host_sync_completion_postwindow_verification_v1",
+  "size_gate": "size_calibration_gates[str(size)]; each size requires nine independent calibration cells PASS, all three A workloads and all three strategies",
+  "scope": [
+    "Windows CPU-only; no GPU, WSL, or core changes",
+    "E3 frozen checker SHA remains exact 9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "Runtime calibration remains necessary; CPU tests do not validate CUDA execution",
+    "A outputs independently recomputed and bound to saved raw slot bytes; B full-payload hashes independently recomputed",
+    "Host copy RPC envelopes only; no hardware DMA overlap or automatic performance-improvement claim"
+  ]
+}

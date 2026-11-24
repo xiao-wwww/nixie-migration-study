@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "schema": "cublas-post-completion-exit-exception-v1",
+  "errors": [],
+  "fields": {
+    "event_type": "event_type",
+    "pid": "pid",
+    "tid": "tid",
+    "call_id": "call_id",
+    "symbol": "symbol",
+    "time": "monotonic_ns",
+    "context": "context",
+    "forward_path": "forward_path",
+    "forward_address": "forward_address",
+    "status": "status"
+  },
+  "input_files": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/llm.log",
+      "bytes": 14967461,
+      "sha256": "8b4f06e9b46ec6c45d67b3c7b97e82b56f5ebabad807e97153e7a08b2cb0e6b7"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/train.log",
+      "bytes": 33834123,
+      "sha256": "7e0b695f61e8c8707eedfb4b1aa34027f4c0c8358c5bbaa4ff81944d6de957ec"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/pressure.log",
+      "bytes": 55466,
+      "sha256": "66a9181f60b5ba27a8bda8eb638f14f9c793d2f9be26dc4f9ff19b112035677e"
+    }
+  ],
+  "completed_calls": 47518,
+  "observed_symbols": {
+    "cublasLtMatmul": 21648,
+    "cublasSgemmStridedBatched": 4620,
+    "cublasSgemm_v2": 21250
+  },
+  "observed_forward_libraries": [
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+    "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+  ],
+  "threads_by_pid": {
+    "590191": [
+      590191
+    ],
+    "590200": [
+      590200
+    ]
+  },
+  "contexts_by_pid": {
+    "590191": [
+      "0x5592754036b0"
+    ],
+    "590200": [
+      "0x620741cda150"
+    ]
+  },
+  "rejected_calls": 0,
+  "allowed_rejection_statuses": [],
+  "successful_quiescence_pairs": 300,
+  "acknowledged_quiescence_overlapping_cublas_calls": 0,
+  "scope": "Observed cuBLAS host-call evidence with an optional narrowly proven terminal exit exception. The failed sync remains false and cannot authorize DMA. Independent whole-group protocol and numerical/state validation are still required.",
+  "strict_report": {
+    "status": "PASS",
+    "schema": "cublas-trace-validator-v1",
+    "errors": [],
+    "fields": {
+      "event_type": "event_type",
+      "pid": "pid",
+      "tid": "tid",
+      "call_id": "call_id",
+      "symbol": "symbol",
+      "time": "monotonic_ns",
+      "context": "context",
+      "forward_path": "forward_path",
+      "forward_address": "forward_address",
+      "status": "status"
+    },
+    "input_files": [
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/llm.log",
+        "bytes": 14967461,
+        "sha256": "8b4f06e9b46ec6c45d67b3c7b97e82b56f5ebabad807e97153e7a08b2cb0e6b7"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/train.log",
+        "bytes": 33834123,
+        "sha256": "7e0b695f61e8c8707eedfb4b1aa34027f4c0c8358c5bbaa4ff81944d6de957ec"
+      },
+      {
+        "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/pressure.log",
+        "bytes": 55466,
+        "sha256": "66a9181f60b5ba27a8bda8eb638f14f9c793d2f9be26dc4f9ff19b112035677e"
+      }
+    ],
+    "completed_calls": 47518,
+    "observed_symbols": {
+      "cublasLtMatmul": 21648,
+      "cublasSgemmStridedBatched": 4620,
+      "cublasSgemm_v2": 21250
+    },
+    "observed_forward_libraries": [
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublas.so.12",
+      "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/torch/lib/../../nvidia/cublas/lib/libcublasLt.so.12"
+    ],
+    "threads_by_pid": {
+      "590191": [
+        590191
+      ],
+      "590200": [
+        590200
+      ]
+    },
+    "contexts_by_pid": {
+      "590191": [
+        "0x5592754036b0"
+      ],
+      "590200": [
+        "0x620741cda150"
+      ]
+    },
+    "rejected_calls": 0,
+    "allowed_rejection_statuses": [],
+    "successful_quiescence_pairs": 300,
+    "acknowledged_quiescence_overlapping_cublas_calls": 0,
+    "scope": "Observed cuBLAS host-call bindings/intervals only; GPU execution overlap, complete API coverage, application numerical correctness and whole-group migration authorization require separate evidence."
+  },
+  "completion_exit_proof": {
+    "status": "PASS",
+    "errors": [],
+    "exceptions": [],
+    "approved_strict_errors": []
+  },
+  "exit_codes_by_pid": {
+    "590191": 0,
+    "590200": 0,
+    "590206": 0
+  },
+  "exit_code_receipt": {
+    "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/results.json",
+    "bytes": 72134,
+    "sha256": "7616942cd1f382612ebc587aea4ffbcf73cadb83796a84d743d04a6e2bd2cd1d"
+  },
+  "additional_input_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/llm.log",
+      "bytes": 14967461,
+      "sha256": "8b4f06e9b46ec6c45d67b3c7b97e82b56f5ebabad807e97153e7a08b2cb0e6b7"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/train.log",
+      "bytes": 33834123,
+      "sha256": "7e0b695f61e8c8707eedfb4b1aa34027f4c0c8358c5bbaa4ff81944d6de957ec"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/pressure.log",
+      "bytes": 55466,
+      "sha256": "66a9181f60b5ba27a8bda8eb638f14f9c793d2f9be26dc4f9ff19b112035677e"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-022114-724190-nixie-seed20-resume-pressure100/daemon.trace.log",
+      "bytes": 961970,
+      "sha256": "35662c939dde8d59c4dbdc8dd5c3b110f92b74ec4164c5ab03d34cf900d9fa8e"
+    }
+  ],
+  "classification": "STRICT_PASS"
+}

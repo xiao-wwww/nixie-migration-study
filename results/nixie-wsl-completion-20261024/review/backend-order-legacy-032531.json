@@ -1,0 +1,41 @@
+{
+  "status": "UNMEASURED",
+  "schema": "legacy-start-end",
+  "counts": {
+    "migration_start": 73,
+    "migration_end": 67,
+    "successful_transfers": 67,
+    "successful_bytes": 8589934592,
+    "hostmem_to_storage_fallbacks": 11
+  },
+  "issues": [],
+  "unmeasured_reasons": [
+    {
+      "code": "LEGACY_NO_RESERVATION_PUBLICATION_ACQUIRE",
+      "detail": "Old trace lacks actual SHM read/acquire and readiness lifetime evidence."
+    }
+  ],
+  "legacy_observations": [
+    {
+      "code": "LEGACY_PATH_ENTERED_BEFORE_PRODUCER_END",
+      "identity": [
+        787418,
+        0,
+        "6<1>"
+      ],
+      "consumer_line": 784,
+      "producer_line": 783,
+      "consumer_start_ns": 287466122798421,
+      "producer_start_ns": 287466122781479,
+      "producer_end_ns": 287466143091268,
+      "meaning": "Potential early path/probe entry only; old event placement does not establish actual byte-read time."
+    }
+  ],
+  "scope": "Evidence order only: completed producer -> published reservation -> actual consumer acquire/start. Does not prove byte correctness, arbitrary CUDA safety, numerical completion or failure recovery.",
+  "initial_assumptions": 0,
+  "reservation_lifetimes": 0,
+  "migration_operations": 73,
+  "trace": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2/daemon.trace.log",
+  "trace_sha256": "c1aeb6629369a8e67f1bfe4d79ea6bcf82a2c814b3204fcf6c5d4a1ed99701cf",
+  "validator_sha256": "4ea12378d3fdecdbcd6843d2242c51d813ac6e972bfc87392e593f8beb82250a"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "e5-whole-case-audit-cpu-readiness-v3",
+  "status": "PASS_CPU_FIXTURES",
+  "tests": 18,
+  "checker_sha256": "8c8afe405560dd4d8637ff06aa048e4fa109fc829b8b5840fcc1c70c7ee9686a",
+  "test_sha256": "e3246b3b5751a2d19fe333cc5edc5ee0150a3b23a39aa35256bfdc54a7add661",
+  "new_full_cohort_runtime_validation": "NOT_YET_EXECUTED",
+  "formal_raw_budget_adapter": "NOT_YET_FROZEN",
+  "change": "Known execution FAIL recorded before missing post-abort artifacts; v1/v2 and prior reports preserved"
+}

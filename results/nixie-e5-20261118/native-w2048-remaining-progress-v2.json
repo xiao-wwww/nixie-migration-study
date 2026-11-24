@@ -1,0 +1,48 @@
+{
+  "schema": "e5-native-w2048-remaining-batch-v2",
+  "status": "PASS_THREE_UNEXECUTED_REFERENCES",
+  "manifest_sha256": "b2bc03fcadcdccd413bc893995282dab330daafc0173ad9feb5f5d5bf633d72f",
+  "planned": 3,
+  "records": [
+    {
+      "root": "e5-native-c-w2048-r2-01",
+      "role": "C",
+      "repeat": 2,
+      "arrival": "steady",
+      "started_at": "2026-11-18T15:27:21.4147447+08:00",
+      "finished_at": "2026-11-18T15:27:36.0520359+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "17a4089bc6ae9ebddcfc5366472ca8e858992286eb46b66a6bce21826a99062e"
+    },
+    {
+      "root": "e5-native-b-w2048-r3-01",
+      "role": "B",
+      "repeat": 3,
+      "arrival": "steady",
+      "started_at": "2026-11-18T15:27:44.9817166+08:00",
+      "finished_at": "2026-11-18T15:27:52.0159076+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "1f70a015af5f4efcd24e931c4437d08d0be80ba496dfb3b5eca4ca6731e02ee8"
+    },
+    {
+      "root": "e5-native-c-w2048-r3-01",
+      "role": "C",
+      "repeat": 3,
+      "arrival": "steady",
+      "started_at": "2026-11-18T15:27:52.1898708+08:00",
+      "finished_at": "2026-11-18T15:27:58.2577384+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "d43d63ecf67ea8fddcee712b68b107553ce01a1fd44d8d56379391e03905d717"
+    }
+  ],
+  "updated_at": "2026-11-18T15:27:58.2594682+08:00"
+}

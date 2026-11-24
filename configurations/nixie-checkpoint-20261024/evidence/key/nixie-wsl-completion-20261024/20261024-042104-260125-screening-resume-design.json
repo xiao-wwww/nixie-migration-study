@@ -1,0 +1,84 @@
+{
+  "original_design": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-nixie-screening-design.json",
+  "original_design_sha256": "a6f4d13f3d12e8531412812bf1cce2d453119d4ae1c18a3923066671feaf7794",
+  "original_summary": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-nixie-screening-summary.json",
+  "original_summary_sha256": "80ef94741585e57ac5fdbad9f46cf21ca8f0151a3020caf7edc41b8a050c5c47",
+  "original_requested_attempts": 18,
+  "remaining_original_order": [
+    [
+      12288,
+      43,
+      2
+    ],
+    [
+      12288,
+      43,
+      1
+    ],
+    [
+      10240,
+      43,
+      1
+    ],
+    [
+      10240,
+      41,
+      1
+    ],
+    [
+      10240,
+      43,
+      2
+    ],
+    [
+      12288,
+      45,
+      2
+    ],
+    [
+      10240,
+      45,
+      1
+    ],
+    [
+      12288,
+      45,
+      1
+    ],
+    [
+      12288,
+      41,
+      2
+    ],
+    [
+      10240,
+      45,
+      2
+    ],
+    [
+      10240,
+      41,
+      2
+    ],
+    [
+      8192,
+      43,
+      2
+    ],
+    [
+      8192,
+      41,
+      2
+    ]
+  ],
+  "supplemental_order": [
+    [
+      12288,
+      41,
+      1
+    ]
+  ],
+  "supplemental_budget": 1,
+  "reason": "Controller resource query exceeded existing 3s timeout and correctly cancelled. Original FAIL retained; no numerical or protocol completion inferred.",
+  "rule": "Unchanged worker, source, monitor, floors, deadline, selected quantum and remaining order. Complete original13 then one separately marked infrastructure recheck. Stop on any new failure; never retry until success."
+}

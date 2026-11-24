@@ -1,0 +1,23 @@
+{
+  "schema": "e5-w1024-native-cpu-readiness-v1",
+  "status": "PASS_CPU_STATIC_AND_EXACT_NARROW_DIFF",
+  "worker": {
+    "file": "e5_app_worker_v3.py",
+    "sha256": "890bf7eb8fd03fed0ac261ee742bd20bf3c36a005f45dbf91b6f94b88ee89d72"
+  },
+  "native_controller": {
+    "file": "e5_native_case_v3.py",
+    "sha256": "a617dbcdd8d562d2391155a373cfbb2a2cf9edf3fc1a4f7325138cf0a340e377"
+  },
+  "checks": [
+    "Both new files AST parse",
+    "Worker2->3 only adds1024 to allowed width tuple",
+    "Original A worker0df->worker3 differs only the same width-admission literal",
+    "Native2->3 only adds1024 and defaults to worker3; explicit script_files unchanged",
+    "All training64/batch128/hash8MiB/eval2048/lifecycle/numerics and Native guards/cleanup unchanged by exact reverse diff"
+  ],
+  "CLI_note": "Pass --width1024 explicitly; old default4096 remains unchanged.",
+  "gpu_started_by_preparation": false,
+  "references_fabricated": false,
+  "old_files_modified": false
+}

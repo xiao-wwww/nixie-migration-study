@@ -1,0 +1,1015 @@
+{
+  "schema": "nixie-e4-size-calibration-v1",
+  "status": "PASS",
+  "size_mib": 256,
+  "cases": [
+    {
+      "case_id": "b256-compute-r1-control",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "control",
+      "a_kind": "compute",
+      "size_mib": 256,
+      "workload_profile_sha256": "2213797151ac19b91c8a1acb32ba63b0cc128a1254b7b9344d96d0b9d8cf328b",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 1.364062,
+          "p95_ms": 1.9098738499999999,
+          "max_ms": 2.704321
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 1.24964,
+          "p95_ms": 1.7783072499999997,
+          "max_ms": 2.593778
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 0.444882,
+          "p95_ms": 0.6974881499999996,
+          "max_ms": 1.66467
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.041914,
+          "p95_ms": 0.11475914999999998,
+          "max_ms": 1.378122
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.0946505,
+          "p95_ms": 0.15511624999999998,
+          "max_ms": 0.617839
+        },
+        "completed_mad_operations_in_window": 53687091200,
+        "completed_memory_read_bytes_in_window": 0,
+        "direction_rpc_counts": {},
+        "direction_rpc_ms": {
+          "evict": [],
+          "restore": []
+        },
+        "direction_copy_envelope_ms": {},
+        "operation_host_ms": {
+          "evict": 1.463041,
+          "restore": 2.617163
+        },
+        "stop_counts": {
+          "evict": 1,
+          "restore": 1
+        },
+        "a_gate_pause_host_ms": [],
+        "roundtrip_host_ms": 702.189624,
+        "operation_request_offset_ms": {
+          "evict": 508.236622,
+          "restore": 1207.809083
+        },
+        "operation_request_lateness_ms": {
+          "evict": 8.236622,
+          "restore": 7.809083
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.242757,
+          "restore-trigger": 0.240405,
+          "observation-end": 0.103679,
+          "B-resume-compute": 0.113745
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 6841630720,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-compute-r1-global",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "global",
+      "a_kind": "compute",
+      "size_mib": 256,
+      "workload_profile_sha256": "2213797151ac19b91c8a1acb32ba63b0cc128a1254b7b9344d96d0b9d8cf328b",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 1.297861,
+          "p95_ms": 2.1408324499999996,
+          "max_ms": 28.770225
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 1.226206,
+          "p95_ms": 1.9997453499999995,
+          "max_ms": 28.673287
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 0.4593085,
+          "p95_ms": 0.6264669999999998,
+          "max_ms": 27.463625
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.035026,
+          "p95_ms": 0.08479655,
+          "max_ms": 27.027044
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.0894525,
+          "p95_ms": 0.14258049999999994,
+          "max_ms": 0.198964
+        },
+        "completed_mad_operations_in_window": 53687091200,
+        "completed_memory_read_bytes_in_window": 0,
+        "direction_rpc_counts": {
+          "D2H": 2,
+          "H2D": 2
+        },
+        "direction_rpc_ms": {
+          "evict": [
+            10.711593,
+            10.675129
+          ],
+          "restore": [
+            13.658407,
+            13.774686
+          ]
+        },
+        "direction_copy_envelope_ms": {
+          "evict": 21.754171,
+          "restore": 27.748591
+        },
+        "operation_host_ms": {
+          "evict": 24.240358,
+          "restore": 30.905037
+        },
+        "stop_counts": {
+          "evict": 2,
+          "restore": 2
+        },
+        "a_gate_pause_host_ms": [
+          22.8221,
+          29.014252
+        ],
+        "roundtrip_host_ms": 731.960919,
+        "operation_request_offset_ms": {
+          "evict": 506.839228,
+          "restore": 1207.89511
+        },
+        "operation_request_lateness_ms": {
+          "evict": 6.839228,
+          "restore": 7.89511
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.175856,
+          "restore-trigger": 0.228451,
+          "observation-end": 0.107756,
+          "B-resume-compute": 0.108301
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 7110066176,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-compute-r1-local",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "local",
+      "a_kind": "compute",
+      "size_mib": 256,
+      "workload_profile_sha256": "2213797151ac19b91c8a1acb32ba63b0cc128a1254b7b9344d96d0b9d8cf328b",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 1.2625185,
+          "p95_ms": 1.8690428999999997,
+          "max_ms": 3.429113
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 1.1752135,
+          "p95_ms": 1.7259286999999999,
+          "max_ms": 3.323154
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 0.42412,
+          "p95_ms": 0.54707015,
+          "max_ms": 1.905595
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.033572,
+          "p95_ms": 0.07981294999999998,
+          "max_ms": 1.614459
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.088016,
+          "p95_ms": 0.16105484999999997,
+          "max_ms": 0.21593
+        },
+        "completed_mad_operations_in_window": 53687091200,
+        "completed_memory_read_bytes_in_window": 0,
+        "direction_rpc_counts": {
+          "D2H": 2,
+          "H2D": 2
+        },
+        "direction_rpc_ms": {
+          "evict": [
+            10.661152,
+            10.729596
+          ],
+          "restore": [
+            12.934748,
+            13.866877
+          ]
+        },
+        "direction_copy_envelope_ms": {
+          "evict": 21.874721,
+          "restore": 27.351132
+        },
+        "operation_host_ms": {
+          "evict": 23.682034,
+          "restore": 29.842347
+        },
+        "stop_counts": {
+          "evict": 1,
+          "restore": 1
+        },
+        "a_gate_pause_host_ms": [],
+        "roundtrip_host_ms": 728.372441,
+        "operation_request_offset_ms": {
+          "evict": 508.696475,
+          "restore": 1207.226569
+        },
+        "operation_request_lateness_ms": {
+          "evict": 8.696475,
+          "restore": 7.226569
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.20957,
+          "restore-trigger": 0.216332,
+          "observation-end": 0.09861,
+          "B-resume-compute": 0.089722
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 7110066176,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-memory-r1-control",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "control",
+      "a_kind": "memory",
+      "size_mib": 256,
+      "workload_profile_sha256": "7eafad155ba08df21135418faf4b3e6b304871c9cdbbae5e5a377deeee098d20",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 5.881161,
+          "p95_ms": 8.22033265,
+          "max_ms": 9.752685
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 5.7690535,
+          "p95_ms": 8.072278899999999,
+          "max_ms": 9.649068
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 5.122157,
+          "p95_ms": 6.9091102499999995,
+          "max_ms": 8.909565
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.0344915,
+          "p95_ms": 0.08455265,
+          "max_ms": 1.666832
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.103818,
+          "p95_ms": 0.16159839999999992,
+          "max_ms": 0.503572
+        },
+        "completed_mad_operations_in_window": 0,
+        "completed_memory_read_bytes_in_window": 107374182400,
+        "direction_rpc_counts": {},
+        "direction_rpc_ms": {
+          "evict": [],
+          "restore": []
+        },
+        "direction_copy_envelope_ms": {},
+        "operation_host_ms": {
+          "evict": 1.527388,
+          "restore": 2.116903
+        },
+        "stop_counts": {
+          "evict": 1,
+          "restore": 1
+        },
+        "a_gate_pause_host_ms": [],
+        "roundtrip_host_ms": 701.879798,
+        "operation_request_offset_ms": {
+          "evict": 507.896775,
+          "restore": 1207.65967
+        },
+        "operation_request_lateness_ms": {
+          "evict": 7.896775,
+          "restore": 7.65967
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.196766,
+          "restore-trigger": 0.394527,
+          "observation-end": 0.105615,
+          "B-resume-compute": 0.082036
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 6841630720,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-memory-r1-global",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "global",
+      "a_kind": "memory",
+      "size_mib": 256,
+      "workload_profile_sha256": "7eafad155ba08df21135418faf4b3e6b304871c9cdbbae5e5a377deeee098d20",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 8.086292,
+          "p95_ms": 18.360638199999958,
+          "max_ms": 34.934221
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 7.9954605,
+          "p95_ms": 18.26847454999996,
+          "max_ms": 34.841486
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 6.9094675,
+          "p95_ms": 9.85306095,
+          "max_ms": 34.171532
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.0349225,
+          "p95_ms": 0.10577664999999975,
+          "max_ms": 27.327276
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.093314,
+          "p95_ms": 0.1504052,
+          "max_ms": 0.321799
+        },
+        "completed_mad_operations_in_window": 0,
+        "completed_memory_read_bytes_in_window": 107374182400,
+        "direction_rpc_counts": {
+          "D2H": 2,
+          "H2D": 2
+        },
+        "direction_rpc_ms": {
+          "evict": [
+            10.639204,
+            11.015975
+          ],
+          "restore": [
+            13.48669,
+            14.261566
+          ]
+        },
+        "direction_copy_envelope_ms": {
+          "evict": 22.034609,
+          "restore": 28.152984
+        },
+        "operation_host_ms": {
+          "evict": 24.665873,
+          "restore": 31.581522
+        },
+        "stop_counts": {
+          "evict": 2,
+          "restore": 2
+        },
+        "a_gate_pause_host_ms": [
+          23.38153,
+          29.41872
+        ],
+        "roundtrip_host_ms": 732.141998,
+        "operation_request_offset_ms": {
+          "evict": 506.53069,
+          "restore": 1207.091166
+        },
+        "operation_request_lateness_ms": {
+          "evict": 6.53069,
+          "restore": 7.091166
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.187958,
+          "restore-trigger": 0.168322,
+          "observation-end": 0.09883,
+          "B-resume-compute": 0.024404
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 7110066176,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-memory-r1-local",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "local",
+      "a_kind": "memory",
+      "size_mib": 256,
+      "workload_profile_sha256": "7eafad155ba08df21135418faf4b3e6b304871c9cdbbae5e5a377deeee098d20",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 8.0722445,
+          "p95_ms": 10.186451799999999,
+          "max_ms": 12.418696
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 7.944687,
+          "p95_ms": 10.071917899999999,
+          "max_ms": 12.282266
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 6.9545685,
+          "p95_ms": 9.056754049999999,
+          "max_ms": 11.21963
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.045455,
+          "p95_ms": 0.11198904999999992,
+          "max_ms": 1.770562
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.108827,
+          "p95_ms": 0.1940282999999997,
+          "max_ms": 0.426404
+        },
+        "completed_mad_operations_in_window": 0,
+        "completed_memory_read_bytes_in_window": 107374182400,
+        "direction_rpc_counts": {
+          "D2H": 2,
+          "H2D": 2
+        },
+        "direction_rpc_ms": {
+          "evict": [
+            10.813122,
+            10.692938
+          ],
+          "restore": [
+            13.536109,
+            13.989619
+          ]
+        },
+        "direction_copy_envelope_ms": {
+          "evict": 21.878708,
+          "restore": 28.065587
+        },
+        "operation_host_ms": {
+          "evict": 23.990096,
+          "restore": 30.874299
+        },
+        "stop_counts": {
+          "evict": 1,
+          "restore": 1
+        },
+        "a_gate_pause_host_ms": [],
+        "roundtrip_host_ms": 731.171807,
+        "operation_request_offset_ms": {
+          "evict": 508.266321,
+          "restore": 1208.563829
+        },
+        "operation_request_lateness_ms": {
+          "evict": 8.266321,
+          "restore": 8.563829
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.335869,
+          "restore-trigger": 0.359771,
+          "observation-end": 0.112671,
+          "B-resume-compute": 0.110199
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 7110066176,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-intermittent-r1-control",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "control",
+      "a_kind": "intermittent",
+      "size_mib": 256,
+      "workload_profile_sha256": "2b56946e2ae7b76bebcb9fe31baab3e415ab26df90aeb6ae04ed7a54973957a6",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 2.356402,
+          "p95_ms": 5.217623400000001,
+          "max_ms": 6.17783
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 2.2210025,
+          "p95_ms": 5.07677905,
+          "max_ms": 6.046581
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 0.560633,
+          "p95_ms": 3.666991699999999,
+          "max_ms": 4.731901
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.0284835,
+          "p95_ms": 0.11193859999999993,
+          "max_ms": 1.906306
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.101992,
+          "p95_ms": 0.17143104999999995,
+          "max_ms": 0.821732
+        },
+        "completed_mad_operations_in_window": 53687091200,
+        "completed_memory_read_bytes_in_window": 0,
+        "direction_rpc_counts": {},
+        "direction_rpc_ms": {
+          "evict": [],
+          "restore": []
+        },
+        "direction_copy_envelope_ms": {},
+        "operation_host_ms": {
+          "evict": 1.613858,
+          "restore": 1.964865
+        },
+        "stop_counts": {
+          "evict": 1,
+          "restore": 1
+        },
+        "a_gate_pause_host_ms": [],
+        "roundtrip_host_ms": 701.58831,
+        "operation_request_offset_ms": {
+          "evict": 507.802919,
+          "restore": 1207.426364
+        },
+        "operation_request_lateness_ms": {
+          "evict": 7.802919,
+          "restore": 7.426364
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.341415,
+          "restore-trigger": 0.288868,
+          "observation-end": 0.107381,
+          "B-resume-compute": 0.096216
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 6841630720,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-intermittent-r1-global",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "global",
+      "a_kind": "intermittent",
+      "size_mib": 256,
+      "workload_profile_sha256": "2b56946e2ae7b76bebcb9fe31baab3e415ab26df90aeb6ae04ed7a54973957a6",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 1.5680875,
+          "p95_ms": 3.437292999999994,
+          "max_ms": 24.338627
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 1.456779,
+          "p95_ms": 3.2853848999999933,
+          "max_ms": 24.211768
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 0.5605715,
+          "p95_ms": 0.8098433999999978,
+          "max_ms": 23.501713
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.02948,
+          "p95_ms": 0.08820444999999988,
+          "max_ms": 22.867396
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.0939785,
+          "p95_ms": 0.15667965,
+          "max_ms": 0.482452
+        },
+        "completed_mad_operations_in_window": 53687091200,
+        "completed_memory_read_bytes_in_window": 0,
+        "direction_rpc_counts": {
+          "D2H": 2,
+          "H2D": 2
+        },
+        "direction_rpc_ms": {
+          "evict": [
+            10.567179,
+            10.565114
+          ],
+          "restore": [
+            13.761393,
+            13.654916
+          ]
+        },
+        "direction_copy_envelope_ms": {
+          "evict": 21.616624,
+          "restore": 27.917124
+        },
+        "operation_host_ms": {
+          "evict": 24.75445,
+          "restore": 32.033991
+        },
+        "stop_counts": {
+          "evict": 2,
+          "restore": 2
+        },
+        "a_gate_pause_host_ms": [
+          23.288625,
+          30.02864
+        ],
+        "roundtrip_host_ms": 732.228997,
+        "operation_request_offset_ms": {
+          "evict": 508.17889,
+          "restore": 1208.373896
+        },
+        "operation_request_lateness_ms": {
+          "evict": 8.17889,
+          "restore": 8.373896
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.208114,
+          "restore-trigger": 0.302383,
+          "observation-end": 0.101571,
+          "B-resume-compute": 0.108768
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 7110066176,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    },
+    {
+      "case_id": "b256-intermittent-r1-local",
+      "status": "PASS",
+      "phase": "calibration",
+      "mode": "local",
+      "a_kind": "intermittent",
+      "size_mib": 256,
+      "workload_profile_sha256": "2b56946e2ae7b76bebcb9fe31baab3e415ab26df90aeb6ae04ed7a54973957a6",
+      "metrics": {
+        "planned_requests": 200,
+        "eventual_validated_requests": 200,
+        "completed_in_fixed_window": 200,
+        "fixed_window_ns": 2300000000,
+        "scheduled_to_sync": {
+          "n": 200,
+          "p50_ms": 1.6390855,
+          "p95_ms": 2.5972772,
+          "max_ms": 4.404482
+        },
+        "emitted_to_sync": {
+          "n": 200,
+          "p50_ms": 1.4547705,
+          "p95_ms": 2.1958347,
+          "max_ms": 4.200805
+        },
+        "visible_to_sync": {
+          "n": 200,
+          "p50_ms": 0.602362,
+          "p95_ms": 0.8235455500000001,
+          "max_ms": 2.840378
+        },
+        "launch_call": {
+          "n": 200,
+          "p50_ms": 0.0303995,
+          "p95_ms": 0.10840944999999995,
+          "max_ms": 2.348531
+        },
+        "arrival_lateness": {
+          "n": 200,
+          "p50_ms": 0.151042,
+          "p95_ms": 0.24615774999999995,
+          "max_ms": 1.988172
+        },
+        "completed_mad_operations_in_window": 53687091200,
+        "completed_memory_read_bytes_in_window": 0,
+        "direction_rpc_counts": {
+          "D2H": 2,
+          "H2D": 2
+        },
+        "direction_rpc_ms": {
+          "evict": [
+            11.553486,
+            11.408126
+          ],
+          "restore": [
+            15.329735,
+            14.537169
+          ]
+        },
+        "direction_copy_envelope_ms": {
+          "evict": 23.585604,
+          "restore": 30.236163
+        },
+        "operation_host_ms": {
+          "evict": 25.681973,
+          "restore": 32.67536
+        },
+        "stop_counts": {
+          "evict": 1,
+          "restore": 1
+        },
+        "a_gate_pause_host_ms": [],
+        "roundtrip_host_ms": 733.458718,
+        "operation_request_offset_ms": {
+          "evict": 507.866555,
+          "restore": 1208.649913
+        },
+        "operation_request_lateness_ms": {
+          "evict": 7.866555,
+          "restore": 8.649913
+        },
+        "fixed_marker_lateness_ms": {
+          "evict-trigger": 0.344285,
+          "restore-trigger": 0.247656,
+          "observation-end": 0.095859,
+          "B-resume-compute": 0.13065
+        },
+        "latency_definition": "External scheduled/emitted arrival to host-observed cudaDeviceSynchronize return; output verification occurs later.",
+        "device_dma_overlap": "UNKNOWN",
+        "restore_preflight_gpu_free_bytes": 7111114752,
+        "restore_preflight_scope": "Independent adjacent resource sample; not the internal NVML value read by the core guard."
+      }
+    }
+  ],
+  "workload_profiles": {
+    "compute": "2213797151ac19b91c8a1acb32ba63b0cc128a1254b7b9344d96d0b9d8cf328b",
+    "memory": "7eafad155ba08df21135418faf4b3e6b304871c9cdbbae5e5a377deeee098d20",
+    "intermittent": "2b56946e2ae7b76bebcb9fe31baab3e415ab26df90aeb6ae04ed7a54973957a6"
+  },
+  "source_manifest_sha256": "4b271f37a410d86999437c04ab2df2646358864578c3339111278cef84d288be",
+  "checker_sha256": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+  "formal_cases_completed": 0,
+  "timing_policy": {
+    "schema": "e4-trigger20ms-v2",
+    "target_lateness_ns": 10000000,
+    "request_lateness_limit_ns": 20000000,
+    "preflight_lead_ns": 350000000,
+    "fast_poll_guard_ns": 150000000,
+    "resource_max_age_ns": 3000000000,
+    "intermittent_pair_policy": "same_arrival_emission_phase_in_both_actions",
+    "intermittent_pairing": "Per direction all three modes must occupy the same actual daemon request phase bin: [0,10ms) or [10,20ms]."
+  },
+  "strict_pair_timing": [
+    {
+      "a_kind": "compute",
+      "size_mib": 256,
+      "repeat": 1,
+      "status": "PASS",
+      "timing_pair": {
+        "strict_timing_pair_eligible": true,
+        "actions": {
+          "evict": {
+            "actual_request_lateness_ns": {
+              "control": 8236622,
+              "global": 6839228,
+              "local": 8696475
+            },
+            "arrival_emission_phases": {
+              "control": "burst_arrival_emission",
+              "global": "burst_arrival_emission",
+              "local": "burst_arrival_emission"
+            },
+            "max_triplet_difference_ns": 1857247,
+            "same_arrival_emission_phase": true,
+            "same_phase_required": false
+          },
+          "restore": {
+            "actual_request_lateness_ns": {
+              "control": 7809083,
+              "global": 7895110,
+              "local": 7226569
+            },
+            "arrival_emission_phases": {
+              "control": "burst_arrival_emission",
+              "global": "burst_arrival_emission",
+              "local": "burst_arrival_emission"
+            },
+            "max_triplet_difference_ns": 668541,
+            "same_arrival_emission_phase": true,
+            "same_phase_required": false
+          }
+        },
+        "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+      },
+      "cases": {
+        "control": "b256-compute-r1-control",
+        "global": "b256-compute-r1-global",
+        "local": "b256-compute-r1-local"
+      },
+      "scheduled_to_sync_p95_ms": {
+        "control": 1.9098738499999999,
+        "global": 2.1408324499999996,
+        "local": 1.8690428999999997
+      },
+      "local_minus_global_p95_ms": -0.2717895499999998,
+      "local_minus_control_p95_ms": -0.040830950000000144,
+      "fixed_window_completed_requests": {
+        "control": 200,
+        "global": 200,
+        "local": 200
+      }
+    },
+    {
+      "a_kind": "memory",
+      "size_mib": 256,
+      "repeat": 1,
+      "status": "PASS",
+      "timing_pair": {
+        "strict_timing_pair_eligible": true,
+        "actions": {
+          "evict": {
+            "actual_request_lateness_ns": {
+              "control": 7896775,
+              "global": 6530690,
+              "local": 8266321
+            },
+            "arrival_emission_phases": {
+              "control": "burst_arrival_emission",
+              "global": "burst_arrival_emission",
+              "local": "burst_arrival_emission"
+            },
+            "max_triplet_difference_ns": 1735631,
+            "same_arrival_emission_phase": true,
+            "same_phase_required": false
+          },
+          "restore": {
+            "actual_request_lateness_ns": {
+              "control": 7659670,
+              "global": 7091166,
+              "local": 8563829
+            },
+            "arrival_emission_phases": {
+              "control": "burst_arrival_emission",
+              "global": "burst_arrival_emission",
+              "local": "burst_arrival_emission"
+            },
+            "max_triplet_difference_ns": 1472663,
+            "same_arrival_emission_phase": true,
+            "same_phase_required": false
+          }
+        },
+        "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+      },
+      "cases": {
+        "control": "b256-memory-r1-control",
+        "global": "b256-memory-r1-global",
+        "local": "b256-memory-r1-local"
+      },
+      "scheduled_to_sync_p95_ms": {
+        "control": 8.22033265,
+        "global": 18.360638199999958,
+        "local": 10.186451799999999
+      },
+      "local_minus_global_p95_ms": -8.174186399999959,
+      "local_minus_control_p95_ms": 1.966119149999999,
+      "fixed_window_completed_requests": {
+        "control": 200,
+        "global": 200,
+        "local": 200
+      }
+    },
+    {
+      "a_kind": "intermittent",
+      "size_mib": 256,
+      "repeat": 1,
+      "status": "PASS",
+      "timing_pair": {
+        "strict_timing_pair_eligible": true,
+        "actions": {
+          "evict": {
+            "actual_request_lateness_ns": {
+              "control": 7802919,
+              "global": 8178890,
+              "local": 7866555
+            },
+            "arrival_emission_phases": {
+              "control": "burst_arrival_emission",
+              "global": "burst_arrival_emission",
+              "local": "burst_arrival_emission"
+            },
+            "max_triplet_difference_ns": 375971,
+            "same_arrival_emission_phase": true,
+            "same_phase_required": true
+          },
+          "restore": {
+            "actual_request_lateness_ns": {
+              "control": 7426364,
+              "global": 8373896,
+              "local": 8649913
+            },
+            "arrival_emission_phases": {
+              "control": "burst_arrival_emission",
+              "global": "burst_arrival_emission",
+              "local": "burst_arrival_emission"
+            },
+            "max_triplet_difference_ns": 1223549,
+            "same_arrival_emission_phase": true,
+            "same_phase_required": true
+          }
+        },
+        "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+      },
+      "cases": {
+        "control": "b256-intermittent-r1-control",
+        "global": "b256-intermittent-r1-global",
+        "local": "b256-intermittent-r1-local"
+      },
+      "scheduled_to_sync_p95_ms": {
+        "control": 5.217623400000001,
+        "global": 3.437292999999994,
+        "local": 2.5972772
+      },
+      "local_minus_global_p95_ms": -0.840015799999994,
+      "local_minus_control_p95_ms": -2.6203462000000006,
+      "fixed_window_completed_requests": {
+        "control": 200,
+        "global": 200,
+        "local": 200
+      }
+    }
+  ],
+  "all_three_workloads_strict_pair_timing_passed": true
+}

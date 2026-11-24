@@ -1,0 +1,17 @@
+{
+  "schema": "e4-controller-worker-cpu-readiness-v1",
+  "status": "PASS",
+  "gpu_executed": false,
+  "wsl_started": false,
+  "checks": [
+    "Windows Python AST parse",
+    "128x128 threads; 200 fixed slots fit 32 MiB",
+    "64 MiB observer and 1536 MiB shared pool declared",
+    "explicit complete E3 and nine-cell size calibration prerequisites",
+    "independent exact raw output slot receipt"
+  ],
+  "files": {
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_case.py": "49cde039d2fbf04cab903711859ed9d50ed44401548cd0d5bca910e475e66e45"
+  }
+}

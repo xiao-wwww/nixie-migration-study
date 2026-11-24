@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "method": "Read raw daemon/sidecar/worker events, every resource/nonce receipt, and exact unique-nonce equality to independently persisted Windows monitor samples.jsonl; read raw empty-client drain. Did not rely on negative-validation booleans. No GPU/daemon execution.",
+  "scope": "Three independent negative fixtures only, not E3 positive experiment completion. Historical daemon/SHM cleanup disposition is recorded by controller; no claim to reconstruct past OS state from current formal-running system.",
+  "cases": [
+    {
+      "fault": "default-off",
+      "status": "PASS",
+      "raw_failures": [],
+      "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-negative-01-default-off",
+      "execution_status": "COMPLETED_AFTER_EXPECTED_REJECTION",
+      "declared_resource_status": "PASS",
+      "command_exit": 1,
+      "stderr": "Error: bounded experiment disabled: Invalid arguments",
+      "raw_event_counts": {
+        "daemon": 59,
+        "B": 88,
+        "A": 1449,
+        "migration": 0
+      },
+      "resource_samples": 52,
+      "host_nonce_samples": 52,
+      "post_rejection_resource_samples": 6,
+      "min_MiB": {
+        "Windows": 5030.09765625,
+        "WSL": 5652.52734375,
+        "GPU": 6821.5625
+      },
+      "cleanup_raw_final_clients": [],
+      "cleanup_remaining_daemons_reported": [],
+      "cleanup_shm_absent_reported": true,
+      "evidence_hashes": {
+        "daemon.trace.log": "512691d04ae97a1a6a60ed4b23f92026418ed4aa48ed18072f740e6b15c75dbe",
+        "A.log": "919bb12f48f23839ce5a36956acca33fe95051520b8c7f55cace404b01d373f3",
+        "B.log": "6a765cbb1f042a18535c660da3f88d58826a29a9964868e37581c07c766770f7",
+        "resource-samples.jsonl": "1d02959ec2767874f4587c6440b4c3876134f66c958a2208f172df11032ea0e2",
+        "host-memory-checks.jsonl": "b2149b0132af35622d1d29b423427015b2fbbe90b528ecf1701e37a191bdb5b8",
+        "cleanup-client-polls.jsonl": "e22c99274542f503b03a6ca4bb841ac2ae4488e9c4d98deb9b0c41393c1a3871",
+        "completion.json": "e0b8361d34d486d229b9f8f7ba2a9f91add1c307348b5ccb7bc74c2f42bdff7a"
+      },
+      "host_raw_monitor_matches": 52,
+      "transport_artifact_note": "Transient requests/responses directories are now empty. Verified every receipt response against the independently persisted Windows monitor samples.jsonl by unique nonce and exact full object instead."
+    },
+    {
+      "fault": "wrong-generation",
+      "status": "PASS",
+      "raw_failures": [],
+      "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-negative-01-wrong-generation",
+      "execution_status": "COMPLETED_AFTER_EXPECTED_REJECTION",
+      "declared_resource_status": "PASS",
+      "command_exit": 1,
+      "stderr": "Error: bounded exact whole-process inventory mismatch at before_stop: Invalid arguments",
+      "raw_event_counts": {
+        "daemon": 62,
+        "B": 90,
+        "A": 1763,
+        "migration": 0
+      },
+      "resource_samples": 51,
+      "host_nonce_samples": 51,
+      "post_rejection_resource_samples": 6,
+      "min_MiB": {
+        "Windows": 4789.3046875,
+        "WSL": 5655.67578125,
+        "GPU": 6821.5625
+      },
+      "cleanup_raw_final_clients": [],
+      "cleanup_remaining_daemons_reported": [],
+      "cleanup_shm_absent_reported": true,
+      "evidence_hashes": {
+        "daemon.trace.log": "1ad3c975e1463960c0571413c57bf28739c20267d97f19ab44645d725589a7e6",
+        "A.log": "c169da5b4900d36d07c77e8413ba7c1a8d6fef6c1685aca718397c6f391892bc",
+        "B.log": "baf84b5593613467acde60c2461c9ead71bd979063be5d2957d9dd2953ee6bd3",
+        "resource-samples.jsonl": "72a2d0e829f51b2c040a3f1edcd5dfef84271c1d433409afc10422b5a38267c2",
+        "host-memory-checks.jsonl": "5eeb294c380b128a01886525974fa2b4d43585c6127a2ee3bfd1bf1265e61614",
+        "cleanup-client-polls.jsonl": "0bc928259087dc972f7c0cc535eb09de7b03ad9cf9389a5bdde0d9f8a6018163",
+        "completion.json": "6e4cb80e7b46e7e262a48975e4c47e4170b35b8313c6eb087531953b15663a92"
+      },
+      "host_raw_monitor_matches": 51,
+      "transport_artifact_note": "Transient requests/responses directories are now empty. Verified every receipt response against the independently persisted Windows monitor samples.jsonl by unique nonce and exact full object instead."
+    },
+    {
+      "fault": "held-replay",
+      "status": "PASS",
+      "raw_failures": [],
+      "root": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/resume-e3-negative-01-held-replay",
+      "execution_status": "EXPECTED_HELD_TERMINATION",
+      "declared_resource_status": "PASS",
+      "command_exit": 1,
+      "stderr": "Error: bounded operation sequence is stale or skipped: Invalid arguments",
+      "raw_event_counts": {
+        "daemon": 68,
+        "B": 94,
+        "A": 2068,
+        "migration": 0
+      },
+      "resource_samples": 48,
+      "host_nonce_samples": 48,
+      "post_rejection_resource_samples": 1,
+      "min_MiB": {
+        "Windows": 4715.4609375,
+        "WSL": 5583.73828125,
+        "GPU": 6822.5
+      },
+      "cleanup_raw_final_clients": [],
+      "cleanup_remaining_daemons_reported": [],
+      "cleanup_shm_absent_reported": true,
+      "evidence_hashes": {
+        "daemon.trace.log": "df2f5472527dc5b1f08f3b36a827b0ec40565ef3753a4014710e3b28fbda9572",
+        "A.log": "914f55ea04148db364de809575054b32003f79319eef5bae30b786e849caad20",
+        "B.log": "32deb5cc859bb78d1c32129bb6fc83d25c5621745ef8e230598dc434d010ffdd",
+        "resource-samples.jsonl": "910749fcdcb49c18b5d1bd107dd98a93c118427a1811310a363f460e9874a098",
+        "host-memory-checks.jsonl": "962492b02042dce1c0ce6e046e0296c37de67e03390bc5648218653918d4b7a3",
+        "cleanup-client-polls.jsonl": "0d4bcaf72916b3fb8c66a45119f3e286effb4a4fb9370eada7b3b3dd9b9a6c19",
+        "completion.json": "832dfaed58c4ee3c245d9c03a16a2d367f0a2b2e29d663c1d0f992f52677ba4d"
+      },
+      "host_raw_monitor_matches": 48,
+      "transport_artifact_note": "Transient requests/responses directories are now empty. Verified every receipt response against the independently persisted Windows monitor samples.jsonl by unique nonce and exact full object instead."
+    }
+  ],
+  "windows_monitor_raw": {
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/host-guard-e3pilot-01/samples.jsonl",
+    "sha256": "e5c5e0b7d229376faa7127115efa0f1df90863dd583340db761f79024f7700c5",
+    "total_records": 491
+  }
+}

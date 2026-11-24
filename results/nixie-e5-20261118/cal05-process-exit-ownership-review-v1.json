@@ -1,0 +1,818 @@
+{
+  "schema": "e5-process-exit-ownership-source-review-v1",
+  "case": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e5-20261118\\e5-cohort-cal-wait-steady-r1-05",
+  "scope": "Read-only source/raw evidence review; not an independent whole-case verdict or per-CUDA-handle free audit.",
+  "interpretation": "Process-local terminal ledger remains nonzero and is retained verbatim. Validated real process exit plus daemon retirement closes ownership; no synthetic free event or zero-ledger assertion.",
+  "source_refs": {
+    "local_ledger": "src/sidecar/src/schedule/cohort.rs:7-22 (static OnceLock<Local>, Mutex<CreditLedger>)",
+    "allocation_owner": "src/sidecar/src/intercept/cohort_alloc.rs:24-34 (in-process cuMemCreate/map/release)",
+    "nonexportable": "src/sidecar/src/memory/mod.rs:42-49 (requestedHandleTypes NONE)",
+    "daemon_exit_cleanup": "src/daemon/src/runtime/daemon.rs:191-196 (remove registry and SHM/hostmem/storage residual)",
+    "confirm_exit": "src/daemon/src/runtime/schedule/scheduler/cohort.rs:120-134 (/proc absent, list absent, all residual absent, release member)",
+    "finish": "src/daemon/src/runtime/schedule/scheduler/cohort.rs:262-265 (all participants absent, list/hybrid empty, no residual)"
+  },
+  "source_sha256": {
+    "src\\sidecar\\src\\schedule\\cohort.rs": "1d2418bfcaba4c33745cc7a124d1af3c7776f1cecbcd6ab87ff33b3a242ce262",
+    "src\\sidecar\\src\\intercept\\cohort_alloc.rs": "a17b310bce5de7da69ac2c9ad31bf7c4c8d806b713151edb11739b7e91b87928",
+    "src\\sidecar\\src\\memory\\mod.rs": "c56e841005834c70d5421de930ca40913c3cf5ffa44075530be3a164f922e05a",
+    "src\\daemon\\src\\runtime\\daemon.rs": "36330ff20fe3df72ccffda487fa1aad6c241af7fd7b00590bec3c205ade1fbf8",
+    "src\\daemon\\src\\runtime\\schedule\\scheduler\\cohort.rs": "1f0742a5fe4e655c5462780b2b1505fb0804e5d5d4eb736ef7c9607b8d300c1c"
+  },
+  "cuda_export_import_source_search": {
+    "cuMemExportToShareableHandle": [],
+    "cuMemImportFromShareableHandle": [],
+    "cuMemRetainAllocationHandle": [],
+    "cuIpcGetMemHandle": [],
+    "cuIpcOpenMemHandle": []
+  },
+  "official_sources": [
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-driver-api/cuda_driver_api/group__CUDA__TYPES.html",
+      "claim": "CU_MEM_HANDLE_TYPE_NONE does not allow an export mechanism."
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-driver-api/cuda_driver_api/group__CUDA__VA.html",
+      "claim": "Generic allocation handles cannot be transmitted directly to other processes; VMM physical deallocation requires all mappings and references released. Context reset alone is not claimed as evidence."
+    }
+  ],
+  "terminal_roles": {
+    "A": {
+      "last_credit_event": {
+        "event_type": "e5_credit",
+        "extra": {
+          "bytes": 2097152,
+          "credit": {
+            "allocations": [
+              {
+                "bytes": 2097152,
+                "handles": [
+                  {
+                    "bytes": 2097152,
+                    "generation": 1,
+                    "idx": 4
+                  }
+                ],
+                "pointer": 34391195648
+              },
+              {
+                "bytes": 33554432,
+                "handles": [
+                  {
+                    "bytes": 33554432,
+                    "generation": 1,
+                    "idx": 6
+                  }
+                ],
+                "pointer": 34426847232
+              }
+            ],
+            "cap_bytes": 201326592,
+            "logical_committed_bytes": 35651584,
+            "pending_bytes": 0
+          },
+          "handles": [
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 7
+            }
+          ],
+          "pointer": 34420555776,
+          "success": true
+        },
+        "monotonic_ns": 78359522843,
+        "phase": "free",
+        "pid": 530,
+        "role": "A",
+        "schema": 1,
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "starttime_ticks": 1546
+      },
+      "actual_exit": {
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "role": "A",
+        "identity": {
+          "pid": 530,
+          "starttime_ticks": 1546
+        },
+        "wrapper_identity": {
+          "pid": 530,
+          "starttime_ticks": 1546,
+          "pgid": 530
+        },
+        "exit_code": 0,
+        "child_exit_observed_ns": 79018631758,
+        "child_reaped_observed_ns": 79018635250,
+        "worker_result_sha256": "80bbd152e1ffc8b60a00d8f9b852c37e7781566c41a09b76a6d2cd60f1f21ca1",
+        "scope": "Host observation after actual poll/wait; not exact kernel exit timestamp"
+      },
+      "registry_drain": {
+        "role": "A",
+        "status": "PASS",
+        "polls": [
+          {
+            "monotonic_ns": 79029576083,
+            "exit_code": 0,
+            "output": "[]\n",
+            "inventory": [],
+            "ownership": []
+          }
+        ],
+        "timeout_seconds": 3,
+        "elapsed_seconds": 0.010360288000001106
+      },
+      "worker_release_candidate": {
+        "event": "gpu_release_candidate",
+        "role": "A",
+        "pid": 530,
+        "starttime_ticks": 1546,
+        "seed": 20,
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "monotonic_ns": 78360026705,
+        "wall_ns": 1794988055068899830,
+        "release_begin_ns": 78272529936,
+        "release_end_ns": 78359586835,
+        "proof_scope": "Allocator counters are diagnostics only; real exit0 plus daemon client/handle drain is required by controller",
+        "allocated_bytes": 34603008,
+        "reserved_bytes": 35651584,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "near_exit_gpu_samples": [
+        {
+          "number": 756,
+          "phase": "authorized_exit_A",
+          "start_ns": 78839394116,
+          "gpu_free_bytes": 6847053824
+        },
+        {
+          "number": 757,
+          "phase": "authorized_exit_A",
+          "start_ns": 78947199754,
+          "gpu_free_bytes": 7030657024
+        },
+        {
+          "number": 758,
+          "phase": "drain_A",
+          "start_ns": 79019343012,
+          "gpu_free_bytes": 7030657024
+        },
+        {
+          "number": 759,
+          "phase": "independent_numerical_A",
+          "start_ns": 79113478224,
+          "gpu_free_bytes": 7030657024
+        }
+      ]
+    },
+    "B": {
+      "last_credit_event": {
+        "event_type": "e5_credit",
+        "extra": {
+          "bytes": 2097152,
+          "credit": {
+            "allocations": [
+              {
+                "bytes": 2097152,
+                "handles": [
+                  {
+                    "bytes": 2097152,
+                    "generation": 1,
+                    "idx": 5
+                  }
+                ],
+                "pointer": 34410070016
+              },
+              {
+                "bytes": 33554432,
+                "handles": [
+                  {
+                    "bytes": 33554432,
+                    "generation": 1,
+                    "idx": 4
+                  }
+                ],
+                "pointer": 34426847232
+              }
+            ],
+            "cap_bytes": 268435456,
+            "logical_committed_bytes": 35651584,
+            "pending_bytes": 0
+          },
+          "handles": [
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 7
+            }
+          ],
+          "pointer": 34414264320,
+          "success": true
+        },
+        "monotonic_ns": 32022110010,
+        "phase": "free",
+        "pid": 2808,
+        "role": "B",
+        "schema": 1,
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "starttime_ticks": 2122
+      },
+      "actual_exit": {
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "role": "B",
+        "identity": {
+          "pid": 2808,
+          "starttime_ticks": 2122
+        },
+        "wrapper_identity": {
+          "pid": 2808,
+          "starttime_ticks": 2122,
+          "pgid": 2808
+        },
+        "exit_code": 0,
+        "child_exit_observed_ns": 33444200221,
+        "child_reaped_observed_ns": 33444202424,
+        "worker_result_sha256": "1e210ce888a260ffc49362d395d4d3f2ee460f202306049cd8291b5e0eccdb56",
+        "scope": "Host observation after actual poll/wait; not exact kernel exit timestamp"
+      },
+      "registry_drain": {
+        "role": "B",
+        "status": "PASS",
+        "polls": [
+          {
+            "monotonic_ns": 33455711653,
+            "exit_code": 0,
+            "output": "[\n  {\n    \"allocations\": [\n      {\n        \"device\": 0,\n        \"n_allocations\": 7,\n        \"on_gpu_size\": 96468992,\n        \"total_size\": 96468992\n      }\n    ],\n    \"pid\": 530,\n    \"priority\": {\n      \"level\": \"Interactive\",\n      \"type\": \"dynamic\",\n      \"weight\": 0\n    },\n    \"process_name\": \"python\",\n    \"state\": \"Active\"\n  }\n]\n",
+            "inventory": [
+              {
+                "allocations": [
+                  {
+                    "device": 0,
+                    "n_allocations": 7,
+                    "on_gpu_size": 96468992,
+                    "total_size": 96468992
+                  }
+                ],
+                "pid": 530,
+                "priority": {
+                  "level": "Interactive",
+                  "type": "dynamic",
+                  "weight": 0
+                },
+                "process_name": "python",
+                "state": "Active"
+              }
+            ],
+            "ownership": [
+              {
+                "pid": 530,
+                "status": "owned-live",
+                "identity": {
+                  "pid": 530,
+                  "role": "A",
+                  "child_pid": 530,
+                  "starttime_ticks": 1546,
+                  "pgid": 530
+                }
+              }
+            ]
+          }
+        ],
+        "timeout_seconds": 3,
+        "elapsed_seconds": 0.01098744899999815
+      },
+      "worker_release_candidate": {
+        "event": "gpu_release_candidate",
+        "role": "B",
+        "pid": 2808,
+        "starttime_ticks": 2122,
+        "seed": 20,
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "monotonic_ns": 32022599508,
+        "wall_ns": 1794988008731472226,
+        "release_begin_ns": 31947634271,
+        "release_end_ns": 32022180367,
+        "proof_scope": "Allocator counters are diagnostics only; real exit0 plus daemon client/handle drain is required by controller",
+        "allocated_bytes": 34603008,
+        "reserved_bytes": 35651584,
+        "peak_allocated_bytes": 161767936,
+        "peak_reserved_bytes": 184549376
+      },
+      "near_exit_gpu_samples": [
+        {
+          "number": 216,
+          "phase": "authorized_exit_B",
+          "start_ns": 33231832350,
+          "gpu_free_bytes": 6569078784
+        },
+        {
+          "number": 217,
+          "phase": "authorized_exit_B",
+          "start_ns": 33330886304,
+          "gpu_free_bytes": 6769459200
+        },
+        {
+          "number": 218,
+          "phase": "drain_B",
+          "start_ns": 33444951843,
+          "gpu_free_bytes": 6769459200
+        },
+        {
+          "number": 219,
+          "phase": "independent_numerical_B",
+          "start_ns": 33522497737,
+          "gpu_free_bytes": 6769459200
+        }
+      ]
+    },
+    "C": {
+      "last_credit_event": {
+        "event_type": "e5_credit",
+        "extra": {
+          "bytes": 2097152,
+          "credit": {
+            "allocations": [
+              {
+                "bytes": 2097152,
+                "handles": [
+                  {
+                    "bytes": 2097152,
+                    "generation": 1,
+                    "idx": 5
+                  }
+                ],
+                "pointer": 34410070016
+              },
+              {
+                "bytes": 33554432,
+                "handles": [
+                  {
+                    "bytes": 33554432,
+                    "generation": 1,
+                    "idx": 4
+                  }
+                ],
+                "pointer": 34426847232
+              }
+            ],
+            "cap_bytes": 268435456,
+            "logical_committed_bytes": 35651584,
+            "pending_bytes": 0
+          },
+          "handles": [
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 7
+            }
+          ],
+          "pointer": 34414264320,
+          "success": true
+        },
+        "monotonic_ns": 37280259085,
+        "phase": "free",
+        "pid": 3370,
+        "role": "C",
+        "schema": 1,
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "starttime_ticks": 2291
+      },
+      "actual_exit": {
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "role": "C",
+        "identity": {
+          "pid": 3370,
+          "starttime_ticks": 2291
+        },
+        "wrapper_identity": {
+          "pid": 3370,
+          "starttime_ticks": 2291,
+          "pgid": 3370
+        },
+        "exit_code": 0,
+        "child_exit_observed_ns": 37926265839,
+        "child_reaped_observed_ns": 37926267882,
+        "worker_result_sha256": "b89d96ef2957628faf3f9cf67fe46f4a57a17a622bb813d452df696d7de2a281",
+        "scope": "Host observation after actual poll/wait; not exact kernel exit timestamp"
+      },
+      "registry_drain": {
+        "role": "C",
+        "status": "PASS",
+        "polls": [
+          {
+            "monotonic_ns": 37937623994,
+            "exit_code": 0,
+            "output": "[\n  {\n    \"allocations\": [\n      {\n        \"device\": 0,\n        \"n_allocations\": 7,\n        \"on_gpu_size\": 96468992,\n        \"total_size\": 96468992\n      }\n    ],\n    \"pid\": 530,\n    \"priority\": {\n      \"level\": \"Interactive\",\n      \"type\": \"dynamic\",\n      \"weight\": 0\n    },\n    \"process_name\": \"python\",\n    \"state\": \"Active\"\n  }\n]\n",
+            "inventory": [
+              {
+                "allocations": [
+                  {
+                    "device": 0,
+                    "n_allocations": 7,
+                    "on_gpu_size": 96468992,
+                    "total_size": 96468992
+                  }
+                ],
+                "pid": 530,
+                "priority": {
+                  "level": "Interactive",
+                  "type": "dynamic",
+                  "weight": 0
+                },
+                "process_name": "python",
+                "state": "Active"
+              }
+            ],
+            "ownership": [
+              {
+                "pid": 530,
+                "status": "owned-live",
+                "identity": {
+                  "pid": 530,
+                  "role": "A",
+                  "child_pid": 530,
+                  "starttime_ticks": 1546,
+                  "pgid": 530
+                }
+              }
+            ]
+          }
+        ],
+        "timeout_seconds": 3,
+        "elapsed_seconds": 0.011016812000001153
+      },
+      "worker_release_candidate": {
+        "event": "gpu_release_candidate",
+        "role": "C",
+        "pid": 3370,
+        "starttime_ticks": 2291,
+        "seed": 120,
+        "session_id": "38a52ff41a464d328622ec38769f17b1",
+        "monotonic_ns": 37280715907,
+        "wall_ns": 1794988013989588674,
+        "release_begin_ns": 37210539984,
+        "release_end_ns": 37280329902,
+        "proof_scope": "Allocator counters are diagnostics only; real exit0 plus daemon client/handle drain is required by controller",
+        "allocated_bytes": 34603008,
+        "reserved_bytes": 35651584,
+        "peak_allocated_bytes": 161767936,
+        "peak_reserved_bytes": 184549376
+      },
+      "near_exit_gpu_samples": [
+        {
+          "number": 264,
+          "phase": "authorized_exit_C",
+          "start_ns": 37676435777,
+          "gpu_free_bytes": 6569078784
+        },
+        {
+          "number": 265,
+          "phase": "authorized_exit_C",
+          "start_ns": 37854633670,
+          "gpu_free_bytes": 6769459200
+        },
+        {
+          "number": 266,
+          "phase": "drain_C",
+          "start_ns": 37926775049,
+          "gpu_free_bytes": 6769459200
+        },
+        {
+          "number": 267,
+          "phase": "independent_numerical_C",
+          "start_ns": 38008479180,
+          "gpu_free_bytes": 6769459200
+        }
+      ]
+    }
+  },
+  "daemon_lifecycle_events": [
+    {
+      "action": "admit_c",
+      "active_pids": [
+        530
+      ],
+      "event_type": "e5_cohort",
+      "extra": {
+        "all_residual_buffers_absent": true,
+        "identity": {
+          "pid": 2808,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2122
+        },
+        "quota_authority_released": true,
+        "receipt": {
+          "pid": 2808,
+          "role": "B",
+          "starttime_ticks": 2122,
+          "worker_result_sha256": "1e210ce888a260ffc49362d395d4d3f2ee460f202306049cd8291b5e0eccdb56",
+          "wrapper_exit_code": 0
+        },
+        "registry_absent": true,
+        "role": "B"
+      },
+      "monotonic_ns": 34503852070,
+      "operation_id": "38a52ff41a464d328622ec38769f17b1-4",
+      "phase": "role_exit",
+      "roles": {
+        "A": {
+          "pid": 530,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1546
+        },
+        "B": {
+          "pid": 2808,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2122
+        },
+        "C": {
+          "pid": 3370,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2291
+        }
+      },
+      "schema": 1,
+      "sequence": 4,
+      "session_id": "38a52ff41a464d328622ec38769f17b1",
+      "state": "waiting_for_b_exit",
+      "state_after": "waiting_for_b_exit",
+      "state_before": "waiting_for_b_exit",
+      "strategy": "wait"
+    },
+    {
+      "action": "c_released",
+      "active_pids": [
+        530
+      ],
+      "event_type": "e5_cohort",
+      "extra": {
+        "all_residual_buffers_absent": true,
+        "identity": {
+          "pid": 3370,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2291
+        },
+        "quota_authority_released": true,
+        "receipt": {
+          "pid": 3370,
+          "role": "C",
+          "starttime_ticks": 2291,
+          "worker_result_sha256": "b89d96ef2957628faf3f9cf67fe46f4a57a17a622bb813d452df696d7de2a281",
+          "wrapper_exit_code": 0
+        },
+        "registry_absent": true,
+        "role": "C"
+      },
+      "monotonic_ns": 38744556082,
+      "operation_id": "38a52ff41a464d328622ec38769f17b1-5",
+      "phase": "role_exit",
+      "roles": {
+        "A": {
+          "pid": 530,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1546
+        },
+        "B": {
+          "pid": 2808,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2122
+        },
+        "C": {
+          "pid": 3370,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2291
+        }
+      },
+      "schema": 1,
+      "sequence": 5,
+      "session_id": "38a52ff41a464d328622ec38769f17b1",
+      "state": "ac_running",
+      "state_after": "ac_running",
+      "state_before": "ac_running",
+      "strategy": "wait"
+    },
+    {
+      "action": "finish",
+      "active_pids": [],
+      "event_type": "e5_cohort",
+      "extra": {
+        "request": {
+          "action": "finish",
+          "checkpoint": null,
+          "exit_receipt": null,
+          "external_arrival_ns": null,
+          "operation_id": "38a52ff41a464d328622ec38769f17b1-6",
+          "sequence": 6,
+          "session_id": "38a52ff41a464d328622ec38769f17b1"
+        }
+      },
+      "monotonic_ns": 85988562464,
+      "operation_id": "38a52ff41a464d328622ec38769f17b1-6",
+      "phase": "request",
+      "roles": {
+        "A": {
+          "pid": 530,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1546
+        },
+        "B": {
+          "pid": 2808,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2122
+        },
+        "C": {
+          "pid": 3370,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2291
+        }
+      },
+      "schema": 1,
+      "sequence": 6,
+      "session_id": "38a52ff41a464d328622ec38769f17b1",
+      "state": "c_released",
+      "state_after": "c_released",
+      "state_before": "c_released",
+      "strategy": "wait"
+    },
+    {
+      "action": "finish",
+      "active_pids": [],
+      "event_type": "e5_cohort",
+      "extra": {
+        "response": {
+          "action": "finish",
+          "active_pids": [],
+          "b_held": false,
+          "completed_monotonic_ns": 85988663975,
+          "expected_handles": [
+            {
+              "bytes": 20971520,
+              "generation": 1,
+              "idx": 1
+            },
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 2
+            },
+            {
+              "bytes": 16777216,
+              "generation": 1,
+              "idx": 3
+            },
+            {
+              "bytes": 33554432,
+              "generation": 1,
+              "idx": 4
+            },
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 5
+            },
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 6
+            },
+            {
+              "bytes": 2097152,
+              "generation": 1,
+              "idx": 7
+            },
+            {
+              "bytes": 16777216,
+              "generation": 1,
+              "idx": 8
+            },
+            {
+              "bytes": 20971520,
+              "generation": 1,
+              "idx": 9
+            },
+            {
+              "bytes": 16777216,
+              "generation": 1,
+              "idx": 10
+            },
+            {
+              "bytes": 16777216,
+              "generation": 1,
+              "idx": 11
+            },
+            {
+              "bytes": 16777216,
+              "generation": 1,
+              "idx": 12
+            },
+            {
+              "bytes": 16777216,
+              "generation": 1,
+              "idx": 13
+            }
+          ],
+          "migration_cycle_id": null,
+          "operation_id": "38a52ff41a464d328622ec38769f17b1-6",
+          "sequence": 6,
+          "session_id": "38a52ff41a464d328622ec38769f17b1",
+          "state": "finished",
+          "status": "PASS",
+          "stop_acks": [],
+          "strategy": "wait"
+        },
+        "state_after": "finished",
+        "state_before": "c_released"
+      },
+      "monotonic_ns": 85988674398,
+      "operation_id": "38a52ff41a464d328622ec38769f17b1-6",
+      "phase": "complete",
+      "roles": {
+        "A": {
+          "pid": 530,
+          "quota_bytes": 201326592,
+          "starttime_ticks": 1546
+        },
+        "B": {
+          "pid": 2808,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2122
+        },
+        "C": {
+          "pid": 3370,
+          "quota_bytes": 268435456,
+          "starttime_ticks": 2291
+        }
+      },
+      "schema": 1,
+      "sequence": 6,
+      "session_id": "38a52ff41a464d328622ec38769f17b1",
+      "state": "finished",
+      "state_after": "finished",
+      "state_before": "c_released",
+      "strategy": "wait"
+    }
+  ],
+  "final_inventory": {
+    "status": "PASS",
+    "session_id": "38a52ff41a464d328622ec38769f17b1",
+    "state": "c_released",
+    "registered_pids": [],
+    "observations": [],
+    "completed_monotonic_ns": 85855663822
+  },
+  "cleanup": {
+    "status": "PASS",
+    "owned_worker_identities": {
+      "A": {
+        "pid": 530,
+        "starttime_ticks": 1546,
+        "pgid": 530
+      },
+      "B": {
+        "pid": 2808,
+        "starttime_ticks": 2122,
+        "pgid": 2808
+      },
+      "C": {
+        "pid": 3370,
+        "starttime_ticks": 2291,
+        "pgid": 3370
+      }
+    },
+    "owned_daemon_identities": {
+      "388": {
+        "pid": 388,
+        "starttime_ticks": 1492,
+        "pgid": 388
+      }
+    },
+    "probe_expected_termination": false,
+    "client_drain": {
+      "status": "PASS",
+      "timeout_seconds": 3.0,
+      "polls": 1,
+      "last_observation": {
+        "poll": 1,
+        "monotonic_ns": 97550702360,
+        "elapsed_seconds": 0.012018374999996695,
+        "exit_code": 0,
+        "output": "[]\n",
+        "clients": []
+      },
+      "elapsed_seconds": 0.0121037619999953
+    },
+    "exit_codes": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "registered_clients_empty": true,
+    "shm_name_exists": false
+  },
+  "limitations": [
+    "No exported/imported CUDA VMM ownership path exists in this frozen source; shared numeric allocation metadata is not an imported CUDA handle.",
+    "32MiB + 2MiB retained segments are directly observed; exact library workspace versus cache assignment is not tagged by the trace.",
+    "NVML free rises during process exits corroborate aggregate recovery only, not exact physical release time or per-handle freeing.",
+    "The old protocol-v2 FAIL report must remain preserved; revised independent checker owns final eligibility."
+  ]
+}

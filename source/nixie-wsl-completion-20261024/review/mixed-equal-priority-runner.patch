@@ -1,0 +1,26 @@
+--- run_mixed_capacity.py
++++ run_mixed_equal_priority.py
+@@ -1,4 +1,4 @@
+-"""Bounded mixed real-state cohort. Import is CPU-only; daemon is never started here."""
++"""Attribution-only equal-priority control; not a formal performance cohort. Original runner stays frozen. Import is CPU-only; daemon is never started here."""
+ import argparse
+ import hashlib
+ import json
+@@ -111,7 +111,7 @@
+         model_manifest=dict(path=str(APPS/'model-manifest.json'),sha256=hashlib.sha256((APPS/'model-manifest.json').read_bytes()).hexdigest()),
+         build=json.loads((h.ROOT/'build-manifest.json').read_text()), estimates=mlp_sizes(width),
+         foreground_residency='Warm loaded throughout fixed request trace; unmodified worker exits after final request. Actual lifetime is reported.',
+-        priority_intent=dict(llm='interactive', train0='batch', train1='batch'),
++        priority_intent=dict(llm='interactive', train0='interactive', train1='interactive'),
+         baseline_admission='Foreground warm resident plus one FIFO training job; later training remains queued even if a small concurrent fit is possible. Simple conservative capacity-admission baseline.',
+         scope='Instrumented correctness/feasibility; no automatic hard capacity or GPU overlap claim')
+     result = dict(status='FAIL', errors=[], workers={}, exit_codes={}, all_exit_codes={}, resource_samples=[])
+@@ -219,7 +219,7 @@
+                     req=json.loads(path.read_text())
+                     if backend=='nixie':
+                         if should_set_batch_priority(req['stage'],job,priority_set):
+-                            set_priority(job,req['pid'],'batch')
++                            set_priority(job,req['pid'],'interactive')
+                         require_training_priorities(req['stage'],job,priority_set)
+                     res=physical()
+                     check=safety_admission(res['gpu_free_bytes'],res['mem_available_bytes'],

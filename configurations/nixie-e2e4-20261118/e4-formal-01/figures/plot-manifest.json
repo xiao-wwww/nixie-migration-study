@@ -1,0 +1,21 @@
+{
+  "schema": "e4-static-scientific-figures-v1",
+  "source": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/e4-formal-01/paired-screening-summary.json",
+  "source_summary_sha256": "b47a360ea66e673669ec0a5aba3c0c0cbb3850382d01e0661bb916a32fd8a211",
+  "source_audit_sha256": "11a72af30547244e8ae53d52ed6b511a3704b13d04bafb7075e53626ec8448f4",
+  "plot_script_sha256": "c3648d953977399ce116518894ca82cb2b292cc8ac1f6ea31096cee3bc771f84",
+  "audit_status": "INCOMPLETE",
+  "planned_cases": 135,
+  "planned_pairs": 45,
+  "qualified_pairs": 38,
+  "selection": "Independent PASS triplets plus strict timing gate; no performance-direction selection.",
+  "latency": "Scheduled external arrival to host synchronization return, not output delivery.",
+  "copy_cost": "Separate D2H/H2D copy_begin-to-copy_end host envelopes; excludes fixed hold and full roundtrip. Not device DMA timing.",
+  "files": {
+    "e4_latency_pair_deltas.png": "81873d6d22b71d7eaa5b1356f9e8d82d52afe588aac54c8ff159f69887694ec9",
+    "e4_latency_pair_deltas.pdf": "18058a0f82442ec8a94282016ba992d6f30fb67a66cdbff07848bab3e33a60a4",
+    "e4_copy_phase_costs.png": "9dc58eb5bfeeb5dae72e8aa93aa875f0ac42ff9a5bd25c46e79e38df5d8a8085",
+    "e4_copy_phase_costs.pdf": "43280f98b1911b09563452e7f89cf0c2463e41aa7bbb169e18876a5e732f3cfa",
+    "plot-data.json": "ff29a299af4bf2a11c6b82d6d2e9b1566a1e3ee4021f2971951ceb58a4856652"
+  }
+}

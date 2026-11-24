@@ -1,0 +1,28 @@
+{
+  "schema": "mixed-capacity-freeze-v3",
+  "observed_utc": "2026-10-23T19:26:48.1727313Z",
+  "cpu_tests": {
+    "count": 10,
+    "status": "PASS",
+    "gpu_execution": false
+  },
+  "files": [
+    {
+      "name": "run_mixed_capacity.py",
+      "sha256": "2ff4351fb006d1e77206c222c8c98af6e7448a1bddc36078844abf37250d05af",
+      "bytes": 17095
+    },
+    {
+      "name": "validate_mixed_capacity.py",
+      "sha256": "63ad6e9fcc3076e6f70562f4cca9c11b306d54ff8cc9b52c11972a54cdea9f27",
+      "bytes": 15950
+    },
+    {
+      "name": "test_mixed_capacity.py",
+      "sha256": "e2dd9d14348beb1157717c84c9489ff6e1e4cf937c8790fdddd4d5c5f05b65cc",
+      "bytes": 5387
+    }
+  ],
+  "previous_receipt": "mixed-capacity-freeze-v2.json",
+  "revision": "Added temporal policy with exactly active_limit=1; hybrid remains exactly2. Same cap/workload/hold/priorities/arrivals. Protocol validator already reads manifest active limit, no hardcoded2."
+}

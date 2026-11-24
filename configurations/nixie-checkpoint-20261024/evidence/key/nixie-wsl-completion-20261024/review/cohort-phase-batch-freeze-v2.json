@@ -1,0 +1,48 @@
+{
+  "version": "phase-audit-v2",
+  "scope": "CPU host phase and independent coverage analysis only; no raw result modification or GPU calls",
+  "tests": [
+    {
+      "pattern": "test_batch_phase_analysis.py",
+      "exit_code": 0,
+      "log": "review/test-batch-phase-analysis-final-v2.log"
+    },
+    {
+      "pattern": "test_terminal_cohort_coverage.py",
+      "exit_code": 0,
+      "log": "review/test-terminal-cohort-coverage-final-v2.log"
+    },
+    {
+      "pattern": "test_mixed_window48_independent.py",
+      "exit_code": 0,
+      "log": "review/test-mixed-window48-independent-final-v2.log"
+    }
+  ],
+  "files": [
+    {
+      "name": "batch_phase_analysis.py",
+      "sha256": "8256b78718e1f1d1699ce0ddbee26b0ce7fc6744caf84b2a539997207b4a1bd2",
+      "bytes": 18910
+    },
+    {
+      "name": "test_batch_phase_analysis.py",
+      "sha256": "bf7b023b6d7ce908c577e05ab7cab71fae5e84bb16f0e88e59ff8d017336df34",
+      "bytes": 7389
+    },
+    {
+      "name": "audit_terminal_completed_cohorts.py",
+      "sha256": "6609baa58ee8a705d51e880e7b48845827b866d05a98b812c340e3c9dfac4423",
+      "bytes": 7127
+    },
+    {
+      "name": "test_terminal_cohort_coverage.py",
+      "sha256": "25795e9c2efb8f66c4a26cf3be3aa04a89e7698109dc4fda3e95a3a296f9eeb9",
+      "bytes": 1816
+    },
+    {
+      "name": "test_mixed_window48_independent.py",
+      "sha256": "2ef49bad95df57caefabda2b31144fd94ed11782b75b7c49077f59844a73a1df",
+      "bytes": 3450
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "e3-loaded-code-and-exit-provenance-v1",
+  "status": "FAIL",
+  "errors": [
+    "b16-s20-control: Build snapshot mismatch",
+    "b16-s20-control: Source snapshot mismatch",
+    "b16-s20-local: Build snapshot mismatch",
+    "b16-s20-local: Source snapshot mismatch",
+    "b256-s20-control: Build snapshot mismatch",
+    "b256-s20-control: Source snapshot mismatch",
+    "b256-s20-local: Build snapshot mismatch",
+    "b256-s20-local: Source snapshot mismatch"
+  ],
+  "planned_cases": 4,
+  "audited_cases": 4,
+  "cases": [
+    {
+      "case_id": "b16-s20-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "aff6c9ef3123f573dacd7a1714d507f2749c70b26aec031786486861b2f56d17",
+      "release_sha256": "c3a15be234c164b8eb36c51fdb9fae8139ca7be161631347f8033379ff9be8ce",
+      "completion_sha256": "471be6210141bbfe24a62c52eb7de3a1a7d8f9bda8ee41f6089d88384633e20d"
+    },
+    {
+      "case_id": "b16-s20-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "8544260d58f717cbcf039da96a6114b840bbe46595b330147eebc7feb6d5366f",
+      "release_sha256": "25ce6ea43cf7ddd67d0e04c33d2935b3f4123dce13953d280a334766daa1a661",
+      "completion_sha256": "9bf7ed7e38cb7f0cd75833360b0967914799514ba78d89d5a27cc2118c8f36f8"
+    },
+    {
+      "case_id": "b256-s20-control",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "93c7f11bf3867977615a898d56512bfd1b1d45f926bfdb7d02fd81227c7359c6",
+      "release_sha256": "f10f95a6d168c861d98b2574832d5eba0e26fcacfb7baeb4d55148de74e4a3d2",
+      "completion_sha256": "c9e8c109eba5815fd8472d1331f996392a7e2c9673f3772876d35c8f35a7f820"
+    },
+    {
+      "case_id": "b256-s20-local",
+      "loaded_interceptor": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "exit_barrier_sha256": "6f101d9f2ef819804c99f99a6faaa8e5db45b2a02439de1e7123c81f4c23467f",
+      "release_sha256": "58ce516a7872b1f39f37d8c1f09fe595dc0a04e1924c337b526395e33570f840",
+      "completion_sha256": "947592a5b22c42e2aad1f32852307e8ac4efaa394524fd3e2f439955408a1cc3"
+    }
+  ],
+  "manifest_sha256": "bf5128950fea025202c09f856624152350a7465960d5a1d4d5c357bf38408989",
+  "auditor_sha256": "0f3cb4870fcae568ab455b3649c02f2dff0776b780eca729435123679f3f7641",
+  "scope": "Supplementary provenance and completed worker lifecycle only; the frozen independent checker determines migration/progress correctness."
+}

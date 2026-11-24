@@ -1,0 +1,216 @@
+{
+  "schema": "nixie-e2-revised-design-v2",
+  "status": "FORMAL_ORDER_FROZEN_AFTER_PATH_CALIBRATION",
+  "cohort": "E2_REVISED_THREE_PROCESS_SHM_ONLY",
+  "question": "With identical independently triggered C pressure, what additional host-observed A interruption accompanies full B reclamation?",
+  "original_two_process_E2": "NOT_CLAIMED: A+C is not A alone. The independent C helper and its scheduling impact are present in every condition.",
+  "worker": {
+    "path": "../nixie-e0-20261118/e2_pressure_worker.py",
+    "sha256": "bcc3f12cb61fc0b51440ba892e217868ae4ed8280ff3f012f15fa1003f3b73b5",
+    "A": {
+      "managed_mib": 8,
+      "requests": 100,
+      "arrival_interval_ms": 10,
+      "fixed_mad_operations_each": 131072,
+      "iterations_each": 1024,
+      "checksum": "Full exact recurrence and final iteration; globaltimer diagnostic only"
+    },
+    "B": {
+      "managed_mib": 256,
+      "handles_mib": [
+        128,
+        128
+      ],
+      "measurement_behavior": "Host wait without CUDA submissions",
+      "integrity": "Complete 256 MiB pre/post readback, bytewise validation, expected/initial/final SHA256"
+    },
+    "C": {
+      "pretrigger_managed_mib": 0,
+      "trigger_offset_ms": 500,
+      "allocation_mib": 256,
+      "requests": 1,
+      "release": "Only after all A requests complete; release C, then A, then restore B"
+    }
+  },
+  "conditions": [
+    {
+      "name": "a-c",
+      "description": "A plus matched C helper",
+      "roles": [
+        "A",
+        "C"
+      ],
+      "managed_cap_mib": 288,
+      "expected_migrations": 0
+    },
+    {
+      "name": "roomy",
+      "description": "A+B+C with sufficient managed capacity",
+      "roles": [
+        "B",
+        "A",
+        "C"
+      ],
+      "managed_cap_mib": 544,
+      "expected_migrations": 0
+    },
+    {
+      "name": "pressure",
+      "description": "A+B+C with whole B reclamation",
+      "roles": [
+        "B",
+        "A",
+        "C"
+      ],
+      "managed_cap_mib": 288,
+      "expected_B_D2H_mib": 256,
+      "expected_B_H2D_mib": 256,
+      "expected_A_migrations": 0
+    }
+  ],
+  "shared_daemon": {
+    "hostmem_mib": 256,
+    "hostmem_burst_mib": 0,
+    "max_active": 2,
+    "quantum_ms": 250,
+    "policy": "fifo",
+    "auto_prefetch": false,
+    "priority": "interactive for every owned worker"
+  },
+  "shm_selection": {
+    "first_candidate_mib": 768,
+    "fallback_candidate_mib": 1024,
+    "source_rule": "For a PID already holding SHM, existing+incoming bytes+2*MAX_ALLOCATION_SIZE >= pool rejects reservation. Two 128 MiB B handles give 256+256=512 MiB; equality fails for 512, while 768 and 1024 satisfy the strict inequality.",
+    "source": "src/daemon/src/runtime/migration/shm_buffer.rs:196-204",
+    "source_modified": false,
+    "prior_evidence": "512 MiB pressure pilot copied one B 128 MiB handle from SHM to HostMem before the second GPU-to-SHM copy. Preserve its timings and failed/uncertain coverage reports.",
+    "selection_rule": "Use the first 768 MiB pressure calibration with all correctness/protocol/resource/cleanup/path checks passing. The sole missing actual pending Kernel scene may remain NOT_COVERED at setup, but is still required for each formal pressure PASS. Extra tiers or any other missing/error condition do not qualify.",
+    "freeze_point": "Formal v2 binds the existing v1 calibration and its exact original controller/auditor/declaration hashes; the sole change is the pre-formal setup/scene split. The formal scene gate, order and workload remain identical."
+  },
+  "resource_guards": {
+    "windows_start_mib": 4096,
+    "windows_runtime_mib": 1024,
+    "wsl_available_mib": 1536,
+    "gpu_free_mib": 1024,
+    "host_nonce_deadline_seconds": 3,
+    "nvml_deadline_seconds": 3,
+    "client_drain_seconds": 3
+  },
+  "formal_planned_cases": 15,
+  "paired_triplets": 5,
+  "formal_order": [
+    {
+      "repeat": 1,
+      "condition": "a-c"
+    },
+    {
+      "repeat": 1,
+      "condition": "roomy"
+    },
+    {
+      "repeat": 1,
+      "condition": "pressure"
+    },
+    {
+      "repeat": 2,
+      "condition": "roomy"
+    },
+    {
+      "repeat": 2,
+      "condition": "pressure"
+    },
+    {
+      "repeat": 2,
+      "condition": "a-c"
+    },
+    {
+      "repeat": 3,
+      "condition": "pressure"
+    },
+    {
+      "repeat": 3,
+      "condition": "a-c"
+    },
+    {
+      "repeat": 3,
+      "condition": "roomy"
+    },
+    {
+      "repeat": 4,
+      "condition": "a-c"
+    },
+    {
+      "repeat": 4,
+      "condition": "pressure"
+    },
+    {
+      "repeat": 4,
+      "condition": "roomy"
+    },
+    {
+      "repeat": 5,
+      "condition": "pressure"
+    },
+    {
+      "repeat": 5,
+      "condition": "roomy"
+    },
+    {
+      "repeat": 5,
+      "condition": "a-c"
+    }
+  ],
+  "execution_rule": "One fresh process, daemon, root and mirror per case. Between cases allow natural memory return and require the same starting guard. No automatic retry, replacement, core edit, source rebuild, forced WSL shutdown or unknown-process kill.",
+  "formal_gate": {
+    "correctness": "Every A request has the exact fixed arithmetic checksum/iteration count; B full initial and final bytes/hashes agree; C performs exactly one declared allocation; all actual child exits are zero.",
+    "protocol": "Independent backend checker PASS; unique generation/copy-cycle joins; complete live-client quiescence before B copies; successful full D2H before SHM ready publication and Copied GPU-space tokens; full unique B restoration after C and A release.",
+    "resources": "All host/WSL/GPU and managed-inventory guards pass; final client list empty and owned daemon/SHM cleanup PASS.",
+    "scene": "Controls have no migration. Pressure has both whole B generations D2H/H2D, A zero migration, no extra HostMem/Storage path, and an actual pending A Kernel launch_block/resume spanning B reclamation.",
+    "cross_stop_rule": "Pair actual A block/resume using exact duration arithmetic and kind/PID, then bind the initiating A quiescence and B copy/publication cycle. Allow intervening scheduler stop epochs before eventual A enable; do not truncate the observed pause at C enable or the next stop.",
+    "performance_direction": "Neither speedup nor positive pressure-minus-roomy latency is required for correctness/protocol PASS. Report the observed difference, including zero/negative effects."
+  },
+  "reporting": {
+    "all_cases": "Always show planned=15, attempted, PASS, FAIL, NOT_COVERED and unexecuted. Keep both older controller failures and every calibration outside the formal cohort ledger without deleting or rewriting them.",
+    "metrics": [
+      "Per-case A p50/p95/p99/max scheduled-to-sync latency",
+      "Service latency",
+      "External arrival/trigger lateness",
+      "Completion gaps",
+      "Actual Kernel block/resume duration",
+      "B copy RPC envelopes by tier",
+      "Quiescence and scheduler-control envelopes"
+    ],
+    "paired_contrasts": [
+      "pressure minus roomy within each repeat",
+      "roomy minus a-c within each repeat",
+      "pressure minus a-c within each repeat"
+    ],
+    "aggregation": "Retain each of the five triplet results and ranges; report paired summaries only for fully eligible triplets and explicitly give their count out of five. Do not pool calibration, 512 MiB, 768 MiB, 1024 MiB or revised/strict cohorts.",
+    "not_claimed": [
+      "Exact device DMA duration",
+      "Concurrent GPU execution",
+      "Selective-victim pause implementation or its benefit",
+      "Original strict two-process E2",
+      "Five repeats as independent 500-request tail certainty"
+    ]
+  },
+  "failure_and_extension_rule": {
+    "hard_stop": "Stop on any numerical, access, protocol, resource, ownership or cleanup failure. Preserve all evidence. An unexplained hard failure cannot be waived by another successful run.",
+    "scene_only": "If execution/correctness/protocol/resource/cleanup pass but the predeclared scene is NOT_COVERED, retain it in the 15-case denominator and continue the remaining frozen order without replacement or trigger adjustment.",
+    "full_E2_pass": "All five complete triplets pass all gates.",
+    "success_conditioned_extension": "After the frozen order or a required stop, assess only complete triplets selected by these predeclared gates, never by latency or benefit. Any smaller valid subset must be explicitly listed and justified before E3/E4; it is a restricted success-conditioned extension, not full E2 PASS. No automatic subset threshold or automatic phase promotion is implemented.",
+    "E3": "Separate required implementation/checker and matched references: 16 MiB 100 roundtrips x3 plus 256 MiB 10 roundtrips x3, six migration runs/330 roundtrips plus six no-migration references; explicit idle/in-flight stops and actual A progress during B copy windows.",
+    "E4": "Requires validated local-pause implementation, supported resources and same-path controls. Full plan is 3 A workloads x3 B sizes x3 modes x5=135; any smaller supported matrix must be declared with exact cells/counts before execution."
+  },
+  "parent_declaration_sha256": "58c753a777d5abc4c6508b15f922524a11d6e9da295e50dddbb78c6d7c3ab64e",
+  "setup_scene_split": {
+    "reason": "The first 768 MiB calibration passed all health/path checks, with complete B GPU-SHM roundtrip and no extra tiers. Its A call blocked in instrumented output transfer rather than Kernel, so its original NOT_COVERED remains unchanged.",
+    "allowed_calibration_missing_evidence": [
+      "No unique actual pending A Kernel block/resume covering B reclamation"
+    ],
+    "formal_gate_changed": false,
+    "worker_or_arrivals_changed": false,
+    "formal_cases_executed_before_this_revision": 0,
+    "selection": "Reuse the first resource/path-qualified calibration. Do not redraw calibration to obtain a Kernel pause. Run the frozen 15 formal cases and retain every scene miss."
+  }
+}

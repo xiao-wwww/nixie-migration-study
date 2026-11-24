@@ -1,0 +1,832 @@
+{
+  "schema": "e4-provenance-resource-audit-v1",
+  "status": "PASS",
+  "errors": [],
+  "planned_cases": 27,
+  "selected_cases": 27,
+  "completed_cases": 27,
+  "status_counts": {
+    "PASS": 27
+  },
+  "full_batch_audited": true,
+  "cases": [
+    {
+      "case_id": "b16-compute-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-compute-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 86,
+      "host_receipts": 86,
+      "nvml_queries": 86,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3557715968,
+        "wsl_bytes": 5057720320,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "c882d97aace0b1a7a329a5ee9dba9a563231e5d21e1d626ce9c25c88543ad2a3",
+      "exit_barrier_sha256": "cea2f5a9e6df442927bfec2afedd3a37fedad8cd25314145fd097db347bb77cd",
+      "release_sha256": "6f7ad0278520bb113d11d409b8bf05811a284b582f4a5bf9c4f4210d44f411f6"
+    },
+    {
+      "case_id": "b16-compute-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-compute-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 74,
+      "host_receipts": 74,
+      "nvml_queries": 74,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3471196160,
+        "wsl_bytes": 5083533312,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "c8d52a550a83fe2459c3ec92583b0150f28c545da2f9dd8271114a2eea1e5430",
+      "exit_barrier_sha256": "cf78e99b3684ff98a5c6497e7f6ea7d3ecdd2ac87b85ff5b7849b1ef49801b64",
+      "release_sha256": "81f771a06d32e3977ec1fc92178fdbd59bbf0f021d12296e391e1726094477c7"
+    },
+    {
+      "case_id": "b16-compute-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-compute-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 81,
+      "host_receipts": 81,
+      "nvml_queries": 81,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3625410560,
+        "wsl_bytes": 5104914432,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "fec7e900f41eb66766b8bba017766e251f9797bf22b854def2737e980ea72701",
+      "exit_barrier_sha256": "74922664d0b1b4c5a1ab3149cbe873930f634243b0cd2b301f8c8889fa92d8c3",
+      "release_sha256": "23f88cae7b2592efc53773e480915dee17b4b5bc3d8f2bffe74d1be5925e296a"
+    },
+    {
+      "case_id": "b16-memory-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-memory-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 76,
+      "host_receipts": 76,
+      "nvml_queries": 76,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3495235584,
+        "wsl_bytes": 5023465472,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "84532a3f38122992826f4c59f06e6eeb8d6aaab8427ef5fbf62622211aa8afcf",
+      "exit_barrier_sha256": "b59a981d9f05e6bf405bdbdb615580b09e3945e97e2505dffff2b713f731970a",
+      "release_sha256": "212cd93dce0fe9953b3740211343714a8167a6319ed5efa6350e64f80a196b18"
+    },
+    {
+      "case_id": "b16-memory-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-memory-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 80,
+      "host_receipts": 80,
+      "nvml_queries": 80,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3275354112,
+        "wsl_bytes": 4999634944,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "343c3cfa042ef6d961b1cb49a3f7a8e6be53253eb0d8029a773e99c3ddf12bbc",
+      "exit_barrier_sha256": "6dfecc6fa53fe0388478e9b86101bd8af8606c63683cf3fd116c0dcf8530aabe",
+      "release_sha256": "a11407ac8be8ae2664daf334da2d71094ba9b415325b83812d5ce68ec8b0ad73"
+    },
+    {
+      "case_id": "b16-memory-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-memory-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 80,
+      "host_receipts": 80,
+      "nvml_queries": 80,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3220226048,
+        "wsl_bytes": 5033639936,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "091c882ef4d6d17b4117a0ea879cfe068e6d37038dba65089e5b51249ff9daec",
+      "exit_barrier_sha256": "838adc8e3c94f497b744076447c41a2b3dc9e1eb9ecd080f8355d0dda90da68a",
+      "release_sha256": "6d244f7efd5be4e040bf4d024e2d8f72d34c67fbaea70590a74d613ae23138a0"
+    },
+    {
+      "case_id": "b16-intermittent-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-intermittent-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 81,
+      "host_receipts": 81,
+      "nvml_queries": 81,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3185672192,
+        "wsl_bytes": 4994887680,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "2f3c8977822e7f31942e4a09b209d37b24a9104c8ff66627fcbaa8463182395c",
+      "exit_barrier_sha256": "8b46c4b22f570a4f9a685a223240995c6ac3b7ee3e77efe6e3edfe0a02b20ebc",
+      "release_sha256": "314cf25bbd153022b8a450e3ae138a920eaf26e4f4e257d6e57692c16d2682d1"
+    },
+    {
+      "case_id": "b16-intermittent-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-intermittent-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 83,
+      "host_receipts": 83,
+      "nvml_queries": 83,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3081314304,
+        "wsl_bytes": 4992012288,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "556c7d99e4b1e26d8faf62fabc48aef8c32996772d181d90c4c5bdfd92293fa4",
+      "exit_barrier_sha256": "b21bad8ecd211c15e3f23d827bc90e03cf3c3c13375aac73f806562bd95555aa",
+      "release_sha256": "6c8e9b582a980f060365336da787250c0cc34aac5ec4b037913748b92fe6b466"
+    },
+    {
+      "case_id": "b16-intermittent-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b16-intermittent-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 82,
+      "host_receipts": 82,
+      "nvml_queries": 82,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3039580160,
+        "wsl_bytes": 4984225792,
+        "gpu_bytes": 7093288960
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "3b1df680cd387d113bfe4b83aec8e9f237ce91fdcbaf1f77a0e5d239a484d504",
+      "exit_barrier_sha256": "b227b40b5f7a1dbfd93ee7723ce2a0584e1705d7f2463cd1361a97eb9c67e27a",
+      "release_sha256": "24ae493ad8b37b12920dfd8643f54febb51b3b5d94664e8aa1c137256bcb48e2"
+    },
+    {
+      "case_id": "b256-compute-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-compute-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 92,
+      "host_receipts": 92,
+      "nvml_queries": 92,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 2841325568,
+        "wsl_bytes": 5011382272,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "81f555b563dd5c9d04d5ca8bbe292be31115aeb4e4d214fbca6a17694c8bcab5",
+      "exit_barrier_sha256": "558db402f3c82920071f92359b2161ca051903166d49c8959e57ab401cd9b405",
+      "release_sha256": "4b8df98dcf5c334c32ac23318f6204633006b1995a9e50ba13a84420a89e3b9d"
+    },
+    {
+      "case_id": "b256-compute-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-compute-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 96,
+      "host_receipts": 96,
+      "nvml_queries": 96,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3452137472,
+        "wsl_bytes": 5026488320,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "e8fbe290ba3ae2247417c631bbdd2c3c06635d6bb7c6812cf98d32c5e1caedae",
+      "exit_barrier_sha256": "4f7b05e435266959c7eaaeca03305f26eca5f2fc1b60a903c8d8e2b7cc48785f",
+      "release_sha256": "f2ac0a1d8eccbc5fee63d34694af107814bdc6fc71dfabb9bbd7852943890a86"
+    },
+    {
+      "case_id": "b256-compute-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-compute-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 88,
+      "host_receipts": 88,
+      "nvml_queries": 88,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3442561024,
+        "wsl_bytes": 5034246144,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "20b32e3d85d06c380f9ce6e9f85c8c94f014086a0608ef26be1907fa7e9ac70f",
+      "exit_barrier_sha256": "13015b9c61e9c4061ceefd8c6c4d298d9a2a47fb08c9d72f82728395d08ae027",
+      "release_sha256": "35927eb22867cec535ec4675984db9c4a27ebf1571065ead46101f0293f4dcbe"
+    },
+    {
+      "case_id": "b256-memory-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-memory-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 85,
+      "host_receipts": 85,
+      "nvml_queries": 85,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3369603072,
+        "wsl_bytes": 5018890240,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "680ff5444a2dc5921d83a1e7e79d8c3ffa064497befd64843492807f05170bdb",
+      "exit_barrier_sha256": "5fd4108f86f14d7ca330db7c10c8f0108f1444e0611eac52eaa4768a6eb529eb",
+      "release_sha256": "cee48797d6816cfb335a40a8603cddfa9cad3818130236aca50d848a79aa91cc"
+    },
+    {
+      "case_id": "b256-memory-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-memory-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 90,
+      "host_receipts": 90,
+      "nvml_queries": 90,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3331506176,
+        "wsl_bytes": 5034815488,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "353a218db76b233b283f4249ae28ce98cf6ebb875a3aa9ac41299930682dc77e",
+      "exit_barrier_sha256": "60d0e46b3584ca4356f1c6ff105e66a2c87a4d4d4eb01f4ad36427dff56337d9",
+      "release_sha256": "9a4ddde827d352a2dd71e431a4357e6e6bacc1caa297c7663804244fa1f70522"
+    },
+    {
+      "case_id": "b256-memory-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-memory-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 91,
+      "host_receipts": 91,
+      "nvml_queries": 91,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3263946752,
+        "wsl_bytes": 5029801984,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "65f0f0fa216208675ced092e5cbe49646f7026d22e65efee882448b6b10b1038",
+      "exit_barrier_sha256": "a8e0e9598a9cc816f101517f6c087fd714a62f67e49fd7ee7ef2c72f1bd3a5c5",
+      "release_sha256": "2d954c161fb3fcc08932b40703de3edb243d8680f6dc7892cd8cda3c28df5175"
+    },
+    {
+      "case_id": "b256-intermittent-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-intermittent-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 92,
+      "host_receipts": 92,
+      "nvml_queries": 92,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3213692928,
+        "wsl_bytes": 5034225664,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "54df9c8eb4de012f37abedaf7953c400ff18320cab3e4b5db9a85e2bf355ac0a",
+      "exit_barrier_sha256": "603f11f5bcb81b1a443e66823a8b0bc93d1139ad700f50d16699c277d89b3e54",
+      "release_sha256": "a77b86ec43046dac0b53642a464433b82e95cffba2be732f1514ed0917840428"
+    },
+    {
+      "case_id": "b256-intermittent-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-intermittent-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 90,
+      "host_receipts": 90,
+      "nvml_queries": 90,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3470397440,
+        "wsl_bytes": 5016584192,
+        "gpu_bytes": 6841630720
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "0448bf7b079838cf816af6186fc95c17814febc8f5d511d42d4a3e0013262ab1",
+      "exit_barrier_sha256": "c8901e8b02382ccd4451f572532bbb5812f034b9620d48391a89fca19cd949a6",
+      "release_sha256": "979d95c147b7c5e6d2e189ea8c34e1a2892c7ee7392ecf40e3de2d530bef8d6f"
+    },
+    {
+      "case_id": "b256-intermittent-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b256-intermittent-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 92,
+      "host_receipts": 92,
+      "nvml_queries": 92,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3374796800,
+        "wsl_bytes": 4999667712,
+        "gpu_bytes": 6842679296
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "c670d861b8682ee05adbb1ed0c00ea33d484b7bc044a2046c8522ee5a42fae83",
+      "exit_barrier_sha256": "22bef5b1ff6772439aacd4fdd4cd42e36e942f623aa95a24ffc5832286a21501",
+      "release_sha256": "cda668f03b1a751889baadcdb2c7d16f8760b66c4f12f7c97b2eac5392749818"
+    },
+    {
+      "case_id": "b1024-compute-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-compute-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 121,
+      "host_receipts": 121,
+      "nvml_queries": 121,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3301023744,
+        "wsl_bytes": 4987572224,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "86e67ba63ecba79d27e70fc079acdad5aba78c82151642b95cdabe3a4cbc116e",
+      "exit_barrier_sha256": "28e346ea7584668f974918b31f2851fb6e40ce030618482c0a513a1cc27d9bb4",
+      "release_sha256": "0d9f6b53f80e2eff0d8d5bd02bfa6af5051e182308d122f785166b07e0582a4f"
+    },
+    {
+      "case_id": "b1024-compute-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-compute-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 123,
+      "host_receipts": 123,
+      "nvml_queries": 123,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3217088512,
+        "wsl_bytes": 4987809792,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "dc8dd827312b3601377c59d8991a21621430a40917b2bb04119031cacd18001c",
+      "exit_barrier_sha256": "38a5894e92df051b185dabf10109c440ee586f4d5c287eef3f0f4cfcee0e08f9",
+      "release_sha256": "3ab146c15a47e2eb0d61e63552e5d565cc804cd3cea49bc620025856bad9080d"
+    },
+    {
+      "case_id": "b1024-compute-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-compute-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 126,
+      "host_receipts": 126,
+      "nvml_queries": 126,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3144327168,
+        "wsl_bytes": 4982677504,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "b96914be0f645a9a472ab1ad2e66b358313292275063625ce7c20faeee2d9fcd",
+      "exit_barrier_sha256": "182328ce53828c37828d84dd6e3b469b34d83e7b68726817491cadd78a3f5624",
+      "release_sha256": "3b24d6521883e7277deaa6bf1f3d275ecc8f7f1a4eb1c113ca7f55bda14edceb"
+    },
+    {
+      "case_id": "b1024-memory-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-memory-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 126,
+      "host_receipts": 126,
+      "nvml_queries": 126,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3103834112,
+        "wsl_bytes": 4982046720,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "fb1fb4848726a5359de7a817dab6ec6f18b69f78bbef2f23bee9bdfe919e6516",
+      "exit_barrier_sha256": "453a2e7d4d0874d2ce20201b2b9a458de5f6f14bc4677bc0f7306349f561b609",
+      "release_sha256": "0f07e5e1d7b2b06adec0905ccf02f82bfe65edcc3d7cd3733adea9e2514cb107"
+    },
+    {
+      "case_id": "b1024-memory-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-memory-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 128,
+      "host_receipts": 128,
+      "nvml_queries": 128,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3566514176,
+        "wsl_bytes": 5032079360,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "6279b855c706ecf2fdf11436027756a329f6d279d49cfe1fd6f74f4d8d442714",
+      "exit_barrier_sha256": "17ebeccd526d7fca20bb6f3975255d56bb2e3d233a436fa3c9ec8b280d69ace8",
+      "release_sha256": "1372f2cbc808fa0193ee7cf930c14ac328a639e084de4d8d84787beaf0ac9d77"
+    },
+    {
+      "case_id": "b1024-memory-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-memory-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 123,
+      "host_receipts": 123,
+      "nvml_queries": 123,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3515990016,
+        "wsl_bytes": 5032615936,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "5290037c4facbe5446bb1ba29d583d7c8b95f2ed2bcd4ad590b7489d4e70995a",
+      "exit_barrier_sha256": "f5e4e0e253d25ddf8c1584d2598aa5b129e773e7ee1377833e54ede4e97a0a15",
+      "release_sha256": "316937114d574dad5565682d3404547a4c87ad9ec893988e7268a40be12b0657"
+    },
+    {
+      "case_id": "b1024-intermittent-r1-control",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-intermittent-r1-control",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 124,
+      "host_receipts": 124,
+      "nvml_queries": 124,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3442610176,
+        "wsl_bytes": 4991770624,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "228651edcbe878449b7e55446bdffd45dfd68babcac2db02724420c55b1c672d",
+      "exit_barrier_sha256": "0934cda0f18556b91149e1a3bc489edf39ca6b65e4340f8fa8c48e8d69b5e3c8",
+      "release_sha256": "b8cfbb2fe3ecbf67d865d0f40e354096c95bb2b80c2e7b93cd01926694d9d727"
+    },
+    {
+      "case_id": "b1024-intermittent-r1-global",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-intermittent-r1-global",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 120,
+      "host_receipts": 120,
+      "nvml_queries": 120,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3407278080,
+        "wsl_bytes": 4986892288,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "7f8dd598adeefe91da04d9a2698cb8ea251ad0551e02c79fc4a8d1b3ad940526",
+      "exit_barrier_sha256": "f9c020e8b1309d5831bdcdf91ec8ed3d991af1ff902d3f70bb9f178dda27daf6",
+      "release_sha256": "4229ca87b905f5a32fe8e45275cd4adc3ec5d67ae07551c3de818ea0d329b001"
+    },
+    {
+      "case_id": "b1024-intermittent-r1-local",
+      "root": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e4-calibration-02-b1024-intermittent-r1-local",
+      "status": "PASS",
+      "errors": [],
+      "core_validation_status": "PASS",
+      "execution_status": "PASS",
+      "script_snapshot_sha256": {
+        "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+        "e4_case_v2.py": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+        "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc"
+      },
+      "resource_samples": 121,
+      "host_receipts": 121,
+      "nvml_queries": 121,
+      "host_guard_samples_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e4calv2-01\\samples.jsonl",
+      "resource_minima": {
+        "windows_bytes": 3371233280,
+        "wsl_bytes": 4981239808,
+        "gpu_bytes": 6037372928
+      },
+      "loaded_interceptor_path": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target/release/libnixiesidecar.so",
+      "declared_binary_sha256": {
+        "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+        "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+      },
+      "completion_sha256": "eea47729ccd6f605313a5e2170e7bdc9047cbab8ce810585199004681b96ad03",
+      "exit_barrier_sha256": "065b21e049fa4d18ba4261e2d1300ae6b01e130dcce8dcabd93359a756d66dd4",
+      "release_sha256": "fccb3d59d630e9a1ebf49abb5e5d8417449cec469dbed6ed6eca743a0fdd42a6"
+    }
+  ],
+  "original_manifest_sha256": "4b271f37a410d86999437c04ab2df2646358864578c3339111278cef84d288be",
+  "auditor_sha256": "6417f0d0774378d81bd66aac8af12ea51f4af549eb67371d143d50f896edd0b8",
+  "scope": "Supplementary provenance, successful worker exit, cleanup records, and every persisted Windows/NVML resource receipt only. The frozen E4 checker separately establishes numerical/protocol/timing coverage. JSON snapshots are compared by complete parsed values plus original artifact byte hashes; script snapshots use original byte hashes.",
+  "limitations": [
+    "Loaded critical binding paths were observed by each worker; historical in-memory library bytes were not independently hashed. Binary byte identities are the frozen build manifest declaration.",
+    "Exit0 and final daemon/SHM cleanup are historical controller records; raw client-drain and worker lifecycle logs are cross-checked. This audit does not inspect current OS/GPU state.",
+    "No large A output or E3 prerequisite report is read, and E4 compute, migration, or timing results are not revalidated. A selected-case PASS does not mean the entire batch passed."
+  ]
+}

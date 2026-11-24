@@ -1,0 +1,11 @@
+{
+  "schema": "e5-startup-audit-cpu-readiness-v1",
+  "status": "PASS_CPU_TESTS",
+  "tests": 8,
+  "checker_sha256": "098785283d97f55de9b04dc11f2d43382e6f9181cf3e37915589f293e5b3c239",
+  "test_sha256": "d33216e79836f067f0aea46f020bb4e4a28006fdfa90291078b7a5ab745c661d",
+  "whole_case_v4_unchanged_sha256": "c2e7d86a7650cbc4b47cd9b2a2bb6c6bcbf4289ea3d520dd4ac9d6ddf4fbccf8",
+  "controller_v3_static_review": "PASS_ORDER_ONLY",
+  "actual_startup_runtime_validation": "PENDING_NEW_CPU_PROBE_AND_CALIBRATION",
+  "scope": "Independent additive startup-order gate; no GPU/WSL execution"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "MEASURED",
+  "counts": {
+    "native_PASS": 4,
+    "successful_quiescence_pairs": 2365,
+    "call_ack_overlaps": 0,
+    "migration_operations": 2720,
+    "all-resident_PASS": 4,
+    "workspace-migration_PASS": 9,
+    "state-eviction_FAIL": 1,
+    "state-eviction_PASS": 5
+  },
+  "real_app_observed_symbols": {
+    "cublasLtMatmul": 371232,
+    "cublasSgemmStridedBatched": 79320,
+    "cublasSgemm_v2": 363940
+  },
+  "real_app_migration_bytes": {
+    "gpu->shm": 32061259776,
+    "shm->gpu": 31266439168
+  },
+  "physical_gpu_min_free_bytes": 5873074176,
+  "run_count": 23,
+  "decision": "BOUNDED_CUBLAS_AND_APPLICATION_CORRECTNESS; overall research G4 remains INCONCLUSIVE",
+  "full_state_pass_runs": [
+    "20261024-021832-993278-nixie-seed20-pressure100",
+    "20261024-021912-076708-nixie-seed21-pressure100",
+    "20261024-021953-143368-nixie-seed22-pressure100",
+    "20261024-022033-378748-nixie-seed20-pressure100",
+    "20261024-022114-724190-nixie-seed20-resume-pressure100"
+  ],
+  "cap112_state_inconclusive_runs": [
+    "20261024-020735-857615-nixie-seed20",
+    "20261024-020802-237907-nixie-seed20",
+    "20261024-020830-123681-nixie-seed21",
+    "20261024-020859-091981-nixie-seed21",
+    "20261024-020926-783223-nixie-seed22",
+    "20261024-020953-996377-nixie-seed22",
+    "20261024-021021-119191-nixie-seed20-resume",
+    "20261024-021049-286660-nixie-seed21-resume",
+    "20261024-021116-837291-nixie-seed22-resume"
+  ],
+  "limits": [
+    "Single visible GPU0 primary context and one host submission thread",
+    "Six typed LP64 cuBLAS entrypoints; no universal driver/CUDA interception",
+    "Explicit autograd multithreading disabled, FP32 eager apps, deterministic settings",
+    "Instrumented correctness cohort: no performance or device-overlap claim",
+    "Small models and artificial managed budgets: no real physical-capacity pressure claim",
+    "Server checkpoint1 remains separate MPS-only pasted evidence"
+  ],
+  "aggregate_scope": "Call, quiescence and migration totals include PASS Nixie real-application runs only. Original failed attempt and native runs remain separately listed."
+}

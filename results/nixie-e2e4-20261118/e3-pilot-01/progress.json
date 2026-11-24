@@ -1,0 +1,67 @@
+{
+  "phase": "pilot",
+  "planned": 4,
+  "attempted": 1,
+  "passed": 0,
+  "not_covered": 0,
+  "failed": 1,
+  "unexecuted": 3,
+  "rows": [
+    {
+      "case_id": "b16-s20-control",
+      "root_name": "resume-e3-pilot-01-b16-s20-control",
+      "status": "FAIL",
+      "windows_before_bytes": 7438794752,
+      "started_at": "2026-11-18T10:25:31.8245138+08:00",
+      "argv": [
+        "wsl.exe",
+        "-d",
+        "Ubuntu-22.04",
+        "-u",
+        "biubiu",
+        "--",
+        "env",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "/home/biubiu/nixie-test-venv/bin/python",
+        "-B",
+        "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/e3_local_case.py",
+        "--phase",
+        "pilot",
+        "--mode",
+        "control",
+        "--size-mib",
+        "16",
+        "--seed",
+        "20",
+        "--root",
+        "/home/biubiu/nixie-experiments/resume-e3-pilot-01-b16-s20-control",
+        "--repo",
+        "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+        "--build-manifest",
+        "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/build-bounded-01/build-manifest.json",
+        "--host-guard-dir",
+        "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e2e4-20261118/host-guard-e3pilot-01"
+      ],
+      "exit_code": 2,
+      "finished_at": "2026-11-18T10:25:44.2098525+08:00",
+      "completion_sha256": "7c3baa3b31ae7a3b95858f17a142ad364bbc2d5c514f2eca9fd33db21b1cb581",
+      "validation_status": null,
+      "cleanup_status": "PASS"
+    },
+    {
+      "case_id": "b16-s20-local",
+      "root_name": "resume-e3-pilot-01-b16-s20-local",
+      "status": "UNEXECUTED"
+    },
+    {
+      "case_id": "b256-s20-control",
+      "root_name": "resume-e3-pilot-01-b256-s20-control",
+      "status": "UNEXECUTED"
+    },
+    {
+      "case_id": "b256-s20-local",
+      "root_name": "resume-e3-pilot-01-b256-s20-local",
+      "status": "UNEXECUTED"
+    }
+  ]
+}

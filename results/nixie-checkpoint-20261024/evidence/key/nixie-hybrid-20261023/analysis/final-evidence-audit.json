@@ -1,0 +1,257 @@
+{
+  "cohorts": {
+    "hybrid-v1": {
+      "passed": 6,
+      "failed": 1,
+      "runs": [
+        "20261023-085901-330899-flags-off-correctness-regression",
+        "20261023-085914-297452-spatial-cap512-smoke",
+        "20261023-085939-917820-hybrid-cap288-smoke",
+        "20261023-090005-136890-spatial-cap512-gate",
+        "20261023-090013-135291-hybrid-cap288-r1",
+        "20261023-090026-209095-hybrid-cap288-r2",
+        "20261023-090038-403178-hybrid-cap288-r3"
+      ]
+    },
+    "hybrid-v2-spill-close-race-fixed": {
+      "passed": 2,
+      "failed": 1,
+      "runs": [
+        "20261023-090659-195668-flags-off-correctness-regression",
+        "20261023-090705-996188-spatial-cap512-smoke",
+        "20261023-090713-569466-hybrid-cap288-smoke"
+      ]
+    },
+    "hybrid-v3-atomic-evidence": {
+      "passed": 25,
+      "failed": 0,
+      "runs": [
+        "20261023-141259-472686-flags-off-correctness-regression",
+        "20261023-141306-560339-spatial-cap512-smoke",
+        "20261023-141314-326231-hybrid-cap288-smoke",
+        "20261023-141325-328533-spatial-cap512-gate",
+        "20261023-141333-394763-hybrid-cap288-r1",
+        "20261023-141346-266016-hybrid-cap288-r2",
+        "20261023-141358-706338-hybrid-cap288-r3",
+        "20261023-141412-280793-comparison-hybrid-fifo-r1",
+        "20261023-141426-370136-comparison-temporal-fifo-r1",
+        "20261023-141446-037819-comparison-native-r1",
+        "20261023-141454-805333-comparison-temporal-fifo-r2",
+        "20261023-141514-387825-comparison-hybrid-fifo-r2",
+        "20261023-141527-763904-comparison-native-r2",
+        "20261023-141536-373963-comparison-native-r3",
+        "20261023-141544-696977-comparison-hybrid-fifo-r3",
+        "20261023-141558-249604-comparison-temporal-fifo-r3",
+        "20261023-141617-973019-comparison-native-r4",
+        "20261023-141626-756259-comparison-temporal-fifo-r4",
+        "20261023-141646-572989-comparison-hybrid-fifo-r4",
+        "20261023-141700-511660-comparison-temporal-fifo-r5",
+        "20261023-141720-066118-comparison-native-r5",
+        "20261023-141728-612069-comparison-hybrid-fifo-r5",
+        "20261023-141742-194935-profile-native",
+        "20261023-141751-848933-profile-temporal-fifo",
+        "20261023-141802-339501-profile-spatial-fifo"
+      ]
+    }
+  },
+  "final_runs": 25,
+  "final_passed": 25,
+  "positive_migration_operations": 2652,
+  "whole_group_stops": 690,
+  "sidecar_sync_acknowledgements": 2377,
+  "os_dead_acknowledgements": 10,
+  "nonzero_host_submission_drains": [
+    {
+      "run_id": "20261023-141346-266016-hybrid-cap288-r2",
+      "pid": 335442,
+      "sequence": 41,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 280415
+    },
+    {
+      "run_id": "20261023-141454-805333-comparison-temporal-fifo-r2",
+      "pid": 343889,
+      "sequence": 56,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 329878
+    },
+    {
+      "run_id": "20261023-141700-511660-comparison-temporal-fifo-r5",
+      "pid": 359375,
+      "sequence": 84,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 221951
+    },
+    {
+      "run_id": "20261023-141728-612069-comparison-hybrid-fifo-r5",
+      "pid": 362812,
+      "sequence": 57,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 261741
+    },
+    {
+      "run_id": "20261023-141751-848933-profile-temporal-fifo",
+      "pid": 365633,
+      "sequence": 49,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 297287
+    },
+    {
+      "run_id": "20261023-141751-848933-profile-temporal-fifo",
+      "pid": 365628,
+      "sequence": 41,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 14213218
+    },
+    {
+      "run_id": "20261023-141802-339501-profile-spatial-fifo",
+      "pid": 366969,
+      "sequence": 41,
+      "in_flight_begin": 1,
+      "in_flight_end": 0,
+      "sync_success": true,
+      "duration_ns": 12815885
+    }
+  ],
+  "minimum_sampled_gpu_free_bytes": 5249171456,
+  "profiles": [
+    {
+      "run_id": "20261023-141742-194935-profile-native",
+      "status": "UNMEASURED",
+      "errors": [
+        "No independent upper bound on cross-process CUPTI/host clock calibration error was established",
+        "Task 1: zero actual CUDA kernel activities (CUPTI may be unavailable)",
+        "Task 2: zero actual CUDA kernel activities (CUPTI may be unavailable)"
+      ],
+      "source": "Separate instrumented torch.profiler CPU+CUDA Chrome traces",
+      "time_alignment": "Nominal explicit baseTimeNanoseconds plus Chrome activity timestamps, checked against Unix wall anchors; cross-process device calibration error remains unbounded",
+      "nominal_time_alignment_valid": false,
+      "clock_calibration_uncertainty_ns": null,
+      "clock_calibration_limit": "Profiler-exported clock calibration is used; cross-process calibration uncertainty was not independently measured",
+      "cuda_kernel_records": 0,
+      "per_process_clocks": [
+        {
+          "task": 1,
+          "pid": 364430,
+          "base_time_nanoseconds": 1790857026000000000,
+          "cuda_kernel_records": 0,
+          "wall_anchor_start_ns": 1792736264005520316,
+          "wall_anchor_end_ns": 1792736268308374492
+        },
+        {
+          "task": 2,
+          "pid": 364431,
+          "base_time_nanoseconds": 1790857026000000000,
+          "cuda_kernel_records": 0,
+          "wall_anchor_start_ns": 1792736264005308248,
+          "wall_anchor_end_ns": 1792736268306744735
+        }
+      ],
+      "candidate_device_busy_union_ns": null,
+      "candidate_cross_pid_kernel_overlap_ns": null,
+      "candidate_cross_pid_kernel_overlap_fraction": null,
+      "candidate_max_active_device_pids": null,
+      "cross_pid_kernel_overlap_ns": null,
+      "device_overlap_observed": null,
+      "interpretation": "Per-process kernel activity is retained. Candidate intersections on nominal clocks cannot establish or exclude cross-process device overlap without a calibration-error bound; CPU permission overlap is a separate result",
+      "performance_comparison_allowed": false,
+      "instrumentation_limit": "Do not compare profiled timings directly with uninstrumented benchmark makespans"
+    },
+    {
+      "run_id": "20261023-141751-848933-profile-temporal-fifo",
+      "status": "UNMEASURED",
+      "errors": [
+        "No independent upper bound on cross-process CUPTI/host clock calibration error was established",
+        "Task 1: zero actual CUDA kernel activities (CUPTI may be unavailable)",
+        "Task 2: zero actual CUDA kernel activities (CUPTI may be unavailable)"
+      ],
+      "source": "Separate instrumented torch.profiler CPU+CUDA Chrome traces",
+      "time_alignment": "Nominal explicit baseTimeNanoseconds plus Chrome activity timestamps, checked against Unix wall anchors; cross-process device calibration error remains unbounded",
+      "nominal_time_alignment_valid": false,
+      "clock_calibration_uncertainty_ns": null,
+      "clock_calibration_limit": "Profiler-exported clock calibration is used; cross-process calibration uncertainty was not independently measured",
+      "cuda_kernel_records": 0,
+      "per_process_clocks": [
+        {
+          "task": 1,
+          "pid": 365633,
+          "base_time_nanoseconds": 1790857026000000000,
+          "cuda_kernel_records": 0,
+          "wall_anchor_start_ns": 1792736274656873926,
+          "wall_anchor_end_ns": 1792736278178187028
+        },
+        {
+          "task": 2,
+          "pid": 365628,
+          "base_time_nanoseconds": 1790857026000000000,
+          "cuda_kernel_records": 0,
+          "wall_anchor_start_ns": 1792736274656765553,
+          "wall_anchor_end_ns": 1792736278393289867
+        }
+      ],
+      "candidate_device_busy_union_ns": null,
+      "candidate_cross_pid_kernel_overlap_ns": null,
+      "candidate_cross_pid_kernel_overlap_fraction": null,
+      "candidate_max_active_device_pids": null,
+      "cross_pid_kernel_overlap_ns": null,
+      "device_overlap_observed": null,
+      "interpretation": "Per-process kernel activity is retained. Candidate intersections on nominal clocks cannot establish or exclude cross-process device overlap without a calibration-error bound; CPU permission overlap is a separate result",
+      "performance_comparison_allowed": false,
+      "instrumentation_limit": "Do not compare profiled timings directly with uninstrumented benchmark makespans"
+    },
+    {
+      "run_id": "20261023-141802-339501-profile-spatial-fifo",
+      "status": "UNMEASURED",
+      "errors": [
+        "No independent upper bound on cross-process CUPTI/host clock calibration error was established",
+        "Task 1: zero actual CUDA kernel activities (CUPTI may be unavailable)",
+        "Task 2: zero actual CUDA kernel activities (CUPTI may be unavailable)"
+      ],
+      "source": "Separate instrumented torch.profiler CPU+CUDA Chrome traces",
+      "time_alignment": "Nominal explicit baseTimeNanoseconds plus Chrome activity timestamps, checked against Unix wall anchors; cross-process device calibration error remains unbounded",
+      "nominal_time_alignment_valid": false,
+      "clock_calibration_uncertainty_ns": null,
+      "clock_calibration_limit": "Profiler-exported clock calibration is used; cross-process calibration uncertainty was not independently measured",
+      "cuda_kernel_records": 0,
+      "per_process_clocks": [
+        {
+          "task": 1,
+          "pid": 366969,
+          "base_time_nanoseconds": 1790857026000000000,
+          "cuda_kernel_records": 0,
+          "wall_anchor_start_ns": 1792736285203262606,
+          "wall_anchor_end_ns": 1792736288877873912
+        },
+        {
+          "task": 2,
+          "pid": 366975,
+          "base_time_nanoseconds": 1790857026000000000,
+          "cuda_kernel_records": 0,
+          "wall_anchor_start_ns": 1792736285203855236,
+          "wall_anchor_end_ns": 1792736288879355259
+        }
+      ],
+      "candidate_device_busy_union_ns": null,
+      "candidate_cross_pid_kernel_overlap_ns": null,
+      "candidate_cross_pid_kernel_overlap_fraction": null,
+      "candidate_max_active_device_pids": null,
+      "cross_pid_kernel_overlap_ns": null,
+      "device_overlap_observed": null,
+      "interpretation": "Per-process kernel activity is retained. Candidate intersections on nominal clocks cannot establish or exclude cross-process device overlap without a calibration-error bound; CPU permission overlap is a separate result",
+      "performance_comparison_allowed": false,
+      "instrumentation_limit": "Do not compare profiled timings directly with uninstrumented benchmark makespans"
+    }
+  ]
+}

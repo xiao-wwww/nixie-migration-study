@@ -1,0 +1,198 @@
+{
+  "schema": "e5-app-worker-contract-v1",
+  "status": "FROZEN_CPU_REVIEWED_NOT_GPU_CALIBRATED_NOT_CORE_PROTOCOL_APPROVAL",
+  "worker": "e5_app_worker.py",
+  "worker_sha256": "0dfb48ac2c423dc00f12896226adae0f225d1f26800a03d3e6ad5867f9e48648",
+  "cohort": "correctness_instrumented_v1",
+  "parent_approved_training_count": "B total64 = pre_epoch1 plus post_release63; C total64 entirely after its external arrival. B pre_epoch_steps is not measured-step count.",
+  "native_reference_policy": "Fresh same-worker seed/shape/lifecycle/data/model references required. Historical64 inventory is context only.",
+  "CLI": [
+    "/home/biubiu/nixie-experiments/gap-study-20261023/apps/venv/bin/python",
+    "-B",
+    "-u",
+    "<new-E5-mount>/e5_app_worker.py",
+    "--root",
+    "<new-linux-case>",
+    "--assets",
+    "/home/biubiu/nixie-experiments/gap-study-20261023/apps",
+    "--role",
+    "A|B|C",
+    "--backend",
+    "native|nixie"
+  ],
+  "environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "native": "Remove LD_PRELOAD and NIXIE_*; preserve same application code/config.",
+    "nixie": "NIXIE_E5_COHORT=1; NIXIE_E5_ROLE=A|B|C; NIXIE_E5_MANIFEST absolute immutable config path. Config may be published after CPU-ready, but new core open must precede any GPU permit. Worker validates actual PID/starttime/session/scope before first CUDA; legacy NIXIE_BOUNDED_EVICTION rejected."
+  },
+  "design_example": {
+    "schema": "e5-app-case-v1",
+    "session_id": "<unique>",
+    "cohort": "correctness_instrumented_v1",
+    "seeds": {
+      "A": 20,
+      "B": 20,
+      "C": 120
+    },
+    "A": {
+      "requests": 48,
+      "tokens_per_request": 16,
+      "arrival_pattern": "steady|burst",
+      "steady_interval_ns": 1000000000,
+      "burst_size": 4,
+      "burst_interval_ns": 4000000000
+    },
+    "training": {
+      "width": 4096,
+      "batch": 128,
+      "steps": 64,
+      "B_warmup_steps": 1,
+      "hash_chunk_mib": 8,
+      "evaluation_samples": 2048
+    }
+  },
+  "markers": {
+    "CPU preload": "Role folder is created by worker; parent waits ROLE/cpu-ready.json. C has CPU MNIST and CPU model, no application CUDA call.",
+    "GPU admission": "root/ROLE.gpu-allow.json = {session_id,role,allow:true,monotonic_ns}; C additionally waits root/C-arrival.json first.",
+    "C external arrival": "root/C-arrival.json = {session_id,scheduled_ns,emitted_ns}; same fixed timestamp across strategies, chosen by separate calibration.",
+    "unified epoch": "After A/ready and B/ready (B full state after1step), root/measure-go.json={session_id,epoch_ns}.",
+    "A arrivals": "root/arrivals/0000.json..0047.json: {session_id,request_id,prompt_id:request_id%4,scheduled_ns,emitted_ns}; fixed independent publisher.",
+    "B resume": "root/B.work-allow.json={session_id,role:B,allow:true,monotonic_ns,reason,core_receipt}; wait condition permits at C arrival; migration condition permits only after C exit0/drain and B restore. Worker makes same full checkpoint readback then63updates.",
+    "exit": "Each role emits ROLE/finish-ready.json while GPU state remains live; root/ROLE.exit-allow.json permits its owned release/exit. C must be individually releasable before B restoration; no all-three exit deadlock."
+  },
+  "controller_native_reference_sequences": {
+    "A": [
+      "Create fresh root/design",
+      "Launch A with native env",
+      "Observe CPU ready; issue A GPU permit",
+      "Observe A warm ready; establish epoch",
+      "Publish exactly48 fixed arrivals",
+      "Observe A finish-ready; issue A exit permit",
+      "Require actual exit0 and complete raw numerical audit"
+    ],
+    "B": [
+      "Launch B CPU; GPU permit",
+      "Observe B complete warm checkpoint at step1",
+      "Establish epoch; issue B work permit using fixed reference hold schedule",
+      "Observe same full checkpoint then63 updates/eval/fullstate",
+      "Finish-ready; B exit permit; actual exit0"
+    ],
+    "C": [
+      "Launch C CPU only",
+      "Publish fixed C arrival then C GPU admit",
+      "Observe model-only GPU ready then first-optimizer-state-ready at step1",
+      "Require64updates/eval/fullstate; finish-ready",
+      "C exit permit; actual exit0; for Nixie require core registry/handles drain"
+    ]
+  },
+  "raw_evidence": {
+    "A": "Raw per-request logits binary plus per-token dtype/shape/offset/bytes/SHA; forward/token_end/output_verify spans; complete request tokens and service timing includes payload verification.",
+    "B_C": "All64losses/steps, full model+optimizer tensor/scalar inventory and aggregate digest, separate complete gradients digest, raw CPU/CUDA RNG bytes+hashes, raw int64 little-endian full data-order with hash/cursor, raw eval int64 little-endian predictions and fixed CPU-preloaded targets.",
+    "timestamps": "C arrival/admission/modelready/firststep/compute_end/validation_end/release_candidate/actualexit(controller); B constructed host-hold begin/end and postrelease validation; A actual pending derived from arrivals and service completion.",
+    "release": "torch allocated/reserved counters are diagnostic, not proof of complete Nixie release; core client/generation drain plus real exit0 is mandatory.",
+    "numerical_profile": "ROLE/numerical-profile.json excludes roots/session/times, binds role seed assets dtype optimizer/warmup/steps and is SHA-bound by cpu-ready and result.",
+    "training_step_inputs": "Every optimizer_step has step_start_ns/step_end_ns/completed_ns, batch_input_sha256 of normalized CPU float32 pixels, batch_target_sha256 of int64 labels, batch_indices_sha256 of int64 order indices.",
+    "first_cuda": "ROLE/first-cuda.json gives actual application set_device call_start_ns/end_ns after permission; C must remain before this CPU-only. This is not a claim about hidden library internals.",
+    "training_offline_verification": "ROLE/data-order.bin and eval-targets.bin are written once during CPU preload, before cpu-ready; hashes/bytes/dtype in numerical-profile and result. Independent checker can recompute step index SHA and accuracy. Tensor raw state bytes are not saved: complete model/optimizer/gradient per-tensor digests can be compared to same-worker Native reference but cannot themselves be independently recomputed."
+  },
+  "CUDA_scope": {
+    "application": "One Python submitting thread; default/current stream checked; no explicit torch.Stream or graph; intra/inter-op threads1 and autograd multithreading disabled.",
+    "not_proven": "PyTorch/cuBLAS internal streams/threads, dynamic KV/allocator behavior, backend coverage and 3PID migration safety require new core audit and guarded calibration.",
+    "API_stack": [
+      "PyTorch ATen kernels",
+      "cuBLAS GEMM/SetStream",
+      "cudaMalloc/free/caching allocator",
+      "H2D minibatches",
+      "D2H logits/state/predictions",
+      "forward/backward/Adam",
+      "CUDA context synchronization"
+    ],
+    "E4_not_applicable": [
+      "A Pythia exceeds64MiB observer limit",
+      "Three role lifetimes and C new registrations",
+      "Dynamic KV, training temporaries and library workspaces",
+      "Held-session ordinary allocations require deliberate core scope"
+    ],
+    "library_identity": "dladdr records critical runtime/cuBLAS symbols and SHA256 of each resolved library; each unique resolved path is hashed once per worker, avoiding repeated large-library reads during C admission."
+  },
+  "budget_candidates": [
+    {
+      "width": 4096,
+      "parameters": 20037642,
+      "parameter_bytes": 80150568,
+      "gradient_bytes": 80150568,
+      "Adam_moment_bytes": 160301136,
+      "persistent_model_grad_moments_bytes": 320602272,
+      "estimated_peak_without_context_allocator": 454820000
+    },
+    {
+      "width": 6144,
+      "parameters": 42639370,
+      "parameter_bytes": 170557480,
+      "gradient_bytes": 170557480,
+      "Adam_moment_bytes": 341114960,
+      "persistent_model_grad_moments_bytes": 682229920,
+      "estimated_peak_without_context_allocator": 900333728
+    },
+    {
+      "width": 8192,
+      "parameters": 73629706,
+      "parameter_bytes": 294518824,
+      "gradient_bytes": 294518824,
+      "Adam_moment_bytes": 589037648,
+      "persistent_model_grad_moments_bytes": 1178075296,
+      "estimated_peak_without_context_allocator": 1513619616
+    }
+  ],
+  "budget_freeze_policy": "First W4096 NativeA/B/C measured physical increments and managed live/peak inventory. Candidate managed budget around768\u20131024MiB and SHM768MiB are not accepted measurements; require max(A+B,A+C)<=cap<combinedABC and full B eviction fills C deficit, plus independent host/WSL/GPU floors. SHM same-PID strict guard requires B migrated inventory+256MiB<pool. If768 fails, separately calibrate1024; never change after formal freeze.",
+  "guards_unchanged": {
+    "Windows_preWSL_bytes": 4831838208,
+    "Windows_inside_start_bytes": 4294967296,
+    "Windows_runtime_bytes": 1073741824,
+    "WSL_runtime_bytes": 1610612736,
+    "GPU_runtime_bytes": 1073741824,
+    "host_nonce_seconds": 3
+  },
+  "old_component_sha256": {
+    "real_app_worker.py": "971a7ec6d2768871fba98950ca288ddc8dcaf99e080acf90fbf4c9d4838f1b16",
+    "capacity_worker.py": "efef24ed30f156874aef415af91b9a00a075cf1ad281b1cb531a397f6769d347",
+    "run_mixed_capacity.py": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+    "capacity_math.py": "41cc1250dd6389f1c4186a425ae7569542ae23451814daa50df62f87d5702a59",
+    "run_cublas.py": "aaa9042318c58698a4e4a6483bfbc1053255c9782aac4c12bae753a99542c486",
+    "validate_capacity.py": "e720ae6450f3349aeda984d2f2468d973cf5ec3c20b4bce3a1077b2f8cfcfe09"
+  },
+  "limitations": [
+    "Constructed cooperative host checkpoint, not natural in-flight preemption.",
+    "Full-logit/state output instrumentation remains in recorded application workflow; no E6 performance claim.",
+    "48requests establish flow/phenomenon, not stable tail latency.",
+    "Worker alone cannot authorize core migration or declare budget feasibility."
+  ],
+  "parent_selected_seed_pairs": [
+    {
+      "repeat": 1,
+      "A": 20,
+      "B": 20,
+      "C": 120
+    },
+    {
+      "repeat": 2,
+      "A": 21,
+      "B": 21,
+      "C": 121
+    },
+    {
+      "repeat": 3,
+      "A": 22,
+      "B": 22,
+      "C": 122
+    }
+  ],
+  "seed_selection_authority": "Root selected fresh A/B seeds20..22 and C seeds120..122; historical41..46 are ineligible context only.",
+  "freeze_rule": "Executed worker is immutable; any necessary subsequent change requires a new version and fresh reference identities."
+}

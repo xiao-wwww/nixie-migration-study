@@ -1,0 +1,19 @@
+{
+  "schema": "nixie-switch-temporal-evidence-v2",
+  "command": "/usr/bin/python3 -m unittest -v test_switch_critical_path.py",
+  "tests_passed": 13,
+  "tests_failed": 0,
+  "elapsed_seconds": 0.004,
+  "result": "PASS",
+  "evidence_note": "Summary of actual tool execution; not a raw stdout transcript.",
+  "files": [
+    {
+      "path": "scripts/analyze_switch_critical_path.py",
+      "sha256": "6342d2b11ab9161423e667b9892b1f7f1621f7091c2ee7b75f86fb2707e5b81e"
+    },
+    {
+      "path": "scripts/test_switch_critical_path.py",
+      "sha256": "720834609595d63475948b240170d70c0317094dbca964e02d6c332f7f117c93"
+    }
+  ]
+}

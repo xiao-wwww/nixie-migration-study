@@ -1,0 +1,85 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041254-612096-hybrid-tuned-w8192-s45-n2",
+    "width": 8192,
+    "max_active": 2,
+    "quantum_ms": 250,
+    "seed": 45,
+    "steps": 64,
+    "policy": "hybrid-tuned",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 15.60821104,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "NOT_APPLICABLE_NO_MIGRATION",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041318-456754-temporal-tuned-w8192-s45-n2",
+    "width": 8192,
+    "max_active": 1,
+    "quantum_ms": 250,
+    "seed": 45,
+    "steps": 64,
+    "policy": "temporal-tuned",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 15.973935909,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "NOT_APPLICABLE_NO_MIGRATION",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041343-227622-temporal-tuned-w8192-s43-n2",
+    "width": 8192,
+    "max_active": 1,
+    "quantum_ms": 250,
+    "seed": 43,
+    "steps": 64,
+    "policy": "temporal-tuned",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 16.188232923,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "NOT_APPLICABLE_NO_MIGRATION",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041408-208138-temporal-tuned-w8192-s41-n2",
+    "width": 8192,
+    "max_active": 1,
+    "quantum_ms": 250,
+    "seed": 41,
+    "steps": 64,
+    "policy": "temporal-tuned",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 16.388126326,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "NOT_APPLICABLE_NO_MIGRATION",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2",
+    "width": 12288,
+    "max_active": 1,
+    "quantum_ms": 250,
+    "seed": 41,
+    "steps": 64,
+    "policy": "temporal-tuned",
+    "status": "FAIL",
+    "validation_status": "FAIL",
+    "makespan_s": null,
+    "observed_quantum_ms": null,
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true
+  }
+]

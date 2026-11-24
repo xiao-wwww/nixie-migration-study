@@ -1,0 +1,168 @@
+{
+  "scope": "Completed root design/summary JSON only; no current-daemon/build-manifest/source-final/final-state snapshot",
+  "files": [
+    {
+      "path": "exit-diagnosis-design.json",
+      "status": "IDENTICAL",
+      "bytes": 323,
+      "sha256": "2b97164b979be58a9029fc86f4a5bc951c506d59d1284aa4a987a2a3c45a58fa"
+    },
+    {
+      "path": "exit-diagnosis-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 1256,
+      "sha256": "6628600300780b16297010e29057df07e4551b8b7e59e417aa14b1bf42e1be14"
+    },
+    {
+      "path": "exit-fix-verification-design.json",
+      "status": "IDENTICAL",
+      "bytes": 903,
+      "sha256": "0be09986b37b05c368a1834dc80da8ea1ede07914ab720f47d9b26c4582a3917"
+    },
+    {
+      "path": "exit-fix-verification-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 1248,
+      "sha256": "9de7813d2c9d0d67e80c5e31110fcc76d13c799f9f837e11d0eb299519fbc7bb"
+    },
+    {
+      "path": "capacity-calibration.json",
+      "status": "IDENTICAL",
+      "bytes": 627,
+      "sha256": "7bf848aea81d1526115fe096dc453e77ac81708c4ffeb8eb344e5fbf48acbc00"
+    },
+    {
+      "path": "capacity-gates-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 704,
+      "sha256": "e4e01f5e5e19285f4f53fd3fd479b0d0e4e95d5972d6f1f461f2bf0d8938e3b8"
+    },
+    {
+      "path": "capacity-native-screening-design.json",
+      "status": "IDENTICAL",
+      "bytes": 684,
+      "sha256": "6351f55c7e153deaa166345f9e8e0abfe93295dea1a4dd784468650a27871d6f"
+    },
+    {
+      "path": "capacity-native-screening-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 8863,
+      "sha256": "1cb48f4368ce0052e606455dad35fc47e96d7637f60ccf7000b93b15c8d550f5"
+    },
+    {
+      "path": "capacity-native-order-w8192.json",
+      "status": "IDENTICAL",
+      "bytes": 245,
+      "sha256": "dd00e90358ad21c7c3d35a87b90783035af35e2e91a46264899775daa7c00df4"
+    },
+    {
+      "path": "capacity-native-order-w10240.json",
+      "status": "IDENTICAL",
+      "bytes": 245,
+      "sha256": "44439d1214e331af5c9838f914154d4c472c47685104e1e98fd1856553661803"
+    },
+    {
+      "path": "capacity-native-order-w12288.json",
+      "status": "IDENTICAL",
+      "bytes": 245,
+      "sha256": "1bcc6b6dc12c74ee0fd941f673c48ed5c8f5406c193f0dc750999d87d8903e59"
+    },
+    {
+      "path": "capacity-boundary-design.json",
+      "status": "IDENTICAL",
+      "bytes": 330,
+      "sha256": "30c5a5e23b4df3a5e4aa7df626ee1806ee73dd2fd5320abf274185e7f0030182"
+    },
+    {
+      "path": "capacity-boundary-solo-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 370,
+      "sha256": "de7b4431ec97b548327e01884ad8b9c64000a68f93fe9d770ea0357407c1730e"
+    },
+    {
+      "path": "capacity-smaller-shm-design.json",
+      "status": "IDENTICAL",
+      "bytes": 401,
+      "sha256": "63bfca1784b2c9cb8fc5c57aea97c4aba4688fc87a72a43da089edbcf3eaf912"
+    },
+    {
+      "path": "capacity-upper-solo-design.json",
+      "status": "IDENTICAL",
+      "bytes": 518,
+      "sha256": "2047b48468dae4a86699347ddcfaa0d5f478c108207f585708eb144a288be97c"
+    },
+    {
+      "path": "capacity-upper-solo-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 177,
+      "sha256": "196c70bd80278043bb06e707ff4294d674bf8ee8237fae09e1148f8cc2fe23c3"
+    },
+    {
+      "path": "capacity-hostfix-gates-design.json",
+      "status": "IDENTICAL",
+      "bytes": 508,
+      "sha256": "86cb263984da775a31a87e6a4f9320a7ad5f90ad4d0776f9403668b256edf665"
+    },
+    {
+      "path": "capacity-hostfix-gates-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 450,
+      "sha256": "c264700c9c0c026c15c6f3738b245f557c359685e90d61e279f8dee141efbffd"
+    },
+    {
+      "path": "capacity-backend-ready-gates-design.json",
+      "status": "IDENTICAL",
+      "bytes": 454,
+      "sha256": "302fdf3bbc1b872dbdff65af5d98aabcfe7145cd62e62ca9ad8cdb179893b093"
+    },
+    {
+      "path": "capacity-backend-ready-gates-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 274,
+      "sha256": "620289a655463ac18845f281753f7c43e30b4cac1721283f402f4ad01b4dd87e"
+    },
+    {
+      "path": "mixed-native-screening-design.json",
+      "status": "IDENTICAL",
+      "bytes": 945,
+      "sha256": "eac9c45b6dd436d65a02d4eb4067b9e0b9af42fd68603cc6776508e1f7867122"
+    },
+    {
+      "path": "mixed-native-screening-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 4286,
+      "sha256": "76a620fe0ddbbe1f143fd158fb581300ec5a34eee69214603d637cbd8e3d6e67"
+    },
+    {
+      "path": "overlap-native-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 2276,
+      "sha256": "ae876e9c0782b5ef97595f320afd40fd7328486078e9d741d0a03bee58f2e2e1"
+    },
+    {
+      "path": "overlap-nixie-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 1478,
+      "sha256": "1806c72578a322a38acf913ab6a85c2f0d8027673c26bb7add02c232bb16a0e3"
+    },
+    {
+      "path": "cupti-suite-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 3851,
+      "sha256": "79da93b660b4c9c127f6fa8af6720b565d582e392577c79e495bcc80c1a3deb9"
+    },
+    {
+      "path": "20261024-034853-113918-native-cache-aware-series-design.json",
+      "status": "IDENTICAL",
+      "bytes": 2830,
+      "sha256": "1a1dcad5d37fe1bc7e935d18f72c90b8bacc7282ab985ef637ef1b65019a87e8"
+    },
+    {
+      "path": "20261024-034853-113918-native-cache-aware-series-summary.json",
+      "status": "IDENTICAL",
+      "bytes": 4133,
+      "sha256": "6fbb494dec4d79f878b29d620eeb9ba8a75ca66db3e90564d8da9c877cc4e46f"
+    }
+  ],
+  "status": "PASS"
+}

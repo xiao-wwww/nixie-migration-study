@@ -1,0 +1,29 @@
+{
+  "schema": "e5-native-w2048-r1-external-inputs-v1",
+  "created_at": "2026-11-18T15:21:45.2536331+08:00",
+  "scope": "Fresh B/C numerical references for smaller pre-formal calibration candidate. No E5 formal cases.",
+  "files": {
+    "e5_app_worker_v2.py": "6fcafbb87f8ce5219e09acceed0fc4dc1f8e78d0335ad2d29007437a7ce8a00c",
+    "e5_native_case_v2.py": "6ea811d740cb51e58cba7a4432e0a2171e7117a3aa2becd4211d3f61007ceab2",
+    "e5_native_audit_v2.py": "f4e0063bcb8bf11567386200e53165692af78e543c0cd80f0be5b9cd02acf63e",
+    "run_native_w2048_r1_v1.ps1": "c9d39657d8abe3bf2c8c463147fb35b44295f0fdf4e72357b947c590c4dc2aa4",
+    "watch_memory_bounded.ps1": "8924be9a27e039ff920a43fcca49be333dcba48d36cfe3114e2110481917d0ff"
+  },
+  "cases": [
+    {
+      "role": "B",
+      "repeat": 1,
+      "width": 2048,
+      "arrival": "steady",
+      "root": "e5-native-b-w2048-r1-01"
+    },
+    {
+      "role": "C",
+      "repeat": 1,
+      "width": 2048,
+      "arrival": "steady",
+      "root": "e5-native-c-w2048-r1-01"
+    }
+  ],
+  "old_references_preserved": true
+}

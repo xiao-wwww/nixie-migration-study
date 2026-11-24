@@ -1,0 +1,14 @@
+{
+  "native": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-020442-485071-native-seed20",
+  "test": "/home/biubiu/nixie-experiments/cublas-20261024/real-app-runs/20261024-021317-864422-nixie-seed20-pressure100",
+  "checks": {
+    "full_model_adam_state_identical": true,
+    "initial_training_state_identical": true,
+    "all_token_ids_and_full_logits_identical": true,
+    "training_accuracy_identical": true,
+    "every_training_loss_identical": true
+  },
+  "status": "PASS",
+  "source_run_status": "FAIL",
+  "scope": "Numerical equivalence only; independent from protocol/call/exit gates"
+}

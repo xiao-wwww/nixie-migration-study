@@ -1,0 +1,20 @@
+{
+  "cohort": "HOSTMEM_STORAGE_REPAIR_GATE",
+  "widths": [
+    10240,
+    12288
+  ],
+  "steps": 32,
+  "seeds": [
+    20,
+    21
+  ],
+  "shmem_mib": 2048,
+  "hostmem_base_mib": 256,
+  "hostmem_burst_mib": 0,
+  "managed_mib": 4096,
+  "gpu_floor_mib": 1024,
+  "ram_floor_mib": 1536,
+  "boundary": "Exact all-loss/model/gradient/Adam comparison and migration protocol; not physical hard-OOM or performance proof",
+  "failure_rule": "Stop escalation on first failure; preserve original failed resource attempts"
+}

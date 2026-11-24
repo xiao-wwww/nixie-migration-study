@@ -1,0 +1,32 @@
+{
+  "schema": "e5-core-independent-design-review-v1",
+  "status": "DESIGN_REVIEWED_IMPLEMENTATION_AND_RUNTIME_GATES_PENDING",
+  "reviewed_file": "core-protocol-design.json",
+  "scope": "Read-only design review; no compilation, WSL or GPU execution",
+  "supported_design_choices": [
+    "Separate default-off three-client state machine and isolated source tree; keep the original and E3/E4 endpoints unchanged",
+    "All three identities known before CUDA; C handshake/admission unavailable before fixed arrival plus successful explicit admission",
+    "B cooperative complete step-1 checkpoint with exact managed handle generations; dynamic A inventory rather than an invalid stale-A snapshot",
+    "Same migration/admission path for global/local, differing in A stop targets; wait uses completed B exit/free before C admission",
+    "B restoration only after C useful work, frozen verification, actual exit0, deregistration and zero residual state",
+    "Pre-reserved role allocation credit can avoid an ordinary automatic-migration request while A is active, provided it preserves allocation/lease/table invariants",
+    "Complete small-allocation managed accounting and separate physical-driver/context guard; quota totals alone do not establish actual ABC pressure"
+  ],
+  "required_implementation_checks": [
+    "Role authorization, logical allocation credit, and physical GPU residency must be separate values. Evicted B allocations remain logically live in SHM while physical GPU credit is unavailable until a successful restore phase",
+    "C authorization must be atomically downstream of complete successful D2H and Copied/capacity publication. Neither pending/cancelled copy nor ledger-only subtraction may authorize it",
+    "Reserve/pending/commit/free arithmetic must cover rounded actual handles, reject overflow and every quota breach, and preserve exact pointer/allocation-generation identity",
+    "Allocation rollback must release all partial VA/physical/table/storage state and pending credit on every failure, including insertion/registration errors. Failed free cannot invent released credit",
+    "A allocation in the local copy window must not depend on the same daemon actor that is awaiting that copy; if a remaining shared lock or admission path stalls A, measure and report it rather than declaring progress",
+    "Global stop must close A's allocation/submission lease path and drain pending transactions before copy. Local must not close A at any phase including C handoff or B restore",
+    "All ordinary scheduler paths must reject premature C, held-B reenable and local-A pause; no automatic global fallback on an E5 scope failure",
+    "Every migration receipt must join the exact operation/cycle and per-handle successful positive-byte events. Whole B must be in SHM after evict and GPU after restore, with no undeclared tier",
+    "Primary-context synchronize plus covered submission owners must be demonstrated on real PyTorch APIs; a default-stream-only NOT_READY/SUCCESS event cannot certify arbitrary stream/context work",
+    "State manifest hash in seal_b must bind a complete model/buffer/gradient/optimizer/scalar checkpoint and its raw bytes; a caller-supplied hash alone is not evidence of completeness",
+    "C release requires real process exit0 and independently observed missing enrolled generation/empty registry/residual tables, with bounded drain handling and no acceptance of unknown PID identities",
+    "New same-accounting measurements must include small-allocation rounding and retained allocator pages. A+B and A+C fit and actual A+B+C do not fit must be demonstrated before cap freeze"
+  ],
+  "workload_wording_correction": "The root-authorized B contract is 64 total steps: 1 pre-epoch step plus a 63-step tail. Replace the draft's '64 measured optimizer steps total' wording; C performs all 64 after arrival. This is controlled checkpoint switching, not naturally in-flight B preemption",
+  "runtime_acceptance": false,
+  "next_evidence_required": ["Final source and CLI schema", "CPU state-machine and transaction failure tests", "New build identity and default-off regression", "Fresh exact Native role references", "Actual API/ownership and managed-residency calibration", "Bounded whole-state application safety pilot", "Frozen formal 18-case manifest"]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "e5-host-footprint-diagnosis-v1",
+  "status": "READ_ONLY_DIAGNOSIS_COMPLETE",
+  "case": "e5-cohort-cal-wait-steady-r1-04",
+  "build_manifest": "build-e5-01/build-manifest.json",
+  "scope": "Read existing frozen source and failed-run records only. No GPU, daemon, build, cache reclamation, setting change or frozen-file mutation. This is not an E5 acceptance or a guarantee that a smaller candidate fits.",
+  "failure": {
+    "phase": "gpu_ready_A",
+    "host_guard_file": "e5-cohort-cal-wait-steady-r1-04/host-memory-checks.jsonl",
+    "host_guard_nonce": "332b4fb2ed6940208f89eac2213a978f",
+    "host_guard_received_monotonic_ns": 23351816369,
+    "windows_available_bytes": 1068232704,
+    "windows_floor_bytes": 1073741824,
+    "below_floor_bytes": 5509120,
+    "vmmem_working_set_bytes": 5948739584,
+    "last_preceding_successful_resource_sample": {
+      "file": "e5-cohort-cal-wait-steady-r1-04/resource-samples.jsonl",
+      "number": 143,
+      "start_ns": 23183933201,
+      "windows_available_bytes": 1137647616,
+      "wsl_mem_available_bytes": 4427227136,
+      "gpu_free_bytes": 6812839936,
+      "A_managed_on_gpu_bytes": 94371840,
+      "B_managed_on_gpu_bytes": 0,
+      "C_managed_on_gpu_bytes": 0,
+      "qualification": "The fatal host query runs before the next WSL/NVML queries, so these are preceding observations, not fabricated simultaneous values at the fatal sample."
+    },
+    "B_C_GPU_permits": "NOT_ISSUED",
+    "cleanup": "PASS: all three owned workers exited by cleanup TERM, daemon stopped, client registry empty, SHM name absent",
+    "interpretation": "Windows host RAM floor triggered; available GPU memory was still large. This run does not measure B whole managed inventory or any migration."
+  },
+  "phase_observations": [
+    {"phase": "before_daemon", "sample_number": 2, "windows_available_bytes": 4398342144, "vmmem_working_set_bytes": 2598699008},
+    {"phase": "daemon_unopened", "sample_number": 8, "windows_available_bytes": 4359938048, "vmmem_working_set_bytes": 2634743808},
+    {"phase": "cpu_preload_A_last_sample", "windows_available_bytes": 3480600576, "vmmem_working_set_bytes": 3525509120},
+    {"phase": "cpu_preload_B_last_sample", "windows_available_bytes": 3050176512, "vmmem_working_set_bytes": 3957391360},
+    {"phase": "all_cpu_ready", "sample_number": 110, "windows_available_bytes": 2639912960, "vmmem_working_set_bytes": 4381147136},
+    {"phase": "fatal_A_GPU_initialization", "windows_available_bytes": 1068232704, "vmmem_working_set_bytes": 5948739584}
+  ],
+  "observed_deltas_bytes": {
+    "CPU_preload_vmmem_increase": 1746403328,
+    "CPU_preload_Windows_available_decrease": 1720025088,
+    "all_CPU_ready_to_A_failure_vmmem_increase": 1567592448,
+    "all_CPU_ready_to_A_failure_Windows_available_decrease": 1571680256,
+    "qualification": "System-level differences include concurrent host activity and shared/cache/driver effects. They are not exact per-process private allocation measurements."
+  },
+  "source_evidence": [
+    {"file": "build-e5-01/source/src/common/src/shm_buffer.rs", "line": 15, "claim": "Creator and attaching clients use the same named POSIX SHM object; clients pass is_creator=false."},
+    {"file": "build-e5-01/source/src/common/src/shm_buffer.rs", "line": 30, "claim": "ftruncate establishes the logical pool extent."},
+    {"file": "build-e5-01/source/src/common/src/shm_buffer.rs", "line": 40, "claim": "mmap uses MAP_SHARED. This constructor has no MAP_POPULATE, explicit full-pool touch or mlock."},
+    {"file": "build-e5-01/source/src/sidecar/src/init.rs", "line": 71, "claim": "First CUDA-environment initialization invokes init_mapped_gpu_memory."},
+    {"file": "build-e5-01/source/src/sidecar/src/init.rs", "line": 119, "claim": "Per-process registration state returns early after a successful registration."},
+    {"file": "build-e5-01/source/src/sidecar/src/init.rs", "line": 133, "claim": "Registration uses global_buf.size(), not live migration payload bytes."},
+    {"file": "build-e5-01/source/src/sidecar/src/init.rs", "line": 134, "claim": "cuMemHostRegister_v2 registers ptr at offset0 and the entire pool with PORTABLE flag. A is subject to this path even though it is never a migration victim."},
+    {"file": "build-e5-01/source/src/daemon/src/runtime/schedule/scheduler/cohort.rs", "line": 142, "claim": "Every migration requires pool capacity strictly greater than full sealed B payload plus 2*128MiB reserve; outbound also requires enough free SHM for all B bytes."},
+    {"file": "e5_app_worker.py", "line": 133, "claim": "B/C each decompress and copy MNIST image arrays into CPU tensors; temporary decompression arrays can overlap before release."},
+    {"file": "e5_app_worker.py", "line": 146, "claim": "A imports Transformers and loads the real FP32 Pythia model/tokenizer before CPU-ready."},
+    {"file": "e5_app_worker.py", "line": 157, "claim": "B/C independently construct three Linear layers on CPU before CUDA permission."},
+    {"file": "e5-cohort-cal-wait-steady-r1-04/daemon.trace.log", "line": 1, "claim": "HostMem base256MiB/burst0 has preallocate=false; the declared capacity is not evidence of an eagerly touched extra256MiB."}
+  ],
+  "registration_timing_evidence": {
+    "A_cuda_environment_entry_ns": 21177989444,
+    "A_first_managed_reserve_ns": 22468857656,
+    "claim": "Approximately1.29s separates CUDA-environment entry from the first managed allocation reservation. Nearby samples show about1GiB vmmem growth while managed GPU allocation remains0 until the end of this interval. Together with the frozen full-pool register call, this strongly supports whole-pool residency as a major component of A initialization cost.",
+    "limit": "The run did not record the register call's own start/end, SHM st_blocks, per-process smaps/PSS or full Cached/Shmem/AnonPages. It cannot precisely attribute every byte of the roughly1.46GiB initialization increment to SHM or establish platform-specific pin accounting."
+  },
+  "shared_pool_accounting": {
+    "logical_pool_bytes": 1073741824,
+    "backing": "One shared /nixie_shm_buffer object, not three separately allocated pool files.",
+    "per_process": "Each GPU-initialized sidecar registers its mapping and owns its separate allocation metadata and CUDA/context state. Driver registration overhead and accounting may be per process; do not assume zero overhead or simply multiply the pool's physical backing by three.",
+    "observed_this_run": "Only A reached CUDA attachment/registration. B/C were CPU-ready with no CUDA permission.",
+    "CUDA_reference": "https://docs.nvidia.com/cuda/cuda-driver-api/cuda_driver_api/group__CUDA__MEM.html",
+    "CUDA_reference_scope": "cuMemHostRegister ordinarily page-locks a range; on platforms using host page tables it may instead populate pages. Device attributes and actual pin accounting were not collected here; Locked=0 would not disprove the observed CUDA registration path."
+  },
+  "CPU_preload_attribution": {
+    "A_parameter_bytes": 56270848,
+    "B_parameter_bytes": 80150568,
+    "C_parameter_bytes": 80150568,
+    "MNIST_image_bytes_per_training_process": 54880000,
+    "other_known_sources": ["Independent Python/Torch process state", "Transformers/tokenizer imports for A", "Model-construction and gzip/copy transients", "CPU allocator retention", "Shared/file-backed library and file cache", "CUDA loader/context/driver state after permission"],
+    "limit": "Without phase PSS/smaps and meminfo/cache observations these categories cannot be assigned exact byte totals. The measured CPU-preload increase is much larger than model parameters alone."
+  },
+  "pool_feasibility": {
+    "rule": "pool_MiB > whole_B_managed_payload_MiB +256",
+    "512_pool": "Requires whole_B_payload<256MiB. Current W4096 complete FP32 parameter+gradient+two Adam moments alone require305.750MiB, so512MiB cannot satisfy migration for that workload.",
+    "768_pool": "Requires whole_B_payload<512MiB. Existing Native W4096 pre-epoch Torch reserved is510MiB and allocated is338.752MiB. Native reserved is not Nixie managed whole inventory;768MiB is only an unproven candidate with a narrow potential margin.",
+    "W4096_minimum_four_FP32_copies_bytes": 320602272,
+    "Native_W4096_checkpoint_file": "e5-native-b-w4096-r1-01/B/pre-epoch.checkpoint.json",
+    "Native_W4096_checkpoint_allocated_bytes": 355207168,
+    "Native_W4096_checkpoint_reserved_bytes": 534773760,
+    "W2048_candidate": {
+      "pool_MiB": 512,
+      "managed_cap_MiB": 512,
+      "role_quota_MiB": {"A": 192, "B": 256, "C": 256},
+      "parameter_bytes_each_training_role": 23298088,
+      "minimum_four_FP32_copies_bytes": 93192352,
+      "static_pair_ceiling_MiB": 448,
+      "status": "NO_STATIC_CONTRADICTION_BUT_UNMEASURED",
+      "required_new_gates": ["New same-workload Native numerical references", "Actual B full managed inventory strictly below256MiB including allocator cache/rounding/covered workspace", "Actual AB/AC residency within cap and same-accounting ABC exceeding cap", "Unchanged startup/runtime resource floors and cleanup", "All wait/global/local protocol and state correctness gates"]
+    }
+  },
+  "recommendation": "Proceed only with a newly declared smaller candidate and its new reference/calibration evidence. Lower SHM can reduce full-pool registration footprint but cannot relax the strict payload reserve rule or guarantee Windows RAM fit. Preserve W4096 failed attempts and all frozen source/binaries."
+}

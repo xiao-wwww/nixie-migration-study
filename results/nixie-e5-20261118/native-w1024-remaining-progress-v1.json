@@ -1,0 +1,61 @@
+{
+  "schema": "e5-native-w1024-remaining-batch-v1",
+  "status": "PASS_FOUR_REMAINING_REFERENCES",
+  "manifest_sha256": "7cee5fc84456f64776a0f890a7ca3f9fe8c28b5644c871b3926232cb4154eb52",
+  "planned": 4,
+  "records": [
+    {
+      "root": "e5-native-b-w1024-r2-01",
+      "role": "B",
+      "repeat": 2,
+      "arrival": "steady",
+      "started_at": "2026-11-18T16:13:23.8815027+08:00",
+      "finished_at": "2026-11-18T16:13:37.4747040+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "739512b6c76f9f43f0941e52dbb9c92f5dfff0f5ebe9d1bad3adf859e3aef7e4"
+    },
+    {
+      "root": "e5-native-c-w1024-r2-01",
+      "role": "C",
+      "repeat": 2,
+      "arrival": "steady",
+      "started_at": "2026-11-18T16:13:39.7777906+08:00",
+      "finished_at": "2026-11-18T16:13:45.6207744+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "85fb83bbf67da281126b006597ba2582d319285d15f7ecf69260b3d449e3ad11"
+    },
+    {
+      "root": "e5-native-b-w1024-r3-01",
+      "role": "B",
+      "repeat": 3,
+      "arrival": "steady",
+      "started_at": "2026-11-18T16:13:50.0988671+08:00",
+      "finished_at": "2026-11-18T16:13:56.7403884+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "4eb8c13e22356f58b9665c00115cf2b6ce1449b01fb9f47118202b2cdbde59d2"
+    },
+    {
+      "root": "e5-native-c-w1024-r3-01",
+      "role": "C",
+      "repeat": 3,
+      "arrival": "steady",
+      "started_at": "2026-11-18T16:13:59.0738409+08:00",
+      "finished_at": "2026-11-18T16:14:04.8287825+08:00",
+      "execution_exit": 0,
+      "audit_exit": 0,
+      "audit_status": "PASS",
+      "reference_eligible": true,
+      "audit_sha256": "87ce02ef92ccaa6807659c6698eb6936fe4ced553dd0665956608818016bc7d0"
+    }
+  ],
+  "updated_at": "2026-11-18T16:14:04.8306475+08:00"
+}

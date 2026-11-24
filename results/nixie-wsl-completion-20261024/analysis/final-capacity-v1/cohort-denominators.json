@@ -1,0 +1,313 @@
+{
+  "design": {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/design.json",
+    "sha256": "6abf904d63e33f11d9193ba5e8e2e710a6ed3cef09c4245309a5565b79977dab",
+    "bytes": 284784
+  },
+  "aggregate": {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/final-capacity-v1/aggregate.json",
+    "sha256": "33e27e45e82b709ba5ac8dc000b57d09f8c31e2167f3559ac5089c3c042fbfea",
+    "bytes": 930372
+  },
+  "evidence_index": {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/evidence_index.csv",
+    "sha256": "e63134bb88e1b85cb9586157d87512fef45ef0ad516841a31585d90105d2cf13",
+    "bytes": 435734
+  },
+  "groups": [
+    {
+      "name": "legacy-native36",
+      "role": "native",
+      "comparison_set": null,
+      "planned": 36,
+      "attempted": 36,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 30,
+        "NOT_RUN_SAFETY": 6
+      },
+      "selected_report_status_counts": {
+        "PASS": 30,
+        "NOT_RUN_SAFETY": 6
+      },
+      "eligible_completed_runs": 30,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "legacy-tuning8",
+      "role": "tuning",
+      "comparison_set": null,
+      "planned": 8,
+      "attempted": 8,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 8
+      },
+      "selected_report_status_counts": {
+        "PASS": 8
+      },
+      "eligible_completed_runs": 8,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "legacy-formal18-partial",
+      "role": "formal",
+      "comparison_set": null,
+      "planned": 18,
+      "attempted": 6,
+      "unexecuted": 12,
+      "cohort_status": "FAIL",
+      "source_status_counts": {
+        "PASS": 4,
+        "FAIL": 2
+      },
+      "selected_report_status_counts": {
+        "PASS": 4,
+        "FAIL": 2
+      },
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "legacy-native-mixed12",
+      "role": "mixed",
+      "comparison_set": null,
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 12
+      },
+      "selected_report_status_counts": {
+        "PASS": 12
+      },
+      "eligible_completed_runs": 12,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "cache-control-20261024-034853-113918-native-cache-aware-series-summary",
+      "role": "control",
+      "comparison_set": null,
+      "planned": 3,
+      "attempted": 3,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 3
+      },
+      "selected_report_status_counts": {
+        "PASS": 3
+      },
+      "eligible_completed_runs": 3,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "monitor-20261024-043343-324424-pilot",
+      "role": "probe",
+      "comparison_set": "HIGH_MONITOR_PILOT",
+      "planned": 1,
+      "attempted": 1,
+      "unexecuted": 0,
+      "cohort_status": "FAIL",
+      "source_status_counts": {
+        "FAIL": 1
+      },
+      "selected_report_status_counts": {
+        "FAIL": 1
+      },
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "monitor-20261024-050624-230738-pilot",
+      "role": "probe",
+      "comparison_set": "HIGH_MONITOR_PILOT",
+      "planned": 1,
+      "attempted": 1,
+      "unexecuted": 0,
+      "cohort_status": "FAIL",
+      "source_status_counts": {
+        "FAIL": 1
+      },
+      "selected_report_status_counts": {
+        "FAIL": 1
+      },
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "monitor-20261024-051019-754654-native",
+      "role": "native",
+      "comparison_set": "CAPACITY_V2_SUPPORTED",
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 9,
+        "NOT_RUN_SAFETY": 3
+      },
+      "selected_report_status_counts": {
+        "PASS": 9,
+        "NOT_RUN_SAFETY": 3
+      },
+      "eligible_completed_runs": 9,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "monitor-20261024-051423-822859-nixie",
+      "role": "formal",
+      "comparison_set": "CAPACITY_V2_SUPPORTED",
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 12
+      },
+      "selected_report_status_counts": {
+        "PASS": 12
+      },
+      "eligible_completed_runs": 12,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "monitor-20261024-052113-863583-mixed-native",
+      "role": "mixed",
+      "comparison_set": "MIXED_REQUEST24_V1",
+      "planned": 12,
+      "attempted": 12,
+      "unexecuted": 0,
+      "cohort_status": "PASS",
+      "source_status_counts": {
+        "PASS": 12
+      },
+      "selected_report_status_counts": {
+        "PASS": 12
+      },
+      "eligible_completed_runs": 12,
+      "performance_summary_allowed": true
+    },
+    {
+      "name": "monitor-20261024-052829-039543-mixed-nixie",
+      "role": "mixed",
+      "comparison_set": "MIXED_REQUEST24_V1",
+      "planned": 12,
+      "attempted": 1,
+      "unexecuted": 11,
+      "cohort_status": "FAIL",
+      "source_status_counts": {
+        "PASS": 1
+      },
+      "selected_report_status_counts": {
+        "INCONCLUSIVE": 1
+      },
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "monitor-20261024-053557-290467-window48-mixed-window-pilot",
+      "role": "probe",
+      "comparison_set": "MIXED_WINDOW48_V1",
+      "planned": 2,
+      "attempted": 2,
+      "unexecuted": 0,
+      "cohort_status": "FAIL",
+      "source_status_counts": {
+        "PASS": 2
+      },
+      "selected_report_status_counts": {
+        "PASS": 1,
+        "INCONCLUSIVE": 1
+      },
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "monitor-20261024-054642-507889-mixed-priority-diagnostic",
+      "role": "probe",
+      "comparison_set": "MIXED_EQUAL_PRIORITY_DIAGNOSTIC_V1",
+      "planned": 2,
+      "attempted": 2,
+      "unexecuted": 0,
+      "cohort_status": "FAIL",
+      "source_status_counts": {
+        "PASS": 1,
+        "FAIL": 1
+      },
+      "selected_report_status_counts": {
+        "PASS": 1,
+        "FAIL": 1
+      },
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "persistent-v2-MIXED_WINDOW48_V1-mixed-native-not-started",
+      "role": "mixed",
+      "comparison_set": "MIXED_WINDOW48_V1",
+      "planned": 12,
+      "attempted": 0,
+      "unexecuted": 12,
+      "cohort_status": "BLOCKED_WINDOW_PRECONDITION",
+      "source_status_counts": {},
+      "selected_report_status_counts": {},
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "persistent-v2-MIXED_WINDOW48_V1-mixed-nixie-not-started",
+      "role": "mixed",
+      "comparison_set": "MIXED_WINDOW48_V1",
+      "planned": 12,
+      "attempted": 0,
+      "unexecuted": 12,
+      "cohort_status": "BLOCKED_WINDOW_PRECONDITION",
+      "source_status_counts": {},
+      "selected_report_status_counts": {},
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    },
+    {
+      "name": "three-job-not-executed",
+      "role": "feasibility",
+      "comparison_set": null,
+      "planned": 3,
+      "attempted": 0,
+      "unexecuted": 3,
+      "cohort_status": "BLOCKED_MONITOR_PRECONDITION",
+      "source_status_counts": {},
+      "selected_report_status_counts": {},
+      "eligible_completed_runs": 0,
+      "performance_summary_allowed": false
+    }
+  ],
+  "inventory_run_count": 128,
+  "unassigned_diagnostic_run_ids": [
+    "20261024-024524-697573-solo-w4096-s20-n1",
+    "20261024-024530-184879-solo-w8192-s20-n1",
+    "20261024-024537-436789-solo-w12288-s20-n1",
+    "20261024-025600-103716-hybrid-gate-w4096-s20-n1",
+    "20261024-025609-488351-solo-w8192-s21-n1",
+    "20261024-025617-622619-hybrid-gate-w8192-s20-n2",
+    "20261024-025638-024998-solo-w12288-s21-n1",
+    "20261024-025649-560023-hybrid-gate-w12288-s20-n2",
+    "20261024-025903-553530-hybrid-shm2048-gate-w12288-s20-n2",
+    "20261024-030145-800734-solo-w4096-s20-n1",
+    "20261024-030151-481646-solo-w8192-s20-n1",
+    "20261024-030158-785300-solo-w12288-s20-n1",
+    "20261024-030302-667235-solo-w10240-s20-n1",
+    "20261024-030313-102404-solo-w10240-s21-n1",
+    "20261024-032117-615502-solo-w13312-s20-n1",
+    "20261024-032458-526733-hybrid-hostfix-gate-w10240-s20-n2",
+    "20261024-032531-013599-hybrid-hostfix-gate-w12288-s20-n2",
+    "20261024-034034-776773-hybrid-backend-ready-gate-w10240-s20-n2",
+    "20261024-035700-991927-hybrid-terminal-runtime-pilot-w10240-s20-n2",
+    "20261024-035903-841338-hybrid-terminal-d2h-gate-w12288-s20-n2"
+  ],
+  "directory_index_count": 263,
+  "scope": "Counts are per named cohort. No pooled success rate across probes, expected safety refusals, correctness and timing."
+}

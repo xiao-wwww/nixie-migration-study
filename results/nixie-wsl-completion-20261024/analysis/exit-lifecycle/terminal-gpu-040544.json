@@ -1,0 +1,398 @@
+{
+  "schema": "terminal-gpu-case-source-receipt-v1",
+  "run_id": "20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+  "pid": 968722,
+  "migration_cycle_id": 55,
+  "source_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2/daemon.trace.log",
+      "bytes": 1095472,
+      "sha256": "a53c13eb7ffb2840d1e9b782a7d692ef7935538f9e8536517bc40fdc40f0e926"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2/train0.log",
+      "bytes": 504050,
+      "sha256": "2f89c19005e29a8400d3eb6ac50f0f66ea619a284a3d57e89a75012d987054bd"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2/train1.log",
+      "bytes": 475362,
+      "sha256": "068d80a4b98f4d7063d7c2a1889473b6003188b9e594e03b8a0fd520e06fa135"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2/results.json",
+      "bytes": 13782,
+      "sha256": "d780441d6b82ef65c3dc66524cea2bd2c7c9c49af6d7f812e0f938099d2ca964"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2/backend-order-gate.json",
+      "bytes": 3088,
+      "sha256": "ac5fe6d1d82a0940593ef6017acf81309ae8e742ea5c8fc620f63d6a8b04a066"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2/independent-capacity-validation.json",
+      "bytes": 260532,
+      "sha256": "4652c3358f6898321ec318c3e09dc9d04a98c61ce0520d8de69e7dd2f10f5c48"
+    }
+  ],
+  "source_verdicts": {
+    "results.json": {
+      "status": "PASS",
+      "exit_codes": {
+        "train0": 0,
+        "train1": 0
+      },
+      "errors": []
+    },
+    "backend-order-gate.json": {
+      "status": "PASS_ORDERED_EVIDENCE",
+      "gate_pass": true,
+      "terminal": {
+        "status": "PASS_OS_DEAD_NO_COPY",
+        "errors": [],
+        "accepted_cancellations": [
+          {
+            "identity": [
+              968722,
+              0,
+              "17<1>"
+            ],
+            "migration_cycle_id": 55,
+            "direction": "gpu->shm",
+            "cancel_index": 2430,
+            "endpoint_index": 2431,
+            "rpc_submitted": true,
+            "os_death_observed_ns": 289886905015100,
+            "cancelled_ns": 289886905032162,
+            "copied_bytes": 0,
+            "data_ready": false
+          },
+          {
+            "identity": [
+              968722,
+              0,
+              "23<1>"
+            ],
+            "migration_cycle_id": 55,
+            "direction": "gpu->shm",
+            "cancel_index": 2433,
+            "endpoint_index": 2434,
+            "rpc_submitted": false,
+            "os_death_observed_ns": 289886905015100,
+            "cancelled_ns": 289886905124044,
+            "copied_bytes": 0,
+            "data_ready": false
+          }
+        ],
+        "accepted_unsubmitted_endpoint_indices": [
+          2434
+        ],
+        "counts": {
+          "submitted": 1,
+          "unsubmitted": 1
+        },
+        "successful_copy_bytes": 0,
+        "scope": "OS-death/no-copy evidence only. No numerical, physical-page lifetime, CUDA synchronization-success or migration-coverage claim."
+      }
+    },
+    "independent-capacity-validation.json": {
+      "schema": "actual-training-capacity-v1",
+      "status": "FAIL",
+      "source_status": "PASS",
+      "errors": [
+        "storage: GPU migration end/cancellation lacks matching start"
+      ]
+    }
+  },
+  "exact_cuda_failure_records": [
+    {
+      "event_type": "migration_cuda_failure",
+      "source": "sidecar",
+      "pid": 968722,
+      "tid": 969365,
+      "device": 0,
+      "allocation_id": "17<1>",
+      "direction": "d2h",
+      "monotonic_ns": 289886778930589,
+      "stage": "destroy migration event",
+      "cuda_result": 4,
+      "cuda_result_name": "CUDA_ERROR_DEINITIALIZED",
+      "last_selected_context": "0x596ad4e89480",
+      "_file": "train1.log",
+      "_line": 1411
+    }
+  ],
+  "response_failures": [
+    {
+      "allocation_id": "17<1>",
+      "copy_success": false,
+      "device": 0,
+      "event_type": "migration_response_failure",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886782440819,
+      "pid": 968722,
+      "planned_bytes": 134217728,
+      "policy": "typed_failure_requires_os_death",
+      "quiescent": false,
+      "reason": "CUDA_ERROR_DEINITIALIZED (code 4): driver shutting down; DMA unconfirmed, resources quarantined until OS-confirmed exit",
+      "_file": "daemon.trace.log",
+      "_line": 3192
+    }
+  ],
+  "cancellations": [
+    {
+      "allocation_id": "17<1>",
+      "copy_success": false,
+      "data_ready": false,
+      "destination": "shm",
+      "device": 0,
+      "event_type": "migration_process_exit_cancelled",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886905032162,
+      "os_confirmed_dead": true,
+      "os_death_observed_ns": 289886905015100,
+      "pid": 968722,
+      "planned_bytes": 134217728,
+      "reason": "Failed D2H response cancelled after OS-confirmed owner exit",
+      "rpc_submitted": true,
+      "source": "gpu",
+      "_file": "daemon.trace.log",
+      "_line": 3194
+    },
+    {
+      "allocation_id": "23<1>",
+      "copy_success": false,
+      "data_ready": false,
+      "destination": "shm",
+      "device": 0,
+      "event_type": "migration_process_exit_cancelled",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886905124044,
+      "os_confirmed_dead": true,
+      "os_death_observed_ns": 289886905015100,
+      "pid": 968722,
+      "planned_bytes": 134217728,
+      "reason": "OS-dead owner: D2H not submitted",
+      "rpc_submitted": false,
+      "source": "gpu",
+      "_file": "daemon.trace.log",
+      "_line": 3197
+    }
+  ],
+  "process_exit_capacity_tokens": [
+    {
+      "allocation_id": "17<1>",
+      "copy_success": false,
+      "device": 0,
+      "event_type": "gpu_space_token",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886905109938,
+      "pid": 968722,
+      "reason": "ProcessExited",
+      "released_bytes": 134217728,
+      "_file": "daemon.trace.log",
+      "_line": 3196
+    },
+    {
+      "allocation_id": "23<1>",
+      "copy_success": false,
+      "device": 0,
+      "event_type": "gpu_space_token",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886905200557,
+      "pid": 968722,
+      "reason": "ProcessExited",
+      "released_bytes": 134217728,
+      "_file": "daemon.trace.log",
+      "_line": 3199
+    }
+  ],
+  "workers_drained": [
+    {
+      "active_workers": 0,
+      "event_type": "migration_workers_drained",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886948512721,
+      "_file": "daemon.trace.log",
+      "_line": 3212
+    }
+  ],
+  "other_owner_completed_transfers_after_cancel": [
+    {
+      "allocation_id": "23<1>",
+      "bytes": 134217728,
+      "destination": "gpu",
+      "device": 0,
+      "duration_ns": 25242974,
+      "error": null,
+      "event_type": "migration_end",
+      "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886930590357,
+      "pid": 967078,
+      "planned_bytes": 134217728,
+      "source": "shm",
+      "success": true,
+      "timestamp_ns": 1792785968271402976,
+      "_file": "daemon.trace.log",
+      "_line": 3205
+    },
+    {
+      "allocation_id": "5<1>",
+      "bytes": 134217728,
+      "destination": "gpu",
+      "device": 0,
+      "duration_ns": 17677976,
+      "error": null,
+      "event_type": "migration_end",
+      "experiment_mode": "RESIDENCY_BUDGET_PROTOTYPE",
+      "migration_cycle_id": 55,
+      "monotonic_ns": 289886948410960,
+      "pid": 967078,
+      "planned_bytes": 134217728,
+      "source": "shm",
+      "success": true,
+      "timestamp_ns": 1792785968289223438,
+      "_file": "daemon.trace.log",
+      "_line": 3209
+    }
+  ],
+  "next_enable": {
+    "active_pids": [
+      967078
+    ],
+    "budget_bytes": 4294967296,
+    "enabled_pid": 967078,
+    "epoch": 197,
+    "event_type": "hybrid_active_set",
+    "experiment_mode": "HYBRID_ACTIVE_SET_PROTOTYPE",
+    "max_active": 2,
+    "monotonic_ns": 289886949610276,
+    "reason": "enable",
+    "timestamp_ns": 1792785968290422784,
+    "_file": "daemon.trace.log",
+    "_line": 3216
+  },
+  "application_completions": [
+    {
+      "event": "complete",
+      "monotonic_ns": 289887192613688,
+      "wall_ns": 1792785968533427199,
+      "pid": 967078,
+      "job": "train0",
+      "kind": "train",
+      "seed": 20,
+      "success": true,
+      "steps": 32,
+      "width": 10240,
+      "batch": 128,
+      "effective_samples": 4096,
+      "elapsed_s": 11.62995815,
+      "samples_per_s": 352.1938726838841,
+      "max_no_progress_ms": 5638.617398,
+      "initial_loss": 2.297257900238037,
+      "last_loss": 0.4138679504394531,
+      "test_accuracy": 0.88623046875,
+      "evaluation_samples": 2048,
+      "quality_gate": "finite updates and changed full state; accuracy reported, no posthoc threshold",
+      "initial_state_sha256": "569a3277bbe2494602058e74b66c409c0c96d618c32ff11b628ae0b5de64e880",
+      "final_state_sha256": "fd9320f2d17de2ebcd66ded4818c03348a0b4badb881d14cd68f5fe5eee2cff3",
+      "loss_sha256": "996a6fdaa6de3b4d752d5905cf453ae0c1b1ca04032859c44e6ff3234f102b64",
+      "start_ns": 289869278667493,
+      "end_ns": 289880908625643,
+      "allocated_bytes": 1843151360,
+      "reserved_bytes": 2778726400,
+      "peak_allocated_bytes": 2682053120,
+      "peak_reserved_bytes": 2778726400,
+      "_file": "train0.log",
+      "_line": 1556
+    },
+    {
+      "event": "complete",
+      "monotonic_ns": 289886367195127,
+      "wall_ns": 1792785967708008567,
+      "pid": 968722,
+      "job": "train1",
+      "kind": "train",
+      "seed": 21,
+      "success": true,
+      "steps": 32,
+      "width": 10240,
+      "batch": 128,
+      "effective_samples": 4096,
+      "elapsed_s": 5.173998336,
+      "samples_per_s": 791.6508150960487,
+      "max_no_progress_ms": 831.881201,
+      "initial_loss": 2.2958972454071045,
+      "last_loss": 0.23115846514701843,
+      "test_accuracy": 0.8974609375,
+      "evaluation_samples": 2048,
+      "quality_gate": "finite updates and changed full state; accuracy reported, no posthoc threshold",
+      "initial_state_sha256": "123840d63e79fd64c6ab5b47d7dba134f03a182bc10845d9e2c26f4cebd6bd41",
+      "final_state_sha256": "894bf4c7cce4c9d91d1ab2340230cc51064173fc7d819e4443515d0dda6387e4",
+      "loss_sha256": "28f6facfc6b8bc1a46c4e1ea9c678ea3b1dcedf0c24b8a32b814a82528436d5f",
+      "start_ns": 289874223678409,
+      "end_ns": 289879397676745,
+      "allocated_bytes": 1843151360,
+      "reserved_bytes": 2778726400,
+      "peak_allocated_bytes": 2682053120,
+      "peak_reserved_bytes": 2778726400,
+      "_file": "train1.log",
+      "_line": 1402
+    }
+  ],
+  "last_optimizer_steps": {
+    "968722": {
+      "event": "optimizer_step",
+      "monotonic_ns": 289879397434542,
+      "wall_ns": 1792785960738249254,
+      "pid": 968722,
+      "job": "train1",
+      "kind": "train",
+      "seed": 21,
+      "step": 32,
+      "samples": 4096,
+      "loss": 0.23115846514701843,
+      "step_ns": 45131416,
+      "allocated_bytes": 1843151360,
+      "reserved_bytes": 2778726400,
+      "peak_allocated_bytes": 2682053120,
+      "peak_reserved_bytes": 2778726400,
+      "_file": "train1.log",
+      "_line": 1149
+    },
+    "967078": {
+      "event": "optimizer_step",
+      "monotonic_ns": 289880908559699,
+      "wall_ns": 1792785962249373279,
+      "pid": 967078,
+      "job": "train0",
+      "kind": "train",
+      "seed": 20,
+      "step": 32,
+      "samples": 4096,
+      "loss": 0.4138679504394531,
+      "step_ns": 859503486,
+      "allocated_bytes": 1843151360,
+      "reserved_bytes": 2778726400,
+      "peak_allocated_bytes": 2682053120,
+      "peak_reserved_bytes": 2778726400,
+      "_file": "train0.log",
+      "_line": 1329
+    }
+  },
+  "raw_failure_to_os_death_ms": [
+    122.574281
+  ],
+  "cuda_failure_to_os_death_ms": [
+    126.084511
+  ],
+  "violations_observed": {
+    "cancelled_data_ready": [],
+    "dead_owner_gpu_submission": [],
+    "dead_owner_enable": []
+  },
+  "cancelled_copied_bytes": 0,
+  "process_exit_capacity_bytes": 268435456,
+  "scope": "Descriptive extraction only. Independent gate results remain authoritative and are not rewritten."
+}

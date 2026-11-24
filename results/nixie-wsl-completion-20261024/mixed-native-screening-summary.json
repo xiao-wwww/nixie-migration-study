@@ -1,0 +1,146 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-032828-986957-native-llm-solo-w10240-s20-n0",
+    "phase": "native",
+    "policy": "native-llm-solo",
+    "repeat": 0,
+    "arrival": {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-032907-331981-native-admission-w10240-s20-n2",
+    "phase": "native",
+    "policy": "native-admission",
+    "repeat": 0,
+    "arrival": {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-032944-352445-native-llm-solo-w10240-s20-n0",
+    "phase": "native",
+    "policy": "native-llm-solo",
+    "repeat": 1,
+    "arrival": {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033020-775019-native-admission-w10240-s20-n2",
+    "phase": "native",
+    "policy": "native-admission",
+    "repeat": 1,
+    "arrival": {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033057-934889-native-llm-solo-w10240-s20-n0",
+    "phase": "native",
+    "policy": "native-llm-solo",
+    "repeat": 2,
+    "arrival": {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033134-146008-native-admission-w10240-s20-n2",
+    "phase": "native",
+    "policy": "native-admission",
+    "repeat": 2,
+    "arrival": {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033211-886895-native-llm-solo-w10240-s20-n0",
+    "phase": "native",
+    "policy": "native-llm-solo",
+    "repeat": 0,
+    "arrival": {
+      "pattern": "burst",
+      "interval_ms": 4000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033244-854289-native-admission-w10240-s20-n2",
+    "phase": "native",
+    "policy": "native-admission",
+    "repeat": 0,
+    "arrival": {
+      "pattern": "burst",
+      "interval_ms": 4000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033319-151198-native-llm-solo-w10240-s20-n0",
+    "phase": "native",
+    "policy": "native-llm-solo",
+    "repeat": 1,
+    "arrival": {
+      "pattern": "burst",
+      "interval_ms": 4000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033352-246848-native-admission-w10240-s20-n2",
+    "phase": "native",
+    "policy": "native-admission",
+    "repeat": 1,
+    "arrival": {
+      "pattern": "burst",
+      "interval_ms": 4000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033425-808723-native-llm-solo-w10240-s20-n0",
+    "phase": "native",
+    "policy": "native-llm-solo",
+    "repeat": 2,
+    "arrival": {
+      "pattern": "burst",
+      "interval_ms": 4000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/mixed-capacity-runs/20261024-033458-453701-native-admission-w10240-s20-n2",
+    "phase": "native",
+    "policy": "native-admission",
+    "repeat": 2,
+    "arrival": {
+      "pattern": "burst",
+      "interval_ms": 4000
+    },
+    "status": "PASS",
+    "validation_status": "PASS"
+  }
+]

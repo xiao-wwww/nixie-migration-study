@@ -1,0 +1,110 @@
+{
+  "schema": "e5-core-protocol-design-v1",
+  "status": "IMPLEMENTATION_AUTHORIZED_NEW_ISOLATED_TREE_ONLY",
+  "source_base": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+  "new_source_root": "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01",
+  "scope": "Real Pythia A plus independent MNIST B/C; one application CUDA submission owner per process, one primary context on device 0; B is cooperatively checkpointed after the first complete Adam step. This does not establish arbitrary in-flight PyTorch safety.",
+  "unchanged_paths": "Original /home/biubiu/Nixie and the E3/E4 isolated tree and binaries remain unchanged. New cohort entry is default-off; original experiment-transfer remains separate.",
+  "workload_contract": {
+    "strategies": ["wait", "global", "local"],
+    "A": "48 requests, 16 output tokens each, real eager Pythia with dynamic KV/temp allocations; no frozen A allocation map",
+    "B": "64 optimizer steps total = 1 pre-epoch step plus 63 tail steps; complete model/gradient/Adam state exists at a host barrier after step 1; remaining 63 steps follow wait-release or successful restore",
+    "C": "CPU data/model preloading allowed. No CUDA initialization or GPU allocation before external arrival and explicit cohort C admission. 64 optimizer steps, then verified finish and separately authorized free/exit",
+    "arrival_patterns": ["steady 1 request/s", "4 requests every 4 s"],
+    "paired_seeds": 3,
+    "formal_denominator": 18
+  },
+  "cli": "nixie experiment-cohort --request ABSOLUTE_JSON_PATH",
+  "environment": {
+    "all_participants_and_daemon": {
+      "NIXIE_E5_COHORT": "1",
+      "NIXIE_E5_MANIFEST": "absolute immutable cohort-config.json path, published after all three CPU-only ready records and before any CUDA call",
+      "NIXIE_EVENT_TRACE": "existing trace enablement, mandatory",
+      "NIXIE_RESEARCH_SCHEDULER": "fifo",
+      "NIXIE_HYBRID_MAX_ACTIVE": "2; three registered roles do not mean three execution slots",
+      "NIXIE_CUBLAS_COVERAGE": "1"
+    },
+    "sidecars_only": {"NIXIE_E5_ROLE": "A, B, or C"},
+    "ordinary_path": "When NIXIE_E5_COHORT is absent, no cohort behavior or allocation credit applies. E5 and legacy NIXIE_BOUNDED_EVICTION are mutually exclusive."
+  },
+  "config_shape": {
+    "schema": 1,
+    "session_id": "ASCII alphanumeric/underscore/hyphen token <=96 chars",
+    "strategy": "wait|global|local",
+    "device": 0,
+    "sealed_scope": "torch-primary-single-submit-cooperative-v1",
+    "managed_budget_bytes": "positive integer matching actual daemon residency cap",
+    "profile_sha256": "64 hex characters binding the frozen workload/calibration profile",
+    "roles": {
+      "A": {"pid": "positive CPU-ready worker PID", "starttime_ticks": "exact /proc generation", "quota_bytes": "calibrated managed VMM ceiling"},
+      "B": {"pid": "positive distinct CPU-ready worker PID", "starttime_ticks": "exact /proc generation", "quota_bytes": "calibrated full-training managed VMM ceiling"},
+      "C": {"pid": "positive distinct CPU-ready worker PID", "starttime_ticks": "exact /proc generation", "quota_bytes": "calibrated full-training managed VMM ceiling"}
+    }
+  },
+  "request_shape": {
+    "session_id": "must equal immutable config",
+    "operation_id": "session_id + '-' + sequence",
+    "sequence": "starts at 1, exact increment; stale, skipped and replayed requests rejected",
+    "action": "open|seal_b|arrival|admit_c|c_released|restore_b|finish",
+    "checkpoint": "null except seal_b: {step:1,state_manifest_sha256,expected_handles:[{idx,generation,bytes}]}",
+    "external_arrival_ns": "null except arrival: fixed WSL monotonic external arrival; receipt cannot precede it",
+    "exit_receipt": "null except c_released or wait admit_c: {role,pid,starttime_ticks,wrapper_exit_code:0,worker_result_sha256}; independently rechecked with process identity, absent client and no residual managed/SHM/host/storage allocations"
+  },
+  "state_machine": [
+    {"from": "Unopened", "action": "open", "to": "LoadingAB", "requirements": "Read immutable config; verify all three live CPU identities, zero registered GPU clients; enable only A/B handshake/admission. C remains CPU-only. Reject unknown clients rather than silently filtering them."},
+    {"from": "LoadingAB", "action": "seal_b", "to": "ABSealed", "requirements": "A/B registered and admitted, C absent. B has one verified full optimizer step and is host-held; daemon obtains complete generation-qualified B inventory, checks all expected handles and primary-context/single-owner capabilities. Exact B inventory is frozen; A remains dynamic within quota."},
+    {"from": "ABSealed", "action": "arrival", "strategy": "wait", "to": "WaitingForBExit", "requirements": "Record fixed external arrival, then authorize B's host barrier release to finish the remaining 63 steps. No migration, no C admission, no forced A stop."},
+    {"from": "ABSealed", "action": "arrival", "strategy": "global|local", "to": "BHeld", "requirements": "Install B quarantine before any Disable. Global stops A+B, local stops B only. Drain host leases and synchronize primary context; repeat exact B generation/identity inventory before positive-byte whole-B GPU-to-SHM copy. Recheck SHM-only residency. Global resumes A after copy; local never disables A. B remains held."},
+    {"from": "WaitingForBExit|BHeld", "action": "admit_c", "to": "ACRunning", "requirements": "wait: B real exit0, daemon deregistration and no resident/residual handles. migration: B exact complete handle set is in SHM and B gate remains closed. Validate A identity, actual inventory, quota budget, physical-free headroom and all resource guards; atomically authorize only enrolled C handshake/start. C first CUDA call follows this receipt."},
+    {"from": "ACRunning", "action": "c_released", "to": "CReleased", "requirements": "C completes all 64 steps and full state/output verification; controller releases C alone to free and exit. Require real exit0 receipt, original PID generation no longer alive, daemon deregistration, zero resident/residual C handles, and no outstanding C credit. A/B must not wait on C's exit barrier."},
+    {"from": "CReleased", "action": "restore_b", "strategy": "global|local", "to": "ABResumed", "requirements": "C residency/credit zero; reserve B quota only now. Exact B PID/starttime and SHM handle generations unchanged. Require >payload+1GiB physical free and managed quota capacity. Global closes A plus held B; local only B. Drain/sync, SHM-to-GPU whole-B copy, exact post-copy inventory, then A resume if global and B resume. No Enable after failed restore."},
+    {"from": "CReleased|ABResumed", "action": "finish", "to": "Finished", "requirements": "wait: B already finished. migration: B completes remaining 63 steps and matches full reference state. A has all 48 validated responses. All owned processes finish and free, registry is empty, no held/residual state or quota remains."},
+    {"from": "any live state", "action": "failure", "to": "Failed", "requirements": "Permanent protocol failure; do not acknowledge successful transfer, admit C, automatically restore B, or issue new copy. Controller stops the batch and cleans only owned processes. Unsupported scope never silently falls back while being labelled local."}
+  ],
+  "credit_design": {
+    "why": "Old pause_then_require_memory sets A Paused and ordinary memory requests invoke group stop; the scheduler also awaits migration. Permitting old messages during held would both reopen B and stall dynamic A behind copy. Pre-reserved role credit avoids a synchronous daemon allocation approval in the copy window.",
+    "safety_equations": ["Qa + Qb <= managed cap during AB", "Qa + Qc <= managed cap during AC", "C credit is unavailable until B is fully off-GPU or normally exited", "B restore credit is unavailable until C has actually released and exited"],
+    "what_changes": "Only E5 allocation admission changes. Preserve the existing single-owner guard, allocation serialization, submission lease, VMM address allocation, generation-qualified physical handle table, population, allocation_map events, allocation entries, and storage tracking.",
+    "granularity": "Charge rounded actual MIN_ALLOCATION_SIZE bytes. MAX_ALLOCATION_SIZE=128MiB is the per-handle split limit, not a blanket rounding quantum. Actual values are read from source at build time.",
+    "reservation": "Before device allocation, atomically reserve pending bytes within the immutable role cap; acquire a submission lease so global Disable drains the transaction. On successful complete table commit, move pending to committed and emit the exact handles. On every failure, release VA/physical handles/metadata and roll back pending credit. Never return success after allocation-table insertion failure.",
+    "free": "Hold the normal submission lease, synchronize as required by blocking cudaFree, then unmap/release exact handles and remove entries. Credit decreases only after successful physical/table release. Pointer/generation identity and byte totals are logged; failed frees do not invent released capacity.",
+    "small_allocations": "E5 must not silently leave application state in the old native-small allocation branch. Initial implementation should route E5 cudaMalloc through rounded managed VMM even below MIN_ALLOCATION_SIZE, with this overhead present in calibration. Native driver/library/context allocations remain outside managed accounting and retain the independent physical-memory guard.",
+    "snapshot": "Daemon phase boundaries compare observed real handle table totals with sidecar credit snapshots; pending transactions are included. Role authorization, logical committed bytes, actual on-GPU bytes and actual off-GPU bytes are separate fields: B logical credit remains committed while its physical residency is SHM. A/C allocation generations remain real and traceable, but A's changing handle list is not compared against a stale frozen list. Whole-B source inventory is exact and stable.",
+    "overflow": "Quota exhaustion, unsupported allocator API, unknown owner, arithmetic overflow or accounting mismatch fails the cohort; it never calls the ordinary automatic migration planner.",
+    "not_a_pressure_claim": "Quotas are safety ceilings only. Qa+Qb+Qc is not evidence that the real three workloads cannot coexist. Independently measured same-scope actual VMM residency must establish AB and AC <= cap < ABC. Report managed allocations including allocator cache/rounding; do not claim pure model live bytes or physical 8GB exhaustion."
+  },
+  "scheduler_invariants": [
+    "Keep two active slots. Allowed registry sets depend on phase and exact PID starttimes; unknown clients, premature C or unexpected role exit are rejected and fail the session.",
+    "All ordinary scheduling entry points, prioritized activity, idle/yield, automatic prefetch, aging, control prefetch/config changes and dead-candidate retirement must consult cohort policy. None may Enable held B or admit C early.",
+    "A/C scheduling and allocation use cohort policy, never old hybrid_stop_all or old automatic donor selection. Disable automatic idle in this cohort and reject any unexpected activity class.",
+    "During local transfer and the B-held session, ordinary scheduling cannot Disable A. Global and local share every validation/copy/admission path; only transfer stop target sets differ.",
+    "GPU memory-free events must remain generation/identity checked. B cannot free or allocate while held. C zero-residency release is established before restoring B, not inferred from torch.empty_cache alone.",
+    "Every CUDA call capable of submission in the frozen real workload must be covered by the single-owner lease. Existing cuBLAS wrappers verify primary context; direct driver paths or unsupported cuBLAS/cuDNN APIs cannot be presumed covered.",
+    "No graphs, async allocator, IPC, peer sharing, additional contexts, multi-GPU or second submission owner. Nondefault streams, if allowed at all, require explicit covered primary-context submissions and context-wide synchronize; the old default-stream pending query does not prove arbitrary multi-stream in-flight state."
+  ],
+  "receipt_contract": {
+    "daemon_event": "e5_cohort",
+    "common_fields": ["schema", "session_id", "operation_id", "sequence", "action", "strategy", "phase", "state_before", "state_after", "monotonic_ns", "roles with PID/starttime", "active_pids", "extra"],
+    "phases": ["request", "identity", "inventory", "quota", "stop_begin", "stop_ack", "copy_begin", "copy_end", "A_resume", "B_resume", "C_admission", "role_exit", "complete", "failure"],
+    "inventory_extra": "stage plus observed per-role generation-qualified on/off-GPU handles and bytes, actual table counts, credit pending/committed/cap and B checkpoint state-manifest hash",
+    "copy_extra": "migration_cycle_id bound to existing successful positive-byte migration_start/end envelopes, exact complete B handles and expected_bytes",
+    "sidecar_events": "e5_sidecar with role/PID/starttime/session/operation/epoch, gate close/lease drain/context-sync result/ACK; e5_credit reserve/commit/rollback/free with allocation IDs and pending/committed totals",
+    "response": "JSON PASS only after the requested state transition and all required inventory/permission acknowledgements; matching session/operation/sequence/action/strategy, state, active_pids, B held flag, handle list/cycle, stop acknowledgements and completion timestamp",
+    "claim_limit": "Host-observed copy RPC envelopes and completed requests only; no device DMA overlap inference. All 18 original cells stay in the denominator, including failures/unexecuted/coverage misses."
+  },
+  "implementation_units": [
+    "New common cohort config/request/ACK types and validation; explicit separate CLI/control RPC.",
+    "New daemon cohort state machine and shared handshake admission registry; route scheduler activity/retirement through it when enabled.",
+    "New sidecar cohort gate/credit module, plus narrow E5-only allocation transaction path with complete rollback.",
+    "Reuse checked positive-byte migration engine and ActiveGroup stop/admission tokens; never remove synchronization or generation validation.",
+    "Independent inherited-source manifest and new build manifest; old original and E3/E4 tree/binaries unchanged."
+  ],
+  "regression_gates": [
+    "Default-off old scheduling, bounded E3/E4 shape/state, sidecar lease and checked migration tests continue to pass.",
+    "CPU state-machine tests cover wait/global/local valid transitions and premature C, B auto-enable, wrong PID generation, unknown fourth client, replay, wrong B generation, missing C release, quota overflow and failure terminality.",
+    "CPU quota transaction tests cover reserve/commit/free, allocation failure at each stage, partial-handle rollback, duplicate free, generation mismatch and concurrent admission bounds.",
+    "CPU integration fixtures verify event receipts and global/local differ only in A's transfer stop target; invalid condition never executes copy/admission.",
+    "Actual real-application API/ownership calibration and native deterministic references precede new-core GPU safety pilot. CUDA success and state/output equality are required; environment declarations alone are insufficient.",
+    "Root alone authorizes and runs GPU/resource calibration; no formal E5 before actual AB/AC/ABC managed-residency budget and whole-B state coverage gates pass."
+  ]
+}

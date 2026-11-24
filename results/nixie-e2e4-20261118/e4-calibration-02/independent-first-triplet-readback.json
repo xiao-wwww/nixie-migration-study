@@ -1,0 +1,457 @@
+{
+  "schema": "nixie-e4-v2-first-triplet-independent-readback-v1",
+  "status": "PASS",
+  "cases": [
+    {
+      "case_id": "resume-e4-calibration-02-b16-compute-r1-control",
+      "mode": "control",
+      "status": "PASS",
+      "errors": [],
+      "protocols": [
+        {
+          "action": "evict",
+          "status": "PASS",
+          "stop_pids": [
+            "555"
+          ],
+          "copies": 0
+        },
+        {
+          "action": "restore",
+          "status": "PASS",
+          "stop_pids": [
+            "555"
+          ],
+          "copies": 0
+        }
+      ],
+      "timing_coverage": {
+        "evict": {
+          "action": "evict",
+          "status": "PASS",
+          "scheduled_ns": 11921544054,
+          "daemon_request_ns": 11928457365,
+          "actual_request_lateness_ns": 6913311,
+          "target_10ms_met": true,
+          "coverage_20ms_met": true,
+          "arrival_emission_phase": "burst_arrival_emission",
+          "preflight_start_ns": 11571623606,
+          "preflight_end_ns": 11650279735,
+          "fast_poll_begin_ns": 10922520445,
+          "trigger_observed_ns": 11922248486,
+          "preflight_to_command_ns": 272159038,
+          "phase_interpretation": "External arrival emission phase only; GPU work may continue across phase boundaries.",
+          "max_resource_age_ns": 350804278,
+          "slow_overlap_count": 0
+        },
+        "restore": {
+          "action": "restore",
+          "status": "PASS",
+          "scheduled_ns": 12621544054,
+          "daemon_request_ns": 12629174092,
+          "actual_request_lateness_ns": 7630038,
+          "target_10ms_met": true,
+          "coverage_20ms_met": true,
+          "arrival_emission_phase": "burst_arrival_emission",
+          "preflight_start_ns": 12271725236,
+          "preflight_end_ns": 12326900063,
+          "fast_poll_begin_ns": 12022485510,
+          "trigger_observed_ns": 12622244694,
+          "preflight_to_command_ns": 295637362,
+          "phase_interpretation": "External arrival emission phase only; GPU work may continue across phase boundaries.",
+          "max_resource_age_ns": 350793531,
+          "slow_overlap_count": 0
+        }
+      },
+      "sampled_raw_outputs": [
+        {
+          "request_id": 0,
+          "gid": 0,
+          "actual": 988852032126538721,
+          "expected": 988852032126538721,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 8192,
+          "actual": 16765596424440345569,
+          "expected": 16765596424440345569,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 16383,
+          "actual": 7757106195216110560,
+          "expected": 7757106195216110560,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 0,
+          "actual": 7284493253346071521,
+          "expected": 7284493253346071521,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 8192,
+          "actual": 4614493571950326753,
+          "expected": 4614493571950326753,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 16383,
+          "actual": 14052747416435643360,
+          "expected": 14052747416435643360,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 0,
+          "actual": 8240135111774114785,
+          "expected": 8240135111774114785,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 8192,
+          "actual": 5570135430378370017,
+          "expected": 5570135430378370017,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 16383,
+          "actual": 15008389274863686624,
+          "expected": 15008389274863686624,
+          "pass_": true
+        }
+      ],
+      "requests": 200,
+      "completed_in_window": 200,
+      "A_verification_start_offset_ms": 2300.862398,
+      "B_restored_verification_start_offset_ms": 2500.896051,
+      "checker_sha256": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+      "controller_sha256": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+      "validation_sha256": "d41ec318e03d6c76a256b4eff449f06d4a52cffe015ed162a338b04f906cb697",
+      "completion_sha256": "c882d97aace0b1a7a329a5ee9dba9a563231e5d21e1d626ce9c25c88543ad2a3"
+    },
+    {
+      "case_id": "resume-e4-calibration-02-b16-compute-r1-global",
+      "mode": "global",
+      "status": "PASS",
+      "errors": [],
+      "protocols": [
+        {
+          "action": "evict",
+          "status": "PASS",
+          "stop_pids": [
+            "3449",
+            "4386"
+          ],
+          "copies": 2
+        },
+        {
+          "action": "restore",
+          "status": "PASS",
+          "stop_pids": [
+            "3449",
+            "4386"
+          ],
+          "copies": 2
+        }
+      ],
+      "timing_coverage": {
+        "evict": {
+          "action": "evict",
+          "status": "PASS",
+          "scheduled_ns": 35249225937,
+          "daemon_request_ns": 35256761237,
+          "actual_request_lateness_ns": 7535300,
+          "target_10ms_met": true,
+          "coverage_20ms_met": true,
+          "arrival_emission_phase": "burst_arrival_emission",
+          "preflight_start_ns": 34899299403,
+          "preflight_end_ns": 34964440864,
+          "fast_poll_begin_ns": 34250063048,
+          "trigger_observed_ns": 35250370979,
+          "preflight_to_command_ns": 286111704,
+          "phase_interpretation": "External arrival emission phase only; GPU work may continue across phase boundaries.",
+          "max_resource_age_ns": 351242861,
+          "slow_overlap_count": 0
+        },
+        "restore": {
+          "action": "restore",
+          "status": "PASS",
+          "scheduled_ns": 35949225937,
+          "daemon_request_ns": 35956876512,
+          "actual_request_lateness_ns": 7650575,
+          "target_10ms_met": true,
+          "coverage_20ms_met": true,
+          "arrival_emission_phase": "burst_arrival_emission",
+          "preflight_start_ns": 35599358953,
+          "preflight_end_ns": 35666941011,
+          "fast_poll_begin_ns": 35350831390,
+          "trigger_observed_ns": 35950342828,
+          "preflight_to_command_ns": 283684393,
+          "phase_interpretation": "External arrival emission phase only; GPU work may continue across phase boundaries.",
+          "max_resource_age_ns": 351247290,
+          "slow_overlap_count": 0
+        }
+      },
+      "sampled_raw_outputs": [
+        {
+          "request_id": 0,
+          "gid": 0,
+          "actual": 988852032126538721,
+          "expected": 988852032126538721,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 8192,
+          "actual": 16765596424440345569,
+          "expected": 16765596424440345569,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 16383,
+          "actual": 7757106195216110560,
+          "expected": 7757106195216110560,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 0,
+          "actual": 7284493253346071521,
+          "expected": 7284493253346071521,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 8192,
+          "actual": 4614493571950326753,
+          "expected": 4614493571950326753,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 16383,
+          "actual": 14052747416435643360,
+          "expected": 14052747416435643360,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 0,
+          "actual": 8240135111774114785,
+          "expected": 8240135111774114785,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 8192,
+          "actual": 5570135430378370017,
+          "expected": 5570135430378370017,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 16383,
+          "actual": 15008389274863686624,
+          "expected": 15008389274863686624,
+          "pass_": true
+        }
+      ],
+      "requests": 200,
+      "completed_in_window": 200,
+      "A_verification_start_offset_ms": 2300.70202,
+      "B_restored_verification_start_offset_ms": 2500.965618,
+      "checker_sha256": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+      "controller_sha256": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+      "validation_sha256": "d925a0f50c363b8b0a603142bd30414c1cda2972b6f97be18ad02210122f3129",
+      "completion_sha256": "c8d52a550a83fe2459c3ec92583b0150f28c545da2f9dd8271114a2eea1e5430"
+    },
+    {
+      "case_id": "resume-e4-calibration-02-b16-compute-r1-local",
+      "mode": "local",
+      "status": "PASS",
+      "errors": [],
+      "protocols": [
+        {
+          "action": "evict",
+          "status": "PASS",
+          "stop_pids": [
+            "5946"
+          ],
+          "copies": 2
+        },
+        {
+          "action": "restore",
+          "status": "PASS",
+          "stop_pids": [
+            "5946"
+          ],
+          "copies": 2
+        }
+      ],
+      "timing_coverage": {
+        "evict": {
+          "action": "evict",
+          "status": "PASS",
+          "scheduled_ns": 58771219613,
+          "daemon_request_ns": 58778558895,
+          "actual_request_lateness_ns": 7339282,
+          "target_10ms_met": true,
+          "coverage_20ms_met": true,
+          "arrival_emission_phase": "burst_arrival_emission",
+          "preflight_start_ns": 58421377524,
+          "preflight_end_ns": 58475870563,
+          "fast_poll_begin_ns": 57771839980,
+          "trigger_observed_ns": 58772558839,
+          "preflight_to_command_ns": 296837010,
+          "phase_interpretation": "External arrival emission phase only; GPU work may continue across phase boundaries.",
+          "max_resource_age_ns": 351319289,
+          "slow_overlap_count": 0
+        },
+        "restore": {
+          "action": "restore",
+          "status": "PASS",
+          "scheduled_ns": 59471219613,
+          "daemon_request_ns": 59478815698,
+          "actual_request_lateness_ns": 7596085,
+          "target_10ms_met": true,
+          "coverage_20ms_met": true,
+          "arrival_emission_phase": "burst_arrival_emission",
+          "preflight_start_ns": 59121371439,
+          "preflight_end_ns": 59187866070,
+          "fast_poll_begin_ns": 58845986355,
+          "trigger_observed_ns": 59472633805,
+          "preflight_to_command_ns": 285144274,
+          "phase_interpretation": "External arrival emission phase only; GPU work may continue across phase boundaries.",
+          "max_resource_age_ns": 351627604,
+          "slow_overlap_count": 0
+        }
+      },
+      "sampled_raw_outputs": [
+        {
+          "request_id": 0,
+          "gid": 0,
+          "actual": 988852032126538721,
+          "expected": 988852032126538721,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 8192,
+          "actual": 16765596424440345569,
+          "expected": 16765596424440345569,
+          "pass_": true
+        },
+        {
+          "request_id": 0,
+          "gid": 16383,
+          "actual": 7757106195216110560,
+          "expected": 7757106195216110560,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 0,
+          "actual": 7284493253346071521,
+          "expected": 7284493253346071521,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 8192,
+          "actual": 4614493571950326753,
+          "expected": 4614493571950326753,
+          "pass_": true
+        },
+        {
+          "request_id": 99,
+          "gid": 16383,
+          "actual": 14052747416435643360,
+          "expected": 14052747416435643360,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 0,
+          "actual": 8240135111774114785,
+          "expected": 8240135111774114785,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 8192,
+          "actual": 5570135430378370017,
+          "expected": 5570135430378370017,
+          "pass_": true
+        },
+        {
+          "request_id": 199,
+          "gid": 16383,
+          "actual": 15008389274863686624,
+          "expected": 15008389274863686624,
+          "pass_": true
+        }
+      ],
+      "requests": 200,
+      "completed_in_window": 200,
+      "A_verification_start_offset_ms": 2301.356256,
+      "B_restored_verification_start_offset_ms": 2500.712134,
+      "checker_sha256": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+      "controller_sha256": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+      "validation_sha256": "c0ebb0e8307b1dcfd08ff6b07ace840e7800f0760fb611495d710793f236fd80",
+      "completion_sha256": "fec7e900f41eb66766b8bba017766e251f9797bf22b854def2737e980ea72701"
+    }
+  ],
+  "strict_timing_pair": {
+    "strict_timing_pair_eligible": true,
+    "actions": {
+      "evict": {
+        "actual_request_lateness_ns": {
+          "control": 6913311,
+          "global": 7535300,
+          "local": 7339282
+        },
+        "arrival_emission_phases": {
+          "control": "burst_arrival_emission",
+          "global": "burst_arrival_emission",
+          "local": "burst_arrival_emission"
+        },
+        "max_triplet_difference_ns": 621989,
+        "same_arrival_emission_phase": true,
+        "same_phase_required": false
+      },
+      "restore": {
+        "actual_request_lateness_ns": {
+          "control": 7630038,
+          "global": 7650575,
+          "local": 7596085
+        },
+        "arrival_emission_phases": {
+          "control": "burst_arrival_emission",
+          "global": "burst_arrival_emission",
+          "local": "burst_arrival_emission"
+        },
+        "max_triplet_difference_ns": 54490,
+        "same_arrival_emission_phase": true,
+        "same_phase_required": false
+      }
+    },
+    "scope": "Burst arrival emission phase, not GPU busy/idle state; paired performance magnitude or sign is never a gate."
+  },
+  "scope": "Read finalized Windows mirrors only. Rebound six raw protocol operations, exact resource ages and actual daemon request timing, raw fast-window resource overlap, build/bindings, output timing and cleanup. Sampled nine raw uint64 outputs per case; no GPU or WSL work and no full-matrix re-audit.",
+  "full_array_validation": "Frozen6811 in-process checker PASS; this follow-up samples actual raw outputs only.",
+  "limits": [
+    "First compute triplet only; does not establish intermittent same-arrival-phase coverage or any of the nine-case size gates.",
+    "Arrival emission phase labels do not classify GPU activity.",
+    "No performance sign or magnitude is used for qualification.",
+    "This triplet uses steady 10 ms compute arrivals. Its generic under-10-ms phase-bin label does not assert the presence of a burst; the same-phase requirement applies only to intermittent workload triplets."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cohort": "MIXED_REAL_STATE_SCREENING_V1",
+  "phase": "native",
+  "width": 10240,
+  "steps": 32,
+  "seed": 20,
+  "requests": 24,
+  "repeats": 3,
+  "arrivals": [
+    {
+      "pattern": "uniform",
+      "interval_ms": 1000
+    },
+    {
+      "pattern": "burst",
+      "interval_ms": 4000
+    }
+  ],
+  "policies": [
+    "native-llm-solo",
+    "native-admission"
+  ],
+  "selected_quantum": null,
+  "random_seed": 2026102403,
+  "repetition_scope": "Fresh process repetitions of fixed seed/data/arrival trace; no independent-data or stable P99 claim",
+  "scope": "All background cold-start/staging/queue time included; foreground warmed before common external arrivals. Instrumented pilot, not production performance.",
+  "resources": {
+    "managed_mib": 4096,
+    "shmem_mib": 2048,
+    "hostmem_base_mib": 256,
+    "hostmem_burst_mib": 0,
+    "gpu_floor_mib": 1024,
+    "ram_floor_mib": 1536
+  },
+  "native_solo_demand_each_bytes": 2939158528
+}

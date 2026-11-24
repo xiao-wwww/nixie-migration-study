@@ -1,0 +1,22 @@
+{
+  "schema": "e5-w1024-auditors-readiness-v1",
+  "status": "PASS_CPU_AND_REFERENCE_CHECKS",
+  "sha256": {
+    "e5_native_audit_v3.py": "71b9d2993c5b1367e4924189fdf566f9113297fe90951b55357a1cfc4e2bdfcb",
+    "e5_role_audit_v3.py": "e9131f4abe425e3e0500ceca7f00d9a13a843c22c423aad8da88c83a2e4ca594",
+    "e5_cohort_audit_v8.py": "1290aa8f532c886b7951ec3b5932a83de696f2f5a330e618874149beecc066a4",
+    "e5_startup_audit_v5.py": "45cc1e1c46f4272f69a21012907e228912ad1b64d7da66472a10d583604a40bc",
+    "native-A-worker-equivalence-gate-v2.json": "79405c1e7dae7125b83f422635f4f056173eb5bedbab73f0fa7e78e01ba74af0",
+    "native-reference-summary-w1024-v1.json": "adc11fd7e6ecf963fa239ebbce0121beaa3805a969d658dfb4f8d750173baa06"
+  },
+  "native_raw_tests": 12,
+  "role_raw_tests": 8,
+  "whole_tests": 24,
+  "startup_tests": 8,
+  "reference_denominator": 12,
+  "approved_references": 12,
+  "approved_raw_files_rehashed": 1347,
+  "actual_W1024_cohort_validation": "PENDING_CPU_PRELOAD_AND_CALIBRATION",
+  "formal_eligible": false,
+  "old_versions_and_failed_attempts_preserved": true
+}

@@ -1,0 +1,19 @@
+{
+  "cohort": "UPPER_SOLO_BOUNDARY_CHARACTERIZATION",
+  "width": 13312,
+  "steps": 32,
+  "seed": 20,
+  "projected_gpu_increment_bytes": 4942692352,
+  "resources": {
+    "mem_available_bytes": 7081504768,
+    "swap_free_bytes": 2073378816,
+    "gpu_free_bytes": 6625951744
+  },
+  "preflight": {
+    "admit": true,
+    "reasons": [],
+    "projected_free_gpu_bytes": 1683259392,
+    "projected_free_ram_bytes": 6007762944
+  },
+  "stop": "One point only. No hard OOM, no extrapolated Nixie success beyond managed limit."
+}

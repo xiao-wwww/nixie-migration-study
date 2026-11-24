@@ -1,0 +1,86 @@
+{
+  "schema": "nixie-e4-mixed-denominator-cpu-check-v1",
+  "status": "PASS",
+  "scope": "Pure CPU aggregation fixture only; audit_case was replaced in-process with synthetic per-case outcomes. No experiment evidence was modified; no GPU, WSL, full-array or running-case audit.",
+  "fixture": {
+    "formal_cases": 135,
+    "case_outcomes": {
+      "PASS": 132,
+      "NOT_COVERED": 1,
+      "UNEXECUTED": 2
+    },
+    "strict_triplets": 41,
+    "all_triplets": 45,
+    "timing_phase_mismatches": 3,
+    "partial_invalid_control_triplets": 1
+  },
+  "checks": [
+    "Frozen batch adapter retains two absent roots as UNEXECUTED and the existing timing-only invalid control as NOT_COVERED",
+    "Three complete case-PASS triplets with different intermittent phase are excluded independently",
+    "summarize_e4.py completes without KeyError and preserves all135 cases/45triplets via records and source audit",
+    "plot_e4.prepare accepts all nine groups and all five repeat identities; invalid pair lacks metrics safely because it is excluded before metric access",
+    "No replacement samples or performance-direction filters used"
+  ],
+  "qualified_by_group": [
+    {
+      "size_mib": 16,
+      "a_kind": "compute",
+      "qualified": 5,
+      "planned": 5
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "memory",
+      "qualified": 5,
+      "planned": 5
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "qualified": 3,
+      "planned": 5
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "compute",
+      "qualified": 5,
+      "planned": 5
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "memory",
+      "qualified": 5,
+      "planned": 5
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "qualified": 4,
+      "planned": 5
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "compute",
+      "qualified": 5,
+      "planned": 5
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "qualified": 4,
+      "planned": 5
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "qualified": 5,
+      "planned": 5
+    }
+  ],
+  "source_sha256": {
+    "e4_independent_checker_v2.py": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+    "summarize_e4.py": "914781bd563abe74a98e6448bbd7a24bbcbb333f003ee4ae7fde12bf4bacfa82",
+    "plot_e4.py": "c3648d953977399ce116518894ca82cb2b292cc8ac1f6ea31096cee3bc771f84"
+  },
+  "warning": "The numeric fixture values are synthetic and must never be used as experimental performance results. Final actual counts remain subject to full independent audit."
+}

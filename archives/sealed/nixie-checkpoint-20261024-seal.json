@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "archive": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-checkpoint-20261024-package.zip",
+  "archive_sha256": "18ef1fd20536105b58afa27c6aaa48d43bbb14704ab425bd063325607bbb4df5",
+  "archive_bytes": 984021271,
+  "manifest_sha256": "00bb2681a36f4cd7a2c3b9296b088895bad396c7c65368ff2a94a6aec4678336",
+  "members_including_manifest": 646,
+  "verified_payload_files": 645,
+  "payload_uncompressed_bytes": 1060302290,
+  "exact_member_set": true,
+  "all_member_sha256": true,
+  "all_member_crc": true,
+  "duplicate_names": false,
+  "sealed_utc": "2026-10-24T02:00:38.447668+00:00",
+  "original_archives_preserved": true,
+  "original_archive_count": 7,
+  "original_archive_bytes": 975669296,
+  "selected_evidence_files": 613,
+  "selected_evidence_bytes": 83724693,
+  "reports": [
+    {
+      "path": "reports/Nixie_Work_Checkpoint_20261024.md",
+      "bytes": 45196,
+      "sha256": "65fc19722f7da4e67f38c8f42581d5bdbc0bf50a2300d072be96bf28a928be3a"
+    },
+    {
+      "path": "reports/Nixie_研究进展_Checkpoint_20261024.docx",
+      "bytes": 321381,
+      "sha256": "87dc118da0b902aa4917adc35892ae32c1fe193f792e20e035d2f2580d0695c1"
+    }
+  ],
+  "no_new_gpu_experiments": true
+}

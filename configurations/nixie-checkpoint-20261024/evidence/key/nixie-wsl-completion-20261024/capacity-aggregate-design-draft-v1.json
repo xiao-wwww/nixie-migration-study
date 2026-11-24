@@ -1,0 +1,441 @@
+{
+  "schema": "capacity-final-aggregate-design-draft-v1",
+  "status": "DRAFT_NATIVE_MEMBERSHIP_COMPLETE_NIXIE_PENDING",
+  "sources": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-native-screening-summary.json",
+      "sha256": "1cb48f4368ce0052e606455dad35fc47e96d7637f60ccf7000b93b15c8d550f5",
+      "bytes": 8863
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-native-screening-design.json",
+      "sha256": "6351f55c7e153deaa166345f9e8e0abfe93295dea1a4dd784468650a27871d6f",
+      "bytes": 684
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-upper-solo-summary.json",
+      "sha256": "196c70bd80278043bb06e707ff4294d674bf8ee8237fae09e1148f8cc2fe23c3",
+      "bytes": 177
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-upper-solo-design.json",
+      "sha256": "2047b48468dae4a86699347ddcfaa0d5f478c108207f585708eb144a288be97c",
+      "bytes": 518
+    }
+  ],
+  "native_expected_attempts": 36,
+  "native_source_status_counts": {
+    "PASS": 30,
+    "NOT_RUN_SAFETY": 6
+  },
+  "grouping_policy": "Membership and selected validation filenames are explicit. Do not overwrite old reports or let a later PASS hide an original FAIL.",
+  "groups": [
+    {
+      "name": "native-independent-solo-references",
+      "role": "screening",
+      "runs": [
+        {
+          "run_id": "20261024-030526-451966-native-solo-screening-w8192-s41-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "native-solo-screening",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031231-631321-solo-w8192-s42-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031244-991894-solo-w8192-s43-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031254-994800-solo-w8192-s44-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031304-949544-solo-w8192-s45-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031315-118777-solo-w8192-s46-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031524-180476-solo-w10240-s41-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031537-241531-solo-w10240-s42-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031549-916194-solo-w10240-s43-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031602-633513-solo-w10240-s44-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031615-316135-solo-w10240-s45-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031627-508306-solo-w10240-s46-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031756-169630-solo-w12288-s41-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031812-018884-solo-w12288-s42-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031827-820138-solo-w12288-s43-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031843-237201-solo-w12288-s44-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031859-012368-solo-w12288-s45-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031914-665086-solo-w12288-s46-n1",
+          "validation": "screening-capacity-validation.json",
+          "summary_policy": "solo",
+          "raw_policy": "solo",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "native-concurrent-screening",
+      "role": "native",
+      "runs": [
+        {
+          "run_id": "20261024-031325-255709-native-concurrent-w8192-s41-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031404-200289-native-concurrent-w8192-s45-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031443-242537-native-concurrent-w8192-s43-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031731-016019-native-concurrent-w10240-s41-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "NOT_RUN_SAFETY",
+          "validation_status": "NOT_RUN_SAFETY"
+        },
+        {
+          "run_id": "20261024-031731-162177-native-concurrent-w10240-s45-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "NOT_RUN_SAFETY",
+          "validation_status": "NOT_RUN_SAFETY"
+        },
+        {
+          "run_id": "20261024-031755-997157-native-concurrent-w10240-s43-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "NOT_RUN_SAFETY",
+          "validation_status": "NOT_RUN_SAFETY"
+        },
+        {
+          "run_id": "20261024-032035-271683-native-concurrent-w12288-s45-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "NOT_RUN_SAFETY",
+          "validation_status": "NOT_RUN_SAFETY"
+        },
+        {
+          "run_id": "20261024-032106-016913-native-concurrent-w12288-s43-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "NOT_RUN_SAFETY",
+          "validation_status": "NOT_RUN_SAFETY"
+        },
+        {
+          "run_id": "20261024-032106-161241-native-concurrent-w12288-s41-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-concurrent",
+          "raw_policy": "native-concurrent",
+          "source_status": "NOT_RUN_SAFETY",
+          "validation_status": "NOT_RUN_SAFETY"
+        }
+      ]
+    },
+    {
+      "name": "native-fifo-admission-screening",
+      "role": "native",
+      "runs": [
+        {
+          "run_id": "20261024-031344-569880-native-admission-w8192-s43-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031424-464557-native-admission-w8192-s45-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031503-978062-native-admission-w8192-s41-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031641-319472-native-admission-w10240-s43-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031706-318238-native-admission-w10240-s45-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031731-302525-native-admission-w10240-s41-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-031930-441264-native-admission-w12288-s43-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-032003-504729-native-admission-w12288-s45-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        },
+        {
+          "run_id": "20261024-032035-435905-native-admission-w12288-s41-n2",
+          "validation": "independent-capacity-validation.json",
+          "summary_policy": "native-admission",
+          "raw_policy": "native-admission",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "single-upper-boundary-characterization",
+      "role": "screening",
+      "exclusion": "Separate W13312 seed20 steps32 point; never pooled with 64-step native matrix.",
+      "runs": [
+        {
+          "run_id": "20261024-032117-615502-solo-w13312-s20-n1",
+          "validation": "independent-capacity-validation.json",
+          "source_status": "PASS",
+          "validation_status": "PASS"
+        }
+      ]
+    }
+  ],
+  "pending_groups": [
+    {
+      "name": "nixie-equal-budget-quantum-tuning",
+      "role": "tuning",
+      "status": "WAITING_FOR_RAW_SUMMARY",
+      "expected": {
+        "max_active": [
+          1,
+          2
+        ],
+        "quantum_ms": [
+          10,
+          50,
+          100,
+          250
+        ],
+        "job_seeds": [
+          20,
+          21
+        ],
+        "steps": 32,
+        "pairs_per_candidate": 1,
+        "managed_mib": 4096,
+        "shmem_mib": 2048,
+        "hostmem_base_mib": 256,
+        "hostmem_burst_mib": 0
+      },
+      "selection_rule": "For each slot count, among passing candidates within 5% of minimum application makespan choose largest quantum; same four-candidate budget. No tuning result is a final test repeat."
+    },
+    {
+      "name": "nixie-temporal-tuned-screening",
+      "role": "formal",
+      "status": "WAITING_FOR_HOSTFIX_GATE_SUPPORTED_WIDTHS_AND_RAW_SUMMARY",
+      "expected": {
+        "seed_pairs": [
+          [
+            41,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46
+          ]
+        ],
+        "steps": 64,
+        "max_active": 1
+      }
+    },
+    {
+      "name": "nixie-hybrid-tuned-screening",
+      "role": "formal",
+      "status": "WAITING_FOR_HOSTFIX_GATE_SUPPORTED_WIDTHS_AND_RAW_SUMMARY",
+      "expected": {
+        "seed_pairs": [
+          [
+            41,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            46
+          ]
+        ],
+        "steps": 64,
+        "max_active": 2
+      }
+    },
+    {
+      "name": "mixed-real-state-foreground-background",
+      "role": "mixed",
+      "status": "WAITING_FOR_SEPARATE_BOUNDING_SMOKE_AND_FROZEN_COHORT"
+    }
+  ],
+  "interpretation": [
+    "All failures/refusals/incomplete attempts remain in inventory, including unassigned early gates.",
+    "Native safety refusal is not measured OOM.",
+    "Sum-solo peaks rho, exact live training storage and sampled physical NVML consumption are separate quantities.",
+    "Three independent paired final runs are exploratory, not a stable P99/significance claim.",
+    "Only extend via a new version after raw summary and selected quantum receipts exist."
+  ]
+}

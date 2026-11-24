@@ -1,0 +1,17 @@
+{
+  "case_id": "e5-formal-r1-steady-wait",
+  "claim": {
+    "case_id": "e5-formal-r1-steady-wait",
+    "path": "/mnt/c/Users/wsy/.codex/.chatgpt-projects/g-p-6ac77216a6748191a1366b0ecbff35d8/artifacts/nixie-e5-20261118/e5-formal-execution-ledger-01/e5-formal-r1-steady-wait.claim.json",
+    "sha256": "6c3a090e6d6dcb7e412bae88cfcfa9bc2effb46a8f98689474a54ee89aebfa8d"
+  },
+  "completion_path": "/home/biubiu/nixie-experiments/e5-cohort-formal-r1-steady-wait-01/completion.json",
+  "completion_sha256": "e7a5f837676a3adb425a5f43e867fdd92680471cec3cc7e8a395f39f4ee2fdfd",
+  "execution_status": "PASS_EXECUTION_PENDING_INDEPENDENT_COHORT_AUDIT",
+  "independent_formal_acceptance": "PENDING",
+  "input_freeze_sha256": "3a8a5e89d6fe4e8ef192b60d9176ac72c5704c35a99a337c6f134a90493e4396",
+  "manifest_sha256": "5da9cf0eb9da24e721ddabd5daeb9c9997b81faa83ea73b3e6bed33ffa1ad79e",
+  "recorded_monotonic_ns": 101343203865,
+  "recorded_unix_ns": 1795073592754002041,
+  "schema": "e5-formal-attempt-result-v1"
+}

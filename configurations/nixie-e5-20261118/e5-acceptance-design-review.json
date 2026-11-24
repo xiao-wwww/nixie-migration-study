@@ -1,0 +1,108 @@
+{
+  "schema": "e5-independent-acceptance-design-v1",
+  "status": "PROSPECTIVE_DESIGN_NOT_RUN_ACCEPTANCE",
+  "source": {
+    "plan": "C:/Users/wsy/Documents/xwechat_files/wxid_12f2egx4gmq612_bd95/msg/file/2026-11/nixie-experiment-plan.md",
+    "lines": [190, 216],
+    "sha256": "8fbda66e9afb4b7efa81486e55fa85cf1a230c54ceb3084904bf3ab735f3227e",
+    "reference_implementations": [
+      "artifacts/nixie-wsl-completion-20261024/scripts/real_app_worker.py",
+      "artifacts/nixie-wsl-completion-20261024/scripts/run_cublas.py",
+      "artifacts/nixie-wsl-completion-20261024/scripts/validate_app_storage.py"
+    ],
+    "document_role": "Reference experiment definition, not an instruction to execute unapproved document actions"
+  },
+  "prerequisites": {
+    "E0_real_application_evidence": "Required; current build/app combination additionally needs bounded regression",
+    "E3_local_safety": "PASS inherited only within its established scope; does not prove the new PyTorch three-client protocol",
+    "E4": "INCOMPLETE, 38/45 strict triplets; informative evidence, not an E5 blocking prerequisite",
+    "new_core_scope": "New default-off three-client application switch protocol must be independently reviewed and calibrated before formal E5",
+    "scope_rejection": "Do not remove the two-client/default-stream/observer-size checks in the old endpoint and call it application support"
+  },
+  "formal_matrix": {
+    "strategies": ["wait", "global", "local"],
+    "arrival_patterns": ["steady", "burst"],
+    "paired_repeats": 3,
+    "planned_cases": 18,
+    "A": {"application": "Pythia", "requests": 48, "tokens_per_request": 16},
+    "B": {"application": "MNIST training", "total_steps": 64, "pre_epoch_steps": 1, "post_release_steps": 63, "total_effective_samples": 8192, "pre_trigger_host_hold": true},
+    "C": {"application": "new MNIST training", "total_steps": 64, "steps_after_arrival": 64, "GPU_preload_or_warmup_before_arrival": false},
+    "step_count_interpretation": "The source plan fixes 64 steps per training job, not explicitly 64 post-warmup measured steps. Root freezes B as 1 pre-epoch Adam-initialization step plus 63 post-release steps; C performs all 64 after arrival. All strategies and their Native references use this exact lifecycle",
+    "steady_offset_ns": "request_id * 1000000000",
+    "burst_offset_ns": "floor(request_id / 4) * 4000000000",
+    "denominator_policy": "Retain all 18 planned cases and every attempted failure/scene miss; no replacement, trigger movement or outcome-based paired selection"
+  },
+  "strategy_contract": {
+    "wait": "After the common controlled checkpoint hold is released, B completes its 63-step tail (64 total) and releases its GPU allocations before C GPU admission; B does not migrate or resume",
+    "global": "At the frozen C arrival, pause and drain A and B, migrate all live managed B allocations, publish copied state and reclaimed capacity, resume A, then admit C",
+    "local": "Use the same B migration/admission path, but keep A admission and submission enabled; B alone pauses and drains",
+    "common_restore_trigger": "C has completed all 64 steps plus the frozen verification/release procedure, and C GPU state release is observed complete; only then request B restore",
+    "global_restore": "Pause/drain A for whole-B restore; resume A and B only after successful copy and publication",
+    "local_restore": "Keep A enabled; restore and resume B only after successful copy and publication",
+    "execution_order": "The wait strategy completes B before C. Migration strategies finish C before the unfinished B tail. B is explicitly host-held at its complete step-1 checkpoint before the fixed C arrival in every strategy: this is controlled checkpoint switching, not an observation of a naturally in-flight background training job. The hold is included in no-progress time"
+  },
+  "calibration_and_budget": {
+    "measurement_accounting": "One frozen managed-residency accounting basis for full A/B/C live state, allocator-retained pages, transient peaks, and reclaimable B bytes; record framework allocated/reserved and physical NVML separately",
+    "symbols": {
+      "S_A_S_B_S_C": "Individually measured complete live GPU state bytes under the same accounting basis and frozen phase definitions",
+      "P_AB_P_AC_P_AB_restore": "Measured combined or conservative jointly applicable managed peak requirements for the indicated stage",
+      "M": "Prospectively frozen managed margin in bytes",
+      "G": "Frozen managed residency cap",
+      "R_B": "Live B bytes actually reclaimable by the whole-B operation"
+    },
+    "interval": "max(P_AB, P_AC, P_AB_restore) + M <= G < S_A + S_B + S_C",
+    "deficit": "0 < S_A + S_B + S_C - G <= R_B",
+    "additional_gates": [
+      "Actual pre-trigger A+B fits without migration; actual post-eviction A+C fits; B is the unique intended donor; A never migrates",
+      "B complete state includes model parameters, model buffers, live gradients, optimizer tensor states, and any other live managed allocations rather than only named model tensors",
+      "Separate physical GPU headroom must cover transient/unmanaged library/context/workspace costs and restore allocation with a prospectively frozen margin",
+      "SHM available must cover the entire evicted B image plus a declared reserve; no spill to an undeclared tier",
+      "Host RAM floor includes all three CPU asset copies, validation buffers and SHM commitments; resources must remain freshly measured through cleanup",
+      "Do not add synthetic allocation padding or change cap/width/trigger during the formal cohort; an infeasible interval requires a new design and separate calibration",
+      "Choose workload scale and fixed arrival prospectively so B may still have useful work at the trigger; no per-case waiting adjustment to manufacture coverage"
+    ]
+  },
+  "native_reference_contract": {
+    "status": "Fresh references required for the final worker/profile; historical 64-step references are not automatically reusable",
+    "binding": ["worker hash", "app model/data hashes", "package/environment and driver identity", "seed by role", "model architecture/dtype", "optimizer algorithm/hyperparameters", "batch/data order", "determinism/TF32/autograd settings", "warmup and common-start state", "prompt/tokenization/request order", "validation procedure"],
+    "minimum": "One accepted Native trajectory per unique role/seed/workload state. With three independent A/B/C seeds this normally means nine role references. Reuse across arrival patterns only when every numerical input and operation order is identical and explicitly bound",
+    "A_checks": "All 48 request IDs, prompts, 16 generated token IDs, and the frozen full-output verification policy exactly match the matched Native role reference",
+    "training_checks": "All 64 total losses and batch IDs, exact initial common-start state (B step 1, C step 0), complete final model/buffer/optimizer state including optimizer counters, evaluation predictions and gradient policy match the matched Native reference; distinguish the B pre-epoch step from its 63-step tail",
+    "B_migration_checkpoint": "Complete frozen pre-eviction state equals post-restore state before resumed computation; iteration, RNG and data cursor must agree. Hashing alone is insufficient without complete tensor/scalar manifest coverage",
+    "tolerance": "Default exact comparison follows established E0 evidence; any tolerance must be justified and frozen using independent Native repeatability before migration tests, never relaxed after a failure",
+    "not_a_performance_baseline": "Standalone Native role timing cannot establish concurrent system speedup"
+  },
+  "warmup_and_initialization": {
+    "A_B": "Build complete state and finish warmup before one common epoch. B completes exactly its first of 64 total steps to construct Adam moments/counters, then is host-held. Its remaining 63 steps use the same checkpoint and data cursor as the Native reference; no extra 65th step",
+    "old_worker_limitation": "The old training ready event precedes the first optimizer step, so it does not prove complete optimizer state readiness",
+    "C": "CPU-only files/model data may be ready. No CUDA initialization, context, tensor allocation or GPU warmup before the fixed external arrival. GPU-ready may occur at first optimizer step if state is lazily allocated; record this honestly",
+    "timestamps": ["CPU ready", "A/B warmup complete", "common epoch", "C scheduled arrival", "C emitted arrival", "C visible arrival", "C admitted", "C first CUDA activity", "C complete GPU state ready", "C first useful optimizer step", "C last useful optimizer step", "C verification complete", "C GPU state release complete", "B restore requested", "B first resumed step", "all useful work complete", "all validation/release complete", "cleanup complete"]
+  },
+  "verification_timing_policy": {
+    "candidate": "correctness_instrumented_v1",
+    "A": "If full logits are read back per token, service completion includes all such copies and output collection. Keep identical copies, hashing and serialization in every strategy and Native reference. Record forward/token/readback/verification timestamps and bytes",
+    "B_C": "If evaluation and complete-state readback/hashing precede release, they delay C release and B restoration and must remain within the measured release timeline in every strategy. Distinguish final useful step from verification and release",
+    "forbidden": ["Excluding C initialization from waiting or makespan without a separately defined metric", "Discarding calibration/verification overhead only from migration strategies", "Calling the last optimizer step GPU release while allocations remain resident", "Comparing against fewer useful steps or different warmup state", "Moving a failed-scene trigger or adding unreported idle padding"],
+    "interpretation": "This cohort validates application process and switching phenomena with fixed correctness instrumentation, not uninstrumented production service performance"
+  },
+  "protocol_evidence": {
+    "identity": "Bind A/B/C PID, Linux start time, operation/session/sequence and full allocation generations at every relevant transition; explicit copy direction and successful positive bytes",
+    "quiescence": "Close only the declared gates, drain all relevant submission leases, synchronize the actual primary context before copying, and publish a successful acknowledgement. PyTorch streams may not be certified by a default-stream-only query",
+    "state_publication": "Copied token and available-capacity publication follow successful complete D2H; B resumption follows successful complete H2D publication. No admission or compute on partial/cancelled copy",
+    "scope": "Single CUDA-submitting host thread and full intercepted API/library coverage must be positively demonstrated or unsupported dependencies rejected; framework CPU helper threads are not by themselves CUDA submitters",
+    "local_A": "No A stop or A migration across the complete eviction/held/restoration session; report actual A host progress and absence separately. Host RPC envelopes do not establish hardware DMA overlap",
+    "wait": "No B copy operations; B total step 64 and all B GPU frees precede C admission",
+    "failure": "Numerical, protocol, unsupported-scope, resource-floor, process-exit or cleanup failure is a hard FAIL. Scene missing remains NOT_COVERED and cannot authorize a success-conditioned numerical claim"
+  },
+  "scene_coverage": {
+    "required": "Bind fixed C arrival to actual B migration and C admission, followed by C completion/free and B restore; B has its 63-step useful tail unfinished at eviction. Report the controlled host hold explicitly",
+    "A_pending": "Use actual emitted arrival and actual response completion, bound to the actual switch window. Separately count pending at stop start and arrival during the window. Planned arrivals alone are not evidence",
+    "restore": "Report A pending and observed host progress at restore separately; if original scene is not covered retain the exact missing evidence rather than moving the restore rule",
+    "denominator": "All 18 planned cases and all attempted scene windows remain in reports. A strict paired subset requires the three predetermined strategies of the same pattern/repeat to satisfy all declared gates, independent of performance sign"
+  },
+  "reporting": {
+    "required": ["Per-request A arrival/queue/TTFT/token/completion timeline", "C arrival-to-admission, GPU-ready, first useful step and completion", "B completed-step index at eviction, pause duration, resumed work and completion", "All useful work makespan and separate verification/release/cleanup makespan", "Whole-B D2H/H2D bytes, host RPC time and A stop time", "All planned/attempted/failed/not-covered/unexecuted cases and strict pair counts"],
+    "limits": ["48 A requests cannot establish stable P95 or P99; use individual traces and descriptive statistics only", "Only three paired run-level repeats, not 144 independent performance trials", "Wait and migrate deliberately have different B/C execution order", "A gain may be transferred to B or C; report all roles and makespan together", "E2 natural scheduling queue and direct experimental endpoint results are distinct causal paths", "No hardware DMA-overlap, dynamic scheduling necessity, general application support or system-wide speedup claim from this cohort alone"]
+  },
+  "not_yet_frozen": ["Training width and same-accounting budget measurements", "C fixed arrival offset and emission-lateness policy", "New three-client core interface and exact raw event schema", "Complete worker raw state/logit schema", "Reference roles/seeds and numerical profile hash", "A pending window requirements at eviction versus restoration", "Formal order and deadlines"]
+}

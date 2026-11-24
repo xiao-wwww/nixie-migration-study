@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "source_root": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+  "source_manifest_sha256": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+  "source_files": {
+    "src/common/src/rpc.rs": {
+      "sha256": "bdfff4fd61e0a3c61d71042069c29f228533b02bfeaa3bddc8d2a772bb7762e6",
+      "bytes": 5315
+    },
+    "src/sidecar/src/comm/msg.rs": {
+      "sha256": "8a4729f2a0ccdf963ad265054cc6c37fe8dfc10b6badd8a035f83be1641ac9f9",
+      "bytes": 570
+    },
+    "src/sidecar/src/comm/controller.rs": {
+      "sha256": "b7606ad602da8d3c366dd3a2bcc7686a3af2b701baa667b0310c85f32dfd5183",
+      "bytes": 4875
+    },
+    "src/sidecar/src/comm/communication.rs": {
+      "sha256": "e0b801c056beb2f90f73ca763024ea2820f325c0631bcbeea6e15ab0422cb278",
+      "bytes": 2315
+    },
+    "src/sidecar/src/schedule/mod.rs": {
+      "sha256": "7942f94f020c657f981b010148c13d412cea73cc44e0e13d3f6327e13c142fda",
+      "bytes": 34072
+    },
+    "src/sidecar/src/schedule/bounded.rs": {
+      "sha256": "5ea12cdf78fe650f819cba50e161e991dec6d47153fd134628bcd91a277a2fd3",
+      "bytes": 6308
+    },
+    "src/daemon/src/control/mod.rs": {
+      "sha256": "4fd95ee9289d1836bd89358b3f3f8a3fd1fba6f3b6ae7faa9179e60e3dab8e78",
+      "bytes": 5787
+    },
+    "src/daemon/src/control/client.rs": {
+      "sha256": "fd58905003c89858941343df73823075b94fe5d9bce3e3d7aaffdc179940e6e4",
+      "bytes": 21563
+    },
+    "src/daemon/src/main.rs": {
+      "sha256": "8328d5e5140b01cb73293c0b30a98764a12ee95622dacb601b20ecabfda712c1",
+      "bytes": 15557
+    },
+    "src/daemon/src/runtime/daemon.rs": {
+      "sha256": "5a62fe8d9f8dbd8b881464964d0165197bc774e7d303f085100d4e3a455ca71b",
+      "bytes": 16227
+    },
+    "src/daemon/src/runtime/schedule/control.rs": {
+      "sha256": "39ed616793653a4141b0a030c724fbe2a6edfecd4e79217ea4371678f29a96f1",
+      "bytes": 787
+    },
+    "src/daemon/src/runtime/schedule/hybrid.rs": {
+      "sha256": "ec88487510187a28cf4a75623974df35a6940e275652110b49ec4502965a9c27",
+      "bytes": 14200
+    },
+    "src/daemon/src/runtime/schedule/policy.rs": {
+      "sha256": "9acddc386ae57d253a2f9de6ba54e100ef16c486d52fef7eb97896e02172d241",
+      "bytes": 51237
+    },
+    "src/daemon/src/runtime/schedule/scheduler.rs": {
+      "sha256": "2bb7a56510f22f0629e235cf94c0900cf1f87d0209f9f5edbaf6db36f0bbe22a",
+      "bytes": 69392
+    },
+    "src/daemon/src/runtime/schedule/scheduler/bounded.rs": {
+      "sha256": "636100e7e1fb03a9202f6a5796147babc91e1b1cb49b01037ef94862b8bd7936",
+      "bytes": 21911
+    },
+    "src/daemon/src/runtime/migration/execution.rs": {
+      "sha256": "c0cac29dd27b1835257c6fe0f6518b0ceb5749bbe17480701e8e355a34ea438b",
+      "bytes": 108151
+    }
+  },
+  "original_binary_sha256": {
+    "nixie": "59fee76e6dd47c14a9229971d261ec99ebb0e7942e64d5d9cdd0fba7f2689508",
+    "libnixiesidecar.so": "412eadcc9f461be35ec273e8ac37ef0ddd8ac7a3659bd6dbba3e31fd8dfa2a40"
+  },
+  "original_diff_sha256": "de47c3211b250989d58ac3be4e84732523330304c6438375254b819a8a0bd597",
+  "steps": [
+    {
+      "label": "copy-cache",
+      "argv": [
+        "cp",
+        "-a",
+        "--reflink=auto",
+        "/home/biubiu/Nixie/target",
+        "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01/target"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.915945588,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "release-build",
+      "argv": [
+        "/home/biubiu/.cargo/bin/cargo",
+        "build",
+        "--release",
+        "--locked",
+        "--offline",
+        "-j",
+        "2"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 43.68709269,
+      "log_sha256": "2eca04881c055248de7af26f0bbe6b84b28646c00b0c346325e8127e3931fe94"
+    },
+    {
+      "label": "schedule-tests",
+      "argv": [
+        "/home/biubiu/.cargo/bin/cargo",
+        "test",
+        "--release",
+        "--locked",
+        "--offline",
+        "-j",
+        "2",
+        "-p",
+        "nixie",
+        "runtime::schedule::",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 17.910204455,
+      "log_sha256": "536ab7e0a32029805a3b0105a64cb299f09e29d30d7fe0606c2c1f477e187f00",
+      "passed_tests": 38
+    },
+    {
+      "label": "sidecar-gate-tests",
+      "argv": [
+        "/home/biubiu/.cargo/bin/cargo",
+        "test",
+        "--release",
+        "--locked",
+        "--offline",
+        "-j",
+        "2",
+        "-p",
+        "nixiesidecar",
+        "submission_tests",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 15.779843940000006,
+      "log_sha256": "c62d82921c6e46eb4540afc7ca3370d6fd3814004cadbda756f62318c3650296",
+      "passed_tests": 6
+    },
+    {
+      "label": "checked-migration-tests",
+      "argv": [
+        "/home/biubiu/.cargo/bin/cargo",
+        "test",
+        "--release",
+        "--locked",
+        "--offline",
+        "-j",
+        "2",
+        "-p",
+        "nixiesidecar",
+        "checked_migration_tests",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.09859105200000329,
+      "log_sha256": "ab274bcc77235c180b13b201bf38398687a0b4a4b31c2936b9d5b993f18ec0a7",
+      "passed_tests": 2
+    },
+    {
+      "label": "shm-buffer-tests",
+      "argv": [
+        "/home/biubiu/.cargo/bin/cargo",
+        "test",
+        "--release",
+        "--locked",
+        "--offline",
+        "-j",
+        "2",
+        "-p",
+        "nixie_common",
+        "shm_buffer::tests",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.7781692820000075,
+      "log_sha256": "10991edbaa44c2272116216efea227065e4b37f866f30d9023d5fc0536a22316",
+      "passed_tests": 4
+    }
+  ],
+  "binary_sha256": {
+    "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+    "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+  },
+  "original_tree_and_binary_verification": "PASS",
+  "gpu_validation": "NOT_YET_RUN"
+}

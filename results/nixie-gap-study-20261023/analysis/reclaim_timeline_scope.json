@@ -1,0 +1,17 @@
+{
+  "run_id": "20261024-013407-442325-g1clean-hybrid-cap288-sleep0-r1",
+  "selection": "First independent clean repetition, hybrid cap288 sleep0; fixed before inspecting timeline",
+  "measured": [
+    "host submission blocked duration",
+    "host-observed migration operation completion duration",
+    "whole-group Stop starts"
+  ],
+  "unmeasured": [
+    "device kernel activity",
+    "first kernel after admission",
+    "copy-only DMA duration",
+    "map-only duration",
+    "unrelated-A causally attributable penalty"
+  ],
+  "warning": "Intervals overlap. Do not sum phases into critical-path latency; no synthetic device timeline is drawn."
+}

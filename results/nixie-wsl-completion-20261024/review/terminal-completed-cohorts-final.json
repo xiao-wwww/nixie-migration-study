@@ -1,0 +1,934 @@
+{
+  "status": "AUDIT_ERRORS_RETAINED",
+  "runs": [
+    {
+      "run_id": "20261024-043343-818696-direct-monitor-gate-w12288-s41-n2",
+      "cohort_status": "FAIL",
+      "source_status": "FAIL",
+      "validation_status": "FAIL",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "a618bd4012910c70af3816f16c6820f2156adcff3499a8be2c3450747ec52f50",
+      "terminal_status": "FAIL",
+      "terminal_report_counts": {
+        "unsubmitted": 18
+      },
+      "explicit_migration_cancel_counts": {
+        "unsubmitted": 36
+      },
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "78f49f785183bef792cc8b61c4161e69de7113ad8099e4f88d9d624326a8f2c4"
+    },
+    {
+      "run_id": "20261024-050624-980341-direct-monitor-gate-w12288-s41-n2",
+      "cohort_status": "FAIL",
+      "source_status": "FAIL",
+      "validation_status": "FAIL",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "ff9593c101475f06b932d893b96f61b2b271ca880a34c4478fa25b879da64cc5",
+      "terminal_status": "PASS_OS_DEAD_NO_COPY",
+      "terminal_report_counts": {
+        "unsubmitted": 9
+      },
+      "explicit_migration_cancel_counts": {
+        "unsubmitted": 9
+      },
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "312d9bf10a46011a57ff1d93263bd4adfcdbd610c54a82468e6d8ddfa55813f0"
+    },
+    {
+      "run_id": "20261024-051019-918310-native-admission-w10240-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "b78ad7bd1de0f1ea98cedb8df971431768f75d3e45cc3f23d7f48f26857b156c",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051047-959994-native-concurrent-w10240-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "NOT_RUN_SAFETY",
+      "validation_status": "NOT_RUN_SAFETY",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "ee2e93070efb6e69e0be2034004681fca46dae174e5d82f8f0fee2cc21fdebcd",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": null
+    },
+    {
+      "run_id": "20261024-051048-211061-native-concurrent-w10240-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "NOT_RUN_SAFETY",
+      "validation_status": "NOT_RUN_SAFETY",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "f03a8df987eff244aa4c5cf9c8381683e77353f629b7130a5280ee70c9229568",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": null
+    },
+    {
+      "run_id": "20261024-051048-468836-native-concurrent-w8192-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "f25c7fcb65f76b3cc2c1f3700aae37892a00e8bc41dd18a0e9ee3dadc5608b46",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051107-861932-native-concurrent-w8192-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "3417d6a69c578aa98bc75385d6f2ffa378ce0607eb5ed92b685015af353e27c8",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051127-434748-native-concurrent-w10240-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "NOT_RUN_SAFETY",
+      "validation_status": "NOT_RUN_SAFETY",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "b39e5096e6f323c5ef4f66b9aa176fa5382de341ebd1a99cf1dbf7dba1856b7b",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": null
+    },
+    {
+      "run_id": "20261024-051127-723020-native-admission-w8192-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "d030c878e8efafda7fa5264b31fc437234ae54bf9ff712709968c8910ad64a00",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051148-740230-native-concurrent-w8192-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "faf88a324611fdbe805747a22692299395062dd28fe7a9edbf14c0f8e744b40e",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051207-458416-native-admission-w10240-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "35fa218a64ec2f63688f7ae504c886a6a3bb7c9d8c1b87e9898823ad19000140",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051232-110944-native-admission-w8192-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "b5c043f8caf47a8fddc6ec8df9381902d7d9f927f0d494cd64f2c322d36ecdb5",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051253-131821-native-admission-w10240-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "06803adb4e7243c8b1d7860eda2df3382bfcad1938fdf6309740169895f64267",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051317-357703-native-admission-w8192-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "a3d24aa1f21d7b60813888cb1ff4f7b4fef9ee9c2cb37a46e95e16bd99764097",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-051424-470554-temporal-tuned-w8192-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "7f8414e3eb074ba30e68f0c127ca5fe3246aba2ebff1b567a1d00379d6931770",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "8e98c10a9759f520117a2f57e4e0767ceaacc42abb6b8a2076d3bbd911678fc7"
+    },
+    {
+      "run_id": "20261024-051449-249337-temporal-tuned-w10240-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "59059e9bf6e99a1acbbf67ca3c518006abec85ac13de98e4c8a7815bd03a19db",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "f984c6b294b26738e721ee31704684981f2903493eacf7d332ea47f0b9c7d9ad"
+    },
+    {
+      "run_id": "20261024-051529-822661-hybrid-tuned-w10240-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "5b9d50c69587d6756202b1d4a2e9573df5b263f239dc5500ea39a0744be1fc71",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "7b1419563c88a78fcca46cf0a8ebd67cb0e0f17c9d6e738ed42440f0fb5a27bc"
+    },
+    {
+      "run_id": "20261024-051614-194198-hybrid-tuned-w10240-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "cfeb7233430bd713d1ce23f8e22777c14a794629863be0b9e0fd7fb40a65b405",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "45b5247f0432214a5ca7f5b273a9d0e32bb27a3351462b9a4b91ee67d0a1ff67"
+    },
+    {
+      "run_id": "20261024-051700-775424-temporal-tuned-w8192-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "ebb152c2321360184dd78e12256b62aca3e57cb111766b577ac7014ff016a3cf",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "3e0d46db2357cb463e9acbafbce1ee42870e20c257548e49babb1d3afd6e8bcf"
+    },
+    {
+      "run_id": "20261024-051725-183669-temporal-tuned-w10240-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "3e24653f7bda9aead397a97d3c69d4d2ad19e5baf16141ef4aa3bef5ffcc161e",
+      "terminal_status": "PASS_OS_DEAD_NO_COPY",
+      "terminal_report_counts": {
+        "submitted": 1
+      },
+      "explicit_migration_cancel_counts": {
+        "submitted": 1
+      },
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "6c4fe9f9826f01792368b40441c4572e2735c05491fa2bae31a5cc2befb179b5"
+    },
+    {
+      "run_id": "20261024-051806-780233-hybrid-tuned-w8192-s45-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "ff3707805dbf1f5245647086c9470d6072fcd97cfd41afa0102c64562107afa5",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "85c4e720584129050f815c63a16d00c70db04709683c84e849b9971550788c32"
+    },
+    {
+      "run_id": "20261024-051831-207058-temporal-tuned-w10240-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "8867882ba01d26544da36b6e83673d5d6722636456a61954e8a36d187662ab8f",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "46ace4db1d5e10f3afe54b8af68c63fbab39cdf9585d10c306bc92871bd339b8"
+    },
+    {
+      "run_id": "20261024-051913-139979-hybrid-tuned-w8192-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "51d8f01f80a58479d4b39d47a965442a5a4ecaadffd914bd2567310c59e5598b",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "4ce02ea8676abd17e97ca2852c7001d1e11acfb1244ee873bbda112871012a82"
+    },
+    {
+      "run_id": "20261024-051937-065950-hybrid-tuned-w8192-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "bf1af1cb2071b98332d9b2543d2e97346c34eb9a5cdc861bc4f42a28cb957208",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "835e94b47e044fc4f1d71b7bce9f527730be88953dbfdc9b55b3ee50e304c6ac"
+    },
+    {
+      "run_id": "20261024-052000-732343-temporal-tuned-w8192-s41-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "c783a1cf0802f207f41a983fcf5cc1630d00c0a5f74c2e357515aa25809594b8",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "b5ad955da5d03975752d0f71d83e7e19b6551a009d23f00fda211d166cc56630"
+    },
+    {
+      "run_id": "20261024-052026-332676-hybrid-tuned-w10240-s43-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-capacity-validation.json",
+      "validation_sha256": "6106ff28c4cf43064fe90abfdb7e413662e865ae6a3159e225112a2166ae4b4f",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "bb3463eea6f518629548e2a75ca1ad3357f34c46f1527a321ff653460d1858ea"
+    },
+    {
+      "run_id": "20261024-052113-994186-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "a0a3ae0c2636503efb630b7587e43de9ed9b848880cf633d8ee194464bc31563",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052151-946005-native-admission-w10240-s20-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "28931012dc8e01d31e8fa4f1b6cbc84802aefda4a5d4331e122d0df68113e402",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052228-694485-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "78dbf85b7018dc6c6b16baffb5c69a609cbe4c021576438d6c6a795d8e0f6a66",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052304-956565-native-admission-w10240-s20-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "4db9f6fc95deb97d3f27e8e397cd4f40f36a5882694407257d05e8017bdc4514",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052342-012173-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "9143004569ae110aaba7ca061a2ea12e3b91edddb8ee355baee9c6e7220ca920",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052418-282799-native-admission-w10240-s20-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "7e76e39836559ba0b27bd0e31a3faa891a5fac401ec71b55dc6affdf73d8116e",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052454-931198-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "ab32660ee430ce664bb66ed7e0ee6d562c80b90e58ab56f0e0163b2db8ca29ed",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052528-229716-native-admission-w10240-s20-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "b7cd6d9e369797cba46f7a73cf8b65483e837013a14ef27811108147845e265d",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052601-659840-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "d63fb7b898cde8d5801e54d95c177ee8fb82dc1dbfcd4d94fb4c4b34ea71d577",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052634-604699-native-admission-w10240-s20-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "3db10d5be1f192b0aee9cc1aba6597d0157e3a71bf863913d2c554c682e1d283",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052708-158218-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "c1fa7333b693b5cd37bbd7cadf9a540e5ea5275042b3bd849b0d88c73671abd4",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052740-949655-native-admission-w10240-s20-n2",
+      "cohort_status": "PASS",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "1a578d78f9939799d00e30d072e4693a75f9fe9bb31e5fdca94bc34204719087",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-052829-705276-hybrid-w10240-s20-n2",
+      "cohort_status": "FAIL",
+      "source_status": "PASS",
+      "validation_status": "INCONCLUSIVE",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "ebc524a2a77dca6a5de4c083d91b2b03a53ca0194cca3c6d076097d1529e1297",
+      "terminal_status": "PASS_OS_DEAD_NO_COPY",
+      "terminal_report_counts": {
+        "submitted": 1,
+        "unsubmitted": 2
+      },
+      "explicit_migration_cancel_counts": {
+        "submitted": 1,
+        "unsubmitted": 2
+      },
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "68dd975f167897a22ecaa4fd6c00cc6da60d34300ee819550fbc37c250a26b73"
+    },
+    {
+      "run_id": "20261024-053557-526514-native-llm-solo-w10240-s20-n0",
+      "cohort_status": "FAIL",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "6018354d7a5c363242f2ae079f789ddc68c28cb56775f89a2fdb8addabbb3cad",
+      "terminal_status": "NOT_APPLICABLE_NATIVE",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run_id": "20261024-053707-124986-hybrid-w10240-s20-n2",
+      "cohort_status": "FAIL",
+      "source_status": "PASS",
+      "validation_status": "INCONCLUSIVE",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "679fd44451e888ab43e6c5f318e063a4633b7c3590c686ced95b02b84340acc4",
+      "terminal_status": "PASS_OS_DEAD_NO_COPY",
+      "terminal_report_counts": {
+        "submitted": 1,
+        "unsubmitted": 3
+      },
+      "explicit_migration_cancel_counts": {
+        "submitted": 1,
+        "unsubmitted": 3
+      },
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "33af16c8bac0ebd6599ff570c30294d55ea1847292bbdac88951a050ff339df4"
+    },
+    {
+      "run_id": "20261024-054643-288046-hybrid-w10240-s20-n2",
+      "cohort_status": "FAIL",
+      "source_status": "PASS",
+      "validation_status": "PASS",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "875c0253e970a0d5b90bb5366e9756c3cb2eb1428e0e824936c493a0cafad02e",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "a9e0c135047b7b41b11d8070eb6c39ffd9e8ebe10d46157b4a0ed44073515440"
+    },
+    {
+      "run_id": "20261024-054759-914332-temporal-w10240-s20-n2",
+      "cohort_status": "FAIL",
+      "source_status": "FAIL",
+      "validation_status": "FAIL",
+      "validation_filename": "independent-mixed-validation.json",
+      "validation_sha256": "fdb2c8d9773b1d7d70c7a303e815478fced4ce02ef3932c3417260e18aed8b65",
+      "terminal_status": "NOT_APPLICABLE_NO_TERMINAL_CANCELLATION",
+      "terminal_report_counts": {},
+      "explicit_migration_cancel_counts": {},
+      "scheduler_guard": {
+        "status": "NOT_TRIGGERED",
+        "count": 0,
+        "proofs": [],
+        "errors": [],
+        "unmeasured": [],
+        "scope": "Trace-schema/order coverage of scheduler cancellation, separately from D2H cancellation. Zero events means CPU-only guard coverage; no successful run or GPU computation is inferred."
+      },
+      "trace_sha256": "9b795da2ad1aa991fc4d673e86fd3a97a92dba912417880772e96e8f0cd3d563"
+    }
+  ],
+  "errors": [
+    "20261024-043343-818696-direct-monitor-gate-w12288-s41-n2: terminal audit failure retained"
+  ],
+  "totals": {
+    "runs": 43,
+    "scheduler_guards": 0,
+    "runs_with_scheduler_guard": 0,
+    "migration_death_cancellations": 53,
+    "runs_with_migration_death_cancel": 5
+  },
+  "summaries": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-043343-324424-pilot/summary.json",
+      "sha256": "cd5aa68743814bd7870e00fe66ce27d017dff0461c3203bb63ecaf16981f66e0"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot/summary.json",
+      "sha256": "65c5188fef225b96c84f70865d27407b043b0c68a7a9a7008256e22710213780"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-051019-754654-native/summary.json",
+      "sha256": "ed295bb26011068be507acc1b16cdf7c2bd49cc5107bc491f09edaa897a30b9a"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-051423-822859-nixie/summary.json",
+      "sha256": "5f7d40801bf414c54e92e89c9914fb284746c1728f4b71c70eff456a603339b7"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-052113-863583-mixed-native/summary.json",
+      "sha256": "7d4b4808b569b844a98e5d58dd5706eb862c4cbce3e2a7a0931d9e54530744c1"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-052829-039543-mixed-nixie/summary.json",
+      "sha256": "84a407855034c23b7bdce4d2ae942f93dffb78af775cca9e7e85bec7581f8a8c"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-053557-290467-window48-mixed-window-pilot/summary.json",
+      "sha256": "6975bfc211dea673477c986358ee0c3d049149c3845dffb86ee8d6dd4f2912eb"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-054642-507889-mixed-priority-diagnostic/summary.json",
+      "sha256": "d1ab9f404fc0d9653d73110857f818181af43b5ef54d9075d7b47a46ffd6ce7f"
+    }
+  ],
+  "scope": "Independent count/order audit only. Individual FAIL/INCONCLUSIVE and phase failures remain unchanged. Migration cancellation and new scheduler guard coverage are separate."
+}

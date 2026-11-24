@@ -1,0 +1,172 @@
+{
+  "schema": "e5-formal-external-launch-freeze-v1",
+  "formal_manifest_sha256": "5da9cf0eb9da24e721ddabd5daeb9c9997b81faa83ea73b3e6bed33ffa1ad79e",
+  "formal_gates_sha256": "b0c20a6a3c037c0e36f499ca993bbfbf8b07b5487eb3fbc938b0ada622a751d2",
+  "host_wait_wrapper_sha256": "335ce0e1b3c5427d49d5016d1569d5ea0993ec50016992788ee5ab5a82287681",
+  "cases": [
+    {
+      "case_id": "e5-formal-r1-steady-wait",
+      "ordinal": 1,
+      "case_name": "e5-cohort-formal-r1-steady-wait-01",
+      "launch_file": "e5-cohort-formal-r1-steady-wait-01-launch-v1.json",
+      "launch_sha256": "ac0d9415fd334e6404de8bfe373962410e4a9a171a4c4940d697e4cf9e5efa48",
+      "input_freeze_file": "cohort-formal-inputs-01-v1.json",
+      "input_freeze_sha256": "3a8a5e89d6fe4e8ef192b60d9176ac72c5704c35a99a337c6f134a90493e4396"
+    },
+    {
+      "case_id": "e5-formal-r1-steady-global",
+      "ordinal": 2,
+      "case_name": "e5-cohort-formal-r1-steady-global-01",
+      "launch_file": "e5-cohort-formal-r1-steady-global-01-launch-v1.json",
+      "launch_sha256": "df4de39d2ac8773eae65c147c2a751ae3b301ab10b423113d4cc74da6aac2036",
+      "input_freeze_file": "cohort-formal-inputs-02-v1.json",
+      "input_freeze_sha256": "16f1980851d4b555618616e3434a46401e0d1b81056d5d119dd9747019ed56f4"
+    },
+    {
+      "case_id": "e5-formal-r1-steady-local",
+      "ordinal": 3,
+      "case_name": "e5-cohort-formal-r1-steady-local-01",
+      "launch_file": "e5-cohort-formal-r1-steady-local-01-launch-v1.json",
+      "launch_sha256": "3887649a46542d42b28d4cbf726e2aeb2bebb6ff4615676e4cb7e68b4cbcc3fd",
+      "input_freeze_file": "cohort-formal-inputs-03-v1.json",
+      "input_freeze_sha256": "2434d83afd2e2fbefaa98ac685dd6db5a08dfe8da66292ac86d3a3849bb749a4"
+    },
+    {
+      "case_id": "e5-formal-r2-burst-global",
+      "ordinal": 4,
+      "case_name": "e5-cohort-formal-r2-burst-global-01",
+      "launch_file": "e5-cohort-formal-r2-burst-global-01-launch-v1.json",
+      "launch_sha256": "102ab1c7b9f395805b52c81a41de76bb215afe3675d0978acf02e9c43afca00f",
+      "input_freeze_file": "cohort-formal-inputs-04-v1.json",
+      "input_freeze_sha256": "0d7774ddddae0756bd58aff93ddfcae0a6dccf53d5380433725d1a0a3789f204"
+    },
+    {
+      "case_id": "e5-formal-r2-burst-wait",
+      "ordinal": 5,
+      "case_name": "e5-cohort-formal-r2-burst-wait-01",
+      "launch_file": "e5-cohort-formal-r2-burst-wait-01-launch-v1.json",
+      "launch_sha256": "b2fc5dd5348131d9ce93874f2df84eea4e8bb8784acbc4b74cf78d342c7280fa",
+      "input_freeze_file": "cohort-formal-inputs-05-v1.json",
+      "input_freeze_sha256": "4e11de4e5e959b9819e43c37e9ec14692ab8205af37c792a7ec2ba1e26b1c8b4"
+    },
+    {
+      "case_id": "e5-formal-r2-burst-local",
+      "ordinal": 6,
+      "case_name": "e5-cohort-formal-r2-burst-local-01",
+      "launch_file": "e5-cohort-formal-r2-burst-local-01-launch-v1.json",
+      "launch_sha256": "ad0996693187797ffc98068f31dccb40ebbd083dc39004dd10c83094b70f4521",
+      "input_freeze_file": "cohort-formal-inputs-06-v1.json",
+      "input_freeze_sha256": "f3e583f44c8b7f459844116781629e10eaa1620c6792940de026d658abba7a7f"
+    },
+    {
+      "case_id": "e5-formal-r3-steady-local",
+      "ordinal": 7,
+      "case_name": "e5-cohort-formal-r3-steady-local-01",
+      "launch_file": "e5-cohort-formal-r3-steady-local-01-launch-v1.json",
+      "launch_sha256": "ac456c76c789333db43bc6456fe9cda7a0c1dc37f003ddee255240c0d96d650a",
+      "input_freeze_file": "cohort-formal-inputs-07-v1.json",
+      "input_freeze_sha256": "508299e2133d262a18220f2ae9714e59c8d71be01283040a3c3b9e29f7bd1c0d"
+    },
+    {
+      "case_id": "e5-formal-r3-steady-wait",
+      "ordinal": 8,
+      "case_name": "e5-cohort-formal-r3-steady-wait-01",
+      "launch_file": "e5-cohort-formal-r3-steady-wait-01-launch-v1.json",
+      "launch_sha256": "0a534a05e32947fa6b3e572db0df7ac757d0bdf03a5cd91b7dcb07209dd3a062",
+      "input_freeze_file": "cohort-formal-inputs-08-v1.json",
+      "input_freeze_sha256": "e5237552742b1c635bc8417ed6232770c56b257bf7c470e3d46d7eeee6d7789b"
+    },
+    {
+      "case_id": "e5-formal-r3-steady-global",
+      "ordinal": 9,
+      "case_name": "e5-cohort-formal-r3-steady-global-01",
+      "launch_file": "e5-cohort-formal-r3-steady-global-01-launch-v1.json",
+      "launch_sha256": "9e0c3cbe02c86385458c9ba2d1dbb2edf024ba894b297460e6afe1a83d6f13ff",
+      "input_freeze_file": "cohort-formal-inputs-09-v1.json",
+      "input_freeze_sha256": "c2e552923028b049102e5683143b18aa03c2b6b896bd2ee1fc69e83416e14d78"
+    },
+    {
+      "case_id": "e5-formal-r1-burst-local",
+      "ordinal": 10,
+      "case_name": "e5-cohort-formal-r1-burst-local-01",
+      "launch_file": "e5-cohort-formal-r1-burst-local-01-launch-v1.json",
+      "launch_sha256": "32bf616b9164fa6f503778f57528e6171629b135bca16065701a8e15da92e781",
+      "input_freeze_file": "cohort-formal-inputs-10-v1.json",
+      "input_freeze_sha256": "3b2595cc95a7705a07ca619bd1cac0c685439fdfb69f662001a965afa92c343d"
+    },
+    {
+      "case_id": "e5-formal-r1-burst-global",
+      "ordinal": 11,
+      "case_name": "e5-cohort-formal-r1-burst-global-01",
+      "launch_file": "e5-cohort-formal-r1-burst-global-01-launch-v1.json",
+      "launch_sha256": "eed7f6573d09f64c89bdcca5d9b464c9d6f35393a23061c101270a0a50fbbd46",
+      "input_freeze_file": "cohort-formal-inputs-11-v1.json",
+      "input_freeze_sha256": "acc55e27784be7f3d79757fcd1c8d8446e97187d282aa8356c5b3172d2f80d44"
+    },
+    {
+      "case_id": "e5-formal-r1-burst-wait",
+      "ordinal": 12,
+      "case_name": "e5-cohort-formal-r1-burst-wait-01",
+      "launch_file": "e5-cohort-formal-r1-burst-wait-01-launch-v1.json",
+      "launch_sha256": "ebc8458c4e547581bb51493e844a0d76fbad081286d12cb51a867047fb3ccdc1",
+      "input_freeze_file": "cohort-formal-inputs-12-v1.json",
+      "input_freeze_sha256": "27897505542765319b4497debe4b68924b68897c57d9b1e88aec4970a6ac46d7"
+    },
+    {
+      "case_id": "e5-formal-r2-steady-global",
+      "ordinal": 13,
+      "case_name": "e5-cohort-formal-r2-steady-global-01",
+      "launch_file": "e5-cohort-formal-r2-steady-global-01-launch-v1.json",
+      "launch_sha256": "9b30a0171d716c608923e484c3e4ea93aebb7a47f4448cc67bd684597c3685d7",
+      "input_freeze_file": "cohort-formal-inputs-13-v1.json",
+      "input_freeze_sha256": "18f84d0407c28ed1a2225c1670f11a73e11c379dfd6685ca853f1c24f751f28e"
+    },
+    {
+      "case_id": "e5-formal-r2-steady-local",
+      "ordinal": 14,
+      "case_name": "e5-cohort-formal-r2-steady-local-01",
+      "launch_file": "e5-cohort-formal-r2-steady-local-01-launch-v1.json",
+      "launch_sha256": "d620c78a2741943344f7ad5c7340b015a07f5726b479c45db7c582abcf58f255",
+      "input_freeze_file": "cohort-formal-inputs-14-v1.json",
+      "input_freeze_sha256": "7bd9d883579a4601ffcfcb04c9879e507f41cee85d6851a110b1a22831b9ab09"
+    },
+    {
+      "case_id": "e5-formal-r2-steady-wait",
+      "ordinal": 15,
+      "case_name": "e5-cohort-formal-r2-steady-wait-01",
+      "launch_file": "e5-cohort-formal-r2-steady-wait-01-launch-v1.json",
+      "launch_sha256": "b5da3f75234aaf984352c5cf8e26e9b9477a740803fc3e1aacae544a902b315d",
+      "input_freeze_file": "cohort-formal-inputs-15-v1.json",
+      "input_freeze_sha256": "2d95f4cd47ac27205d761dd3263b9909a1f524c7949d3b3ea9e46daa9da5eecc"
+    },
+    {
+      "case_id": "e5-formal-r3-burst-wait",
+      "ordinal": 16,
+      "case_name": "e5-cohort-formal-r3-burst-wait-01",
+      "launch_file": "e5-cohort-formal-r3-burst-wait-01-launch-v1.json",
+      "launch_sha256": "86641b0ba50cf57113bdb28422bb5b9f1eb90b506076bf94686b2a7102cd3b8c",
+      "input_freeze_file": "cohort-formal-inputs-16-v1.json",
+      "input_freeze_sha256": "5ab6a2549ef240b2f704fe08581d23e6cc6244517013f9b074b314656c194933"
+    },
+    {
+      "case_id": "e5-formal-r3-burst-local",
+      "ordinal": 17,
+      "case_name": "e5-cohort-formal-r3-burst-local-01",
+      "launch_file": "e5-cohort-formal-r3-burst-local-01-launch-v1.json",
+      "launch_sha256": "1365028ae4dbc7fe2642a1db529619c75a36f2ea27d4fd4dcb70bfb2acde45d6",
+      "input_freeze_file": "cohort-formal-inputs-17-v1.json",
+      "input_freeze_sha256": "3d5d513db6b4a066a8fca0eed2ffc6f82f6a9ced0550519c0ab28ba94380ba8c"
+    },
+    {
+      "case_id": "e5-formal-r3-burst-global",
+      "ordinal": 18,
+      "case_name": "e5-cohort-formal-r3-burst-global-01",
+      "launch_file": "e5-cohort-formal-r3-burst-global-01-launch-v1.json",
+      "launch_sha256": "98434802a21dd134b6c00aba7306f5f4d2540c2d93bf4bfc55a4085cb4754874",
+      "input_freeze_file": "cohort-formal-inputs-18-v1.json",
+      "input_freeze_sha256": "9d1ac7ee5242f0a241e0dcde5b50626823580f334f520ace20b64af46fa6b127"
+    }
+  ],
+  "planned": 18,
+  "attempted_at_creation": 0
+}

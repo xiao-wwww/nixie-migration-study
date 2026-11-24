@@ -1,0 +1,521 @@
+[
+  {
+    "run_name": "20261024-030829-850098-native-single-stream-pair-limitNone-r0",
+    "per_process": {
+      "683428": {
+        "x_device_origin_ns": 1792782510504103744,
+        "y_cupti_origin_ns": 285552668473981,
+        "slope": 1.0000283957639629,
+        "intercept_relative_ns": -8.683115750551224,
+        "frequency_difference_ppm": 28.395763962851817,
+        "max_abs_midpoint_residual_ns": 172.40463961660862,
+        "rmse_ns": 73.05546007839669,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782510504103744,
+      "y_cupti_origin_ns": 285552668473981,
+      "slope": 1.0000283957639629,
+      "intercept_relative_ns": -8.683115750551224,
+      "frequency_difference_ppm": 28.395763962851817,
+      "max_abs_midpoint_residual_ns": 172.40463961660862,
+      "rmse_ns": 73.05546007839669,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "a016217912e62796f8a816cf2d3c630fc97a7bf7cd0e5919015c94cdb261cdae"
+  },
+  {
+    "run_name": "20261024-030833-375026-native-single-stream-pair-limitNone-r1",
+    "per_process": {
+      "683509": {
+        "x_device_origin_ns": 1792782513636267808,
+        "y_cupti_origin_ns": 285555800723111,
+        "slope": 1.0000288567666997,
+        "intercept_relative_ns": -12.944240480661392,
+        "frequency_difference_ppm": 28.856766699725256,
+        "max_abs_midpoint_residual_ns": 155.45586410164833,
+        "rmse_ns": 63.33002804262841,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782513636267808,
+      "y_cupti_origin_ns": 285555800723111,
+      "slope": 1.0000288567666997,
+      "intercept_relative_ns": -12.944240480661392,
+      "frequency_difference_ppm": 28.856766699725256,
+      "max_abs_midpoint_residual_ns": 155.45586410164833,
+      "rmse_ns": 63.33002804262841,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "3ed0d6e9c0a2622c0cfb546849bdfb0455f52e2d729a9c6148aa801905b41760"
+  },
+  {
+    "run_name": "20261024-030836-611318-native-single-stream-pair-limitNone-r2",
+    "per_process": {
+      "683609": {
+        "x_device_origin_ns": 1792782516926309264,
+        "y_cupti_origin_ns": 285559090854012,
+        "slope": 1.0000333336682103,
+        "intercept_relative_ns": 6.864548236131668,
+        "frequency_difference_ppm": 33.33366821034467,
+        "max_abs_midpoint_residual_ns": 161.23545372486115,
+        "rmse_ns": 76.73939013691769,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782516926309264,
+      "y_cupti_origin_ns": 285559090854012,
+      "slope": 1.0000333336682103,
+      "intercept_relative_ns": 6.864548236131668,
+      "frequency_difference_ppm": 33.33366821034467,
+      "max_abs_midpoint_residual_ns": 161.23545372486115,
+      "rmse_ns": 76.73939013691769,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "2c32b3c4c1d2d6c298f4600147fec0a03b70001641d49c7d38ce3dfc89b30d18"
+  },
+  {
+    "run_name": "20261024-030839-796943-native-dual-stream-limitNone-r0",
+    "per_process": {
+      "683693": {
+        "x_device_origin_ns": 1792782520055793904,
+        "y_cupti_origin_ns": 285562220426466,
+        "slope": 1.000029214711429,
+        "intercept_relative_ns": -61.95212513208389,
+        "frequency_difference_ppm": 29.214711428915408,
+        "max_abs_midpoint_residual_ns": 61.95212513208389,
+        "rmse_ns": 32.58345802814116,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782520055793904,
+      "y_cupti_origin_ns": 285562220426466,
+      "slope": 1.000029214711429,
+      "intercept_relative_ns": -61.95212513208389,
+      "frequency_difference_ppm": 29.214711428915408,
+      "max_abs_midpoint_residual_ns": 61.95212513208389,
+      "rmse_ns": 32.58345802814116,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "e5044a3186a1c20d42530776d81fe7680c20e122f9100e8a07436bdf139b0204"
+  },
+  {
+    "run_name": "20261024-030842-887418-native-dual-stream-limitNone-r1",
+    "per_process": {
+      "683774": {
+        "x_device_origin_ns": 1792782523156894384,
+        "y_cupti_origin_ns": 285565321614365,
+        "slope": 1.0000346535016131,
+        "intercept_relative_ns": -48.82672832906246,
+        "frequency_difference_ppm": 34.65350161313552,
+        "max_abs_midpoint_residual_ns": 54.33436231315136,
+        "rmse_ns": 32.173669292565904,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782523156894384,
+      "y_cupti_origin_ns": 285565321614365,
+      "slope": 1.0000346535016131,
+      "intercept_relative_ns": -48.82672832906246,
+      "frequency_difference_ppm": 34.65350161313552,
+      "max_abs_midpoint_residual_ns": 54.33436231315136,
+      "rmse_ns": 32.173669292565904,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "c0be41cd7edc8414284c7a3151a489f6d8fa9fad7b637126b11e34bc30f26f46"
+  },
+  {
+    "run_name": "20261024-030845-931582-native-dual-stream-limitNone-r2",
+    "per_process": {
+      "683910": {
+        "x_device_origin_ns": 1792782526163979808,
+        "y_cupti_origin_ns": 285568328778885,
+        "slope": 1.0000265169220037,
+        "intercept_relative_ns": -66.50700391829014,
+        "frequency_difference_ppm": 26.516922003727572,
+        "max_abs_midpoint_residual_ns": 66.50700391829014,
+        "rmse_ns": 42.18250945224881,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782526163979808,
+      "y_cupti_origin_ns": 285568328778885,
+      "slope": 1.0000265169220037,
+      "intercept_relative_ns": -66.50700391829014,
+      "frequency_difference_ppm": 26.516922003727572,
+      "max_abs_midpoint_residual_ns": 66.50700391829014,
+      "rmse_ns": 42.18250945224881,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "4e5ef1b57bff9ec5dbd4e0bf4fc4f16be1fd9ce1e1ad7bf460a3cbac0cccc490"
+  },
+  {
+    "run_name": "20261024-030848-948788-native-two-process-limitNone-r0",
+    "per_process": {
+      "683991": {
+        "x_device_origin_ns": 1792782529245774928,
+        "y_cupti_origin_ns": 285571410653777,
+        "slope": 1.0000237942689683,
+        "intercept_relative_ns": 20.447106152772903,
+        "frequency_difference_ppm": 23.79426896825798,
+        "max_abs_midpoint_residual_ns": 55.77616123855114,
+        "rmse_ns": 31.703711704441705,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "683992": {
+        "x_device_origin_ns": 1792782529242233792,
+        "y_cupti_origin_ns": 285571407114212,
+        "slope": 1.0000251517851473,
+        "intercept_relative_ns": -31.523936226963997,
+        "frequency_difference_ppm": 25.151785147281558,
+        "max_abs_midpoint_residual_ns": 106.70764946937561,
+        "rmse_ns": 56.06014887089253,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782529245774928,
+      "y_cupti_origin_ns": 285571410653777,
+      "slope": 1.0000236157260325,
+      "intercept_relative_ns": 903.3443702310324,
+      "frequency_difference_ppm": 23.615726032488737,
+      "max_abs_midpoint_residual_ns": 1055.583344757557,
+      "rmse_ns": 869.1582707558229,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "a854aa14bbf883f1dfc54cdf94a4c2df4d3ffc3b9f5f45aeb3e0e4ca822cea3c"
+  },
+  {
+    "run_name": "20261024-030852-332178-native-two-process-limitNone-r1",
+    "per_process": {
+      "684085": {
+        "x_device_origin_ns": 1792782532583238592,
+        "y_cupti_origin_ns": 285574748209509,
+        "slope": 1.0000276464024693,
+        "intercept_relative_ns": -34.13764835894108,
+        "frequency_difference_ppm": 27.646402469327924,
+        "max_abs_midpoint_residual_ns": 75.89389708638191,
+        "rmse_ns": 48.44776609305379,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "684086": {
+        "x_device_origin_ns": 1792782532585265056,
+        "y_cupti_origin_ns": 285574750238899,
+        "slope": 1.000031561845894,
+        "intercept_relative_ns": 1.0648433417081833,
+        "frequency_difference_ppm": 31.561845893923746,
+        "max_abs_midpoint_residual_ns": 80.30250251293182,
+        "rmse_ns": 32.197391725356646,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782532583238592,
+      "y_cupti_origin_ns": 285574748209509,
+      "slope": 1.0000300685319934,
+      "intercept_relative_ns": 1374.187020689249,
+      "frequency_difference_ppm": 30.068531993387992,
+      "max_abs_midpoint_residual_ns": 1902.95656773448,
+      "rmse_ns": 1630.6652390005702,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "65024eb020cead1c63efcf745798ba880b3f4076997069a52fbe28db951bc814"
+  },
+  {
+    "run_name": "20261024-030855-457653-native-two-process-limitNone-r2",
+    "per_process": {
+      "684179": {
+        "x_device_origin_ns": 1792782535782275680,
+        "y_cupti_origin_ns": 285577947337701,
+        "slope": 1.0000290855134435,
+        "intercept_relative_ns": -1.5307942032814026,
+        "frequency_difference_ppm": 29.085513443494193,
+        "max_abs_midpoint_residual_ns": 57.008717224001884,
+        "rmse_ns": 25.601958197375197,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "684180": {
+        "x_device_origin_ns": 1792782535783467712,
+        "y_cupti_origin_ns": 285577948524842,
+        "slope": 1.0000285903182298,
+        "intercept_relative_ns": 42.28982435166836,
+        "frequency_difference_ppm": 28.590318229770872,
+        "max_abs_midpoint_residual_ns": 73.27730706334114,
+        "rmse_ns": 44.434166716845866,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782535782275680,
+      "y_cupti_origin_ns": 285577947337701,
+      "slope": 1.0000298244942207,
+      "intercept_relative_ns": -2534.880715608597,
+      "frequency_difference_ppm": 29.824494220731523,
+      "max_abs_midpoint_residual_ns": 2610.095078319311,
+      "rmse_ns": 2463.5210755291996,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "ea049bb146aa8443b6db6fd57e62cd83a258078d57c7d38fc5b8ddbb478162c0"
+  },
+  {
+    "run_name": "20261024-030859-339136-nixie-two-process-limit1-r0",
+    "per_process": {
+      "684539": {
+        "x_device_origin_ns": 1792782540483466464,
+        "y_cupti_origin_ns": 285582648652440,
+        "slope": 1.0000279021090863,
+        "intercept_relative_ns": 22.725416898727417,
+        "frequency_difference_ppm": 27.902109086319626,
+        "max_abs_midpoint_residual_ns": 162.49899286031723,
+        "rmse_ns": 71.17860471424359,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "684551": {
+        "x_device_origin_ns": 1792782540495651392,
+        "y_cupti_origin_ns": 285582660835094,
+        "slope": 1.0000285633503139,
+        "intercept_relative_ns": -29.252270191907883,
+        "frequency_difference_ppm": 28.563350313870473,
+        "max_abs_midpoint_residual_ns": 53.11828562617302,
+        "rmse_ns": 29.02341397497045,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782540483466464,
+      "y_cupti_origin_ns": 285582648652440,
+      "slope": 1.000033530350392,
+      "intercept_relative_ns": -2640.457320421934,
+      "frequency_difference_ppm": 33.53035039199703,
+      "max_abs_midpoint_residual_ns": 2640.457320421934,
+      "rmse_ns": 869.8603978161088,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "ec41afe7fa0d8359f63d269cf0e0a72d15aca7470209ad9026308fa3348d426e"
+  },
+  {
+    "run_name": "20261024-030903-897647-nixie-two-process-limit1-r1",
+    "per_process": {
+      "684821": {
+        "x_device_origin_ns": 1792782544725214576,
+        "y_cupti_origin_ns": 285586890521241,
+        "slope": 1.0000280965187118,
+        "intercept_relative_ns": -62.94623112678528,
+        "frequency_difference_ppm": 28.096518711828722,
+        "max_abs_midpoint_residual_ns": 62.94623112678528,
+        "rmse_ns": 30.131196127347742,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "684822": {
+        "x_device_origin_ns": 1792782544713367680,
+        "y_cupti_origin_ns": 285586878671632,
+        "slope": 1.0000286591787146,
+        "intercept_relative_ns": 4.987077176570892,
+        "frequency_difference_ppm": 28.659178714640632,
+        "max_abs_midpoint_residual_ns": 71.42938107252121,
+        "rmse_ns": 28.838336933179615,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782544725214576,
+      "y_cupti_origin_ns": 285586890521241,
+      "slope": 1.0000238055399764,
+      "intercept_relative_ns": -126.09157943725586,
+      "frequency_difference_ppm": 23.805539976384793,
+      "max_abs_midpoint_residual_ns": 2304.886664237827,
+      "rmse_ns": 748.9946038692252,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "4b2f7d707d81cef5fa18dbd3f1a4218cb491ff6daf41711e17af59acd4a2ef77"
+  },
+  {
+    "run_name": "20261024-030908-212561-nixie-two-process-limit1-r2",
+    "per_process": {
+      "685100": {
+        "x_device_origin_ns": 1792782549058422944,
+        "y_cupti_origin_ns": 285591223844425,
+        "slope": 1.0000306823496732,
+        "intercept_relative_ns": -39.385407879948616,
+        "frequency_difference_ppm": 30.682349673183396,
+        "max_abs_midpoint_residual_ns": 54.43828961998224,
+        "rmse_ns": 27.316164859296766,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "685101": {
+        "x_device_origin_ns": 1792782549046883408,
+        "y_cupti_origin_ns": 285591212306387,
+        "slope": 1.0000265080308721,
+        "intercept_relative_ns": 4.469309210777283,
+        "frequency_difference_ppm": 26.508030872118837,
+        "max_abs_midpoint_residual_ns": 57.04267883300781,
+        "rmse_ns": 24.88016733937331,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782549046883408,
+      "y_cupti_origin_ns": 285591212306387,
+      "slope": 1.000029871015073,
+      "intercept_relative_ns": -1520.1734426021576,
+      "frequency_difference_ppm": 29.87101507301304,
+      "max_abs_midpoint_residual_ns": 1520.1734426021576,
+      "rmse_ns": 455.7196848111385,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "8fa609cc74d92c153807420d9be6f615299a21f7037eb024da77b362dee5cbe4"
+  },
+  {
+    "run_name": "20261024-030912-954274-nixie-two-process-limit2-r0",
+    "per_process": {
+      "685540": {
+        "x_device_origin_ns": 1792782553809505456,
+        "y_cupti_origin_ns": 285595975051825,
+        "slope": 1.000030703193295,
+        "intercept_relative_ns": 17.58276729285717,
+        "frequency_difference_ppm": 30.7031932949009,
+        "max_abs_midpoint_residual_ns": 101.5966609120369,
+        "rmse_ns": 52.680889428104265,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "685545": {
+        "x_device_origin_ns": 1792782553819575248,
+        "y_cupti_origin_ns": 285595985126970,
+        "slope": 1.0000301235664166,
+        "intercept_relative_ns": 36.91725334525108,
+        "frequency_difference_ppm": 30.123566416628833,
+        "max_abs_midpoint_residual_ns": 107.78322405740619,
+        "rmse_ns": 58.853278039757214,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782553809505456,
+      "y_cupti_origin_ns": 285595975051825,
+      "slope": 1.0000331761993773,
+      "intercept_relative_ns": 2249.7301332503557,
+      "frequency_difference_ppm": 33.17619937726057,
+      "max_abs_midpoint_residual_ns": 2819.2137719020247,
+      "rmse_ns": 2496.7032198375427,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "2a28b9dfc5812e1817ac55e4eea5e0972d4ce7581a2b12ca6687e682e34f95e1"
+  },
+  {
+    "run_name": "20261024-030916-896395-nixie-two-process-limit2-r1",
+    "per_process": {
+      "685802": {
+        "x_device_origin_ns": 1792782557429588832,
+        "y_cupti_origin_ns": 285599595238207,
+        "slope": 1.0000334099384676,
+        "intercept_relative_ns": -57.65290021896362,
+        "frequency_difference_ppm": 33.40993846756568,
+        "max_abs_midpoint_residual_ns": 57.97555050998926,
+        "rmse_ns": 33.54134303510394,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "685816": {
+        "x_device_origin_ns": 1792782557431505456,
+        "y_cupti_origin_ns": 285599597156037,
+        "slope": 1.0000250755868791,
+        "intercept_relative_ns": -37.07053950428963,
+        "frequency_difference_ppm": 25.07558687914191,
+        "max_abs_midpoint_residual_ns": 69.22274033725262,
+        "rmse_ns": 49.066596954654635,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782557429588832,
+      "y_cupti_origin_ns": 285599595238207,
+      "slope": 1.0000293414303312,
+      "intercept_relative_ns": 536.6931206136942,
+      "frequency_difference_ppm": 29.341430331175644,
+      "max_abs_midpoint_residual_ns": 613.0703898193315,
+      "rmse_ns": 326.58748252494723,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "f55223ab89b08ccbc93d950f297f81e8b50fedfee2a3b145026d50792bf47ef4"
+  },
+  {
+    "run_name": "20261024-030920-510214-nixie-two-process-limit2-r2",
+    "per_process": {
+      "686103": {
+        "x_device_origin_ns": 1792782561105390832,
+        "y_cupti_origin_ns": 285603271161404,
+        "slope": 1.0000457527265747,
+        "intercept_relative_ns": -28.4415020942688,
+        "frequency_difference_ppm": 45.75272657469931,
+        "max_abs_midpoint_residual_ns": 99.43493436276913,
+        "rmse_ns": 39.05824904462075,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      },
+      "686107": {
+        "x_device_origin_ns": 1792782561103380160,
+        "y_cupti_origin_ns": 285603269128475,
+        "slope": 1.0000326252865273,
+        "intercept_relative_ns": -25.886214092373848,
+        "frequency_difference_ppm": 32.625286527254715,
+        "max_abs_midpoint_residual_ns": 63.86143974587321,
+        "rmse_ns": 41.3781446840618,
+        "independently_bounded_error_ns": null,
+        "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+      }
+    },
+    "common_all_processes_fit": {
+      "x_device_origin_ns": 1792782561103380160,
+      "y_cupti_origin_ns": 285603269128475,
+      "slope": 1.0000401478122223,
+      "intercept_relative_ns": 10968.496624082327,
+      "frequency_difference_ppm": 40.14781222227981,
+      "max_abs_midpoint_residual_ns": 12355.112922281027,
+      "rmse_ns": 11695.76399253326,
+      "independently_bounded_error_ns": null,
+      "limitation": "Empirical in-sample affine fit to kernel midpoints. Launch/retirement instrumentation and GPU interpolation error remain; residual is not an external error guarantee."
+    },
+    "original_report_sha256": "70726dbaa2153ac48d6944b00fb375ec929a8b2b0cb2832f7fc305448d559008"
+  }
+]

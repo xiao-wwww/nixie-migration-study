@@ -1,0 +1,30 @@
+{
+  "planned": 3,
+  "formal_repetitions": 0,
+  "attempted": 1,
+  "passed": 0,
+  "rows": [
+    {
+      "condition": "a-c",
+      "root_name": "resume-20261118-e2pilot-a-c-01",
+      "status": "FAIL",
+      "windows_before_wsl_bytes": 4803391488,
+      "started_at": "2026-11-18T09:26:05.5756466+08:00",
+      "exit_code": 2,
+      "finished_at": "2026-11-18T09:26:47.0607422+08:00",
+      "completion_status": "FAIL",
+      "cleanup_status": "PASS",
+      "scene_status": null
+    },
+    {
+      "condition": "roomy",
+      "root_name": "resume-20261118-e2pilot-roomy-01",
+      "status": "UNEXECUTED"
+    },
+    {
+      "condition": "pressure",
+      "root_name": "resume-20261118-e2pilot-pressure-01",
+      "status": "UNEXECUTED"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "e3-frozen-files-v1",
+  "files": {
+    "e3e4_worker.py": "3d0d126ea7e67c6b287150eefc7378929e840bf48c44775f207dd91f68615630",
+    "e3_local_case.py": "fcdce1b0bfae9322caf231e17af7419b24d5da5aacc013f6ef1e47df11fcec1e",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+    "e3_make_manifest.py": "213a02cf498b35beab0a4bab617c0c47d2515cd14aef1fda9b679a73d63f1ea3"
+  },
+  "progress_policy": "per_size_seed_pause_direction_at_least_one_v1",
+  "phase": "READY_FOR_DISTINCT_TWO_ROUND_PILOTS_NOT_GPU_TESTED",
+  "cpu_validation": [
+    "AST all four",
+    "shared launcher and environment actual import",
+    "independent checker 20 numeric/protocol cases",
+    "independent synthetic control pilot with device-less allocation_map"
+  ],
+  "gpu_executed": false,
+  "scope": "E3 independent default streams; E4 requires separate new worker/controller files, fixed arrivals and calibrated wider grid."
+}

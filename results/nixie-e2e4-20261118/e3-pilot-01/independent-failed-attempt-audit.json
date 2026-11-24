@@ -1,0 +1,1612 @@
+{
+  "schema": "nixie-e3-independent-case-v1",
+  "status": "FAIL",
+  "safety_status": "FAIL",
+  "progress_policy": "per_size_seed_pause_direction_at_least_one_v1",
+  "progress_strata": [
+    {
+      "size_mib": 16,
+      "seed": 20,
+      "planned_pause": "idle",
+      "direction": "D2H",
+      "planned_events": 1,
+      "actual_pause_matched_events": 1,
+      "qualified_A_progress_events": null,
+      "A_progress_required": false
+    },
+    {
+      "size_mib": 16,
+      "seed": 20,
+      "planned_pause": "idle",
+      "direction": "H2D",
+      "planned_events": 1,
+      "actual_pause_matched_events": 1,
+      "qualified_A_progress_events": null,
+      "A_progress_required": false
+    },
+    {
+      "size_mib": 16,
+      "seed": 20,
+      "planned_pause": "inflight",
+      "direction": "D2H",
+      "planned_events": 1,
+      "actual_pause_matched_events": 1,
+      "qualified_A_progress_events": null,
+      "A_progress_required": false
+    },
+    {
+      "size_mib": 16,
+      "seed": 20,
+      "planned_pause": "inflight",
+      "direction": "H2D",
+      "planned_events": 1,
+      "actual_pause_matched_events": 1,
+      "qualified_A_progress_events": null,
+      "A_progress_required": false
+    }
+  ],
+  "per_direction_coverage": [
+    {
+      "round_id": 0,
+      "planned_pause": "idle",
+      "observed_pause": "idle",
+      "pause_intent_covered": true,
+      "direction": "D2H",
+      "positive_copy_host_progress": null,
+      "qualified_progress": null,
+      "coverage_missing": []
+    },
+    {
+      "round_id": 0,
+      "planned_pause": "idle",
+      "observed_pause": "idle",
+      "pause_intent_covered": true,
+      "direction": "H2D",
+      "positive_copy_host_progress": null,
+      "qualified_progress": null,
+      "coverage_missing": []
+    },
+    {
+      "round_id": 1,
+      "planned_pause": "inflight",
+      "observed_pause": "inflight",
+      "pause_intent_covered": true,
+      "direction": "D2H",
+      "positive_copy_host_progress": null,
+      "qualified_progress": null,
+      "coverage_missing": []
+    },
+    {
+      "round_id": 1,
+      "planned_pause": "inflight",
+      "observed_pause": "inflight",
+      "pause_intent_covered": true,
+      "direction": "H2D",
+      "positive_copy_host_progress": null,
+      "qualified_progress": null,
+      "coverage_missing": []
+    }
+  ],
+  "case_id": "resume-e3-pilot-01-b16-s20-control",
+  "mode": "control",
+  "size_mib": 16,
+  "seed": 20,
+  "planned_roundtrips": 2,
+  "observed_roundtrip_records": 2,
+  "errors": [
+    {
+      "code": "CASE_WORKLOAD_FAILED",
+      "detail": null
+    },
+    {
+      "code": "CASE_RESOURCE_CHECK_FAILED",
+      "detail": null
+    },
+    {
+      "code": "MANAGED_RESOURCE_OR_OWNERSHIP_CHECK_FAILED",
+      "detail": null
+    }
+  ],
+  "missing_evidence": [],
+  "rounds": [
+    {
+      "round_id": 0,
+      "planned_pause": "idle",
+      "operations": [
+        {
+          "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+          "session_id": "0f810df65a964314b76eff8f463ef51c",
+          "mode": "control",
+          "action": "evict",
+          "request": {
+            "action": "evict",
+            "device": 0,
+            "epoch": 14,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "request": {
+                "action": "evict",
+                "device": 0,
+                "expected_bytes": 16777216,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "observer": {
+                  "pid": 1395,
+                  "starttime_ticks": 4572
+                },
+                "observer_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  }
+                ],
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+                "pause_mode": "control",
+                "sealed_scope": "independent-default-stream-single-submit-v1",
+                "sequence": 1,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "victim": {
+                  "pid": 559,
+                  "starttime_ticks": 4362
+                }
+              }
+            },
+            "monotonic_ns": 47173750436,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+            "pause_mode": "control",
+            "phase": "request",
+            "schema": 1,
+            "sequence": 1,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 81
+          },
+          "complete": {
+            "action": "evict",
+            "device": 0,
+            "epoch": 16,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "response": {
+                "action": "evict",
+                "completed_monotonic_ns": 47175154404,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "held": true,
+                "migration_cycle_id": null,
+                "observer_pid": 1395,
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+                "pause_mode": "control",
+                "scope": "Sealed two-process protocol and host-observed copy envelopes; no GPU overlap claim",
+                "sequence": 1,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "status": "PASS",
+                "stop_acks": [
+                  {
+                    "action": "Disable",
+                    "active_leases": 0,
+                    "default_stream_pending": false,
+                    "device": 0,
+                    "epoch": 15,
+                    "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+                    "pid": 559,
+                    "protocol_version": 1,
+                    "sealed_scope": "independent-default-stream-single-submit-v1",
+                    "sequence": 10,
+                    "session_id": "0f810df65a964314b76eff8f463ef51c",
+                    "single_host_thread": true,
+                    "sync_success": true,
+                    "was_running": true
+                  }
+                ],
+                "victim_pid": 559
+              }
+            },
+            "monotonic_ns": 47175158048,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+            "pause_mode": "control",
+            "phase": "held",
+            "schema": 1,
+            "sequence": 1,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 88
+          },
+          "quiescence": {
+            "559": {
+              "begin": {
+                "event_type": "quiesce_begin",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 47174676885,
+                "sequence": 10,
+                "in_flight": 0,
+                "sync_success": false,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 87
+              },
+              "drain": {
+                "event_type": "quiesce_leases_drained",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 47174679052,
+                "epoch": null,
+                "sequence": 10,
+                "active_leases": 0,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 88
+              },
+              "query": {
+                "event_type": "bounded_stream_query",
+                "pid": 559,
+                "device": 0,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+                "epoch": 15,
+                "sequence": 10,
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "monotonic_ns": 47174696781,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 90
+              },
+              "synchronize": {
+                "event_type": "quiesce_cuda_stage",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 47174702511,
+                "sequence": 10,
+                "stage": "context_synchronize",
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "context": "0x61c9098c6190",
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 91
+              },
+              "end": {
+                "event_type": "quiesce_end",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 47174704996,
+                "sequence": 10,
+                "in_flight": 0,
+                "sync_success": true,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 92
+              },
+              "sequence": 10,
+              "planned_pause": "idle",
+              "observed_pause": "idle"
+            }
+          },
+          "copies": [],
+          "device_overlap": "UNKNOWN",
+          "inventories": {
+            "before_stop": {
+              "action": "evict",
+              "device": 0,
+              "epoch": 14,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "before_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47174496740,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 1,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 82
+            },
+            "after_stop": {
+              "action": "evict",
+              "device": 0,
+              "epoch": 16,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47174987546,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 1,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 86
+            },
+            "after_copy_or_control": {
+              "action": "evict",
+              "device": 0,
+              "epoch": 16,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_copy_or_control",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47175139390,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-1",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 1,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 87
+            }
+          },
+          "coverage_missing": []
+        },
+        {
+          "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+          "session_id": "0f810df65a964314b76eff8f463ef51c",
+          "mode": "control",
+          "action": "restore",
+          "request": {
+            "action": "restore",
+            "device": 0,
+            "epoch": 16,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "request": {
+                "action": "restore",
+                "device": 0,
+                "expected_bytes": 16777216,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "observer": {
+                  "pid": 1395,
+                  "starttime_ticks": 4572
+                },
+                "observer_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  }
+                ],
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+                "pause_mode": "control",
+                "sealed_scope": "independent-default-stream-single-submit-v1",
+                "sequence": 2,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "victim": {
+                  "pid": 559,
+                  "starttime_ticks": 4362
+                }
+              }
+            },
+            "monotonic_ns": 47314438695,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+            "pause_mode": "control",
+            "phase": "request",
+            "schema": 1,
+            "sequence": 2,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 89
+          },
+          "complete": {
+            "action": "restore",
+            "device": 0,
+            "epoch": 19,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "response": {
+                "action": "restore",
+                "completed_monotonic_ns": 47316410299,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "held": false,
+                "migration_cycle_id": null,
+                "observer_pid": 1395,
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+                "pause_mode": "control",
+                "scope": "Sealed two-process protocol and host-observed copy envelopes; no GPU overlap claim",
+                "sequence": 2,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "status": "PASS",
+                "stop_acks": [
+                  {
+                    "action": "Disable",
+                    "active_leases": 0,
+                    "default_stream_pending": false,
+                    "device": 0,
+                    "epoch": 17,
+                    "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+                    "pid": 559,
+                    "protocol_version": 1,
+                    "sealed_scope": "independent-default-stream-single-submit-v1",
+                    "sequence": 11,
+                    "session_id": "0f810df65a964314b76eff8f463ef51c",
+                    "single_host_thread": true,
+                    "sync_success": true,
+                    "was_running": false
+                  }
+                ],
+                "victim_pid": 559
+              }
+            },
+            "monotonic_ns": 47316414961,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+            "pause_mode": "control",
+            "phase": "complete",
+            "schema": 1,
+            "sequence": 2,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 97
+          },
+          "quiescence": {
+            "559": {
+              "begin": {
+                "event_type": "quiesce_begin",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 47315499668,
+                "sequence": 11,
+                "in_flight": 0,
+                "sync_success": false,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 98
+              },
+              "drain": {
+                "event_type": "quiesce_leases_drained",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 47315501724,
+                "epoch": null,
+                "sequence": 11,
+                "active_leases": 0,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 99
+              },
+              "query": {
+                "event_type": "bounded_stream_query",
+                "pid": 559,
+                "device": 0,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+                "epoch": 17,
+                "sequence": 11,
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "monotonic_ns": 47315518535,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 101
+              },
+              "synchronize": {
+                "event_type": "quiesce_cuda_stage",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 47315524864,
+                "sequence": 11,
+                "stage": "context_synchronize",
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "context": "0x61c9098c6190",
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 102
+              },
+              "end": {
+                "event_type": "quiesce_end",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 47315527549,
+                "sequence": 11,
+                "in_flight": 0,
+                "sync_success": true,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 103
+              },
+              "sequence": 11,
+              "planned_pause": null,
+              "observed_pause": "idle"
+            }
+          },
+          "copies": [],
+          "device_overlap": "UNKNOWN",
+          "inventories": {
+            "before_stop": {
+              "action": "restore",
+              "device": 0,
+              "epoch": 16,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "before_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47315307744,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 2,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 90
+            },
+            "after_stop": {
+              "action": "restore",
+              "device": 0,
+              "epoch": 18,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47315799169,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 2,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 94
+            },
+            "after_copy_or_control": {
+              "action": "restore",
+              "device": 0,
+              "epoch": 18,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_copy_or_control",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47315958890,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-2",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 2,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 95
+            }
+          },
+          "coverage_missing": []
+        }
+      ]
+    },
+    {
+      "round_id": 1,
+      "planned_pause": "inflight",
+      "operations": [
+        {
+          "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+          "session_id": "0f810df65a964314b76eff8f463ef51c",
+          "mode": "control",
+          "action": "evict",
+          "request": {
+            "action": "evict",
+            "device": 0,
+            "epoch": 19,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "request": {
+                "action": "evict",
+                "device": 0,
+                "expected_bytes": 16777216,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "observer": {
+                  "pid": 1395,
+                  "starttime_ticks": 4572
+                },
+                "observer_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  }
+                ],
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+                "pause_mode": "control",
+                "sealed_scope": "independent-default-stream-single-submit-v1",
+                "sequence": 3,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "victim": {
+                  "pid": 559,
+                  "starttime_ticks": 4362
+                }
+              }
+            },
+            "monotonic_ns": 47710508314,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+            "pause_mode": "control",
+            "phase": "request",
+            "schema": 1,
+            "sequence": 3,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 98
+          },
+          "complete": {
+            "action": "evict",
+            "device": 0,
+            "epoch": 21,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "response": {
+                "action": "evict",
+                "completed_monotonic_ns": 47724423197,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "held": true,
+                "migration_cycle_id": null,
+                "observer_pid": 1395,
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+                "pause_mode": "control",
+                "scope": "Sealed two-process protocol and host-observed copy envelopes; no GPU overlap claim",
+                "sequence": 3,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "status": "PASS",
+                "stop_acks": [
+                  {
+                    "action": "Disable",
+                    "active_leases": 0,
+                    "default_stream_pending": true,
+                    "device": 0,
+                    "epoch": 20,
+                    "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+                    "pid": 559,
+                    "protocol_version": 1,
+                    "sealed_scope": "independent-default-stream-single-submit-v1",
+                    "sequence": 12,
+                    "session_id": "0f810df65a964314b76eff8f463ef51c",
+                    "single_host_thread": true,
+                    "sync_success": true,
+                    "was_running": true
+                  }
+                ],
+                "victim_pid": 559
+              }
+            },
+            "monotonic_ns": 47724427572,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+            "pause_mode": "control",
+            "phase": "held",
+            "schema": 1,
+            "sequence": 3,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 105
+          },
+          "quiescence": {
+            "559": {
+              "begin": {
+                "event_type": "quiesce_begin",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 47711439284,
+                "sequence": 12,
+                "in_flight": 0,
+                "sync_success": false,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 115
+              },
+              "drain": {
+                "event_type": "quiesce_leases_drained",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 47711441301,
+                "epoch": null,
+                "sequence": 12,
+                "active_leases": 0,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 116
+              },
+              "query": {
+                "event_type": "bounded_stream_query",
+                "pid": 559,
+                "device": 0,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+                "epoch": 20,
+                "sequence": 12,
+                "cuda_result": 600,
+                "cuda_result_name": "CUDA_ERROR_NOT_READY",
+                "monotonic_ns": 47711459058,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 118
+              },
+              "synchronize": {
+                "event_type": "quiesce_cuda_stage",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 47723833310,
+                "sequence": 12,
+                "stage": "context_synchronize",
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "context": "0x61c9098c6190",
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 119
+              },
+              "end": {
+                "event_type": "quiesce_end",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 47723842528,
+                "sequence": 12,
+                "in_flight": 0,
+                "sync_success": true,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 120
+              },
+              "sequence": 12,
+              "planned_pause": "inflight",
+              "observed_pause": "inflight"
+            }
+          },
+          "copies": [],
+          "device_overlap": "UNKNOWN",
+          "inventories": {
+            "before_stop": {
+              "action": "evict",
+              "device": 0,
+              "epoch": 19,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "before_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47711254961,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 3,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 99
+            },
+            "after_stop": {
+              "action": "evict",
+              "device": 0,
+              "epoch": 21,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47724217083,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 3,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 103
+            },
+            "after_copy_or_control": {
+              "action": "evict",
+              "device": 0,
+              "epoch": 21,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_copy_or_control",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 47724403003,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-3",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 3,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 104
+            }
+          },
+          "coverage_missing": []
+        },
+        {
+          "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+          "session_id": "0f810df65a964314b76eff8f463ef51c",
+          "mode": "control",
+          "action": "restore",
+          "request": {
+            "action": "restore",
+            "device": 0,
+            "epoch": 21,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "request": {
+                "action": "restore",
+                "device": 0,
+                "expected_bytes": 16777216,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "observer": {
+                  "pid": 1395,
+                  "starttime_ticks": 4572
+                },
+                "observer_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  }
+                ],
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+                "pause_mode": "control",
+                "sealed_scope": "independent-default-stream-single-submit-v1",
+                "sequence": 4,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "victim": {
+                  "pid": 559,
+                  "starttime_ticks": 4362
+                }
+              }
+            },
+            "monotonic_ns": 48006757431,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+            "pause_mode": "control",
+            "phase": "request",
+            "schema": 1,
+            "sequence": 4,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 106
+          },
+          "complete": {
+            "action": "restore",
+            "device": 0,
+            "epoch": 24,
+            "event_type": "bounded_transfer",
+            "extra": {
+              "response": {
+                "action": "restore",
+                "completed_monotonic_ns": 48008544530,
+                "expected_handles": [
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 1
+                  },
+                  {
+                    "bytes": 8388608,
+                    "generation": 1,
+                    "idx": 2
+                  }
+                ],
+                "held": false,
+                "migration_cycle_id": null,
+                "observer_pid": 1395,
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+                "pause_mode": "control",
+                "scope": "Sealed two-process protocol and host-observed copy envelopes; no GPU overlap claim",
+                "sequence": 4,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "status": "PASS",
+                "stop_acks": [
+                  {
+                    "action": "Disable",
+                    "active_leases": 0,
+                    "default_stream_pending": false,
+                    "device": 0,
+                    "epoch": 22,
+                    "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+                    "pid": 559,
+                    "protocol_version": 1,
+                    "sealed_scope": "independent-default-stream-single-submit-v1",
+                    "sequence": 13,
+                    "session_id": "0f810df65a964314b76eff8f463ef51c",
+                    "single_host_thread": true,
+                    "sync_success": true,
+                    "was_running": false
+                  }
+                ],
+                "victim_pid": 559
+              }
+            },
+            "monotonic_ns": 48008550862,
+            "observer_pid": 1395,
+            "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+            "pause_mode": "control",
+            "phase": "complete",
+            "schema": 1,
+            "sequence": 4,
+            "session_id": "0f810df65a964314b76eff8f463ef51c",
+            "victim_pid": 559,
+            "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+            "_line": 114
+          },
+          "quiescence": {
+            "559": {
+              "begin": {
+                "event_type": "quiesce_begin",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 48007734084,
+                "sequence": 13,
+                "in_flight": 0,
+                "sync_success": false,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 126
+              },
+              "drain": {
+                "event_type": "quiesce_leases_drained",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 48007736272,
+                "epoch": null,
+                "sequence": 13,
+                "active_leases": 0,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 127
+              },
+              "query": {
+                "event_type": "bounded_stream_query",
+                "pid": 559,
+                "device": 0,
+                "session_id": "0f810df65a964314b76eff8f463ef51c",
+                "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+                "epoch": 22,
+                "sequence": 13,
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "monotonic_ns": 48007752950,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 129
+              },
+              "synchronize": {
+                "event_type": "quiesce_cuda_stage",
+                "source": "sidecar",
+                "pid": 559,
+                "tid": 593,
+                "monotonic_ns": 48007758493,
+                "sequence": 13,
+                "stage": "context_synchronize",
+                "cuda_result": 0,
+                "cuda_result_name": "CUDA_SUCCESS",
+                "context": "0x61c9098c6190",
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 130
+              },
+              "end": {
+                "event_type": "quiesce_end",
+                "source": "sidecar",
+                "pid": 559,
+                "monotonic_ns": 48007760960,
+                "sequence": 13,
+                "in_flight": 0,
+                "sync_success": true,
+                "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\B.log",
+                "_line": 131
+              },
+              "sequence": 13,
+              "planned_pause": null,
+              "observed_pause": "idle"
+            }
+          },
+          "copies": [],
+          "device_overlap": "UNKNOWN",
+          "inventories": {
+            "before_stop": {
+              "action": "restore",
+              "device": 0,
+              "epoch": 21,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "before_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 48007553997,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 4,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 107
+            },
+            "after_stop": {
+              "action": "restore",
+              "device": 0,
+              "epoch": 23,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_stop",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 48008074621,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 4,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 111
+            },
+            "after_copy_or_control": {
+              "action": "restore",
+              "device": 0,
+              "epoch": 23,
+              "event_type": "bounded_transfer",
+              "extra": {
+                "observed_observer": {
+                  "identity": {
+                    "pid": 1395,
+                    "starttime_ticks": 4572
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    }
+                  ]
+                },
+                "observed_victim": {
+                  "identity": {
+                    "pid": 559,
+                    "starttime_ticks": 4362
+                  },
+                  "off_gpu": [],
+                  "on_gpu": [
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 1
+                    },
+                    {
+                      "bytes": 8388608,
+                      "generation": 1,
+                      "idx": 2
+                    }
+                  ]
+                },
+                "stage": "after_copy_or_control",
+                "victim_expected_on_gpu": true
+              },
+              "monotonic_ns": 48008235344,
+              "observer_pid": 1395,
+              "operation_id": "0f810df65a964314b76eff8f463ef51c-4",
+              "pause_mode": "control",
+              "phase": "inventory",
+              "schema": 1,
+              "sequence": 4,
+              "session_id": "0f810df65a964314b76eff8f463ef51c",
+              "victim_pid": 559,
+              "_file": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\resume-e3-pilot-01-b16-s20-control\\daemon.trace.log",
+              "_line": 112
+            }
+          },
+          "coverage_missing": []
+        }
+      ]
+    }
+  ],
+  "B_generation_map": {
+    "1<1>": 8388608,
+    "2<1>": 8388608
+  },
+  "A_validated_requests": 4571,
+  "allocation_map_device_scope": "allocation_map itself has no device; PID/range/generation are checked there. Device 0 is cross-checked by sealed worker configuration, bounded command/inventory and all migration events.",
+  "resource_minima_bytes": {
+    "windows": 5115285504,
+    "wsl": 5965848576,
+    "gpu": 7153582080
+  },
+  "phase": "pilot",
+  "device_DMA_overlap": "UNKNOWN",
+  "input_sha256": {
+    "design.json": "351f1c0284459460a53f09fa4652dc23ff47e16c99ec3f3f5eda92852077f9bf",
+    "ready-identities.json": "5c2029ebd296a8dce8a606f79a223b42fd75aef86b364ce9043bd9f8a0e96a4a",
+    "completion.json": "7c3baa3b31ae7a3b95858f17a142ad364bbc2d5c514f2eca9fd33db21b1cb581",
+    "resource-samples.jsonl": "ac8d4c513237b24134aa3564a95e1036819fe1577ba0eafe52da58b963d61589",
+    "host-memory-checks.jsonl": "6bb27392713584c78cc01b3389cc3fb3ff313615bfc1a2b8be017fe89c2c2dfb",
+    "daemon.trace.log": "2db5019a2e7444b2e04eb00f2a1a5c0274cdd13f34679f46b1cffdac006d6c55",
+    "A.log": "caa5e4b316f8cc4980663e344c12989c6f04e4736877e658df8f3cbe7691a884",
+    "B.log": "4d9e1ea862fe8a768956be637dd691aad8345fb3653eb6de24c8e692177f8ffd",
+    "A/result.json": "54b013632d45a6f76dded2cab054c084a14575b2e5032e3f96d802bd111f40d3",
+    "B/result.json": "b9fc53ccea018d7fc12ba72b242fb106dd8ea7e738aec1765cc832d5f108a5d8",
+    "A.requests.jsonl": "95ce1e18283e35d23101efac056a516f64e987e26c23740667aeaed4ece632d3",
+    "B/checkpoints.jsonl": "ddf29d67fa5828f7e77edf3906768abdf992b518086697971f078cce269a75f7",
+    "B/restored-state.jsonl": "64c43236129eb21a6321294afb57577eda5a36746b46493064f21f93f6a5030b",
+    "rounds\\000\\B.armed.json": "906273cc08ed5eb433fee117bdd5f5e732f38d936eba0f3da7285df2b4906d3d",
+    "rounds\\000\\evict.request.json": "a5097eb0599543549c34d508bde2428fe004757dfb55fcac21c650244046ffb4",
+    "rounds\\000\\evict.response.json": "642551f77e9aa3235adc33a0cbfec89124eeb4b6c3e9b2728b30b2da4d38aa40",
+    "rounds\\000\\evict.command.json": "5cb3b1aae40c41568f4b7bb37b3f0c1583f3b3a4f5d6e2b3be547f08fee128c7",
+    "rounds\\000\\restore.request.json": "cf08d347a8bb53fd489fc6b04996553ec8580095d440e9ddfad8c40f9b163091",
+    "rounds\\000\\restore.response.json": "d980ca115c7f60955826e1695c76ab9f33fa065add293e45b43f9171f875a780",
+    "rounds\\000\\restore.command.json": "832e4be4bbc1c257ae82c1dc5781a4e429f216b4e0efedbdb3005fc47166149c",
+    "rounds\\001\\B.armed.json": "a7841c17a430dd89bcf1d3decc535484b25656e711a7dd7af547f5c3c328081d",
+    "rounds\\001\\evict.request.json": "3ccb8a790b5ce57a3eff36827dfe2992cc81752718f6d4d6854343b1f8ecaa0d",
+    "rounds\\001\\evict.response.json": "669a7f3c403e8146e2bbb860f8e83d2d20b1beb43fe9982b492b8b66553bc88f",
+    "rounds\\001\\evict.command.json": "7a0985d64c55ccce226e2129a4afe58a1f102771366b7ef3b87e93910b5eae15",
+    "rounds\\001\\restore.request.json": "3f8698c800676e3e63846ee715dfbe1fae3b267d662f88da8d82e38549d09613",
+    "rounds\\001\\restore.response.json": "db933585fb60bd7915055e6218f80f08be6674877919f23853a9ea084a406c2b",
+    "rounds\\001\\restore.command.json": "d2750707a1b52fe84bad7a97183d08e0dca59bd6f9ee19522ba32a73e52c6be3"
+  },
+  "scope": "Independent sealed workers; host positive-copy RPC progress and protocol evidence only."
+}

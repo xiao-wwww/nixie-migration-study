@@ -1,0 +1,49 @@
+{
+  "schema": "nixie-bounded-protocol-independent-source-audit-v1",
+  "status": "STATIC_REVIEW_PASS_WITH_RUNTIME_GATES_PENDING",
+  "scope": "Windows mirrored source only; no compile, WSL, CUDA or GPU execution by this auditor.",
+  "source_manifest_sha256": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+  "source_sha256": {
+    "src\\common\\src\\rpc.rs": "bdfff4fd61e0a3c61d71042069c29f228533b02bfeaa3bddc8d2a772bb7762e6",
+    "src\\daemon\\src\\main.rs": "8328d5e5140b01cb73293c0b30a98764a12ee95622dacb601b20ecabfda712c1",
+    "src\\daemon\\src\\control\\client.rs": "fd58905003c89858941343df73823075b94fe5d9bce3e3d7aaffdc179940e6e4",
+    "src\\daemon\\src\\control\\mod.rs": "4fd95ee9289d1836bd89358b3f3f8a3fd1fba6f3b6ae7faa9179e60e3dab8e78",
+    "src\\daemon\\src\\runtime\\daemon.rs": "5a62fe8d9f8dbd8b881464964d0165197bc774e7d303f085100d4e3a455ca71b",
+    "src\\daemon\\src\\runtime\\migration\\execution.rs": "c0cac29dd27b1835257c6fe0f6518b0ceb5749bbe17480701e8e355a34ea438b",
+    "src\\daemon\\src\\runtime\\schedule\\control.rs": "39ed616793653a4141b0a030c724fbe2a6edfecd4e79217ea4371678f29a96f1",
+    "src\\daemon\\src\\runtime\\schedule\\hybrid.rs": "ec88487510187a28cf4a75623974df35a6940e275652110b49ec4502965a9c27",
+    "src\\daemon\\src\\runtime\\schedule\\policy.rs": "9acddc386ae57d253a2f9de6ba54e100ef16c486d52fef7eb97896e02172d241",
+    "src\\daemon\\src\\runtime\\schedule\\scheduler.rs": "2bb7a56510f22f0629e235cf94c0900cf1f87d0209f9f5edbaf6db36f0bbe22a",
+    "src\\daemon\\src\\runtime\\schedule\\scheduler\\bounded.rs": "636100e7e1fb03a9202f6a5796147babc91e1b1cb49b01037ef94862b8bd7936",
+    "src\\sidecar\\src\\comm\\communication.rs": "e0b801c056beb2f90f73ca763024ea2820f325c0631bcbeea6e15ab0422cb278",
+    "src\\sidecar\\src\\comm\\controller.rs": "b7606ad602da8d3c366dd3a2bcc7686a3af2b701baa667b0310c85f32dfd5183",
+    "src\\sidecar\\src\\comm\\msg.rs": "8a4729f2a0ccdf963ad265054cc6c37fe8dfc10b6badd8a035f83be1641ac9f9",
+    "src\\sidecar\\src\\schedule\\bounded.rs": "5ea12cdf78fe650f819cba50e161e991dec6d47153fd134628bcd91a277a2fd3",
+    "src\\sidecar\\src\\schedule\\mod.rs": "7942f94f020c657f981b010148c13d412cea73cc44e0e13d3f6327e13c142fda"
+  },
+  "verified_design": [
+    "Default-off, exact matching session and sealed independent-default-stream-single-submitter scope.",
+    "Exact two registered PIDs; PID/starttime and complete on/off GPU generation inventory at before_stop, after_stop, immediately_before_copy and after_copy_or_control.",
+    "Whole B submission gate closes, leases drain, default-stream query proves actual idle or pending state, primary context synchronization succeeds before acknowledged stop and positive migration.",
+    "Subset stop preserves observer membership and active-since state; assert_migration_safe still requires the selected victim inactive and positively quiesced.",
+    "Held B session suppresses ordinary scheduling; B allocation request, third-client activity and incompatible observer activity are scope failures.",
+    "Ordinary protected-A pause or global-stop attempts now emit failure and permanently fail the held session without pretending to perform local fallback.",
+    "Evict requires B already permitted/running; restore requires it held/not permitted. Same session/PID generations/complete handles are required on restore.",
+    "Existing checked migration task retains cancellation, error propagation, deadline and worker-drain behavior. Cycle IDs link original per-handle events.",
+    "Restore validates actual SHM-only handles, physical free and logical admission; B Enable occurs only after successful restore and inventory verification.",
+    "Control pauses B with no copy and retained residency; global pauses A around each transfer and then restores A permission. Local preserves A permission.",
+    "Errors are returned through a new Result-bearing CLI path, not the historical prefetch path that swallowed errors."
+  ],
+  "review_fixes_accepted_and_rechecked": [
+    "Explicit permanent scope failure for attempted ordinary protected-A pause/global stop while held.",
+    "Victim was_running/permit preconditions differ for evict and restore and are exposed in validated event."
+  ],
+  "limits": [
+    "Source audit is not build success or protocol execution evidence. Compilation/tests remain pending in parent task.",
+    "Sealed scope is enforced for controlled workers; it does not establish compatibility with arbitrary CUDA IPC, peer access, graphs, user contexts, other streams or multiple submitters.",
+    "White list 16/256/1024 MiB is an interface limit, not correctness validation for all sizes. Original E3 is16/256;1024 requires separate resource/correctness calibration.",
+    "No hardware DMA/computation overlap is established. Host positive-copy RPC windows and actual validated request completion are the declared E3 evidence.",
+    "E4 remains gated on complete E3 numerical/protocol correctness and the frozen per-stratum progress rule."
+  ],
+  "no_unresolved_static_blocker_identified": true
+}

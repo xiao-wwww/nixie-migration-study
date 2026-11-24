@@ -1,0 +1,213 @@
+{
+  "schema": "nixie-e2e4-definition-and-acceptance-review-v1",
+  "date": "2026-11-18",
+  "status": "DEFINITIONS_RECOVERED_ACCEPTANCE_PROPOSAL_REQUIRES_FREEZE_BEFORE_RUN",
+  "scope": "Windows CPU/read-only evidence recovery; no WSL/GPU/core changes. This JSON does not authorize or certify a prepared runner.",
+  "source_files": {
+    "nixie-experiment-plan.md": {
+      "path": "C:\\Users\\wsy\\Documents\\xwechat_files\\wxid_12f2egx4gmq612_bd95\\msg\\file\\2026-11\\nixie-experiment-plan.md",
+      "bytes": 22333,
+      "sha256": "8fbda66e9afb4b7efa81486e55fa85cf1a230c54ceb3084904bf3ab735f3227e",
+      "heading_lines": {
+        "## 研究目标与当前状态": 5,
+        "## 实验顺序与阶段产出": 15,
+        "## 共同测量与比较规则": 28,
+        "## 实验 0 恢复真实应用实验环境": 54,
+        "## 实验 1 复核准入阻塞并补齐对照": 76,
+        "## 实验 2 拆分一次回收过程": 105,
+        "## 实验 3 验证最小局部暂停的正确性": 127,
+        "## 实验 4 测量暂停与资源竞争的权衡": 156,
+        "## 实验 5 构造真实应用运行组切换": 190,
+        "## 实验 6 正式应用性能评估": 218,
+        "## 实验 7 条件性验证干扰感知调度": 244,
+        "## 接续记录与证据位置": 266
+      }
+    },
+    "nixie-5060-handoff.md": {
+      "path": "C:\\Users\\wsy\\Documents\\xwechat_files\\wxid_12f2egx4gmq612_bd95\\msg\\file\\2026-11\\nixie-5060-handoff.md",
+      "bytes": 8740,
+      "sha256": "b65d6b6157da7f36e4ae3db213a5c675f9e23fcfa981877a6e5ad34fe24341ce",
+      "heading_lines": {
+        "## 当前任务与平台": 7,
+        "## 科研问题与候选方案": 14,
+        "## 已有证据与未完成部分": 22,
+        "## 实验 0 的执行范围": 35,
+        "## 笔记本上的定位信息": 53,
+        "## 脚本与接续注意事项": 82,
+        "## E0 之后的研究顺序": 90
+      }
+    }
+  },
+  "source_precedence": "Documents are design/reference evidence, not execution authorization. Latest user instruction authorizes continuing E2 then gated E3/E4 and permits explicitly success-conditioned continuation while retaining all denominators.",
+  "exact_recovered_sections": {
+    "E2": "## 实验 2 拆分一次回收过程\n\n### 目的与前置条件\n\n判断时间主要花在获得许可、停止工作、搬运还是恢复。E0 通过，E1 暴露的准入因素已解释或在本实验中明确隔离。沿用已验证的全组暂停路径。\n\n### 执行设计\n\nA 持续提交带完成编号的短计算请求；B 保留恢复后会继续使用的数据，首个迁移规模为 256 MiB。在正式运行前冻结 A 的计算工作量、请求节奏和回收触发时刻。\n\n设置 A 单独运行、A 与 B 稳态运行且不迁移、全组暂停回收 B 三种条件，每种 5 次配对重复，共 15 次。三种条件用于分别识别单任务表现、普通并发竞争与回收事件的额外影响，不将不同工作量参考直接用于整体加速排名。\n\n记录回收请求、停止提交、在途计算结束、搬运开始、搬运结束、目标空间可复用、恢复执行，以及 A 的请求完成时间。A 被明确禁止执行的时间与 A 没有进展的时间分别统计。\n\n### 预期观察与分支\n\n若主要时间在获得许可之前，优先处理准入。若 A 的暂停明显覆盖了 B 的搬运窗口，且 A 当时有待执行工作，可进入 E3 检验重叠机会。若回收很短或 A 正空闲，当前配置下收益空间可能很小，不直接扩大机制。\n\n### 产出与科研推进\n\n产出控制事件与应用进展时间线、回收延迟拆分及潜在可避免暂停量。该结果定位候选原因；CPU 区间分析不能单独证明设备同时执行或最终应用收益。",
+    "E3": "## 实验 3 验证最小局部暂停的正确性\n\n### 目的与进入条件\n\n检验 B 被安全迁移时 A 能否继续执行。仅在 E2 显示值得进一步测试的暂停损失时开展。第一版限定独立进程、独立显存分配，无跨进程共享显存及同步依赖；暂停整个 B，不增加部分状态暂停。\n\n### 执行步骤与批次\n\n先阻止 B 新提交，再确认相关在途 GPU 工作完成，随后保存和迁出 B，让 A 继续执行；恢复 B 后继续计算，并与不迁移参照比较状态及输出。\n\n| 数据规模 | 每次独立运行的往返次数 | 独立运行次数 |\n|---|---:|---:|\n| 16 MiB | 100 | 3 |\n| 256 MiB | 10 | 3 |\n\n两档合计 6 次迁移运行、330 次往返。每档的 3 个种子各另做一次相同计算工作量的无迁移参照，共 6 次参照运行，单独计数并保存结果。每档迁移运行均按预先分配的事件清单覆盖 B 暂无在途工作和 B 有在途工作两类暂停时机，并逐事件标注覆盖。若拆成额外独立批次，须在运行前更新计划分母。\n\n检查 B 停止新提交、在途访问结束、迁移对象身份与生命周期、搬运顺序、恢复后状态和结果，以及 A 的实际进展。不支持的依赖条件须明确拒绝或退回全组暂停。\n\n### 验收与停止条件\n\n全部状态与输出一致，事件顺序满足安全要求，A 在迁移窗口内有可验证进展，才进入局部性能比较。任何未解释的状态差异、访问错误或协议失败均停止依赖批次。\n\n当前检查器要求全组暂停。局部方案必须具备独立协议与检查器，不能只删除现有保护或验收条件。有限测试通过仅支持已测范围。\n\n### 产出与科研推进\n\n产出最小局部协议、支持范围、正确性检查器、逐事件验证和回退条件。E3 建立可比较的执行能力，不预先证明它更快或具有新颖性。",
+    "E4": "## 实验 4 测量暂停与资源竞争的权衡\n\n### 目的与前置条件\n\n判断局部暂停在哪些条件下有效，以及是否需要动态选择。E3 通过；每个迁移规模均通过资源校准，且使用相同迁移路径。\n\n### 筛选矩阵\n\n| 变化维度 | 条件 |\n|---|---|\n| A 的特征 | 计算密集、显存读写密集、间歇请求 |\n| B 迁移数据量 | 16、256、1024 MiB |\n| 执行方式 | 不迁移参考、全组暂停迁移、局部暂停迁移 |\n| 重复次数 | 每条件 5 次配对运行 |\n\n计划总数为 3 × 3 × 3 × 5 = 135 次短实验。分配块数固定，主要改变总量；1024 MiB 若不满足资源或路径前提，标注未执行，不混入磁盘迁移替代该点。\n\n不迁移参考中，B 同样暂停计算但保留驻留状态，A 继续执行。三种条件中的 B 停止点一致；执行前通过校准冻结共同观察窗口与 B 的恢复规则，避免参考提前恢复 B 而引入不同计算竞争。该参考用于隔离搬运影响，不用于宣称全系统加速。实验覆盖迁出、恢复和完整往返，各阶段分别统计。\n\n记录 A 的强制暂停、请求延迟和完成工作量，B 的迁移、回收与恢复时间，以及外部负载。计算型 A 可能较易与搬运重叠，访存型 A 可能有更强竞争，这些均为待检验假设。\n\n### 结果如何推进\n\n| 观察结果 | 后续动作 |\n|---|---|\n| 局部暂停在全部已测条件下更好 | 优先保留固定局部方案，动态调度必要性尚不足 |\n| 最佳方式随条件变化 | 形成进一步研究干扰感知选择的依据 |\n| 差异很小或不稳定 | 检查噪声与代表性，暂缓扩大机制 |\n| A 更快但回收更慢 | 在 E5 中检查 C 等待与 B 进展的代价 |\n\n### 产出与科研推进\n\n产出干扰矩阵、配对差异与适用条件。该矩阵解释机制权衡；真实应用收益由 E5 和 E6 检验。"
+  },
+  "cloud_crosscheck": {
+    "page_id": "page_d7567b0efd288191b6302f0bf2923bd8",
+    "sequence": 15,
+    "url": "https://chatgpt.com/space/page_d7567b0efd288191b6302f0bf2923bd8",
+    "finding": "Contains related H-PAUSE-SCOPE/INTERFERENCE hypotheses but no numbered E2/E3/E4 definition. Not used as a substitute for the recovered original plan.",
+    "other_pages_read": [
+      "page_6a6de0bd03e88191af299066ba307092",
+      "page_dfad978ebfa881919df4da4bd605a443"
+    ],
+    "query_limit": "Page search was partial; no claim of exhaustive cloud search. Local exact filename recovery resolved the definition gap."
+  },
+  "original_design_denominators": {
+    "E2": {
+      "conditions": [
+        "A alone",
+        "A+B steady, no migration",
+        "full-group pause to evict B"
+      ],
+      "paired_blocks": 5,
+      "conditions_per_block": 3,
+      "planned_runs": 15,
+      "B_initial_bytes": 268435456
+    },
+    "E3": {
+      "scope": "Independent processes and allocations; no cross-process shared memory or synchronization; pause whole B, not partial state.",
+      "migration_runs": 6,
+      "no_migration_references": 6,
+      "total_runs": 12,
+      "round_trips": 330,
+      "cells": [
+        {
+          "bytes": 16777216,
+          "round_trips_per_run": 100,
+          "independent_runs": 3,
+          "matched_reference_runs": 3
+        },
+        {
+          "bytes": 268435456,
+          "round_trips_per_run": 10,
+          "independent_runs": 3,
+          "matched_reference_runs": 3
+        }
+      ],
+      "event_coverage": [
+        "B idle/no in-flight work",
+        "B has in-flight work"
+      ],
+      "gates": [
+        "B rejects new submissions",
+        "B in-flight GPU work completes before migration",
+        "allocation generation/lifetime and transfer order validated",
+        "full B restored state/output equals matched reference",
+        "A progresses verifiably during B migration",
+        "independent local protocol/checker and unsupported-dependency refusal or full-group fallback"
+      ]
+    },
+    "E4": {
+      "A_modes": [
+        "compute-intensive",
+        "VRAM-read/write-intensive",
+        "intermittent requests"
+      ],
+      "B_mib": [
+        16,
+        256,
+        1024
+      ],
+      "policies": [
+        "no-migration reference; B pauses but remains resident",
+        "full-group pause migration",
+        "local-B pause migration"
+      ],
+      "paired_repetitions": 5,
+      "planned_runs": 135,
+      "fixed": "B stop point, allocation block count, observation window and B restoration rule frozen and matched; same migration path.",
+      "phases": [
+        "eviction",
+        "restoration",
+        "whole round trip"
+      ],
+      "unavailable_1024_rule": "Mark UNEXECUTED if resource/path prerequisites fail; never replace with disk migration or silently reduce denominator."
+    }
+  },
+  "proposed_formal_E2_acceptance": {
+    "cohort_identity": "A+C / roomy A+B+C / pressure A+B+C is a revised three-process E2 cohort, not original A-alone/A+B. Keep original plan denominator and revised denominator distinct. Pilot runs remain calibration, never retroactively formal.",
+    "freeze_before_first_run": [
+      "all script and core build hashes",
+      "exact migration path and capacities at every memory tier",
+      "A fixed work/checksum and external arrival IDs/timestamps",
+      "B allocation identities/sizes/content and verification reference",
+      "C independent trigger/action and hold/free conditions",
+      "all 5 paired-block seeds and interleaved/randomized order",
+      "timeouts/resource floors/owned cleanup policy",
+      "protocol/scene checker version and statistical summaries"
+    ],
+    "per_attempt_required": [
+      "Fresh identity and resource checks; record external load and logical managed, physical GPU, host and staging budgets separately.",
+      "A must not issue the triggering allocation; only independently scheduled C triggers the declared allocation.",
+      "No pretrigger migration; observed actual donor allocations are B, exactly 256 MiB for the pressure cell; A migration bytes zero.",
+      "Pressure: bind C allocation request/return and its scheduler switch to one actual full-group stop, all live target PIDs, A/B quiescence sequences, zero submission leases, CUDA synchronization success, and all-live-stopped acknowledgement.",
+      "Pair migration start/end by PID/device/allocation generation/cycle/direction; every positive copy succeeds. Copied GPU-space token follows successful source release for each B allocation; no ProcessExited/AlreadyFreed substitute.",
+      "Include SHM reserve/publish/acquire and workers-drained ordering checks when that backend is used; do not reuse the old all-group checker as a local-pause checker.",
+      "Bind the actual A launch_block/resume call and completed request to the affected interval, permitting repeated stop cycles only with an unbroken blocked call and explicit intervening protocol events. Ambiguous or absent links are MISSING, not inferred.",
+      "A pending is determined from actual emitted arrival through sync completion intersecting the pause; distinguish pending at initial stop from arriving during stop. Bind A actual resume and daemon enable acknowledgement separately.",
+      "Complete B restoration and full data integrity against predeclared reference; A every request numerical checksum correct; all owned child real exit codes zero; owned cleanup and registry/SHM removal pass.",
+      "Control cells must satisfy their declared no-migration invariant and identical A/C input, trigger and timing; a stop without transfer is a valid observed control, not an error.",
+      "If a pure GPU-to-SHM path is declared, an extra HostMem/disk tier is PATH_NOT_MATCHED, never silently folded into the direct-copy cell. A resource/protocol failure is separately retained."
+    ],
+    "timing_reporting": [
+      "permission/selection waiting",
+      "quiescence and GPU synchronization",
+      "per-direction host migration RPC envelopes",
+      "first reusable-space token and complete B space release",
+      "subsequent readmission/selection waiting",
+      "actual A blocked call",
+      "A response and completion gaps",
+      "B recovery and full round trip"
+    ],
+    "timing_limit": "CPU RPC intervals are not device DMA times. Intersect/union overlapping intervals; never sum overlaps. A resumed host launch is not proof of concurrent device execution. Total blocked time is not automatically avoidable by local pause.",
+    "formal_complete": "All 15 scheduled revised-cohort conditions have final outcomes and full denominators. Report successful workload/protocol count and scene-covered count separately; completion is not a positive opportunity or performance finding.",
+    "scene_complete_for_five_paired_E2": "All five predeclared pressure cells independently meet the declared protocol and A-pending/B-copy overlap scene with their two matched valid controls. Missing scene is NOT_COVERED and must not be replaced with a favorable rerun.",
+    "statistics": "Five paired blocks are exploratory evidence, not stable service-tail proof. Report each paired delta, median/range and explicit uncertainty if computed; independent unit is the whole run/block, not 100 correlated requests. No preregistered performance-improvement percentage exists in the source plan.",
+    "E3_opportunity": "A actually pending/blocked during a verified B copy window with correct safe protocol. Quantify that overlap and separate additional tier copies and later readmission. This supports testing a potential opportunity, not a claimed local-pause gain."
+  },
+  "success_conditioned_continuation": {
+    "normal_path": "Finish the declared E2 matrix and evaluate its predefined acceptance first. Do not stop at the first favorable pressure run.",
+    "permitted_exception": "If repeated completed attempts only lack the target scene, explicitly use the independently verified safe/scene-covered configuration subset to prepare E3. Preserve E2 as incomplete/partially covered, not PASS by removing failed or unexecuted cells.",
+    "selection_rule": "Select by predeclared correctness/protocol/resource/scene criteria only, not by the largest slowdown or improvement. Record exact source run IDs, configuration identity, selection time/reason and all excluded outcomes. No silent replacement sampling until five successes.",
+    "minimum_evidence": "At least one independently audited complete pressure event with both matched valid controls and verified A-pending/B-copy overlap is necessary for a candidate subset; this is a proposed conservative operational minimum, not a threshold stated in the original plan. A larger minimum should be frozen before collecting new outcomes if desired.",
+    "hard_blockers": [
+      "Any unexplained numerical mismatch",
+      "Access or CUDA error",
+      "Unsafe/missing required protocol ordering",
+      "Unresolved ownership or cleanup failure",
+      "Resource floor breach or unvalidated resource/path condition"
+    ],
+    "hard_blocker_handling": "Do not carry a failed condition into E3/E4 or treat another passing run as a waiver. Explain/fix and validate any underlying safety defect under a new identified cohort; resource-ineligible cells remain excluded/unexecuted until independently calibrated.",
+    "E3_scope": "Do not invent smaller correctness denominators merely because E2 used 256 MiB. The original six migration plus six matched references and idle/in-flight event coverage remain required for full E3. A predeclared smaller safe subset may be labeled partial E3 only, with all omitted sizes/timings explicit.",
+    "E4_gate": "Only E3-validated sizes, paths, dependency scope and timing types may enter local-vs-group performance comparison. Any larger size, including 1024 MiB, needs its own resource calibration and applicable correctness/path support before launch.",
+    "E4_scope": "Full original E4 denominator remains 135. A conditional matrix must list retained cells and exact planned count before execution, retain omitted original cells, and limit claims to that subset. E3 correctness failure cannot be relabeled scene insufficiency.",
+    "claim_limit": "Success-conditioned data cannot estimate unconditional reliability or universal performance. Report full original/revised denominators, conditional denominators and selection bias; no general local-pause superiority claim."
+  },
+  "required_outcome_counters": [
+    "original_planned",
+    "revised_planned",
+    "preflight_refused",
+    "started",
+    "workload_pass",
+    "protocol_pass",
+    "scene_covered",
+    "scene_not_covered",
+    "path_not_matched",
+    "numerical_fail",
+    "protocol_fail",
+    "resource_abort",
+    "timeout",
+    "cleanup_fail",
+    "cancelled",
+    "unexecuted",
+    "eligible_for_success_conditioned_followup"
+  ],
+  "unresolved_before_execution": [
+    "Prepared revised runner and checker require independent audit/freeze; this document has not reviewed that new code.",
+    "No local-pause implementation or its independent correctness checker has been verified by this review.",
+    "Do not equate E3 or E4 performance with E5/E6 real-application benefit."
+  ]
+}

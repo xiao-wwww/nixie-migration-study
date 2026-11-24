@@ -1,0 +1,9 @@
+{
+  "schema": "nixie-e4-v2-dispatch-addendum-v1",
+  "status": "PASS",
+  "supersedes_controller_hash_in": "e4-checker-v2-cpu-readiness.json",
+  "final_controller_sha256": "11a002c6e871d27891c8faf3e09498cf7aae3451c814a1b4ada62eaeafa6966c",
+  "unchanged_checker_sha256": "6811fdcc5f7d9857b02892c8124efeff04ef386c8c67569693ea74d8461de4dc",
+  "review": "dispatch_started is set only after execute records begun and validates every resource sample age. The main controller waits without sampling before restoring normal resource checks. The exception path also signals the event and retains nonzero exit; it cannot silently dispatch stale resources.",
+  "scope": "Static read-only review; prior readiness receipt retained; no GPU or WSL action."
+}

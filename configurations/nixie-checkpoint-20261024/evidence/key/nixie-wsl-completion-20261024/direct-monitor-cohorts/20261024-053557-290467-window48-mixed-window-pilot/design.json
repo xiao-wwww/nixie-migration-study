@@ -1,0 +1,806 @@
+{
+  "cohort": "PERSISTENT_NVML_V2",
+  "comparison_set": "MIXED_WINDOW48_V1",
+  "phase": "mixed-window-pilot",
+  "monitor_identity": {
+    "cohort": "PERSISTENT_NVML_V2",
+    "provider": "ctypes_nvml_persistent_isolated",
+    "helper_sha256": "287e31b951051beeb75158e8d64c821449b54cecf38da8abf78fb8accec977bc",
+    "helper_v1_dependency_sha256": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+    "timeout_seconds": 3.0,
+    "gpu_floor_bytes": 1073741824,
+    "ram_floor_bytes": 1610612736,
+    "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+    "original_launcher_sha256": "47a4ebf58450b7491059cec847924873549cb0edb3954f632f74d7b225f7702b",
+    "integration_sha256": "e1595d087b69c7ad521062fb4a4465ea52ff8acd02d41e4acf4462a32db7d70e",
+    "observation_sampler": "Unchanged nvidia-smi/status descriptive sampler. Only fresh sequenced direct-NVML response admits work.",
+    "interpretation": "New monitor cohort, never pooled with earlier timings. Preinitialized read-only NVML process; each request freshly queries memory with original 3s deadline and floors. Unknown poisons session; no retry or stale fallback."
+  },
+  "order": [
+    {
+      "arrival": "burst",
+      "interval_ms": 4000,
+      "repeat": 0,
+      "policy": "native-llm-solo",
+      "width": 10240,
+      "seed": 20,
+      "requests": 48
+    },
+    {
+      "arrival": "burst",
+      "interval_ms": 4000,
+      "repeat": 0,
+      "policy": "hybrid",
+      "width": 10240,
+      "seed": 20,
+      "requests": 48
+    }
+  ],
+  "all_prospective_phase_orders": {
+    "mixed-window-pilot": [
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 0,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 0,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      }
+    ],
+    "mixed-native": [
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 0,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 0,
+        "policy": "native-admission",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 1,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 1,
+        "policy": "native-admission",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 2,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 2,
+        "policy": "native-admission",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 0,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 0,
+        "policy": "native-admission",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 1,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 1,
+        "policy": "native-admission",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 2,
+        "policy": "native-llm-solo",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 2,
+        "policy": "native-admission",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      }
+    ],
+    "mixed-nixie": [
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 2,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 2,
+        "policy": "temporal",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 0,
+        "policy": "temporal",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 0,
+        "policy": "temporal",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 1,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 1,
+        "policy": "temporal",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 1,
+        "policy": "temporal",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 1,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 2,
+        "policy": "temporal",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "burst",
+        "interval_ms": 4000,
+        "repeat": 0,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 0,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      },
+      {
+        "arrival": "uniform",
+        "interval_ms": 1000,
+        "repeat": 2,
+        "policy": "hybrid",
+        "width": 10240,
+        "seed": 20,
+        "requests": 48
+      }
+    ]
+  },
+  "allow_performance": false,
+  "runner_sha256": "3c72a4aecbdeff9fcd58a32522cde95164dcf672cca0c836b5664443cbfcbdbc",
+  "case_runner_sha256": "22a0bc76c9ee9ad26028c007793ada5ae76237a4f401465b85ba28953bd8c847",
+  "selected_quantum": {
+    "1": {
+      "quantum_ms": 250,
+      "minimum_observed_s": 22.00941617,
+      "selected_tuning_run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041131-701896-quantum-tuning-w10240-s20-n2",
+      "selected_tuning_s": 22.00941617,
+      "selected_validation_filename": "independent-capacity-validation.json"
+    },
+    "2": {
+      "quantum_ms": 250,
+      "minimum_observed_s": 24.018263508,
+      "selected_tuning_run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+      "selected_tuning_s": 24.018263508,
+      "selected_validation_filename": "independent-capacity-validation-v2.json"
+    }
+  },
+  "requested_widths": [
+    10240
+  ],
+  "requests": 48,
+  "frozen_arrivals": {
+    "uniform": [
+      {
+        "request_id": 0,
+        "prompt_id": 0,
+        "offset_ns": 0
+      },
+      {
+        "request_id": 1,
+        "prompt_id": 1,
+        "offset_ns": 1000000000
+      },
+      {
+        "request_id": 2,
+        "prompt_id": 2,
+        "offset_ns": 2000000000
+      },
+      {
+        "request_id": 3,
+        "prompt_id": 3,
+        "offset_ns": 3000000000
+      },
+      {
+        "request_id": 4,
+        "prompt_id": 0,
+        "offset_ns": 4000000000
+      },
+      {
+        "request_id": 5,
+        "prompt_id": 1,
+        "offset_ns": 5000000000
+      },
+      {
+        "request_id": 6,
+        "prompt_id": 2,
+        "offset_ns": 6000000000
+      },
+      {
+        "request_id": 7,
+        "prompt_id": 3,
+        "offset_ns": 7000000000
+      },
+      {
+        "request_id": 8,
+        "prompt_id": 0,
+        "offset_ns": 8000000000
+      },
+      {
+        "request_id": 9,
+        "prompt_id": 1,
+        "offset_ns": 9000000000
+      },
+      {
+        "request_id": 10,
+        "prompt_id": 2,
+        "offset_ns": 10000000000
+      },
+      {
+        "request_id": 11,
+        "prompt_id": 3,
+        "offset_ns": 11000000000
+      },
+      {
+        "request_id": 12,
+        "prompt_id": 0,
+        "offset_ns": 12000000000
+      },
+      {
+        "request_id": 13,
+        "prompt_id": 1,
+        "offset_ns": 13000000000
+      },
+      {
+        "request_id": 14,
+        "prompt_id": 2,
+        "offset_ns": 14000000000
+      },
+      {
+        "request_id": 15,
+        "prompt_id": 3,
+        "offset_ns": 15000000000
+      },
+      {
+        "request_id": 16,
+        "prompt_id": 0,
+        "offset_ns": 16000000000
+      },
+      {
+        "request_id": 17,
+        "prompt_id": 1,
+        "offset_ns": 17000000000
+      },
+      {
+        "request_id": 18,
+        "prompt_id": 2,
+        "offset_ns": 18000000000
+      },
+      {
+        "request_id": 19,
+        "prompt_id": 3,
+        "offset_ns": 19000000000
+      },
+      {
+        "request_id": 20,
+        "prompt_id": 0,
+        "offset_ns": 20000000000
+      },
+      {
+        "request_id": 21,
+        "prompt_id": 1,
+        "offset_ns": 21000000000
+      },
+      {
+        "request_id": 22,
+        "prompt_id": 2,
+        "offset_ns": 22000000000
+      },
+      {
+        "request_id": 23,
+        "prompt_id": 3,
+        "offset_ns": 23000000000
+      },
+      {
+        "request_id": 24,
+        "prompt_id": 0,
+        "offset_ns": 24000000000
+      },
+      {
+        "request_id": 25,
+        "prompt_id": 1,
+        "offset_ns": 25000000000
+      },
+      {
+        "request_id": 26,
+        "prompt_id": 2,
+        "offset_ns": 26000000000
+      },
+      {
+        "request_id": 27,
+        "prompt_id": 3,
+        "offset_ns": 27000000000
+      },
+      {
+        "request_id": 28,
+        "prompt_id": 0,
+        "offset_ns": 28000000000
+      },
+      {
+        "request_id": 29,
+        "prompt_id": 1,
+        "offset_ns": 29000000000
+      },
+      {
+        "request_id": 30,
+        "prompt_id": 2,
+        "offset_ns": 30000000000
+      },
+      {
+        "request_id": 31,
+        "prompt_id": 3,
+        "offset_ns": 31000000000
+      },
+      {
+        "request_id": 32,
+        "prompt_id": 0,
+        "offset_ns": 32000000000
+      },
+      {
+        "request_id": 33,
+        "prompt_id": 1,
+        "offset_ns": 33000000000
+      },
+      {
+        "request_id": 34,
+        "prompt_id": 2,
+        "offset_ns": 34000000000
+      },
+      {
+        "request_id": 35,
+        "prompt_id": 3,
+        "offset_ns": 35000000000
+      },
+      {
+        "request_id": 36,
+        "prompt_id": 0,
+        "offset_ns": 36000000000
+      },
+      {
+        "request_id": 37,
+        "prompt_id": 1,
+        "offset_ns": 37000000000
+      },
+      {
+        "request_id": 38,
+        "prompt_id": 2,
+        "offset_ns": 38000000000
+      },
+      {
+        "request_id": 39,
+        "prompt_id": 3,
+        "offset_ns": 39000000000
+      },
+      {
+        "request_id": 40,
+        "prompt_id": 0,
+        "offset_ns": 40000000000
+      },
+      {
+        "request_id": 41,
+        "prompt_id": 1,
+        "offset_ns": 41000000000
+      },
+      {
+        "request_id": 42,
+        "prompt_id": 2,
+        "offset_ns": 42000000000
+      },
+      {
+        "request_id": 43,
+        "prompt_id": 3,
+        "offset_ns": 43000000000
+      },
+      {
+        "request_id": 44,
+        "prompt_id": 0,
+        "offset_ns": 44000000000
+      },
+      {
+        "request_id": 45,
+        "prompt_id": 1,
+        "offset_ns": 45000000000
+      },
+      {
+        "request_id": 46,
+        "prompt_id": 2,
+        "offset_ns": 46000000000
+      },
+      {
+        "request_id": 47,
+        "prompt_id": 3,
+        "offset_ns": 47000000000
+      }
+    ],
+    "burst": [
+      {
+        "request_id": 0,
+        "prompt_id": 0,
+        "offset_ns": 0
+      },
+      {
+        "request_id": 1,
+        "prompt_id": 1,
+        "offset_ns": 0
+      },
+      {
+        "request_id": 2,
+        "prompt_id": 2,
+        "offset_ns": 0
+      },
+      {
+        "request_id": 3,
+        "prompt_id": 3,
+        "offset_ns": 0
+      },
+      {
+        "request_id": 4,
+        "prompt_id": 0,
+        "offset_ns": 4000000000
+      },
+      {
+        "request_id": 5,
+        "prompt_id": 1,
+        "offset_ns": 4000000000
+      },
+      {
+        "request_id": 6,
+        "prompt_id": 2,
+        "offset_ns": 4000000000
+      },
+      {
+        "request_id": 7,
+        "prompt_id": 3,
+        "offset_ns": 4000000000
+      },
+      {
+        "request_id": 8,
+        "prompt_id": 0,
+        "offset_ns": 8000000000
+      },
+      {
+        "request_id": 9,
+        "prompt_id": 1,
+        "offset_ns": 8000000000
+      },
+      {
+        "request_id": 10,
+        "prompt_id": 2,
+        "offset_ns": 8000000000
+      },
+      {
+        "request_id": 11,
+        "prompt_id": 3,
+        "offset_ns": 8000000000
+      },
+      {
+        "request_id": 12,
+        "prompt_id": 0,
+        "offset_ns": 12000000000
+      },
+      {
+        "request_id": 13,
+        "prompt_id": 1,
+        "offset_ns": 12000000000
+      },
+      {
+        "request_id": 14,
+        "prompt_id": 2,
+        "offset_ns": 12000000000
+      },
+      {
+        "request_id": 15,
+        "prompt_id": 3,
+        "offset_ns": 12000000000
+      },
+      {
+        "request_id": 16,
+        "prompt_id": 0,
+        "offset_ns": 16000000000
+      },
+      {
+        "request_id": 17,
+        "prompt_id": 1,
+        "offset_ns": 16000000000
+      },
+      {
+        "request_id": 18,
+        "prompt_id": 2,
+        "offset_ns": 16000000000
+      },
+      {
+        "request_id": 19,
+        "prompt_id": 3,
+        "offset_ns": 16000000000
+      },
+      {
+        "request_id": 20,
+        "prompt_id": 0,
+        "offset_ns": 20000000000
+      },
+      {
+        "request_id": 21,
+        "prompt_id": 1,
+        "offset_ns": 20000000000
+      },
+      {
+        "request_id": 22,
+        "prompt_id": 2,
+        "offset_ns": 20000000000
+      },
+      {
+        "request_id": 23,
+        "prompt_id": 3,
+        "offset_ns": 20000000000
+      },
+      {
+        "request_id": 24,
+        "prompt_id": 0,
+        "offset_ns": 24000000000
+      },
+      {
+        "request_id": 25,
+        "prompt_id": 1,
+        "offset_ns": 24000000000
+      },
+      {
+        "request_id": 26,
+        "prompt_id": 2,
+        "offset_ns": 24000000000
+      },
+      {
+        "request_id": 27,
+        "prompt_id": 3,
+        "offset_ns": 24000000000
+      },
+      {
+        "request_id": 28,
+        "prompt_id": 0,
+        "offset_ns": 28000000000
+      },
+      {
+        "request_id": 29,
+        "prompt_id": 1,
+        "offset_ns": 28000000000
+      },
+      {
+        "request_id": 30,
+        "prompt_id": 2,
+        "offset_ns": 28000000000
+      },
+      {
+        "request_id": 31,
+        "prompt_id": 3,
+        "offset_ns": 28000000000
+      },
+      {
+        "request_id": 32,
+        "prompt_id": 0,
+        "offset_ns": 32000000000
+      },
+      {
+        "request_id": 33,
+        "prompt_id": 1,
+        "offset_ns": 32000000000
+      },
+      {
+        "request_id": 34,
+        "prompt_id": 2,
+        "offset_ns": 32000000000
+      },
+      {
+        "request_id": 35,
+        "prompt_id": 3,
+        "offset_ns": 32000000000
+      },
+      {
+        "request_id": 36,
+        "prompt_id": 0,
+        "offset_ns": 36000000000
+      },
+      {
+        "request_id": 37,
+        "prompt_id": 1,
+        "offset_ns": 36000000000
+      },
+      {
+        "request_id": 38,
+        "prompt_id": 2,
+        "offset_ns": 36000000000
+      },
+      {
+        "request_id": 39,
+        "prompt_id": 3,
+        "offset_ns": 36000000000
+      },
+      {
+        "request_id": 40,
+        "prompt_id": 0,
+        "offset_ns": 40000000000
+      },
+      {
+        "request_id": 41,
+        "prompt_id": 1,
+        "offset_ns": 40000000000
+      },
+      {
+        "request_id": 42,
+        "prompt_id": 2,
+        "offset_ns": 40000000000
+      },
+      {
+        "request_id": 43,
+        "prompt_id": 3,
+        "offset_ns": 40000000000
+      },
+      {
+        "request_id": 44,
+        "prompt_id": 0,
+        "offset_ns": 44000000000
+      },
+      {
+        "request_id": 45,
+        "prompt_id": 1,
+        "offset_ns": 44000000000
+      },
+      {
+        "request_id": 46,
+        "prompt_id": 2,
+        "offset_ns": 44000000000
+      },
+      {
+        "request_id": 47,
+        "prompt_id": 3,
+        "offset_ns": 44000000000
+      }
+    ]
+  },
+  "repeats": 3,
+  "random_seed": 2026102403,
+  "training_steps": 32,
+  "tokens_per_request": 16,
+  "gpu_floor_mib": 1024,
+  "ram_floor_mib": 1536,
+  "query_deadline_seconds": 3.0,
+  "managed_mib": 4096,
+  "shmem_mib": 2048,
+  "hostmem_mib": 256,
+  "hostmem_burst_mib": 0,
+  "llm_deadline_seconds": 90,
+  "cohort_deadline_seconds": 180,
+  "reason": "24-request burst ended at 20.62s; second full training state appeared at 25.96s. New fixed 44/47s traces are prospective and do not change old results.",
+  "stop_rule": "First source, independent, backend or active-window non-PASS stops phase; no adaptive horizon extension or within-phase retry.",
+  "scope": "Exploratory three fresh-process repetitions; seeds reused from tuning, no held-out or stable-tail claim; never pool 24 and 48 requests."
+}

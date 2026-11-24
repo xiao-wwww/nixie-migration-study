@@ -1,0 +1,9 @@
+{
+  "status": "READY_FOR_LIMITED_PILOT",
+  "checker_sha256": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9",
+  "cpu_predicate_tests": 20,
+  "synthetic_control_adapter": "PASS",
+  "no_gpu_executed_by_auditor": true,
+  "progress_policy": "per_size_seed_pause_direction_at_least_one_v1",
+  "scope": "Ready for original 4-case smoke. No actual E3 results or E4 authorization. Frozen 12-case formal gate requires 330 correct round trips and per-stratum progress, with all660 direction outcomes retained."
+}

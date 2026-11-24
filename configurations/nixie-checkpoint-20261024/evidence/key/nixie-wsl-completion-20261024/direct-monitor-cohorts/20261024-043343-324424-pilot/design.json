@@ -1,0 +1,55 @@
+{
+  "cohort": "DIRECT_NVML_V1",
+  "phase": "pilot",
+  "monitor_identity": {
+    "cohort": "DIRECT_NVML_V1",
+    "provider": "ctypes_nvml_isolated",
+    "helper_sha256": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+    "timeout_seconds": 3.0,
+    "gpu_floor_bytes": 1073741824,
+    "ram_floor_bytes": 1610612736,
+    "sampler_sha256": "e71969f3d3d4beab06e1a9cc543e84a653fb71a9688704ea921b9250062daad6",
+    "original_launcher_sha256": "47a4ebf58450b7491059cec847924873549cb0edb3954f632f74d7b225f7702b",
+    "integration_sha256": "1386077ce0fe7b27886fccfb07b0a21a95d10ea65c55cdf133958fa4a5595fb6",
+    "observation_sampler": "Unchanged nvidia-smi/status sampler, descriptive only; control admission uses isolated direct NVML.",
+    "interpretation": "New monitoring cohort; old timing never pooled. Unknown/failure/timeout abort; no cached observation authorizes work."
+  },
+  "selected_quantum": {
+    "1": {
+      "quantum_ms": 250,
+      "minimum_observed_s": 22.00941617,
+      "selected_tuning_run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041131-701896-quantum-tuning-w10240-s20-n2",
+      "selected_tuning_s": 22.00941617,
+      "selected_validation_filename": "independent-capacity-validation.json"
+    },
+    "2": {
+      "quantum_ms": 250,
+      "minimum_observed_s": 24.018263508,
+      "selected_tuning_run": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+      "selected_tuning_s": 24.018263508,
+      "selected_validation_filename": "independent-capacity-validation-v2.json"
+    }
+  },
+  "parameter_boundary": "250ms preselected by old-monitor equal-budget exploratory tuning; held fixed, not newly optimized.",
+  "comparison_boundary": "Timing only compared within this new monitor cohort; old native solos remain numerical truth and conservative preflight estimates only.",
+  "stop_rule": "First executed FAIL aborts this phase; original record preserved. No within-cohort retry.",
+  "gpu_floor_mib": 1024,
+  "ram_floor_mib": 1536,
+  "query_deadline_seconds": 3.0,
+  "managed_mib": 4096,
+  "shmem_mib": 2048,
+  "hostmem_mib": 256,
+  "hostmem_burst_mib": 0,
+  "runner_sha256": "4eca7f504ac91a8527eda59cfa0bdb0b8b77811f08c6e388dc75709930e96d88",
+  "repeats": 3,
+  "random_seed": 2026102402,
+  "order": [
+    {
+      "width": 12288,
+      "seed": 41,
+      "limit": 2,
+      "policy": "direct-monitor-gate",
+      "backend": "nixie"
+    }
+  ]
+}

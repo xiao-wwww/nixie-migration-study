@@ -1,0 +1,69 @@
+{
+  "schema": "e5-calibration-analyzer-v3-readiness-v1",
+  "status": "PASS_CPU_AND_INDEPENDENT_REAL_EVIDENCE_CROSSCHECK",
+  "utc": "2026-11-18T08:50:10.064302+00:00",
+  "analyzer_sha256": "31ccecb5a2bdd47d47224f4549465be1a593e3e25b7795d8f4c0ec8fdf4ec970",
+  "method_contract_sha256": "e10ed59041c08b952563fe1101542550ed4db8a8d8f46a01550698feead1642a",
+  "frozen_v2_unchanged": true,
+  "unchanged_v2_definitions": [
+    "digest",
+    "integer",
+    "key",
+    "event_kind",
+    "pointer",
+    "Inputs",
+    "credit_series",
+    "merged_ledger",
+    "apply_ownership_retirements",
+    "ownership_ledger",
+    "retained_lifetime_end",
+    "peak",
+    "interval_union",
+    "persistent_storage_bound",
+    "feasible_interval"
+  ],
+  "tests": {
+    "status": "PASS",
+    "count": 43,
+    "new_full_resident_tests": 23,
+    "retirement_and_accounting_regressions": 20,
+    "test_sha256": "8e14d25b824ee134dcab6b941f80cf33340d8f72d71dbebe8a67a95fabaf92ff"
+  },
+  "actual_cases": [
+    {
+      "mode": "global",
+      "status": "PASS_EXACT_INDEPENDENT_INTERVAL_AND_GENERATION_CROSSCHECK",
+      "analyzer_report": "artifacts\\nixie-e5-20261118\\e5-analyzer-v3-global-w1024-cpu-validation-02.json",
+      "analyzer_report_sha256": "efb52d28f969107ec20c9286173cbc3b9cf4f49f62b1f61f202c2898aeb5c2df",
+      "independent_report": "artifacts\\nixie-e5-20261118\\e5-cohort-cal-w1024-global-steady-r1-01\\independent-resident-pressure-audit-v2.json",
+      "independent_report_sha256": "88563c8e657d2f93d86ec3265ed4c22e4c3c56e9faabccc6b54c92c341fd1191",
+      "intervals": 1,
+      "ABC_lower_bytes": 255852544,
+      "named_lower_bytes": 184549376,
+      "pair_upper_bytes": {
+        "AB": 176160768,
+        "AC": 176160768,
+        "AB_restore": 176160768
+      }
+    },
+    {
+      "mode": "local",
+      "status": "PASS_EXACT_INDEPENDENT_INTERVAL_AND_GENERATION_CROSSCHECK",
+      "analyzer_report": "artifacts\\nixie-e5-20261118\\e5-analyzer-v3-local-w1024-cpu-validation-02.json",
+      "analyzer_report_sha256": "026762ff7e17b93eaa996973d9247308e96d7b594ece9308a6c2e6c1a0f2fc1f",
+      "independent_report": "artifacts\\nixie-e5-20261118\\e5-cohort-cal-w1024-local-steady-r1-01\\independent-resident-pressure-audit-v2.json",
+      "independent_report_sha256": "633e8ae71cbb698115e534c04e76651bab924624febade8b967937ef89717bf5",
+      "intervals": 1,
+      "ABC_lower_bytes": 255852544,
+      "named_lower_bytes": 184549376,
+      "pair_upper_bytes": {
+        "AB": 176160768,
+        "AC": 176160768,
+        "AB_restore": 176160768
+      }
+    }
+  ],
+  "gpu_executed": false,
+  "cap_selected": false,
+  "formal_eligible": false
+}

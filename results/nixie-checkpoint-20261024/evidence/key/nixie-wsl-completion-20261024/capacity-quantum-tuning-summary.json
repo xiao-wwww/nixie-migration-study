@@ -1,0 +1,87 @@
+[
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040228-933653-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 10,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 30.048784678,
+    "observed_quantum_ms": [
+      10
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040312-654467-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 50,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 36.857768902,
+    "observed_quantum_ms": [
+      50
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040403-741232-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 1,
+    "quantum_ms": 100,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 35.931354717,
+    "observed_quantum_ms": [
+      100
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040453-500954-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 1,
+    "quantum_ms": 50,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "PASS",
+    "makespan_s": 36.286311183,
+    "observed_quantum_ms": [
+      50
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true
+  },
+  {
+    "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-040544-476320-quantum-tuning-w10240-s20-n2",
+    "width": 10240,
+    "max_active": 2,
+    "quantum_ms": 250,
+    "seed": 20,
+    "steps": 32,
+    "policy": "quantum-tuning",
+    "status": "PASS",
+    "validation_status": "FAIL",
+    "makespan_s": 24.018263508,
+    "observed_quantum_ms": [
+      250
+    ],
+    "backend_order_status": "PASS_ORDERED_EVIDENCE",
+    "backend_order_gate_pass": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "schema": "e5-formal-draft-cpu-readiness-v1",
+  "status": "PASS_CPU_DRAFT_ONLY",
+  "builder_sha256": "0c5b6a622726cd57e0d2f3076c2444ac2cd97c2854cfaceeb128086587e01e87",
+  "template_sha256": "814ed91ae4b9dc8512f63d92abd35aabf689c1bfb837a4ddb07ebb73ccf43155",
+  "checks": [
+    "AST and deterministic template roundtrip",
+    "18 unique fixed cells, 12 correct role/pattern references, every strategy position twice",
+    "reject removed cell",
+    "reject wrong burst A reference",
+    "reject changed scientific budget",
+    "reject premature launch authorization",
+    "reject case freeze hash circular binding",
+    "reject implicit final profile binding"
+  ],
+  "gpu_started": false,
+  "formal_launch_authorized": false,
+  "formal_science_selected": false,
+  "frozen_files_modified": false,
+  "interface": "e5_cohort_audit_v4 planned membership fields; actual formal adapter intentionally unresolved",
+  "hash_dependency": "planned manifest -> case input freeze -> external execution ledger; no reverse future-freeze SHA in manifest",
+  "independent_review": "PASS_DRAFT_INTERFACE_ONLY_AFTER_CLARIFICATION",
+  "review_clarifications": [
+    "Only global/local restore B after C release; wait finishes B before C admission.",
+    "No additional restore-not-before offset chosen or offered by this draft."
+  ],
+  "unchanged_controller_v3_sha256": "1aa360c7fde1f4eede16f3404e1bfe637dab7c0a7b84565eb5dfb906363c38df"
+}

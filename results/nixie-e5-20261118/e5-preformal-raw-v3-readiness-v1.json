@@ -1,0 +1,51 @@
+{
+  "schema": "e5-preformal-raw-v3-readiness-v1",
+  "status": "PASS_TARGETED_CPU_CHECKS_ONLY_ORIGINAL_BATCH_INELIGIBLE",
+  "checker": {
+    "file": "e5_preformal_raw_audit_v3.py",
+    "sha256": "2e9ef767751f7a37a43281db7ad748027e80dec88a2b29a303d5e5576c74b8da"
+  },
+  "tests": {
+    "file": "test_e5_preformal_raw_audit_v3.py",
+    "sha256": "e6411fc30f30c21a9ba444db092c0fa3f3edf02ecc5ca04b409b138634135fa6",
+    "passed": 12,
+    "elapsed_seconds": 0.06,
+    "scope": "Fixed dependency/plan/profile/amendment bytes, all-common-window crosschecks, pointer/generation/tie/denominator mismatch rejection, changed/escaped raw input rejection, preserved failed outputs. No GPU or full raw replay."
+  },
+  "original_plan_sha256": "ea11b01c18142690288a1c3560a90f4a012e99db4f2f689b01c4251f770352e4",
+  "amendment_sha256": "e80b1ee32398a369985060ae041802966aec65e2fbb830fd805cf22ea648fa47",
+  "scope": {
+    "original_six_only": true,
+    "formal_launch_authorized": false,
+    "all_six_complete_hard_scene_pass_required": true,
+    "unchanged_profiles_runtime_core": true,
+    "original_batch_observed_outcome": "1 PASS, 1 initial Windows memory preflight FAIL, 4 UNEXECUTED; original six cannot pass this gate",
+    "full_raw_replay_performed": false,
+    "leaf_gate_created": false,
+    "new_batch_requires_new_prospective_plan_and_adapter_version": true
+  },
+  "usage": {
+    "command": "python -B e5_preformal_raw_audit_v3.py EXPLICIT_SPEC.json --output-dir FRESH_OUTPUT_DIR",
+    "spec_schema": "e5-preformal-raw-input-v3",
+    "spec_status": "FROZEN_ORIGINAL_PILOT_EVIDENCE_BINDINGS",
+    "required_top_level": [
+      "schema",
+      "status",
+      "formal_launch_authorized=false",
+      "pilot_plan{path,sha256}",
+      "audit_amendment{path,sha256}",
+      "identity{controller_sha256,worker_sha256,script_sha256,build_manifest_sha256,source_manifest_sha256,binary_sha256}",
+      "profiles{steady:{path,sha256},burst:{path,sha256}}",
+      "selection{path,sha256}",
+      "positive_control{path,sha256}",
+      "build_snapshot_root",
+      "preloads{steady:{mirror_root,gate_sha256,input_freeze_sha256},burst:{same fields}}",
+      "pilots[original ordered six: case_id,repeat,arrival,strategy,root,mirror_root,input_freeze_sha256,preload_mirror_root,whole_report/startup_report/protocol_report/restore_report{file,sha256}]"
+    ],
+    "whole_report": "independent-cohort-audit-v10.json",
+    "startup_report": "independent-startup-audit-v7.json",
+    "protocol_restore_reports": "May persist exact independently produced whole10.gates.protocol / gates.restore_schedule as separate exclusively-created reports; all raw inputs are rehashed and all six rerun through auditors.",
+    "output": "Always emits preserved raw manifest and PASS/FAIL receipt; PASS alone does not authorize formal. Leaf-builder remains a separate acyclic binding stage.",
+    "cpu_preload_leaf_binding": "Use receipt.preload_bindings[arrival] fields cpu_preload and cpu_preload_independent_audit; former binds original controller gate, latter fresh whole10 CPU-only report."
+  }
+}

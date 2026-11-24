@@ -1,0 +1,104 @@
+[
+  {
+    "wss_mib_each": 128,
+    "backend": "native",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-015929-267108-P-128-native-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 128,
+    "backend": "nixie",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-015938-509595-P-128-nixie-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 128,
+    "backend": "nixie",
+    "tasks": [
+      1,
+      2
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-015945-891015-P-128-nixie-dual",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 256,
+    "backend": "native",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-015953-731948-P-256-native-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 256,
+    "backend": "nixie",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020000-675800-P-256-nixie-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 256,
+    "backend": "nixie",
+    "tasks": [
+      1,
+      2
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020007-680379-P-256-nixie-dual",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 512,
+    "backend": "native",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020015-575520-P-512-native-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 512,
+    "backend": "nixie",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020022-608109-P-512-nixie-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 512,
+    "backend": "nixie",
+    "tasks": [
+      1,
+      2
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020029-581335-P-512-nixie-dual",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 768,
+    "backend": "native",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020037-453855-P-768-native-single",
+    "status": "PASS"
+  },
+  {
+    "wss_mib_each": 768,
+    "backend": "nixie",
+    "tasks": [
+      1
+    ],
+    "path": "/home/biubiu/nixie-experiments/research-20261023/runs/20261023-020044-607905-P-768-nixie-single",
+    "status": "FAIL"
+  }
+]

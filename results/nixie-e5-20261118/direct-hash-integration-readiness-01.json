@@ -1,0 +1,175 @@
+{
+  "schema": "e5-direct-hash-integration-readiness-v1",
+  "status": "PASS",
+  "source_sha256": {
+    "e5_cohort_case_v4b.py": "d01168218313ef69a53d4f27d00eb066537cfbd5f4688103f1c21e9072356a13",
+    "freeze_cohort_inputs_v4.py": "3d3b432e11af9c0426aa311b3d76cad264119b52a2ae5b8b5250241ccb1bdc12"
+  },
+  "checks": [
+    "main_experimental_try_finally_AST_unchanged",
+    "sample_guards_ownership_release_cleanup_helpers_AST_unchanged",
+    "embedded_direct_functions_AST_identical_to_successful_probe",
+    "exact_two_library_whitelist",
+    "both_actual_sha_dispatchers_match_frozen_DSO_hashes",
+    "ordinary_small_file_hash_unchanged"
+  ],
+  "files": [
+    {
+      "implementation": "e5_cohort_case_v4b.py",
+      "expected_sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+      "observed_sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+      "receipt": {
+        "path": "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublas.so.12",
+        "io_mode": "O_RDONLY|O_DIRECT|O_CLOEXEC + preadv",
+        "cached_read_fallback": false,
+        "chunk_bytes": 4194304,
+        "alignment_bytes": 4096,
+        "buffer_address_mod_alignment": 0,
+        "bytes_read": 116388640,
+        "preadv_calls": 28,
+        "short_reads": [
+          {
+            "offset": 113246208,
+            "bytes": 3142432,
+            "ends_at_expected_EOF": true
+          }
+        ],
+        "identity_before": {
+          "device": 2096,
+          "inode": 294462,
+          "size": 116388640,
+          "mtime_ns": 1792516170957561207,
+          "ctime_ns": 1792516170957561207
+        },
+        "identity_after": {
+          "device": 2096,
+          "inode": 294462,
+          "size": 116388640,
+          "mtime_ns": 1792516170957561207,
+          "ctime_ns": 1792516170957561207
+        },
+        "begin_ns": 3389251743,
+        "end_ns": 3488162155,
+        "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21"
+      }
+    },
+    {
+      "implementation": "e5_cohort_case_v4b.py",
+      "expected_sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+      "observed_sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+      "receipt": {
+        "path": "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublasLt.so.12",
+        "io_mode": "O_RDONLY|O_DIRECT|O_CLOEXEC + preadv",
+        "cached_read_fallback": false,
+        "chunk_bytes": 4194304,
+        "alignment_bytes": 4096,
+        "buffer_address_mod_alignment": 0,
+        "bytes_read": 751771728,
+        "preadv_calls": 180,
+        "short_reads": [
+          {
+            "offset": 750780416,
+            "bytes": 991312,
+            "ends_at_expected_EOF": true
+          }
+        ],
+        "identity_before": {
+          "device": 2096,
+          "inode": 294463,
+          "size": 751771728,
+          "mtime_ns": 1792516174150313196,
+          "ctime_ns": 1792516174150313196
+        },
+        "identity_after": {
+          "device": 2096,
+          "inode": 294463,
+          "size": 751771728,
+          "mtime_ns": 1792516174150313196,
+          "ctime_ns": 1792516174150313196
+        },
+        "begin_ns": 3488322433,
+        "end_ns": 4154566801,
+        "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+      }
+    },
+    {
+      "implementation": "freeze_cohort_inputs_v4.py",
+      "expected_sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+      "observed_sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+      "receipt": {
+        "path": "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublas.so.12",
+        "io_mode": "O_RDONLY|O_DIRECT|O_CLOEXEC + preadv",
+        "cached_read_fallback": false,
+        "chunk_bytes": 4194304,
+        "alignment_bytes": 4096,
+        "buffer_address_mod_alignment": 0,
+        "bytes_read": 116388640,
+        "preadv_calls": 28,
+        "short_reads": [
+          {
+            "offset": 113246208,
+            "bytes": 3142432,
+            "ends_at_expected_EOF": true
+          }
+        ],
+        "identity_before": {
+          "device": 2096,
+          "inode": 294462,
+          "size": 116388640,
+          "mtime_ns": 1792516170957561207,
+          "ctime_ns": 1792516170957561207
+        },
+        "identity_after": {
+          "device": 2096,
+          "inode": 294462,
+          "size": 116388640,
+          "mtime_ns": 1792516170957561207,
+          "ctime_ns": 1792516170957561207
+        },
+        "begin_ns": 4173924881,
+        "end_ns": 4268235554,
+        "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21"
+      }
+    },
+    {
+      "implementation": "freeze_cohort_inputs_v4.py",
+      "expected_sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+      "observed_sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+      "receipt": {
+        "path": "/home/biubiu/nixie-test-venv/lib/python3.10/site-packages/nvidia/cublas/lib/libcublasLt.so.12",
+        "io_mode": "O_RDONLY|O_DIRECT|O_CLOEXEC + preadv",
+        "cached_read_fallback": false,
+        "chunk_bytes": 4194304,
+        "alignment_bytes": 4096,
+        "buffer_address_mod_alignment": 0,
+        "bytes_read": 751771728,
+        "preadv_calls": 180,
+        "short_reads": [
+          {
+            "offset": 750780416,
+            "bytes": 991312,
+            "ends_at_expected_EOF": true
+          }
+        ],
+        "identity_before": {
+          "device": 2096,
+          "inode": 294463,
+          "size": 751771728,
+          "mtime_ns": 1792516174150313196,
+          "ctime_ns": 1792516174150313196
+        },
+        "identity_after": {
+          "device": 2096,
+          "inode": 294463,
+          "size": 751771728,
+          "mtime_ns": 1792516174150313196,
+          "ctime_ns": 1792516174150313196
+        },
+        "begin_ns": 4268366228,
+        "end_ns": 4858907196,
+        "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+      }
+    }
+  ],
+  "scope": "Actual selected hashing functions only; never imports project helpers or executes controller/freezer main, CUDA or daemon"
+}

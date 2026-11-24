@@ -1,0 +1,228 @@
+{
+  "models": {
+    "gpu->shm": {
+      "bytes_only": {
+        "ms_per_mib": 0.23825456727509778
+      },
+      "allocation_aware": {
+        "ms_per_mib": 0.0980226463583843,
+        "ms_per_buffer": 0.5917577208578303
+      },
+      "training_runs": 13,
+      "status": "FITTED_MODEL_FROM_MEASURED_DATA"
+    },
+    "hostmem->shm": {
+      "bytes_only": {
+        "ms_per_mib": 0.12698426400260757
+      },
+      "allocation_aware": {
+        "ms_per_mib": 0.12698426400260757,
+        "ms_per_buffer": 0
+      },
+      "training_runs": 13,
+      "status": "FITTED_MODEL_FROM_MEASURED_DATA"
+    },
+    "shm->gpu": {
+      "bytes_only": {
+        "ms_per_mib": 0.26944584185136894
+      },
+      "allocation_aware": {
+        "ms_per_mib": 0.10854823409131359,
+        "ms_per_buffer": 0.6789638267603565
+      },
+      "training_runs": 13,
+      "status": "FITTED_MODEL_FROM_MEASURED_DATA"
+    },
+    "shm->hostmem": {
+      "bytes_only": {
+        "ms_per_mib": 1.1107879586179923
+      },
+      "allocation_aware": {
+        "ms_per_mib": 1.1107879586179923,
+        "ms_per_buffer": 0
+      },
+      "training_runs": 13,
+      "status": "FITTED_MODEL_FROM_MEASURED_DATA"
+    }
+  },
+  "scores": [
+    {
+      "split": "leave_run_out",
+      "direction": "gpu->shm",
+      "model": "bytes_only",
+      "N": 13,
+      "mae_ms": 13.624170384339545,
+      "wape": 0.5871050404054268
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "gpu->shm",
+      "model": "allocation_aware",
+      "N": 13,
+      "mae_ms": 2.872515779993858,
+      "wape": 0.1237850412541119
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "hostmem->shm",
+      "model": "bytes_only",
+      "N": 13,
+      "mae_ms": 3.257477027538496,
+      "wape": 0.2821771613833555
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "hostmem->shm",
+      "model": "allocation_aware",
+      "N": 13,
+      "mae_ms": 3.257477027538496,
+      "wape": 0.2821771613833555
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "shm->gpu",
+      "model": "bytes_only",
+      "N": 13,
+      "mae_ms": 13.725123014919,
+      "wape": 0.5496722345285718
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "shm->gpu",
+      "model": "allocation_aware",
+      "N": 13,
+      "mae_ms": 2.043161596347634,
+      "wape": 0.08182580214010533
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "shm->hostmem",
+      "model": "bytes_only",
+      "N": 13,
+      "mae_ms": 15.238264206953314,
+      "wape": 0.1556878894965086
+    },
+    {
+      "split": "leave_run_out",
+      "direction": "shm->hostmem",
+      "model": "allocation_aware",
+      "N": 13,
+      "mae_ms": 15.682513189908006,
+      "wape": 0.16022673891057942
+    },
+    {
+      "split": "automatic_domain_holdout",
+      "direction": "gpu->shm",
+      "model": "bytes_only",
+      "N": 123,
+      "mae_ms": 51.48529833340117,
+      "wape": 0.5864891255847801
+    },
+    {
+      "split": "automatic_domain_holdout",
+      "direction": "gpu->shm",
+      "model": "allocation_aware",
+      "N": 123,
+      "mae_ms": 9.469282787793146,
+      "wape": 0.10786829564751457
+    },
+    {
+      "split": "automatic_domain_holdout",
+      "direction": "shm->gpu",
+      "model": "bytes_only",
+      "N": 115,
+      "mae_ms": 54.0162151443841,
+      "wape": 0.5440829541049503
+    },
+    {
+      "split": "automatic_domain_holdout",
+      "direction": "shm->gpu",
+      "model": "allocation_aware",
+      "N": 115,
+      "mae_ms": 7.077264819531978,
+      "wape": 0.07128635613771496
+    },
+    {
+      "split": "automatic_before_policy",
+      "direction": "gpu->shm",
+      "model": "bytes_only",
+      "N": 28,
+      "mae_ms": 45.51864048141181,
+      "wape": 0.6477393760220824
+    },
+    {
+      "split": "automatic_before_policy",
+      "direction": "gpu->shm",
+      "model": "allocation_aware",
+      "N": 28,
+      "mae_ms": 9.33300822900331,
+      "wape": 0.13281057744095573
+    },
+    {
+      "split": "automatic_before_policy",
+      "direction": "shm->gpu",
+      "model": "bytes_only",
+      "N": 25,
+      "mae_ms": 56.90445339453453,
+      "wape": 0.6860196985757734
+    },
+    {
+      "split": "automatic_before_policy",
+      "direction": "shm->gpu",
+      "model": "allocation_aware",
+      "N": 25,
+      "mae_ms": 9.905330798939827,
+      "wape": 0.11941511856495023
+    },
+    {
+      "split": "research_b_policy_holdout",
+      "direction": "gpu->shm",
+      "model": "bytes_only",
+      "N": 95,
+      "mae_ms": 53.24389222661909,
+      "wape": 0.5728403072938549
+    },
+    {
+      "split": "research_b_policy_holdout",
+      "direction": "gpu->shm",
+      "model": "allocation_aware",
+      "N": 95,
+      "mae_ms": 9.509447920910151,
+      "wape": 0.1023102339330045
+    },
+    {
+      "split": "research_b_policy_holdout",
+      "direction": "shm->gpu",
+      "model": "bytes_only",
+      "N": 90,
+      "mae_ms": 53.21392674156453,
+      "wape": 0.5125808830843523
+    },
+    {
+      "split": "research_b_policy_holdout",
+      "direction": "shm->gpu",
+      "model": "allocation_aware",
+      "N": 90,
+      "mae_ms": 6.29169093636313,
+      "wape": 0.060604444996460546
+    }
+  ],
+  "excluded_runs": [
+    {
+      "run_id": "20261023-024248-860494-auto-cap224-repeat-1",
+      "reason": "run failed; raw evidence retained"
+    },
+    {
+      "run_id": "20261023-032311-545899-research-b-allocation-no-aging-r1",
+      "reason": "run failed; raw evidence retained"
+    }
+  ],
+  "status": "RESEARCH_A_PREDICTOR_PROTOTYPE_ONLY",
+  "limitations": [
+    "No hotness or lifetime feature; not an eviction/scheduling policy.",
+    "Target sums per-buffer operation intervals, not application critical-path latency.",
+    "Cross-domain evaluation changes forced/automatic overlap and source revision; failures are diagnostic information.",
+    "Input features use physical handle count and actual bytes, not Python tensor count.",
+    "No claim of policy benefit, generalization, or Gate A completion without examining held-out errors."
+  ]
+}

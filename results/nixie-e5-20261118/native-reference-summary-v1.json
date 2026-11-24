@@ -1,0 +1,279 @@
+{
+  "schema": "e5-native-reference-summary-v1",
+  "status": "PASS",
+  "planned": 12,
+  "attempted": 12,
+  "independently_eligible": 12,
+  "formal_E5_cases": 0,
+  "rows": [
+    {
+      "root": "e5-native-b-w4096-r1-01",
+      "role": "B",
+      "repeat": 1,
+      "seed": 20,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "c80a3613e3be22d1ba29e7df7f49597b515d6a22133669b49c3fbe37a6f2d410",
+      "memory": {
+        "allocated_bytes": 355207168,
+        "reserved_bytes": 534773760,
+        "peak_allocated_bytes": 489849344,
+        "peak_reserved_bytes": 534773760
+      },
+      "total_steps": 64,
+      "pre_epoch_steps": 1,
+      "post_release_steps": 63,
+      "test_accuracy": 0.91845703125
+    },
+    {
+      "root": "e5-native-c-w4096-r1-01",
+      "role": "C",
+      "repeat": 1,
+      "seed": 120,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "745b7fe0161608236a8d0a63ed429cbc90c208a5c0f97503aad6940a56af4efc",
+      "memory": {
+        "allocated_bytes": 355207168,
+        "reserved_bytes": 534773760,
+        "peak_allocated_bytes": 489849344,
+        "peak_reserved_bytes": 534773760
+      },
+      "total_steps": 64,
+      "pre_epoch_steps": 0,
+      "post_release_steps": 64,
+      "test_accuracy": 0.9130859375
+    },
+    {
+      "root": "e5-native-a-w4096-r1-steady-01",
+      "role": "A",
+      "repeat": 1,
+      "seed": 20,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "bfb745d32756c7ea66020f6c1e170b689f3e4a35e727d6eecd21eca3a5fb4d33",
+      "memory": {
+        "allocated_bytes": 90876416,
+        "reserved_bytes": 96468992,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "requests": 48,
+      "tokens": 768,
+      "instrumented_e2e_ms": {
+        "minimum": 99.790524,
+        "median": 117.412882,
+        "maximum": 209.087762
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r1-burst-01",
+      "role": "A",
+      "repeat": 1,
+      "seed": 20,
+      "arrival": "burst",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "2cfa9fb77dcc6aa5053711d594f667d8134e619e3f98091f6d27ed14f1538850",
+      "memory": {
+        "allocated_bytes": 90876416,
+        "reserved_bytes": 96468992,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "requests": 48,
+      "tokens": 768,
+      "instrumented_e2e_ms": {
+        "minimum": 106.002415,
+        "median": 303.1177805,
+        "maximum": 545.592597
+      }
+    },
+    {
+      "root": "e5-native-b-w4096-r2-01",
+      "role": "B",
+      "repeat": 2,
+      "seed": 21,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "b53bf02a79b2f12a8b1b322bb16f6fa54df2e2601231e25801bf54f749859ca2",
+      "memory": {
+        "allocated_bytes": 355207168,
+        "reserved_bytes": 534773760,
+        "peak_allocated_bytes": 489849344,
+        "peak_reserved_bytes": 534773760
+      },
+      "total_steps": 64,
+      "pre_epoch_steps": 1,
+      "post_release_steps": 63,
+      "test_accuracy": 0.91064453125
+    },
+    {
+      "root": "e5-native-c-w4096-r2-01",
+      "role": "C",
+      "repeat": 2,
+      "seed": 121,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "c6f554fe0d71a7b68a3286bc3571b63f36a3c2559f4fe63de14eac10a8697911",
+      "memory": {
+        "allocated_bytes": 355207168,
+        "reserved_bytes": 534773760,
+        "peak_allocated_bytes": 489849344,
+        "peak_reserved_bytes": 534773760
+      },
+      "total_steps": 64,
+      "pre_epoch_steps": 0,
+      "post_release_steps": 64,
+      "test_accuracy": 0.904296875
+    },
+    {
+      "root": "e5-native-b-w4096-r3-01",
+      "role": "B",
+      "repeat": 3,
+      "seed": 22,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "ff090db5d72684f04705380426285b9e91abba067fed2cad8cc726bb96739920",
+      "memory": {
+        "allocated_bytes": 355207168,
+        "reserved_bytes": 534773760,
+        "peak_allocated_bytes": 489849344,
+        "peak_reserved_bytes": 534773760
+      },
+      "total_steps": 64,
+      "pre_epoch_steps": 1,
+      "post_release_steps": 63,
+      "test_accuracy": 0.904296875
+    },
+    {
+      "root": "e5-native-c-w4096-r3-01",
+      "role": "C",
+      "repeat": 3,
+      "seed": 122,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "76efe132ff2333585c8495b0e6ea75261eff90cbf8db6439c7f99820e4d36ba2",
+      "memory": {
+        "allocated_bytes": 355207168,
+        "reserved_bytes": 534773760,
+        "peak_allocated_bytes": 489849344,
+        "peak_reserved_bytes": 534773760
+      },
+      "total_steps": 64,
+      "pre_epoch_steps": 0,
+      "post_release_steps": 64,
+      "test_accuracy": 0.92138671875
+    },
+    {
+      "root": "e5-native-a-w4096-r2-steady-01",
+      "role": "A",
+      "repeat": 2,
+      "seed": 21,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "5ed7d695ec07ff3f715d881a753aee6c38de0999473c113acdd806fc558ad49e",
+      "memory": {
+        "allocated_bytes": 90876416,
+        "reserved_bytes": 96468992,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "requests": 48,
+      "tokens": 768,
+      "instrumented_e2e_ms": {
+        "minimum": 106.583521,
+        "median": 125.8322435,
+        "maximum": 199.962956
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r2-burst-01",
+      "role": "A",
+      "repeat": 2,
+      "seed": 21,
+      "arrival": "burst",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "0def9a4908cf0354e3412c79e0f8484fb7f87a01846d01dc250a94b4b3a0ab49",
+      "memory": {
+        "allocated_bytes": 90876416,
+        "reserved_bytes": 96468992,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "requests": 48,
+      "tokens": 768,
+      "instrumented_e2e_ms": {
+        "minimum": 104.620632,
+        "median": 298.766048,
+        "maximum": 537.000037
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r3-steady-01",
+      "role": "A",
+      "repeat": 3,
+      "seed": 22,
+      "arrival": "steady",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "fae63bf7008a898a469bc80ef39083ae9ed557a391131a38bc08a1d2a52213d5",
+      "memory": {
+        "allocated_bytes": 90876416,
+        "reserved_bytes": 96468992,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "requests": 48,
+      "tokens": 768,
+      "instrumented_e2e_ms": {
+        "minimum": 103.30033,
+        "median": 117.3323555,
+        "maximum": 174.911436
+      }
+    },
+    {
+      "root": "e5-native-a-w4096-r3-burst-01",
+      "role": "A",
+      "repeat": 3,
+      "seed": 22,
+      "arrival": "burst",
+      "width": 4096,
+      "independent_status": "PASS",
+      "audit_sha256": "c52f6600e07502a3acf2df6e69fa34554bac1d95a131e6fa79f774f8fb4e3d80",
+      "memory": {
+        "allocated_bytes": 90876416,
+        "reserved_bytes": 96468992,
+        "peak_allocated_bytes": 92635136,
+        "peak_reserved_bytes": 96468992
+      },
+      "requests": 48,
+      "tokens": 768,
+      "instrumented_e2e_ms": {
+        "minimum": 107.333881,
+        "median": 307.003934,
+        "maximum": 555.812212
+      }
+    }
+  ],
+  "input_manifest_sha256": {
+    "native-inputs-v1.json": "ed5295d2c3d63fa46764d81d9ec13a229aa522ff0c3a0ebe4aaa638577ab8e13",
+    "native-remaining-inputs-v1.json": "dc02a0ea4a93882f8da1a9c937e18e698f20360226aa1726a666a6924eecb5e7",
+    "native-remaining-inputs-v2.json": "a689973c2deea02b382073a57d221220d70504c4050cc68b15097691486dd00a"
+  },
+  "limits": [
+    "Native Torch allocator metrics are not new-core VMM residency or pressure evidence.",
+    "Full tensor/scalar digests are audited measurements; complete tensor payloads were not independently saved.",
+    "All latency includes full raw-logit validation; this is not E6 tail-latency performance."
+  ],
+  "script_sha256": "d1336707753b86bc27b6a2a3008700b83996f86df1e980b77146b7ba1604663b"
+}

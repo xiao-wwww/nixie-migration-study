@@ -1,0 +1,32 @@
+{
+  "schema": "e5-formal-v5-draft-static-review-v1",
+  "status": "PASS_STATIC_DRAFT_ONLY",
+  "execution_disabled": true,
+  "formal_eligible": false,
+  "files": {
+    "e5_cohort_case_v5_draft.py": "17b6010ad1e211789655ecfc88c03e199572274a9fbef948921e572027f820f4",
+    "e5_formal_admission_draft.py": "240cce067b057b54e5850cabfa23b34aeda4cf9b73e4f4970fedcaf391db47f4",
+    "e5-formal-entry-draft-contract.json": "d8eec83ecac5ac838ff58139b4be8baf399d0dc88b7016e0a47250fab8bd8d10"
+  },
+  "baseline_v4b_sha256": "d01168218313ef69a53d4f27d00eb066537cfbd5f4688103f1c21e9072356a13",
+  "checks": [
+    "AST/JSON parse",
+    "Frozen v4b all helper functions including direct IO unchanged",
+    "Live experiment try/finally unchanged except immutable result receipt",
+    "Direct entry and main both explicitly disabled",
+    "Original unset draft rejected for formal admission",
+    "Synthetic18 identity/order structure only accepted (not raw gates or execution)",
+    "Rejected missing case",
+    "Rejected reordered case",
+    "Rejected duplicate root",
+    "Rejected wrong burst A ref",
+    "Rejected future-freeze hash cycle",
+    "Missing independent raw adapter always refuses"
+  ],
+  "claim_or_result_files_created": false,
+  "raw_calibration_or_pilot_audits_run": false,
+  "gpu_started": false,
+  "scientific_parameters_selected": false,
+  "frozen_experiment_files_modified": false,
+  "scope": "Structural/read-only preparation only, not formal admission and not a freeze of budget/parameters."
+}

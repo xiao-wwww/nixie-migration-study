@@ -1,0 +1,120 @@
+{
+  "status": "E1_COMPLETE_E2_CALIBRATION_COMPLETED_FORMAL_E2_PENDING",
+  "date": "2026-11-18",
+  "e1": {
+    "configuration": "W8192, SHM512MiB, managed4096MiB; original/equal priorities x Hybrid/Temporal x 3 independent repeats",
+    "equal_priority_max_yield_to_admission_seconds": [
+      0.002681489,
+      0.307666558
+    ],
+    "formal_runs": {
+      "planned": 12,
+      "designed_rows": 12,
+      "orchestration_status_counts": {
+        "PASS": 12
+      },
+      "orchestration_stages_started": 12,
+      "mixed_attempts_in_finalized_stages": 12,
+      "unexecuted": 0,
+      "preflight_refusals": 0,
+      "failed_or_missing_completion": 0,
+      "source_status_counts": {
+        "PASS": 12
+      },
+      "qualified_observations": 12,
+      "scene_covered": 6,
+      "scene_not_covered": 6,
+      "positive_migration_runs": 0,
+      "analysis_status_counts": {
+        "QUALIFIED_OBSERVATION": 12
+      }
+    },
+    "independent_audit": "PASS",
+    "original_priority_max_yield_to_admission_seconds": [
+      36.43535183,
+      41.412060209
+    ],
+    "audit_file": "analysis-e1-final-01/independent-audit.json",
+    "raw_analysis": "analysis-e1-final-01/summary.json",
+    "conclusion": "本轮长等待来自准入调度；所有12轮无迁移。同优先级打开6/6混合逻辑窗口，但6个配对中的前台P95均更高。不能据此声称搬运变快、SM并行或稳定性能收益。"
+  },
+  "e2": {
+    "condition_scope": "A+C cap288MiB; A+B+C cap544MiB; A+B+C cap288MiB. C is an independent pressure helper, so these are not the original A-alone/A+B formal conditions.",
+    "formal_repetitions": 0,
+    "A": "8MiB preallocated; 100 requests at 10ms intervals; each1024x128 MAD with exact checksum",
+    "successful_attempts": 3,
+    "B": "2x128MiB; full bytewise/hash checks before and after",
+    "pressure": {
+      "reason": "A remained blocked across a later group-stop cycle; the frozen single-cycle candidate criterion was not met. Raw launch_block/launch_resume still directly measure a positive pause.",
+      "copy_rpc_envelopes": [
+        {
+          "source": "gpu",
+          "destination": "shm",
+          "allocation_id": "1<1>",
+          "duration_ms": 11.064676
+        },
+        {
+          "source": "shm",
+          "destination": "hostmem",
+          "allocation_id": "1<1>",
+          "duration_ms": 153.395593
+        },
+        {
+          "source": "gpu",
+          "destination": "shm",
+          "allocation_id": "2<1>",
+          "duration_ms": 11.200042
+        }
+      ],
+      "B_h2d_bytes": 268435456,
+      "B_extra_shm_to_hostmem_bytes": 134217728,
+      "A_migration_bytes": 0,
+      "A_observed_launch_block_ms": 483.908778,
+      "frozen_scene_status": "NOT_COVERED",
+      "B_d2h_bytes": 268435456,
+      "C_enable_to_A_selection_ms": 303.50579700000003
+    },
+    "measurement_boundary": "All reported copy envelopes and scheduler spans are host observations, not GPU DMA timestamps. One successful attempt per condition; no causal latency effect size or formal E2 claim.",
+    "C": "independent256MiB allocation triggered500ms after trace epoch",
+    "successful_batch": "e2-pilot-03",
+    "timeline_file": "e2-pilot-03/pressure-timeline.png",
+    "unexecuted_condition_slots_in_stopped_development_batches": 4,
+    "successful_calibration_conditions": 3,
+    "prior_failures": {
+      "batch01": "cached exiting C was classified unknown; cleanup PASS",
+      "batch02": "C environment read returned PermissionError during exit; initial cleanup FAIL, later verified empty registry and owned-daemon supplemental cleanup PASS",
+      "fix": "v3 retains previously authenticated PID/starttime/process-group identity and waits up to3seconds for registration drain; original failures preserved"
+    },
+    "failed_development_attempts": 2,
+    "calibration_attempts_total": 5,
+    "independent_audit_status": "PASS_LIMITED_CALIBRATION_AUDIT",
+    "independent_audit_file": "e2-pilot-03/independent-audit.json",
+    "no_migration_controls": [
+      {
+        "migration_task_ms": 0.023637,
+        "A_kernel_block_ms": 305.064341,
+        "condition": "a-c",
+        "observation": "GROUP_STOP_AND_ACTUAL_A_KERNEL_WAIT_WITHOUT_COPY"
+      },
+      {
+        "migration_task_ms": 0.052368,
+        "A_kernel_block_ms": 305.728252,
+        "condition": "roomy",
+        "observation": "GROUP_STOP_AND_ACTUAL_A_KERNEL_WAIT_WITHOUT_COPY"
+      }
+    ],
+    "main_interpretation": "两个无迁移对照也有约305ms前台提交阻塞，压力条件为483.909ms。这是单次混合原因时间线，不能把总阻塞全归因于GPU复制或据此估计稳定收益。"
+  },
+  "final_cleanup": {
+    "all_host_monitors_stopped": true,
+    "daemon_pids": [],
+    "shared_memory_exists": false,
+    "core_source_modified": false
+  },
+  "next_experiment": [
+    "先单独消除或量化当前512MiB共享内存配置下出现的额外HostMem转存。",
+    "分离回收结束后的前台重新准入等待，显式绑定跨多个停止周期的暂停与恢复证据。",
+    "选择并冻结正式E2触发方法：原两进程方案需目标回收入口；三进程压力方案必须声明修订条件。",
+    "完成上述准备后再做三条件各5次配对；E3目前未启动。"
+  ]
+}

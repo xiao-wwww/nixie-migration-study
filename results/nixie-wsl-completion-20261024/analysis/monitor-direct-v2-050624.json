@@ -1,0 +1,487 @@
+{
+  "schema": "direct-monitor-independent-audit-v1",
+  "run_id": "20261024-050624-980341-direct-monitor-gate-w12288-s41-n2",
+  "monitor_dir": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot",
+  "source_status": "FAIL",
+  "source_errors": [
+    "ProbeError('combined_query_stale {\"gpu_free_bytes\": 2603401216, \"mem_available_bytes\": 3339386880, \"monitor\": {\"calls\": [{\"nvml_result\": 0, \"stage\": \"nvmlDeviceGetMemoryInfo\"}], \"device_count\": 1, \"errors\": [], \"free_bytes\": 2603401216, \"gpu_floor_bytes\": 1073741824, \"gpu_index\": 0, \"gpu_uuid\": \"GPU-0f63e836-56e0-8291-5916-408b84e513b7\", \"kind\": \"memory\", \"library_path\": \"/usr/lib/wsl/lib/libnvidia-ml.so.1\", \"memory_query_end_ns\": 293642317437900, \"memory_query_start_ns\": 293642317177220, \"nonce\": \"281e92aac1b2ec441c073495800ec0ac\", \"parent_duration_ns\": 825192, \"parent_end_ns\": 293642317577630, \"parent_start_ns\": 293642316752438, \"probe_pid\": 1044629, \"query_end_ns\": 293642317477805, \"query_start_ns\": 293642317112098, \"ram_floor_bytes\": 1610612736, \"ram_query_end_ns\": 293642316956750, \"ram_query_start_ns\": 293642316752438, \"schema\": \"persistent-nvml-memory-v2\", \"seq\": 385, \"session\": \"43ade2a819529384d89bbf0bdc3c4bef\", \"startup_query_end_ns\": 293503012052609, \"startup_query_start_ns\": 293502960587457, \"status\": \"OK\", \"timeout_seconds\": 3.0, \"total_bytes\": 8546942976, \"used_bytes\": 5943541760}, \"swap_free_bytes\": 1358741504}')"
+  ],
+  "source_exit_codes": {
+    "train0": -15,
+    "train1": -15
+  },
+  "source_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-050624-980341-direct-monitor-gate-w12288-s41-n2/results.json",
+      "sha256": "919992cf96895497fe95de6ef9d90e5ce9e86f7d1571dddd263e05b1c1f59908",
+      "bytes": 556688
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-050624-980341-direct-monitor-gate-w12288-s41-n2/metadata.json",
+      "sha256": "1d309ed12ece2d84d9837494e09c0dfc04063d14b714778832cc819d06da8d86",
+      "bytes": 7284
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot/monitor-identity.json",
+      "sha256": "961d99477a1979435dcc2d8fc3441da1daa6a2d8fb3e51838c2cd7a31ac58920",
+      "bytes": 1019
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot/monitor-queries.jsonl",
+      "sha256": "ca354542bcba12554bfc31ebdb3f65c36cd747ab4902f5ecb2241c8491a28b6d",
+      "bytes": 463272
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot/persistent-probe/persistent-probe-stages.jsonl",
+      "sha256": "d7d91186fc774572c91af29a3012f07e5039053db6569320c8c8497babe675eb",
+      "bytes": 441014
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot/persistent-probe/persistent-probe-receipts.jsonl",
+      "sha256": "7feeaf4e30f7c1adb6e055712005bcf8741a807d043b58652749b520df65ad34",
+      "bytes": 322779
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/direct-monitor-cohorts/20261024-050624-230738-pilot/summary.json",
+      "sha256": "65c5188fef225b96c84f70865d27407b043b0c68a7a9a7008256e22710213780",
+      "bytes": 2348
+    }
+  ],
+  "resource_observations": 385,
+  "successful_observations": 384,
+  "failed_observations": 1,
+  "total_query": {
+    "count": 384,
+    "min_ns": 296014,
+    "median_ns": 826283.5,
+    "p95_ns": 19255742.04999986,
+    "p99_ns": 1425206016.6200008,
+    "max_ns": 2312842273
+  },
+  "child_request": {
+    "count": 384,
+    "min_ns": 140454,
+    "median_ns": 348528.0,
+    "p95_ns": 1654618.149999995,
+    "p99_ns": 1424663390.390001,
+    "max_ns": 2312292473
+  },
+  "memory_api": {
+    "count": 384,
+    "min_ns": 109656,
+    "median_ns": 241924.5,
+    "p95_ns": 499206.34999999974,
+    "p99_ns": 4424409.610000043,
+    "max_ns": 15056906
+  },
+  "parent_begin_to_child_request": {
+    "count": 384,
+    "min_ns": 93965,
+    "median_ns": 352615.5,
+    "p95_ns": 692599.2999999998,
+    "p99_ns": 1021229.9500000012,
+    "max_ns": 2503962
+  },
+  "child_request_end_to_parent_end": {
+    "count": 384,
+    "min_ns": 55283,
+    "median_ns": 96667.0,
+    "p95_ns": 282460.6999999997,
+    "p99_ns": 22873857.290000036,
+    "max_ns": 122893989
+  },
+  "memory_start_to_parent_response_age": {
+    "count": 384,
+    "min_ns": 184456,
+    "median_ns": 376621.5,
+    "p95_ns": 1618216.6999999988,
+    "p99_ns": 23066222.810000036,
+    "max_ns": 123106228
+  },
+  "ram_start_to_wrapper_end_age": {
+    "count": 384,
+    "min_ns": 339736,
+    "median_ns": 952382.0,
+    "p95_ns": 103758333.89999987,
+    "p99_ns": 1478925269.6800003,
+    "max_ns": 2879956060
+  },
+  "successful_query_over_3s": 0,
+  "min_accepted_gpu_free_bytes": 2141798400,
+  "min_accepted_ram_available_bytes": 2675994624,
+  "failures": [
+    {
+      "success": false,
+      "begin_ns": 293642316737049,
+      "end_ns": 293646574016170,
+      "error": "ProbeError('combined_query_stale {\"gpu_free_bytes\": 2603401216, \"mem_available_bytes\": 3339386880, \"monitor\": {\"calls\": [{\"nvml_result\": 0, \"stage\": \"nvmlDeviceGetMemoryInfo\"}], \"device_count\": 1, \"errors\": [], \"free_bytes\": 2603401216, \"gpu_floor_bytes\": 1073741824, \"gpu_index\": 0, \"gpu_uuid\": \"GPU-0f63e836-56e0-8291-5916-408b84e513b7\", \"kind\": \"memory\", \"library_path\": \"/usr/lib/wsl/lib/libnvidia-ml.so.1\", \"memory_query_end_ns\": 293642317437900, \"memory_query_start_ns\": 293642317177220, \"nonce\": \"281e92aac1b2ec441c073495800ec0ac\", \"parent_duration_ns\": 825192, \"parent_end_ns\": 293642317577630, \"parent_start_ns\": 293642316752438, \"probe_pid\": 1044629, \"query_end_ns\": 293642317477805, \"query_start_ns\": 293642317112098, \"ram_floor_bytes\": 1610612736, \"ram_query_end_ns\": 293642316956750, \"ram_query_start_ns\": 293642316752438, \"schema\": \"persistent-nvml-memory-v2\", \"seq\": 385, \"session\": \"43ade2a819529384d89bbf0bdc3c4bef\", \"startup_query_end_ns\": 293503012052609, \"startup_query_start_ns\": 293502960587457, \"status\": \"OK\", \"timeout_seconds\": 3.0, \"total_bytes\": 8546942976, \"used_bytes\": 5943541760}, \"swap_free_bytes\": 1358741504}')",
+      "receipt": {
+        "mem_available_bytes": 3339386880,
+        "swap_free_bytes": 1358741504,
+        "gpu_free_bytes": 2603401216,
+        "monitor": {
+          "schema": "persistent-nvml-memory-v2",
+          "kind": "memory",
+          "session": "43ade2a819529384d89bbf0bdc3c4bef",
+          "seq": 385,
+          "nonce": "281e92aac1b2ec441c073495800ec0ac",
+          "status": "OK",
+          "errors": [],
+          "calls": [
+            {
+              "stage": "nvmlDeviceGetMemoryInfo",
+              "nvml_result": 0
+            }
+          ],
+          "probe_pid": 1044629,
+          "gpu_index": 0,
+          "gpu_uuid": "GPU-0f63e836-56e0-8291-5916-408b84e513b7",
+          "device_count": 1,
+          "library_path": "/usr/lib/wsl/lib/libnvidia-ml.so.1",
+          "query_start_ns": 293642317112098,
+          "query_end_ns": 293642317477805,
+          "memory_query_start_ns": 293642317177220,
+          "memory_query_end_ns": 293642317437900,
+          "total_bytes": 8546942976,
+          "free_bytes": 2603401216,
+          "used_bytes": 5943541760,
+          "parent_start_ns": 293642316752438,
+          "parent_end_ns": 293642317577630,
+          "parent_duration_ns": 825192,
+          "timeout_seconds": 3.0,
+          "ram_query_start_ns": 293642316752438,
+          "ram_query_end_ns": 293642316956750,
+          "gpu_floor_bytes": 1073741824,
+          "ram_floor_bytes": 1610612736,
+          "startup_query_start_ns": 293502960587457,
+          "startup_query_end_ns": 293503012052609
+        }
+      }
+    }
+  ],
+  "phase_diagnosis": [
+    {
+      "request": {
+        "session": "43ade2a819529384d89bbf0bdc3c4bef",
+        "seq": 385,
+        "nonce": "281e92aac1b2ec441c073495800ec0ac",
+        "kind": "memory"
+      },
+      "matching_phases": [
+        {
+          "schema": "persistent-nvml-memory-v2",
+          "event": "nvml_stage",
+          "session": "43ade2a819529384d89bbf0bdc3c4bef",
+          "probe_pid": 1044629,
+          "seq": 385,
+          "nonce": "281e92aac1b2ec441c073495800ec0ac",
+          "stage": "request",
+          "phase": "begin",
+          "monotonic_ns": 293642317117498,
+          "kind": "memory"
+        },
+        {
+          "schema": "persistent-nvml-memory-v2",
+          "event": "nvml_stage",
+          "session": "43ade2a819529384d89bbf0bdc3c4bef",
+          "probe_pid": 1044629,
+          "seq": 385,
+          "nonce": "281e92aac1b2ec441c073495800ec0ac",
+          "stage": "nvmlDeviceGetMemoryInfo",
+          "phase": "begin",
+          "monotonic_ns": 293642317181538
+        },
+        {
+          "schema": "persistent-nvml-memory-v2",
+          "event": "nvml_stage",
+          "session": "43ade2a819529384d89bbf0bdc3c4bef",
+          "probe_pid": 1044629,
+          "seq": 385,
+          "nonce": "281e92aac1b2ec441c073495800ec0ac",
+          "stage": "nvmlDeviceGetMemoryInfo",
+          "phase": "end",
+          "monotonic_ns": 293642317393788,
+          "nvml_result": 0
+        },
+        {
+          "schema": "persistent-nvml-memory-v2",
+          "event": "nvml_stage",
+          "session": "43ade2a819529384d89bbf0bdc3c4bef",
+          "probe_pid": 1044629,
+          "seq": 385,
+          "nonce": "281e92aac1b2ec441c073495800ec0ac",
+          "stage": "request",
+          "phase": "end",
+          "monotonic_ns": 293642317449171,
+          "kind": "memory",
+          "status": "OK"
+        }
+      ],
+      "parent_receive_to_wrapper_error_ns": 4256438540,
+      "conclusion": "Last observed stage is evidence of entry/completion only; absence of a later stage cannot distinguish API blocking from process descheduling."
+    }
+  ],
+  "phase_parse_errors": [],
+  "stage_distributions": {
+    "load_library": {
+      "count": 1,
+      "min_ns": 17027960,
+      "median_ns": 17027960,
+      "p95_ns": 17027960.0,
+      "p99_ns": 17027960.0,
+      "max_ns": 17027960
+    },
+    "nvmlDeviceGetCount_v2": {
+      "count": 1,
+      "min_ns": 22262,
+      "median_ns": 22262,
+      "p95_ns": 22262.0,
+      "p99_ns": 22262.0,
+      "max_ns": 22262
+    },
+    "nvmlDeviceGetHandleByIndex_v2": {
+      "count": 1,
+      "min_ns": 5996625,
+      "median_ns": 5996625,
+      "p95_ns": 5996625.0,
+      "p99_ns": 5996625.0,
+      "max_ns": 5996625
+    },
+    "nvmlDeviceGetMemoryInfo": {
+      "count": 385,
+      "min_ns": 88356,
+      "median_ns": 202669,
+      "p95_ns": 423949.19999999995,
+      "p99_ns": 4341240.399999916,
+      "max_ns": 14989560
+    },
+    "nvmlDeviceGetUUID": {
+      "count": 1,
+      "min_ns": 107882,
+      "median_ns": 107882,
+      "p95_ns": 107882.0,
+      "p99_ns": 107882.0,
+      "max_ns": 107882
+    },
+    "nvmlInit_v2": {
+      "count": 1,
+      "min_ns": 28014748,
+      "median_ns": 28014748,
+      "p95_ns": 28014748.0,
+      "p99_ns": 28014748.0,
+      "max_ns": 28014748
+    },
+    "request": {
+      "count": 386,
+      "min_ns": 129052,
+      "median_ns": 319433.5,
+      "p95_ns": 3432591.5,
+      "p99_ns": 1423430569.0499988,
+      "max_ns": 2312269510
+    }
+  },
+  "unmatched_stages": [],
+  "longest_stage_intervals": [
+    {
+      "stage": "request",
+      "seq": 335,
+      "nonce": "1194f4bbe5c675fd734c32f2de685e8f",
+      "start_ns": 293621903882790,
+      "end_ns": 293624216152300,
+      "duration_ns": 2312269510,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 374,
+      "nonce": "6f29369f1fce52621ddc55dab236037a",
+      "start_ns": 293637322426805,
+      "end_ns": 293638911047027,
+      "duration_ns": 1588620222,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 173,
+      "nonce": "4d99822f479817088795aa5c2befd413",
+      "start_ns": 293560248992166,
+      "end_ns": 293561746819092,
+      "duration_ns": 1497826926,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 323,
+      "nonce": "cf28e63f2d587905fe0711f958bc12f0",
+      "start_ns": 293616710873709,
+      "end_ns": 293618184979703,
+      "duration_ns": 1474105994,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 147,
+      "nonce": "d5565d7bd6dfc47088d0e6a8ffaca2d5",
+      "start_ns": 293550018037324,
+      "end_ns": 293551432525171,
+      "duration_ns": 1414487847,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 279,
+      "nonce": "7ea0336f977dd26bb62febb361861c11",
+      "start_ns": 293601117037685,
+      "end_ns": 293601977427647,
+      "duration_ns": 860389962,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 159,
+      "nonce": "64179f8b4ef7af2eab4ae724ac90400b",
+      "start_ns": 293555163172906,
+      "end_ns": 293555907247859,
+      "duration_ns": 744074953,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 359,
+      "nonce": "6f1980fd96678ca61b499ace9913b846",
+      "start_ns": 293632062763057,
+      "end_ns": 293632685138703,
+      "duration_ns": 622375646,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 293,
+      "nonce": "c3c9fbaf8afca18350b08f9ad22a031a",
+      "start_ns": 293606297463529,
+      "end_ns": 293606868740587,
+      "duration_ns": 571277058,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 344,
+      "nonce": "626bc9cbc1dc6d49604f41c8062e889a",
+      "start_ns": 293626991253215,
+      "end_ns": 293627436451722,
+      "duration_ns": 445198507,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 264,
+      "nonce": "8e5e9b5d296fbe6695d23566d517f9c3",
+      "start_ns": 293596015824635,
+      "end_ns": 293596430182793,
+      "duration_ns": 414358158,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 185,
+      "nonce": "f2e9807aef57f296ad92e420d9693c06",
+      "start_ns": 293565446486074,
+      "end_ns": 293565840644282,
+      "duration_ns": 394158208,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 307,
+      "nonce": "48ea5793fca2f172fc5922c06b6f7ca6",
+      "start_ns": 293611324402325,
+      "end_ns": 293611671912799,
+      "duration_ns": 347510474,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "request",
+      "seq": 0,
+      "nonce": "43ade2a819529384d89bbf0bdc3c4bef",
+      "start_ns": 293502960590142,
+      "end_ns": 293503012039334,
+      "duration_ns": 51449192,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "nvmlInit_v2",
+      "seq": 0,
+      "nonce": "43ade2a819529384d89bbf0bdc3c4bef",
+      "start_ns": 293502977712921,
+      "end_ns": 293503005727669,
+      "duration_ns": 28014748,
+      "nvml_result": 0,
+      "status": null
+    },
+    {
+      "stage": "request",
+      "seq": 249,
+      "nonce": "b640c6550ff6ea385787b6b216f4fc07",
+      "start_ns": 293591299102097,
+      "end_ns": 293591317451446,
+      "duration_ns": 18349349,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "load_library",
+      "seq": 0,
+      "nonce": "43ade2a819529384d89bbf0bdc3c4bef",
+      "start_ns": 293502960632522,
+      "end_ns": 293502977660482,
+      "duration_ns": 17027960,
+      "nvml_result": null,
+      "status": null
+    },
+    {
+      "stage": "request",
+      "seq": 36,
+      "nonce": "d9f46fb58372894b620502fb974c2032",
+      "start_ns": 293512572338191,
+      "end_ns": 293512587454629,
+      "duration_ns": 15116438,
+      "nvml_result": null,
+      "status": "OK"
+    },
+    {
+      "stage": "nvmlDeviceGetMemoryInfo",
+      "seq": 36,
+      "nonce": "d9f46fb58372894b620502fb974c2032",
+      "start_ns": 293512572390439,
+      "end_ns": 293512587379999,
+      "duration_ns": 14989560,
+      "nvml_result": 0,
+      "status": null
+    },
+    {
+      "stage": "request",
+      "seq": 109,
+      "nonce": "880a73be1d260a3ca3e95feeb12215bb",
+      "start_ns": 293533535270953,
+      "end_ns": 293533543127799,
+      "duration_ns": 7856846,
+      "nvml_result": null,
+      "status": "OK"
+    }
+  ],
+  "interpretation": "Latency distributions exclude failed requests but their count and raw receipts are retained separately. No causal identification of an uninstrumented stalled phase. No old FAIL reclassification."
+}

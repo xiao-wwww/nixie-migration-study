@@ -1,0 +1,22 @@
+{
+  "cpu_tests": 16,
+  "rust_changed": false,
+  "test_exit_code": 0,
+  "original_launcher_changed": false,
+  "schema": "nvml-monitor-source-freeze-v1",
+  "files": [
+    {
+      "sha256": "071f427a59c612110278ec4c4f210d3971b965d311f24661647c336b1e6cd68c",
+      "path": "scripts/nvml_memory_probe.py"
+    },
+    {
+      "sha256": "114a3360a4ab64ce1f533b520c2f72722c452162f8635198353269a032171e29",
+      "path": "scripts/test_nvml_memory_probe.py"
+    },
+    {
+      "sha256": "c8f1ab262d7f4d48a2f7dfb8423dbdee184644a0658422117df2daf9d42e0ea9",
+      "path": "review/nvml-memory-probe-cpu-tests.log"
+    }
+  ],
+  "real_nvml_used_by_tests": false
+}

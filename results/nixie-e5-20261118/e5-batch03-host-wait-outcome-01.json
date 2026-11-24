@@ -1,0 +1,15 @@
+{
+  "schema": "e5-batch03-host-wait-outcome-v1",
+  "status": "UNEXECUTED_HOST_NOT_READY",
+  "case_started": false,
+  "planned_cases": 6,
+  "attempted_cases": 0,
+  "formal_attempted": 0,
+  "samples": 85,
+  "minimum_bytes": 6979321856,
+  "max_available_bytes": 6591537152.0,
+  "last_available_bytes": 6057615360,
+  "max_stable_seconds": 0.0,
+  "wait_log": "e5-cohort-pilot-r1-steady-wait-03-host-wait-01.jsonl",
+  "wait_log_sha256": "e7f291be6552072d6ebf95ad1f7ee7c041cc02c9a8b7b9c9eac1b8c4ac9b3f88"
+}

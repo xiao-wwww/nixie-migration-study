@@ -1,0 +1,37 @@
+{
+  "status": "PRESENTATION_ONLY",
+  "source_index_sha256": "0c42fa743e11931e58e1bcece8598cf114e886e56bfc647e8b6ad128907b9121",
+  "renderer_sha256": "e0432feda447710f5d2927e6c656e70a480d5c4c5fc97066726adb3fb2777eac",
+  "input_lifecycle_sha256": {
+    "mixed-052829-lifetime-audit.json": "594124b2acaf68574a95826f13dfa883c40a53d9b522c27d449f065d0f0fb622",
+    "mixed-053707-lifetime-audit.json": "bf420f8852c2a929e3fca3c0720648f502acc2204cdb34dc1ea288d1149fb56e",
+    "mixed-054643-lifetime-audit.json": "a0941a797cd01ee87a7eeb17250d6ea5012ddb9945dad768c630120a9cc6d164"
+  },
+  "figures": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final/capacity-phases-final.png",
+      "sha256": "8a63406547b70354907c23f9909d61075dedf914821dca86e45ca525a16c59f2"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final/capacity-phases-final.pdf",
+      "sha256": "011bcb1b8e0b3a77f3cd552c0a81e3a588f9dab78e181a5f44049bf14322773f"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final/foreground-phases-final.png",
+      "sha256": "1c7923d83fab4b109bf2129cdcd2e4d00e1233e0935b0eaaf57107238964a59b"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final/foreground-phases-final.pdf",
+      "sha256": "cdab7a6f6a531e9455042d5d40087110dac0f7d0cfb91f428f5bf6302457c325"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final/mixed-lifetimes-attribution-final.png",
+      "sha256": "b9bb96dd358922a715f4a8d1509aeeafaab70243d9fb72e057e1e161229f18c2"
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/analysis/phase-readout-final/mixed-lifetimes-attribution-final.pdf",
+      "sha256": "8c1116d1cc406ea7639ecc43986d3a7c8af049257f9b3790a8c45d0531af6718"
+    }
+  ],
+  "scope": "Frozen batch data unchanged. Only layout/readability and explicit unavailable-evidence annotations. Diagnostic timing excluded from all performance means."
+}

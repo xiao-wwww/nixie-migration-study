@@ -1,0 +1,297 @@
+{
+  "schema": "e5-inherited-source-v1",
+  "status": "PASS",
+  "source_root": "/home/biubiu/nixie-experiments/e2e4-isolated-source-20261118-01",
+  "target_root": "/home/biubiu/nixie-experiments/e5-isolated-source-20261118-01",
+  "inherited_head": "eebf5839a869041e8ee2f342775b4b3041ab2fd0",
+  "inherited_tracked_unstaged_diff_sha256": "e21814d085dbcdd7a1045e6069c54b1cc6eb76407ffcf28d8e4263b06223a1a8",
+  "files": {
+    "inherited-source-manifest.json": {
+      "sha256": "6fc6da6e8753227f1c67c160c8c4ac25a504296ca4f0306ae1aeee84fec7575e",
+      "bytes": 7359
+    },
+    "src/daemon/src/runtime/schedule/hybrid.rs": {
+      "sha256": "ec88487510187a28cf4a75623974df35a6940e275652110b49ec4502965a9c27",
+      "bytes": 14200
+    },
+    "src/daemon/src/runtime/schedule/research.rs": {
+      "sha256": "e2238225f072542f77fcc099b6f740c174b7d3ea6252036ded109fe35817ad46",
+      "bytes": 6010
+    },
+    "src/daemon/src/runtime/schedule/scheduler/bounded.rs": {
+      "sha256": "636100e7e1fb03a9202f6a5796147babc91e1b1cb49b01037ef94862b8bd7936",
+      "bytes": 21911
+    },
+    "src/sidecar/src/intercept_cublas.rs": {
+      "sha256": "9621a4d09c895a6914058ae659d1673c00b8e12d0fed04e8ac9af7260c86f8c0",
+      "bytes": 18005
+    },
+    "src/sidecar/src/schedule/bounded.rs": {
+      "sha256": "5ea12cdf78fe650f819cba50e161e991dec6d47153fd134628bcd91a277a2fd3",
+      "bytes": 6308
+    },
+    ".github/workflows/check.yml": {
+      "sha256": "3cd63ce91d6232d456c085c8454edbb1d7347915c2eadf751536ce313efcc449",
+      "bytes": 1994
+    },
+    ".github/workflows/release.yml": {
+      "sha256": "ace2cfb5fc3de56c3dbb68c897e46e505605a53dc7fa3be2f47b84f4cb838114",
+      "bytes": 2498
+    },
+    ".gitignore": {
+      "sha256": "5cbfa079e9fcc2ede7cc6bcbca81ecccda2b22a7782d395dd9e41413b0754bea",
+      "bytes": 176
+    },
+    "Cargo.lock": {
+      "sha256": "ba80c65b4637bc883e4865699306a1cd8cee883bd3f145b2f2a48109d30eb5e3",
+      "bytes": 47541
+    },
+    "Cargo.toml": {
+      "sha256": "6bdb9910d0441b782764c9add17f026f25e33585a4cfd41735b2d7cc8e01d103",
+      "bytes": 494
+    },
+    "LICENSE": {
+      "sha256": "2b840bb7594ab8f6f09624bbf37c3e0af2a44f4300ff10b22eff7e10e1876595",
+      "bytes": 11336
+    },
+    "README.md": {
+      "sha256": "b6818e8a265ab7d358511ec48a3fc6aa295ccc7d8cab5bbb2e448c5541e54aba",
+      "bytes": 2329
+    },
+    "assets/nixie.svg": {
+      "sha256": "40c9d752a967dbedbeb6dd2ed4c34ea1bc40f7b519003baaa85c885ba2b3cbc8",
+      "bytes": 4377
+    },
+    "docs/cli.md": {
+      "sha256": "b712022e2a4d1f6db6a40bdb17b8b4951529185d4e5da2f965f88ed7daf0f3f0",
+      "bytes": 9949
+    },
+    "src/common/Cargo.toml": {
+      "sha256": "b70e0fc0fae6f61682fdbc33bc118f6191d257ded9a6f3deb3ac3ca1fee311db",
+      "bytes": 606
+    },
+    "src/common/src/constant.rs": {
+      "sha256": "8bab69828173a6991281e519e3ca1be83e02cf22cd6ed06a5e62ed401a4cfaad",
+      "bytes": 2286
+    },
+    "src/common/src/general.rs": {
+      "sha256": "7086d1e1bcb923c6a9c08cfc9754c7c683e64af5772c1343001845ee42210fd3",
+      "bytes": 3272
+    },
+    "src/common/src/lib.rs": {
+      "sha256": "da6ba2c47dcfa89954eaa6861cbb435e7bac7a7fa29cb585a3a138f77734de48",
+      "bytes": 3197
+    },
+    "src/common/src/rpc.rs": {
+      "sha256": "bdfff4fd61e0a3c61d71042069c29f228533b02bfeaa3bddc8d2a772bb7762e6",
+      "bytes": 5315
+    },
+    "src/common/src/shm.rs": {
+      "sha256": "c8a80ac2b2d08bbc369d04f352b1985dc9548ee0e6327b2fb8f4722ee6c49525",
+      "bytes": 10936
+    },
+    "src/common/src/shm_buffer.rs": {
+      "sha256": "8565129eef3ed4dbe80370c713dcf6ce7760e8151780d0c051311ece36c3c019",
+      "bytes": 5131
+    },
+    "src/common/src/sync.rs": {
+      "sha256": "21a9adc6cec324c71cf50e566d4f21b1c4b57d2a7f153167ebf31a890e70ee6e",
+      "bytes": 2615
+    },
+    "src/daemon/Cargo.toml": {
+      "sha256": "b2f4e5ed60618ee17a2f261382484c193b95ca285f0989cdebe4b58e68342979",
+      "bytes": 1587
+    },
+    "src/daemon/src/config.rs": {
+      "sha256": "62f7b1ee017f39fa90859203c14e6388ab8d5af23b9c9ca775c3533d82b49537",
+      "bytes": 9592
+    },
+    "src/daemon/src/control/client.rs": {
+      "sha256": "fd58905003c89858941343df73823075b94fe5d9bce3e3d7aaffdc179940e6e4",
+      "bytes": 21563
+    },
+    "src/daemon/src/control/mod.rs": {
+      "sha256": "4fd95ee9289d1836bd89358b3f3f8a3fd1fba6f3b6ae7faa9179e60e3dab8e78",
+      "bytes": 5787
+    },
+    "src/daemon/src/control/parse.rs": {
+      "sha256": "e6b0484c890fc5a193dcefecaa302410f757b1f5cef6ef45cfcf6a6d72fc52fe",
+      "bytes": 14276
+    },
+    "src/daemon/src/error.rs": {
+      "sha256": "a67dd9682024ec83e7249beaf1c95b1e330745e4555436f79379aebc71186706",
+      "bytes": 2411
+    },
+    "src/daemon/src/logging.rs": {
+      "sha256": "eb65c24e830cad1e80cbc585d34f16df405cab00845e30d2f49e6429b11b862d",
+      "bytes": 2618
+    },
+    "src/daemon/src/main.rs": {
+      "sha256": "8328d5e5140b01cb73293c0b30a98764a12ee95622dacb601b20ecabfda712c1",
+      "bytes": 15557
+    },
+    "src/daemon/src/runtime/daemon.rs": {
+      "sha256": "5a62fe8d9f8dbd8b881464964d0165197bc774e7d303f085100d4e3a455ca71b",
+      "bytes": 16227
+    },
+    "src/daemon/src/runtime/daemon_server.rs": {
+      "sha256": "e668fa6ba394a90470a814543d5ef1acb436d3a5e19e2c3f52b6174e2d79fc5e",
+      "bytes": 15772
+    },
+    "src/daemon/src/runtime/migration/channel.rs": {
+      "sha256": "8c3bbf17ef06700880b890f5d6bf038f64a5c8d4012d2763d251cb3dcb88471d",
+      "bytes": 11942
+    },
+    "src/daemon/src/runtime/migration/execution.rs": {
+      "sha256": "c0cac29dd27b1835257c6fe0f6518b0ceb5749bbe17480701e8e355a34ea438b",
+      "bytes": 108151
+    },
+    "src/daemon/src/runtime/migration/hostmem_buffer.rs": {
+      "sha256": "a167c751e68a08141d4ab49dd5e0456325a093686497aa84d1f2c8630d79d887",
+      "bytes": 26112
+    },
+    "src/daemon/src/runtime/migration/migration_plan.rs": {
+      "sha256": "98656c5abcb37d0341afd93e4f69144487a617350d84204acef8fcf196916ba4",
+      "bytes": 45464
+    },
+    "src/daemon/src/runtime/migration/mod.rs": {
+      "sha256": "98d3d304763511a2ac78a2a40e6d1eabd0d1654a885433e8be36f35e6acbea8c",
+      "bytes": 2166
+    },
+    "src/daemon/src/runtime/migration/shm_buffer.rs": {
+      "sha256": "b123ffd826bbe0ec0d60127b308f9eca997653c43053c308593bb0ac614f9867",
+      "bytes": 11200
+    },
+    "src/daemon/src/runtime/migration/storage_buffer.rs": {
+      "sha256": "0636e242af53fa5557acded09c5d885988111033e05a90e877ff728a7da4a5e0",
+      "bytes": 12650
+    },
+    "src/daemon/src/runtime/mod.rs": {
+      "sha256": "27ce7e3d121ce2dadcae43f6e6b2096bad488cb058c279f4a4ac8265662bf651",
+      "bytes": 2117
+    },
+    "src/daemon/src/runtime/proc_ctl.rs": {
+      "sha256": "ab89449ef91d53b79b716e61d420f6a24ab48fd589f47f0df4fd44d8a96b274a",
+      "bytes": 7527
+    },
+    "src/daemon/src/runtime/schedule/control.rs": {
+      "sha256": "39ed616793653a4141b0a030c724fbe2a6edfecd4e79217ea4371678f29a96f1",
+      "bytes": 787
+    },
+    "src/daemon/src/runtime/schedule/mod.rs": {
+      "sha256": "64abae6ca1065e7afbac878c031b5a146ebc2990f501226f097e10a11403a4c4",
+      "bytes": 3560
+    },
+    "src/daemon/src/runtime/schedule/policy.rs": {
+      "sha256": "9acddc386ae57d253a2f9de6ba54e100ef16c486d52fef7eb97896e02172d241",
+      "bytes": 51237
+    },
+    "src/daemon/src/runtime/schedule/scheduler.rs": {
+      "sha256": "2bb7a56510f22f0629e235cf94c0900cf1f87d0209f9f5edbaf6db36f0bbe22a",
+      "bytes": 69392
+    },
+    "src/daemon/src/runtime/schedule/statistics.rs": {
+      "sha256": "3e16268d3ab05f70bf1a5df5dccf2f7e83f70132daaa200bec5483d5ba68ce88",
+      "bytes": 10796
+    },
+    "src/daemon/src/runtime/shm.rs": {
+      "sha256": "a7e5e0880c2335e95c4adfdae3f645009bde5901807ccd171640c24d881d9bdb",
+      "bytes": 1002
+    },
+    "src/daemon/src/staticly.rs": {
+      "sha256": "fee8cab3dc34765d109c8fd74dea2450da107054f6436361c53918702ee43444",
+      "bytes": 965
+    },
+    "src/sidecar/Cargo.toml": {
+      "sha256": "fae5bdf8da6fd3f4d0cc22691a16d28d80502cc7a2b2bcbb76de0dc4b3649103",
+      "bytes": 1032
+    },
+    "src/sidecar/build.rs": {
+      "sha256": "d44039eaedab55cd7739d27380ba273e57e401d51ea2aa3d0c0a4635e27b1a31",
+      "bytes": 3114
+    },
+    "src/sidecar/src/comm/communication.rs": {
+      "sha256": "e0b801c056beb2f90f73ca763024ea2820f325c0631bcbeea6e15ab0422cb278",
+      "bytes": 2315
+    },
+    "src/sidecar/src/comm/controller.rs": {
+      "sha256": "b7606ad602da8d3c366dd3a2bcc7686a3af2b701baa667b0310c85f32dfd5183",
+      "bytes": 4875
+    },
+    "src/sidecar/src/comm/init.rs": {
+      "sha256": "a2fa91eb57d464f1e93b738a85317e8262c69a02140ed7b40386678f73513d71",
+      "bytes": 3804
+    },
+    "src/sidecar/src/comm/mod.rs": {
+      "sha256": "1276ab413ce34a13f6ffa1fd2bc46aa74c5b65626aec9c5112423c415b4cfdd5",
+      "bytes": 138
+    },
+    "src/sidecar/src/comm/msg.rs": {
+      "sha256": "8a4729f2a0ccdf963ad265054cc6c37fe8dfc10b6badd8a035f83be1641ac9f9",
+      "bytes": 570
+    },
+    "src/sidecar/src/cu_api.rs": {
+      "sha256": "153a7375f0e09d0598eae703c029a955b1015258322e9cf8218750a7f43baae0",
+      "bytes": 2768
+    },
+    "src/sidecar/src/env_config.rs": {
+      "sha256": "f0af989df45b731a9a215d1d69ac37e1ff7b4f70fdfb7738a83327e768430748",
+      "bytes": 3080
+    },
+    "src/sidecar/src/init.rs": {
+      "sha256": "00cecea0b9f7f71f29fd5a738f7b03a9bab284d20554b2766d5981668b4c9389",
+      "bytes": 5857
+    },
+    "src/sidecar/src/intercept.rs": {
+      "sha256": "ee7dfc00c77628da8ca9c762e3c22f64351e64f9bd1db5e60dc87fcae35350f4",
+      "bytes": 25838
+    },
+    "src/sidecar/src/intercept_launch.rs": {
+      "sha256": "3b53ca90663cd23d2de706dfa03a4325eaf10cddf46b0edad2f2de81d81b8920",
+      "bytes": 5845
+    },
+    "src/sidecar/src/intercept_sync.rs": {
+      "sha256": "06bbee5bd239bc3836d22f7a08c5209ed66875d0ccf3d79e56685738f95eed91",
+      "bytes": 2207
+    },
+    "src/sidecar/src/lib.rs": {
+      "sha256": "0f02a429f3363aa36add7a64ac2514a8b77570159cd67129ad8a28f6bbdb33fd",
+      "bytes": 3939
+    },
+    "src/sidecar/src/memory/alloc_tracking.rs": {
+      "sha256": "e02ca078558ac403fac54c3eb096ce9fbd7f161f2ad6e3d364fd8bacac9a0101",
+      "bytes": 2771
+    },
+    "src/sidecar/src/memory/async_pool.rs": {
+      "sha256": "cf3b21a78b4babf9df998d3303d89c117e73166a8f15c46253e2d0cfacdded02",
+      "bytes": 4769
+    },
+    "src/sidecar/src/memory/mod.rs": {
+      "sha256": "607fed3912be9f4fffafdf037ca57298b381b8ca6884595772dd1aa944278f6f",
+      "bytes": 7382
+    },
+    "src/sidecar/src/memory/streaming.rs": {
+      "sha256": "1a9a69566e70a2dafb911d035ef2c2c2232b54e72d41d4b509466b7a26565322",
+      "bytes": 22898
+    },
+    "src/sidecar/src/schedule/mod.rs": {
+      "sha256": "7942f94f020c657f981b010148c13d412cea73cc44e0e13d3f6327e13c142fda",
+      "bytes": 34072
+    },
+    "src/sidecar/src/schedule/stats.rs": {
+      "sha256": "910ae32c3b5d7ddeef88595dcca649d1079b2d5661555b046760a709b6736d03",
+      "bytes": 3635
+    },
+    "src/sidecar/src/utils.rs": {
+      "sha256": "c9aba64927d57e13bad1fb22a51abf746c6bc4656630f2d522895debd0b6001d",
+      "bytes": 4726
+    }
+  },
+  "source_binary_sha256": {
+    "nixie": "736079ee018a6e8a92d3f9939f66e0fa709e3293cb9eb60fbc724e2363fb8b1d",
+    "libnixiesidecar.so": "f95c17f10c894b5fd51ae9fc87110bbb3d9e2753e85bbad7d954499bc30d64f1"
+  },
+  "target_binary_status": "NOT_COPIED_OR_BUILT",
+  "old_source_files_and_binary_unchanged": true,
+  "scope": "All git-listed tracked and nonignored untracked source files were copied and hashed. Ignored build artifacts were not copied; original worktree bytes were not changed."
+}

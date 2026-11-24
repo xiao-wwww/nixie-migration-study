@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-24",
+  "status": "PASS",
+  "gpu_run": false,
+  "python_compile": ["capacity_worker.py", "capacity_math.py"],
+  "cpu_test_command": "python3 -m unittest discover -s scripts -p test_capacity_math.py -v",
+  "test_count": 6,
+  "tests": [
+    "test_estimate_excludes_unmanaged_overhead",
+    "test_explicit_three_layer_parameter_count",
+    "test_negative_bytes_rejected",
+    "test_pressure_proxy_preserves_caveat",
+    "test_safety_boundaries_and_separate_host_gate",
+    "test_width_growth_is_quadratic_not_holder_bytes"
+  ],
+  "stdout_stderr": "Ran 6 tests in 0.001s\nOK\n",
+  "scope": "CPU estimates and admission math only; no capacity/performance/correctness GPU claim. capacity_worker.py compiled again after adding hold-after-first-step. Rust quantum tests authored but reserved for root's unified build."
+}

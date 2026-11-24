@@ -1,0 +1,27 @@
+{
+  "schema": "e4-continuation-cpu-review-v1",
+  "status": "READY_FOR_AUTHORIZED_CONTINUATION",
+  "script": "resume_e4_batch_v2.ps1",
+  "script_sha256": "4e4d13eda96b4eb57b2f9a42618927ae62dec5e3c8cd7a15fa3dd829ec08b409",
+  "original_attempted_cases_readonly_verified": 100,
+  "original_argv_exact_matches": 100,
+  "original_pending": 35,
+  "initial_invalid_reference_ids": [
+    "b1024-memory-r2-local",
+    "b1024-memory-r2-global"
+  ],
+  "initial_other_candidates": 33,
+  "original_denominator": 135,
+  "parser": "PASS",
+  "independent_review": "memory_source_review PASS on final 4e4d13e script",
+  "checks": [
+    "Original attempted rows cannot be modified or relaunched",
+    "Original progress/design bytes preserved before mutation",
+    "Continuation script and manifest hashes checked",
+    "Existing completion/validation/exit/resource/cleanup verified",
+    "Scene-only reference miss skips dependents; hard failures stop",
+    "Original resource floors, guard, calibration and argv retained"
+  ],
+  "main_script_executed": false,
+  "WSL_or_GPU_invoked": false
+}

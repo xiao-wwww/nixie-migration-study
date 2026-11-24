@@ -1,0 +1,55 @@
+{
+  "schema": "nixie-e4-frozen-inputs-v1",
+  "status": "FROZEN_CPU_REVIEWED_NOT_GPU_TESTED",
+  "created_utc": "2026-11-18T02:58:47.245680+00:00",
+  "file_sha256": {
+    "e4_worker.py": "a63be859d77840b370483b40a75216204de0511c28632e36ea7e53b63e1fc34f",
+    "e4_case.py": "49cde039d2fbf04cab903711859ed9d50ed44401548cd0d5bca910e475e66e45",
+    "e4_independent_checker.py": "785b09a32dba8a2a8b6a914e37a43645060d04de21bd58ac97867e75aa3b8b6c",
+    "e3_independent_checker.py": "9f3f740654cda29a5b125917574b5e8f8c6ccaf445805eee6662ff0fe4cc11a9"
+  },
+  "dependency_sha256": {
+    "build-bounded-01/build-manifest.json": "fd2d9ea55fea6ac345d331ae16cca7a93ce3b3ae68674d9491148789f1e974aa",
+    "core-bounded-source-review/source-manifest.json": "c492534503c919c46a7792a058a76e80f50cbf38acb9ecae33bdb0e1507f45fb",
+    "e4-checker-cpu-readiness.json": "70666e95b568ab2029a3a65e6adafaa969bdbfe159b92b1cd9feea630a3580f1",
+    "e4-controller-worker-cpu-readiness.json": "a886a8f2e69b5eb238c361ed04fd2be0d63098e6ae791322f52e3f78ee4b0a68",
+    "e4-core-and-worker-readonly-review.json": "c6c712c7008cc89eecfce4a5f1684399e088eaaa16c78dab9d9079e6dd6e154f"
+  },
+  "configuration": {
+    "grid": 128,
+    "threads": 128,
+    "iterations": 128,
+    "memory_passes": 16,
+    "shmem": "1536m",
+    "requests": 200,
+    "A_managed_bytes": 67108864,
+    "raw_output_slot_bytes": 134144,
+    "raw_output_bytes": 26828800,
+    "cap_mib": 4096,
+    "max_active": 2,
+    "quantum_ms": 250
+  },
+  "fixed_window_ns": {
+    "evict": 500000000,
+    "restore": 1200000000,
+    "observation_end": 2300000000,
+    "B_resume": 2500000000
+  },
+  "planned_calibration_cases": 27,
+  "planned_formal_cases": 135,
+  "size_gate": "All 9 calibration cells for each size must independently PASS before its 45 formal cells. Preserve failures and all unexecuted denominator cells.",
+  "e3_prerequisite": "Complete formal 12-case E3 with 330 migrated roundtrips, independent E4-eligible gate and frozen 9f checker.",
+  "measurement_policy": "fixed_arrivals_host_sync_completion_postwindow_verification_v1",
+  "work_scope": "Wide-grid controlled compute/global-memory-access/intermittent probes; no saturation, DRAM, production, or DMA-overlap claim.",
+  "resource_guards": {
+    "Windows_start_bytes": 4294967296,
+    "Windows_runtime_bytes": 1073741824,
+    "WSL_runtime_bytes": 1610612736,
+    "GPU_runtime_bytes": 1073741824,
+    "restore_preflight": "gpu_free_bytes > victim_payload_bytes + 1073741824",
+    "host_nonce_timeout_seconds": 3
+  },
+  "order": "Control first; global/local alternate by repeat. Control order limitation disclosed.",
+  "execution_owner": "parent root only; sequential GPU after E3 passes",
+  "executed_gpu": false
+}

@@ -1,0 +1,126 @@
+{
+  "phase": "formal",
+  "shmem": "768m",
+  "planned": 15,
+  "formal_repetitions": 5,
+  "order": [
+    {
+      "repeat": 1,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r1-a-c",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 1,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r1-roomy",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 1,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r1-pressure",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 2,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r2-roomy",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 2,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r2-pressure",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 2,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r2-a-c",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 3,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r3-pressure",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 3,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r3-a-c",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 3,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r3-roomy",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 4,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r4-a-c",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 4,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r4-pressure",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 4,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r4-roomy",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 5,
+      "condition": "pressure",
+      "root_name": "resume-e2-revised-formal-01-r5-pressure",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 5,
+      "condition": "roomy",
+      "root_name": "resume-e2-revised-formal-01-r5-roomy",
+      "status": "UNEXECUTED"
+    },
+    {
+      "repeat": 5,
+      "condition": "a-c",
+      "root_name": "resume-e2-revised-formal-01-r5-a-c",
+      "status": "UNEXECUTED"
+    }
+  ],
+  "frozen_files": {
+    "schema": "e2-revised-frozen-files-v2",
+    "files": {
+      "e2_revised_case.py": "e8adadb0929c6bf7d87b1273a734a8240d45816d6c0eb315bc1aa4855c945b0c",
+      "e2_formal_audit.py": "7160bef4e728e61c000f2d42affba695cbacf6ad34e76c1089b8fc8f1b20a17a",
+      "e2_revised_design.json": "58c753a777d5abc4c6508b15f922524a11d6e9da295e50dddbb78c6d7c3ab64e",
+      "e2_revised_case_v2.py": "b4c2359f23d424ba40c5baf4b020b897e27608870529a31be0b7e562a510a359",
+      "e2_revised_design_v2.json": "97c7d72c60da7d5ac5d0e28437f6b4189adee564cf2013ef7dc24148d8df2794",
+      "run_e2_revised_v2.ps1": "9260188421f0774763d11c0449d1b5666bb5e7299ce1209f156d689eb0a7ac97"
+    },
+    "worker": {
+      "path": "../nixie-e0-20261118/e2_pressure_worker.py",
+      "sha256": "bcc3f12cb61fc0b51440ba892e217868ae4ed8280ff3f012f15fa1003f3b73b5"
+    },
+    "cpu_validation": {
+      "AST": "PASS",
+      "frozen_order": "15 unique cases",
+      "historical_all_three_without_tier_restriction": "PASS",
+      "historical_512m_strict_shm_gate": "NOT_COVERED as required",
+      "setup_split": "Only the exact Kernel scene absence is allowed for calibration; formal gate unchanged"
+    },
+    "gpu_executed": false
+  },
+  "declaration_sha256": "97c7d72c60da7d5ac5d0e28437f6b4189adee564cf2013ef7dc24148d8df2794",
+  "calibration_root_name": "resume-20261118-e2revised-cal768-01",
+  "host_guard_directory": "C:\\Users\\wsy\\.codex\\.chatgpt-projects\\g-p-6ac77216a6748191a1366b0ecbff35d8\\artifacts\\nixie-e2e4-20261118\\host-guard-e2revised-01",
+  "stop_rule": "Stop on execution/correctness/protocol/resource/cleanup failure. Retain scene-only NOT_COVERED and finish frozen formal order without replacement. No automatic next-phase promotion.",
+  "calibration_completion_sha256": "57a9cee644fd61d27ac79678404ebb58fae3b030991b6176187be93fb74718bb"
+}

@@ -1,0 +1,17 @@
+{
+  "cohort": "TERMINAL_D2H_OS_DEATH_GATE",
+  "widths": [
+    12288
+  ],
+  "steps": 32,
+  "seeds": [
+    20,
+    21
+  ],
+  "shmem_mib": 2048,
+  "hostmem_base_mib": 256,
+  "hostmem_burst_mib": 0,
+  "managed_mib": 4096,
+  "boundary": "Independent exact output/loss/model/Adam state, readiness order and OS-confirmed no-copy cancellation; no hard-OOM claim",
+  "failure_rule": "Stop on first source/numerical/protocol/backend-order failure"
+}

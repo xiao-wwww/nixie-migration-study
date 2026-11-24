@@ -1,0 +1,563 @@
+{
+  "schema": "resource-timeout-diagnosis-v1",
+  "run_id": "20261024-041433-163532-temporal-tuned-w12288-s41-n2",
+  "source_status": "FAIL",
+  "source_error": [
+    "TimeoutExpired(['/usr/lib/wsl/lib/nvidia-smi', '--query-gpu=memory.free', '--format=csv,noheader,nounits'], 3)"
+  ],
+  "source_exit_codes": {
+    "train0": -15,
+    "train1": 1
+  },
+  "source_receipts": [
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/samples.jsonl",
+      "bytes": 500793,
+      "sha256": "0277b0a448d9ecc42a52968c109787c4bf768c9af4c8e70404d907ccfd461717",
+      "mtime_ns": 1792786537615003171
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/results.json",
+      "bytes": 21616,
+      "sha256": "52cdb58255aab1f10c03d7720752e2f3b3f654c8f3c77867fff3dc6b7c01d55d",
+      "mtime_ns": 1792786538294989966
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/metadata.json",
+      "bytes": 4809,
+      "sha256": "598f0dc17ab81ca1baafebd1b997ab0b692e28c8d9409b084b5047d93a0df799",
+      "mtime_ns": 1792786473208276901
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/launcher-error.log",
+      "bytes": 1478,
+      "sha256": "9849f92767102360e28e174951019ca64ccc1ed6c3d63eefdf9098d3beecca2c",
+      "mtime_ns": 1792786531695114761
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/sampler-result.json",
+      "bytes": 201,
+      "sha256": "b81e5a088e8911c01d9ba6d3c18eb187d828a9140ead93ed04c29690288a194f",
+      "mtime_ns": 1792786537858998432
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/train0.failure.json",
+      "bytes": 228,
+      "sha256": "9e70387ccbfab58a1365ae8c5634b9c65928e927e4bb8beb1e11a1d072f9d0b0",
+      "mtime_ns": 1792786532171105783
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/train1.failure.json",
+      "bytes": 228,
+      "sha256": "a449fe87b44a8bad64536180ece051ffd946bab499cf79f5e3da7182457fc4f9",
+      "mtime_ns": 1792786535711039051
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/sampler-raw/000075_gpu.json",
+      "bytes": 528,
+      "sha256": "a20762555b01691abeb258547aba85f8153d92e9c4ea5aaf4ef0b15e4398e87d",
+      "mtime_ns": 1792786527387196632
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/sampler-raw/000076_gpu.json",
+      "bytes": 528,
+      "sha256": "7effce24f00ec7de8b2a3f5990bda3f7a27696f9554d79c54dc94a47f3d6c2a0",
+      "mtime_ns": 1792786531443119515
+    },
+    {
+      "path": "/home/biubiu/nixie-experiments/wsl-completion-20261024/capacity-runs/20261024-041433-163532-temporal-tuned-w12288-s41-n2/sampler-raw/000077_gpu.json",
+      "bytes": 528,
+      "sha256": "265ade6b4087f04d285208e6652ba61bdf3e9df8639c0bc6a9cc6ecb274ff46d",
+      "mtime_ns": 1792786532179105632
+    }
+  ],
+  "stop_file_mtime_ns": 1792786531699114686,
+  "estimated_stop_monotonic_ns": 290450358301476,
+  "conversion": "Wall-minus-monotonic offset from sample77; filesystem mtime and conversion are approximate observations, not an exact controller exception timestamp.",
+  "raw77_written_mtime_ns": 1792786532179105632,
+  "raw77_mtime_minus_stop_ms": 479.990946,
+  "sample77_gpu_end_to_estimated_stop_ms": 191.797793,
+  "sampler_samples": 87,
+  "successful_gpu_queries": 87,
+  "max_gpu_query_duration_ns": 246831612,
+  "max_sample_start_gap_ns": 4118460010,
+  "min_sampler_ram_bytes": 2677997568,
+  "min_sampler_gpu_free_bytes": 2015363072,
+  "last_controller_resource_record": {
+    "monotonic_ns": 290446728121879,
+    "mem_available_bytes": 3210043392,
+    "swap_free_bytes": 1514442752,
+    "gpu_free_bytes": 2437939200
+  },
+  "configured_floors": {
+    "gpu_floor_bytes": 1073741824,
+    "ram_floor_bytes": 1610612736
+  },
+  "system_cpu_utilization_historically_measured": false,
+  "focus_samples": [
+    {
+      "sample_index": 73,
+      "sample_start_ns": 290440613727705,
+      "sample_finished_ns": 290440686795421,
+      "sample_duration_ns": 73067716,
+      "start_gap_ns": 1870689672,
+      "gpu_start_ns": 290440613914264,
+      "gpu_end_ns": 290440685965489,
+      "gpu_duration_ns": 72049301,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2035286016,
+      "mem_available_bytes": 3228344320,
+      "swap_free_bytes": 1514180608,
+      "processes": [
+        {
+          "RssAnon_bytes": 451985408,
+          "RssFile_bytes": 18874368,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 118,
+          "minor_faults": 947851,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2700394496,
+          "state": "S (sleeping)",
+          "swap_bytes": 414187520
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 19660800,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941299,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3132653568,
+          "state": "R (running)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 69392827,
+        "status_process": 15465107
+      },
+      "other_query_timeouts": {
+        "status": false,
+        "status_process": false
+      }
+    },
+    {
+      "sample_index": 74,
+      "sample_start_ns": 290440913869218,
+      "sample_finished_ns": 290444040129073,
+      "sample_duration_ns": 3126259855,
+      "start_gap_ns": 300141513,
+      "gpu_start_ns": 290440914380765,
+      "gpu_end_ns": 290440995490302,
+      "gpu_duration_ns": 81105099,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2035286016,
+      "mem_available_bytes": 3226685440,
+      "swap_free_bytes": 1514180608,
+      "processes": [
+        {
+          "RssAnon_bytes": 451985408,
+          "RssFile_bytes": 18874368,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 118,
+          "minor_faults": 947851,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2700394496,
+          "state": "S (sleeping)",
+          "swap_bytes": 414187520
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 19660800,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941306,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3132653568,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 2007458034,
+        "status_process": 2085090247
+      },
+      "other_query_timeouts": {
+        "status": true,
+        "status_process": true
+      }
+    },
+    {
+      "sample_index": 75,
+      "sample_start_ns": 290444042236857,
+      "sample_finished_ns": 290446049871564,
+      "sample_duration_ns": 2007634707,
+      "start_gap_ns": 3128367639,
+      "gpu_start_ns": 290444042688202,
+      "gpu_end_ns": 290444102792337,
+      "gpu_duration_ns": 60099537,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2370830336,
+      "mem_available_bytes": 3229982720,
+      "swap_free_bytes": 1514180608,
+      "processes": [
+        {
+          "RssAnon_bytes": 451985408,
+          "RssFile_bytes": 18874368,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 118,
+          "minor_faults": 947851,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2700394496,
+          "state": "S (sleeping)",
+          "swap_bytes": 414187520
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 19660800,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941306,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3132653568,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 2006003739,
+        "status_process": 2006218003
+      },
+      "other_query_timeouts": {
+        "status": true,
+        "status_process": true
+      }
+    },
+    {
+      "sample_index": 76,
+      "sample_start_ns": 290446049995757,
+      "sample_finished_ns": 290450105728285,
+      "sample_duration_ns": 4055732528,
+      "start_gap_ns": 2007758900,
+      "gpu_start_ns": 290446050188379,
+      "gpu_end_ns": 290446094182164,
+      "gpu_duration_ns": 43992052,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2437939200,
+      "mem_available_bytes": 3202854912,
+      "swap_free_bytes": 1514442752,
+      "processes": [
+        {
+          "RssAnon_bytes": 420003840,
+          "RssFile_bytes": 15990784,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 118,
+          "minor_faults": 947851,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2665529344,
+          "state": "S (sleeping)",
+          "swap_bytes": 446169088
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 16777216,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941306,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3129769984,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 2006349662,
+        "status_process": 2006167771
+      },
+      "other_query_timeouts": {
+        "status": true,
+        "status_process": true
+      }
+    },
+    {
+      "sample_index": 77,
+      "sample_start_ns": 290450105879929,
+      "sample_finished_ns": 290450842740090,
+      "sample_duration_ns": 736860161,
+      "start_gap_ns": 4055884172,
+      "gpu_start_ns": 290450106112986,
+      "gpu_end_ns": 290450166503683,
+      "gpu_duration_ns": 60385928,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2437939200,
+      "mem_available_bytes": 3211857920,
+      "swap_free_bytes": 1482641408,
+      "processes": [
+        {
+          "RssAnon_bytes": 420265984,
+          "RssFile_bytes": 16515072,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 131,
+          "minor_faults": 948019,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2666315776,
+          "state": "D (disk sleep)",
+          "swap_bytes": 445644800
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 16777216,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941306,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3129769984,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 735816004,
+        "status_process": 700507452
+      },
+      "other_query_timeouts": {
+        "status": false,
+        "status_process": false
+      }
+    },
+    {
+      "sample_index": 78,
+      "sample_start_ns": 290450842872608,
+      "sample_finished_ns": 290450903673513,
+      "sample_duration_ns": 60800905,
+      "start_gap_ns": 736992679,
+      "gpu_start_ns": 290450843077823,
+      "gpu_end_ns": 290450902804627,
+      "gpu_duration_ns": 59725060,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2035286016,
+      "mem_available_bytes": 3213197312,
+      "swap_free_bytes": 1482903552,
+      "processes": [
+        {
+          "RssAnon_bytes": 420790272,
+          "RssFile_bytes": 17039360,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 141,
+          "minor_faults": 948398,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2667364352,
+          "state": "R (running)",
+          "swap_bytes": 445120512
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 16777216,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941306,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3129769984,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 56727583,
+        "status_process": 10670756
+      },
+      "other_query_timeouts": {
+        "status": false,
+        "status_process": false
+      }
+    },
+    {
+      "sample_index": 79,
+      "sample_start_ns": 290451143071098,
+      "sample_finished_ns": 290453154793785,
+      "sample_duration_ns": 2011722687,
+      "start_gap_ns": 300198490,
+      "gpu_start_ns": 290451143588969,
+      "gpu_end_ns": 290451230334142,
+      "gpu_duration_ns": 86739162,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2169503744,
+      "mem_available_bytes": 3238236160,
+      "swap_free_bytes": 1483952128,
+      "processes": [
+        {
+          "RssAnon_bytes": 429703168,
+          "RssFile_bytes": 19398656,
+          "VmSize_bytes": 46772953088,
+          "alive": true,
+          "major_faults": 183,
+          "minor_faults": 951856,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": 2678636544,
+          "state": "D (disk sleep)",
+          "swap_bytes": 436207616
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 16777216,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941306,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3129769984,
+          "state": "S (sleeping)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 2010073447,
+        "status_process": 2009946489
+      },
+      "other_query_timeouts": {
+        "status": true,
+        "status_process": true
+      }
+    },
+    {
+      "sample_index": 80,
+      "sample_start_ns": 290453154918088,
+      "sample_finished_ns": 290454417692214,
+      "sample_duration_ns": 1262774126,
+      "start_gap_ns": 2011846990,
+      "gpu_start_ns": 290453155303480,
+      "gpu_end_ns": 290453205194331,
+      "gpu_duration_ns": 49887795,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2437939200,
+      "mem_available_bytes": 3232280576,
+      "swap_free_bytes": 1485000704,
+      "processes": [
+        {
+          "alive": true,
+          "major_faults": 184,
+          "minor_faults": 952481,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": null,
+          "state": "Z (zombie)",
+          "swap_bytes": null
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 20447232,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 5,
+          "minor_faults": 941383,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3133440000,
+          "state": "R (running)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 1261858179,
+        "status_process": 1221910803
+      },
+      "other_query_timeouts": {
+        "status": false,
+        "status_process": false
+      }
+    },
+    {
+      "sample_index": 81,
+      "sample_start_ns": 290454417812900,
+      "sample_finished_ns": 290454488313142,
+      "sample_duration_ns": 70500242,
+      "start_gap_ns": 1262894812,
+      "gpu_start_ns": 290454418063727,
+      "gpu_end_ns": 290454487222931,
+      "gpu_duration_ns": 69156840,
+      "gpu_success": true,
+      "gpu_timeout": false,
+      "gpu_returncode": 0,
+      "gpu_free_bytes": 2035286016,
+      "mem_available_bytes": 3384832000,
+      "swap_free_bytes": 1685278720,
+      "processes": [
+        {
+          "alive": true,
+          "major_faults": 184,
+          "minor_faults": 952481,
+          "name": "python",
+          "pid": 1012615,
+          "rss_bytes": null,
+          "state": "Z (zombie)",
+          "swap_bytes": null
+        },
+        {
+          "RssAnon_bytes": 866418688,
+          "RssFile_bytes": 20447232,
+          "VmSize_bytes": 46773055488,
+          "alive": true,
+          "major_faults": 7,
+          "minor_faults": 941386,
+          "name": "python",
+          "pid": 1014330,
+          "rss_bytes": 3133440000,
+          "state": "D (disk sleep)",
+          "swap_bytes": 0
+        }
+      ],
+      "other_query_durations": {
+        "status": 69137823,
+        "status_process": 12992128
+      },
+      "other_query_timeouts": {
+        "status": false,
+        "status_process": false
+      }
+    }
+  ],
+  "conclusion": "Original safe-abort remains FAIL. Independent successful GPU queries do not prove that fresh data was available to the controller at its decision, or close the historical sample gap.",
+  "proposed_monitor_implemented": false
+}

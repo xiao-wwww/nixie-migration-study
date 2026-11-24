@@ -1,0 +1,14 @@
+{
+  "schema": "e5-new-width-auditors-cpu-readiness-v1",
+  "status": "PASS_CPU_CHECKS",
+  "whole_case_tests": 23,
+  "startup_tests": 8,
+  "role_comparator_tests": 8,
+  "native_raw_tests": 12,
+  "whole_case_sha256": "07c5e849031d85c72a19d6f34e74f3afc1c77ba7a9bb5c900722486edb156a1b",
+  "startup_sha256": "ac75a77a2f711b1b9ad8efa617d6fe9796583142d00700f963d8497a2529971a",
+  "role_checker_sha256": "914be4a57046fbe9b9202c2202b198abfdd36007dd686794499c05c3d10eb592",
+  "native_checker_sha256": "f4e0063bcb8bf11567386200e53165692af78e543c0cd80f0be5b9cd02acf63e",
+  "actual_new_width_cohort_validation": "PENDING_CPU_PRELOAD_AND_CALIBRATION",
+  "formal_raw_budget_adapter": "NOT_YET_FROZEN"
+}

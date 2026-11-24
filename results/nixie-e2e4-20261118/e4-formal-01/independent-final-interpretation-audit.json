@@ -1,0 +1,439 @@
+{
+  "schema": "nixie-e4-final-results-interpretation-audit-v1",
+  "status": "PASS_INTERPRETATION_MATCHES_SUMMARY",
+  "experimental_matrix_status": "INCOMPLETE",
+  "planned_cases": 135,
+  "case_counts": {
+    "PASS": 132,
+    "NOT_COVERED": 1,
+    "UNEXECUTED": 2
+  },
+  "qualified_triplets": 38,
+  "planned_triplets": 45,
+  "source_sha256": {
+    "paired-screening-summary.json": "b47a360ea66e673669ec0a5aba3c0c0cbb3850382d01e0661bb916a32fd8a211",
+    "independent-batch-audit.json": "11a72af30547244e8ae53d52ed6b511a3704b13d04bafb7075e53626ec8448f4"
+  },
+  "cells": [
+    {
+      "size_mib": 16,
+      "a_kind": "compute",
+      "qualified": 5,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 5,
+        "median": -0.7408584,
+        "minimum": -1.6844176999999991,
+        "maximum": 0.03158445000000021
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 5,
+        "median": -0.15019500000000008,
+        "minimum": -0.6288420000000006,
+        "maximum": 0.22009000000000079
+      },
+      "all_qualified_p95_deltas_negative": false
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "memory",
+      "qualified": 5,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 5,
+        "median": -0.2714855500000013,
+        "minimum": -4.349960649999947,
+        "maximum": 2.3445475999999967
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 5,
+        "median": -0.2470410000000003,
+        "minimum": -0.8207139999999997,
+        "maximum": 0.9749670000000012
+      },
+      "all_qualified_p95_deltas_negative": false
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "qualified": 3,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 3,
+        "median": 0.13224989999999948,
+        "minimum": -1.6653603499999905,
+        "maximum": 0.47064345000000474
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 3,
+        "median": -0.03539000000000048,
+        "minimum": -0.5634870000000003,
+        "maximum": -0.03197299999999892
+      },
+      "all_qualified_p95_deltas_negative": false
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "compute",
+      "qualified": 5,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 5,
+        "median": 0.04006955000000012,
+        "minimum": -3.2685845499999995,
+        "maximum": 0.7169953500000359
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 5,
+        "median": -0.18406300000000186,
+        "minimum": -2.020260999999998,
+        "maximum": 0.8282930000000022
+      },
+      "all_qualified_p95_deltas_negative": false
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "memory",
+      "qualified": 5,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 5,
+        "median": -8.478861249999948,
+        "minimum": -9.792351799999995,
+        "maximum": -6.368019249999955
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 5,
+        "median": -0.3579259999999991,
+        "minimum": -3.519508000000002,
+        "maximum": 0.8391849999999934
+      },
+      "all_qualified_p95_deltas_negative": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "qualified": 4,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 4,
+        "median": -0.39267992499999904,
+        "minimum": -19.826992349999994,
+        "maximum": 0.457614249999998
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 4,
+        "median": 0.11480300000000199,
+        "minimum": -0.19957800000000248,
+        "maximum": 2.4594879999999932
+      },
+      "all_qualified_p95_deltas_negative": false
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "compute",
+      "qualified": 5,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 5,
+        "median": -53.58861824999995,
+        "minimum": -54.32188849999992,
+        "maximum": -51.75928599999997
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 5,
+        "median": 0.48717199999998684,
+        "minimum": -0.9251770000000192,
+        "maximum": 1.2762830000000065
+      },
+      "all_qualified_p95_deltas_negative": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "qualified": 4,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 4,
+        "median": -72.46700017499998,
+        "minimum": -86.34055009999999,
+        "maximum": -70.68312964999998
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 4,
+        "median": -3.8864705000000015,
+        "minimum": -7.759998999999993,
+        "maximum": 0.12153199999997355
+      },
+      "all_qualified_p95_deltas_negative": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "qualified": 2,
+      "planned": 5,
+      "paired_p95_delta_ms": {
+        "n": 2,
+        "median": -15.219132999999996,
+        "minimum": -15.475402799999998,
+        "maximum": -14.962863199999992
+      },
+      "paired_copy_phase_sum_delta_ms": {
+        "n": 2,
+        "median": -2.7235574999999983,
+        "minimum": -4.710625999999991,
+        "maximum": -0.7364890000000059
+      },
+      "all_qualified_p95_deltas_negative": true
+    }
+  ],
+  "directional_copy_differences": [
+    {
+      "size_mib": 16,
+      "a_kind": "compute",
+      "direction": "evict",
+      "n": 5,
+      "median_ms": -0.10620099999999999,
+      "minimum_ms": -0.35387499999999994,
+      "maximum_ms": 0.3616389999999998,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "compute",
+      "direction": "restore",
+      "n": 5,
+      "median_ms": -0.11581099999999989,
+      "minimum_ms": -0.2749670000000002,
+      "maximum_ms": 0.05295199999999989,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "memory",
+      "direction": "evict",
+      "n": 5,
+      "median_ms": 0.0005180000000000184,
+      "minimum_ms": -0.941316,
+      "maximum_ms": 0.37284000000000006,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "memory",
+      "direction": "restore",
+      "n": 5,
+      "median_ms": 0.12060199999999988,
+      "minimum_ms": -0.7811410000000003,
+      "maximum_ms": 0.6021270000000003,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "direction": "evict",
+      "n": 3,
+      "median_ms": -0.11183900000000024,
+      "minimum_ms": -0.36454600000000026,
+      "maximum_ms": 0.1355660000000003,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "direction": "restore",
+      "n": 3,
+      "median_ms": -0.16753899999999966,
+      "minimum_ms": -0.19894100000000003,
+      "maximum_ms": 0.07644900000000021,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "compute",
+      "direction": "evict",
+      "n": 5,
+      "median_ms": 0.08842400000000339,
+      "minimum_ms": -0.6565799999999982,
+      "maximum_ms": 0.49283199999999994,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "compute",
+      "direction": "restore",
+      "n": 5,
+      "median_ms": -0.6768949999999982,
+      "minimum_ms": -1.3636809999999997,
+      "maximum_ms": 0.7398689999999988,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "memory",
+      "direction": "evict",
+      "n": 5,
+      "median_ms": -0.17200400000000116,
+      "minimum_ms": -3.5461029999999987,
+      "maximum_ms": 0.5893349999999984,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "memory",
+      "direction": "restore",
+      "n": 5,
+      "median_ms": 0.02659500000000037,
+      "minimum_ms": -0.38369699999999796,
+      "maximum_ms": 0.6613030000000002,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "direction": "evict",
+      "n": 4,
+      "median_ms": 0.14529549999999958,
+      "minimum_ms": -0.42329400000000206,
+      "maximum_ms": 2.6685279999999985,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "direction": "restore",
+      "n": 4,
+      "median_ms": 0.007338000000000733,
+      "minimum_ms": -0.36374500000000154,
+      "maximum_ms": 0.3027600000000028,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "compute",
+      "direction": "evict",
+      "n": 5,
+      "median_ms": 0.1256970000000024,
+      "minimum_ms": -0.9958480000000094,
+      "maximum_ms": 1.8502189999999956,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "compute",
+      "direction": "restore",
+      "n": 5,
+      "median_ms": 0.051783000000000357,
+      "minimum_ms": -0.5739359999999891,
+      "maximum_ms": 1.0083039999999954,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "direction": "evict",
+      "n": 4,
+      "median_ms": -0.6302455000000009,
+      "minimum_ms": -1.949649000000008,
+      "maximum_ms": 0.7092119999999937,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "direction": "restore",
+      "n": 4,
+      "median_ms": -2.961793499999999,
+      "minimum_ms": -7.087977999999993,
+      "maximum_ms": 0.10108499999999765,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "direction": "evict",
+      "n": 2,
+      "median_ms": -0.3648799999999994,
+      "minimum_ms": -1.9402649999999966,
+      "maximum_ms": 1.2105049999999977,
+      "observed_range_crosses_zero": true
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "direction": "restore",
+      "n": 2,
+      "median_ms": -2.358677500000006,
+      "minimum_ms": -2.7703610000000083,
+      "maximum_ms": -1.9469940000000037,
+      "observed_range_crosses_zero": false
+    }
+  ],
+  "excluded_triplets": [
+    {
+      "size_mib": 1024,
+      "a_kind": "memory",
+      "repeat": 2,
+      "status": "NOT_COMPLETE_PAIRED_TRIPLET"
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "repeat": 2,
+      "status": "TIMING_PHASE_NOT_MATCHED"
+    },
+    {
+      "size_mib": 16,
+      "a_kind": "intermittent",
+      "repeat": 5,
+      "status": "TIMING_PHASE_NOT_MATCHED"
+    },
+    {
+      "size_mib": 256,
+      "a_kind": "intermittent",
+      "repeat": 1,
+      "status": "TIMING_PHASE_NOT_MATCHED"
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "repeat": 3,
+      "status": "TIMING_PHASE_NOT_MATCHED"
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "repeat": 4,
+      "status": "TIMING_PHASE_NOT_MATCHED"
+    },
+    {
+      "size_mib": 1024,
+      "a_kind": "intermittent",
+      "repeat": 5,
+      "status": "TIMING_PHASE_NOT_MATCHED"
+    }
+  ],
+  "confirmed_findings": [
+    "1024 MiB compute: all five qualified paired P95 differences negative, median -53.58861825 ms.",
+    "1024 MiB global-memory-access: all four qualified paired P95 differences negative, median -72.467000175 ms; one planned pair unavailable.",
+    "256 MiB global-memory-access: all five qualified paired P95 differences negative, median -8.47886125 ms.",
+    "1024 MiB intermittent: two qualified pairs both negative, median -15.219133 ms; three phase-mismatched pairs remain excluded, so this is a much narrower observation.",
+    "Across18 direction/workload/size groups,17 observed sample ranges span zero. These are sample ranges, not confidence intervals or equivalence tests.",
+    "1024 MiB compute combined eviction+restoration copy-phase difference median +0.487172 ms, range -0.925177 to +1.276283 ms; the measured sign is not consistent across its five pairs."
+  ],
+  "required_wording_adjustments": [
+    "Say other smaller-payload groups mostly have small median P95 differences and unstable signs, not that every individual difference is small: 256 MiB intermittent includes a -19.82699235 ms paired observation.",
+    "Say no cross-condition consistent additional transfer-time penalty was observed; do not say local migration is proven cost-free or equivalent.",
+    "A negative P95 delta says that run-level P95 was lower, not every request completed earlier.",
+    "Keep the overall INCOMPLETE status and38/45 strict denominator visible alongside favorable configuration-specific results."
+  ],
+  "next_step_assessment": "The results support testing the fixed local-pause mechanism in E5 real-application running-group switches, including C waiting and resumed B progress. They do not establish a need for dynamic policy selection or end-to-end/system speedup.",
+  "retained_limits": [
+    "Five or fewer qualified run-level pairs per group; intermittent1024 n=2.",
+    "Host-observed request completion and host copy-phase envelopes; hardware DMA overlap UNKNOWN.",
+    "Control-first order limitation; targeted bounded endpoint and microbenchmarks differ from E2 natural scheduler queueing.",
+    "Two logical B buffers but internal generations2/2/8.",
+    "Qualified subsets selected by frozen correctness and timing rules, never by performance direction."
+  ],
+  "scope": "Read-only small JSON summary arithmetic and interpretation review; did not repeat protocol/numeric raw-data audit, read large buffers, run WSL/GPU or edit frozen files."
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "e5-calibration-analysis-design-v1",
+  "status": "CPU_REVIEWED_NO_REAL_CALIBRATION_CAP_SELECTED",
+  "analyzer_sha256": "617c4086447298e485769af4fd3853aa4983aa01c1d3cee5c44db2d1f63e1332",
+  "test_sha256": "cf6f9fc33d1cbfaf1c6990cfce88ae0d2073a9c7e8e3a312217f97b5fee2b0b8",
+  "protocol_checker_v2_sha256": "ff50b342aab493708cef4ed90fe14d14204f8f7346701c0c6171db93354b6536",
+  "CLI": "python -B e5_calibration_analysis.py CASE --margin-mib EXPLICIT --protocol-audit REPORT --protocol-audit-sha256 SHA --output NEW_JSON",
+  "input_scope": "New E5 calibration/pilot artifacts only; reads no live GPU and launches no process. Failed attempts remain diagnostic observed-prefix accounting.",
+  "measures": {
+    "role": "Every post-mutation rounded VMM logical committed and pending credit snapshot, separate maxima and final recorded state",
+    "combined": "Host-event-indexed ledger curve; explicitly not globally atomic physical residency. AC excludes logical B held in SHM.",
+    "pair_capacity": "Sum of complete same-case role reservation maxima (committed+pending) is a conservative compatible-lifecycle upper bound, never an observed simultaneous peak.",
+    "complete_C": "Distinguishes model-only readiness from full Adam/gradient state after first step and all64 updates/output validation.",
+    "ABC": "Counterfactual keep sealedB resident: same shared interval of A persistent model GPU handles plus C complete persistent model/gradient/Adam handles plus exact sealedB managed bytes. Not actual ABC execution, not sum of independent peaks.",
+    "shared_interval": "After Cfirst-complete state, Awarm storage and Bwhole-eviction completion; before A/C authorized-release begin or Brestore start. Persistent generation maps must predate storage observation and remain until release.",
+    "B": "Whole sealed managed handle set including allocator cache; exact GPU\u2194SHM bytes by generation. GPU tensor containment reported separately; fullB is not called irreducible live tensor demand.",
+    "separation": "Named unique GPU tensor storage; Torch allocated/reserved/cache diagnostic; actual rounded VMM logical handles; pending upperbound; quota ceilings; NVML physical headroom; actual core SHM/free/restore guard receipts. Pure rounding residual not identifiable from events lacking requested cudaMalloc sizes."
+  },
+  "candidate_rule": "max(compatible pair reservation upper bounds)+explicitmargin <= cap < conservative same-interval counterfactualABC lower. IntegerMiB strict upper handled. Existing quota-pair floor reported separately; smaller new quotas require separate selection/freeze/calibration.",
+  "qualification": "Hash-bound protocol-v2 PASS and unchanged raw inputs, all3 same-role exact Native comparison PASS, successful actual exits/owned cleanup, no credit failure/rollback. Resource/provenance/scene gates remain independent; formal_eligible always false.",
+  "static_tests": {
+    "status": "PASS",
+    "count": 12,
+    "cases": [
+      "unrelated peak separation",
+      "pending vs committed",
+      "heldB excluded fromAC",
+      "phase state carry",
+      "alias/storage dedup",
+      "wrong generation refusal",
+      "early free refusal",
+      "future map refusal",
+      "emptysharedwindow refusal",
+      "strictmargin interval",
+      "equalbound refusal",
+      "primarymetadata not mutation"
+    ]
+  },
+  "gpu_executed": false,
+  "formal_eligible": false,
+  "cap_selected": false,
+  "utc": "2026-11-18T06:24:01.337594+00:00"
+}

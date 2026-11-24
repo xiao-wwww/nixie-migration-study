@@ -1,0 +1,131 @@
+--- scheduler.before.rs
++++ scheduler.after.rs
+@@ -97,6 +97,28 @@
+     }
+ }
+ 
++// Client disappearance alone is not proof of OS death. Recheck after every
++// awaited admission boundary; a dead candidate must never reach Enable.
++fn hybrid_candidate_check(pid: i32, client_present: Option<bool>) -> Result<Option<u64>, ScheduleError> {
++    if !nixie_common::general::process_is_alive(pid) {
++        return nixie_common::general::monotonic_timestamp_ns().map(Some)
++            .ok_or_else(|| ScheduleError::Unavailable("Cannot timestamp OS-dead Hybrid candidate".into()));
++    }
++    if client_present == Some(false) { return Err(ScheduleError::InvalidClient(pid)); }
++    Ok(None)
++}
++
++fn retire_dead_hybrid_candidate(
++    group: &mut super::hybrid::ActiveGroup,
++    pending: &mut HashMap<i32, u64>,
++    pid: i32,
++) -> Result<(), ScheduleError> {
++    // Preserve an existing failed/stopping group; death is not a recovery path.
++    group.release_member(pid).map_err(|error| ScheduleError::Unavailable(error.to_string()))?;
++    pending.remove(&pid);
++    Ok(())
++}
++
+ #[cfg(test)]
+ mod shutdown_cancellation_tests {
+     use super::*;
+@@ -109,6 +131,56 @@
+     #[tokio::test]
+     async fn only_os_confirmed_nonexistence_allows_cancellation() {
+         assert!(wait_for_os_confirmed_exit(i32::MAX, Duration::from_millis(20)).await);
++    }
++
++    #[test]
++    fn live_missing_client_is_not_os_dead_cancellation() {
++        let pid = std::process::id() as i32;
++        assert!(matches!(hybrid_candidate_check(pid, Some(false)), Err(ScheduleError::InvalidClient(found)) if found == pid));
++        assert_eq!(hybrid_candidate_check(pid, Some(true)).unwrap(), None);
++        assert_eq!(hybrid_candidate_check(pid, None).unwrap(), None);
++    }
++
++    #[test]
++    fn dead_candidate_is_observed_even_with_a_stale_client() {
++        assert!(hybrid_candidate_check(i32::MAX, Some(true)).unwrap().is_some());
++        assert!(hybrid_candidate_check(i32::MAX, Some(false)).unwrap().is_some());
++        assert!(hybrid_candidate_check(i32::MAX, None).unwrap().is_some());
++    }
++
++    #[test]
++    fn dead_candidate_retirement_preserves_other_members_and_reservations() {
++        let mut group = super::super::hybrid::ActiveGroup::new(2, 4096).unwrap();
++        for pid in [101, 202] {
++            let permit = group.prepare_admission(pid, 0, 0, 0).unwrap();
++            group.commit_enabled(permit, 1).unwrap();
++        }
++        let mut pending = HashMap::from([(101, 256), (202, 512)]);
++        retire_dead_hybrid_candidate(&mut group, &mut pending, 101).unwrap();
++        assert_eq!(group.members(), vec![202]);
++        assert_eq!(pending, HashMap::from([(202, 512)]));
++        assert!(group.assert_migration_safe(&[101]).is_err());
++    }
++
++    #[test]
++    fn dead_candidate_retirement_does_not_recover_a_failed_group() {
++        let mut group = super::super::hybrid::ActiveGroup::new(2, 4096).unwrap();
++        let mut pending = HashMap::from([(101, 256)]);
++        group.fail_closed("original live failure");
++        assert!(retire_dead_hybrid_candidate(&mut group, &mut pending, 101).is_err());
++        assert_eq!(pending.get(&101), Some(&256));
++        assert!(group.prepare_admission(202, 0, 0, 0).is_err());
++    }
++
++    #[test]
++    fn dead_candidate_retirement_does_not_bypass_an_unfinished_stop() {
++        let mut group = super::super::hybrid::ActiveGroup::new(2, 4096).unwrap();
++        let mut pending = HashMap::from([(101, 256)]);
++        let token = group.begin_stop(&[101]).unwrap();
++        assert!(retire_dead_hybrid_candidate(&mut group, &mut pending, 101).is_err());
++        assert_eq!(pending.get(&101), Some(&256));
++        assert!(group.prepare_admission(202, 0, 0, 0).is_err());
++        group.finish_stop(&token, &[101]).unwrap();
+     }
+ }
+ 
+@@ -920,18 +992,37 @@
+         Ok(quiesced)
+     }
+ 
++    fn hybrid_cancel_dead_candidate(&mut self, pid:i32, stage:&str, client_present:Option<bool>) -> Result<bool,ScheduleError> {
++        let Some(observed) = hybrid_candidate_check(pid, client_present)? else { return Ok(false); };
++        // This boundary runs only before new admission, after any migration
++        // run_checked has drained its workers. It grants no copy authority.
++        retire_dead_hybrid_candidate(self.hybrid.as_mut().unwrap(), &mut self.hybrid_pending_allocations, pid)?;
++        self.sched_queue.remove_client(pid);
++        self.hybrid_refresh_representative();
++        if self.hybrid.as_ref().unwrap().is_empty() { self.sched_queue.cooldown(None); }
++        self.hybrid_trace("hybrid_admission_cancelled_os_dead", stage, serde_json::json!({
++            "pid":pid,"os_confirmed_dead":true,"os_death_observed_ns":observed,
++            "enable_submitted":false,"migration_authorized":false,"copy_success":false,
++            "data_ready":false
++        }));
++        Ok(true)
++    }
++
+     async fn hybrid_enable(&mut self,pid:i32,resident:u64,pending:u64)->Result<(),ScheduleError> {
++        if self.hybrid_cancel_dead_candidate(pid,"before_admission",None)? { return Ok(()); }
++        let client=self.list.read().await.get(&pid).map(|handle|handle.client());
++        if self.hybrid_cancel_dead_candidate(pid,"after_client_lookup",Some(client.is_some()))? { return Ok(()); }
++        let client=client.ok_or(ScheduleError::InvalidClient(pid))?;
+         let permit=self.hybrid.as_ref().unwrap().prepare_admission(pid,resident,pending,0)
+             .map_err(|error|ScheduleError::Unavailable(error.to_string()))?;
++        // Probe the protocol while this incoming client is still paused.
++        // A legacy/misconfigured client must never receive a first Hybrid Enable.
++        Self::hybrid_schedule_rpc(pid,&client,SchedulingArgs::Disable).await?;
++        if self.hybrid_cancel_dead_candidate(pid,"after_disable",Some(true))? { return Ok(()); }
+         let mut candidates=self.hybrid.as_ref().unwrap().members();if !candidates.contains(&pid) {candidates.push(pid);}
+         self.hybrid_trace("hybrid_admission","before_enable",serde_json::json!({
+             "pid":pid,"candidate_pids":candidates,"managed_resident_bytes":resident,
+             "pending_bytes":pending,"restore_bytes":0,"inventory_complete":true}));
+-        let client=self.list.read().await.get(&pid).map(|handle|handle.client())
+-            .ok_or(ScheduleError::InvalidClient(pid))?;
+-        // Probe the protocol while this incoming client is still paused.
+-        // A legacy/misconfigured client must never receive a first Hybrid Enable.
+-        Self::hybrid_schedule_rpc(pid,&client,SchedulingArgs::Disable).await?;
+         if let Err(error)=Self::hybrid_schedule_rpc(pid,&client,SchedulingArgs::Enable).await {
+             // An uncertain transport can mean Enable ran. Track conservatively,
+             // then close that gate and poison the group; never migrate afterwards.
